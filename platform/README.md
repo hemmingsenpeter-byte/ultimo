@@ -4,6 +4,8 @@ A static, dependency-free browser application. Canonical content lives in curric
 
 ## Features
 
+- Local progression diagnostics show criterion coverage, evidence gaps, changed rubric snapshots and due follow-ups separately from reading. Explained review-preparation readiness never awards competence.
+
 - Framework detail pages expose actual authored examples, counterexamples, scope and draft source locators. Guided practice saves to criterion-linked local evidence with a model revision and optional reassessment; no separate learner-data collection or automatic mastery is added.
 - Responsive dashboard; progress across all sixteen faculties is reading progress, not mastery.
 - Search all 134 courses and preview 536 lesson blueprints. The twenty-six authored courses have full readers.
@@ -34,6 +36,7 @@ No user accounts, analytics or remote database on the static site. Optional mode
 python3 -m unittest discover -s tests -v
 node tests/test_state.mjs
 node tests/test_portfolio.mjs
+node tests/test_progression.mjs
 node tests/test_tutor.mjs
 node --check --input-type=module < platform/app.js
 python3 tools/build.py
@@ -69,3 +72,9 @@ Draft materials only. No source-level approval, independent assessor, cloud sync
 
 ## Tutor studio
 Six role-based deterministic guides, curriculum passage retrieval, open-answer practice questions, prompt export and a review-first adaptive queue. A configured local Ollama or OpenAI gateway adds generative tutoring; see ../tutor/README.md. The public static site does not perform model inference.
+
+## Local progression diagnostics
+
+The **Progress & evidence** page derives course/criterion coverage from validated local portfolio records. It separates planned criteria from missing evidence for authored lessons, displays latest self-judgements, retained attempt counts, changed rubric snapshots and follow-ups, and links to evidence history or a new attempt. Search, faculty and availability filters affect the course list; programme totals remain global. No learner state or schema is added or changed by this view.
+
+“Ready to prepare a review” requires evidence for every criterion in an authored course. Every record’s latest attempt must match the current criterion and all seven rubric descriptions, be self-assessed as meeting it, have no follow-up due today or earlier and have no future attempt date. Earlier attempts remain historical and do not block a current reassessment. Mixed latest judgements block readiness; one favourable record cannot hide another developing or stale record. Reading marks, quiz scores and legacy course notes do not count as evidence. Reading prerequisite information does not change lesson eligibility. This organising aid grants no competency, level, course pass or reviewer verification; the assessment and independent-review policies still apply.

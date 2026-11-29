@@ -98,7 +98,7 @@ class TutorServerTests(unittest.TestCase):
                     connection.close()
 
             try:
-                for name in ("app.js", "state.mjs", "tutor.mjs", "portfolio.mjs"):
+                for name in ("app.js", "state.mjs", "tutor.mjs", "portfolio.mjs", "progression.mjs"):
                     with self.subTest(module=name):
                         expected = (output / name).read_bytes()
                         status, headers, content = request("GET", "/" + name)
@@ -110,6 +110,7 @@ class TutorServerTests(unittest.TestCase):
                         self.assertEqual(content, b"")
                         self.assertEqual(int(headers["Content-Length"]), len(expected))
                 self.assertIn(b'"./portfolio.mjs"', (output / "state.mjs").read_bytes())
+                self.assertIn(b'"./progression.mjs"', (output / "app.js").read_bytes())
                 self.assertEqual(request("GET", "/private.json")[0], 404)
                 self.assertEqual(request("HEAD", "/private.json")[0], 403)
                 self.assertEqual(request("GET", "/portfolio.mjs", {"Host": "untrusted.example"})[0], 403)

@@ -170,7 +170,7 @@ def build(root=ROOT, out=None):
     validate_content(root)
     out = Path(out) if out is not None else root / "dist"
     out.mkdir(parents=True, exist_ok=True)
-    for filename in ("index.html", "style.css", "app.js", "state.mjs", "tutor.mjs", "portfolio.mjs"):
+    for filename in ("index.html", "style.css", "app.js", "state.mjs", "tutor.mjs", "portfolio.mjs", "progression.mjs"):
         shutil.copyfile(root / "platform" / filename, out / filename)
     data = compile_data(root)
     (out / "curriculum.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
