@@ -31,7 +31,7 @@ async function routeHeading(hash) {
   return {
     home: 'A life well studied.', planner: 'Your study planner', courses: 'Faculties & courses',
     portfolio: 'Evidence portfolio', settings: 'Data and settings', tutor: 'Tutor studio',
-    library: 'Reading library', frameworks: 'Framework library',
+    library: 'Reading library', frameworks: 'Framework library', progress: 'Progress and evidence',
   }[name];
 }
 

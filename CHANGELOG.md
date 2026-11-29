@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Local progression diagnostics
+
+- Add course and criterion evidence coverage, missing evidence, latest self-judgements, changed rubrics, follow-up dates and links to retained history. Separate authored and planned criteria and reading marks.
+- Explain conservative readiness to prepare a future review without granting competence, levels, verification or access. Derive the view locally without a learner-state migration.
+
 ## Unreleased — Model-specific tutor evaluation
 
 - Add an explicit, bounded model runner for eight public, fictional cases using the real gateway grounding, role prompts and citation-ID checks.
