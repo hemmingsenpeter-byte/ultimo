@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Offline CASE 1.1 export
+
+- Export the public faculty/course/competency hierarchy, declared prerequisite relationships and draft seven-level rubrics with stable UUID identities and explicit publisher URLs/snapshot dates.
+- Validate package structure against the pinned official CASE 1.1 schema and check internal identities, links and hierarchy separately. Exclude learner records and arbitrary source fields.
+- Keep generated packages offline/unpublished with URI resolution unchecked; no CASE service, certification or SCORM delivery claim.
+
 ## Unreleased — Local progression diagnostics
 
 - Add course and criterion evidence coverage, missing evidence, latest self-judgements, changed rubrics, follow-up dates and links to retained history. Separate authored and planned criteria and reading marks.
