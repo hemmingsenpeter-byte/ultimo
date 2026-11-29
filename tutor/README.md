@@ -33,3 +33,7 @@ Prioritise due reviews, low formative quiz scores, then next unread lessons whos
 
 ## Evaluation
 Run Python unit tests and Node tutor/state tests. They check context isolation, role routing, valid reference IDs, consent, input limits, practice sequencing and study budget. These are structural tests only. Before exposing a generative tutor online, run adversarial prompt-injection, hallucination, safety, citation entailment, learner privacy and educational quality evaluations against the configured model; get qualified review of sensitive topics. No provider credentials or actual model inference were required for the structural tests.
+
+## Model-specific evaluation
+
+Use the [evaluation runner and interpretation guide](evaluations/README.md) for bounded synthetic calls through the same runtime prompt and citation logic. The baseline report records an actual installed model; mechanical checks remain separate from citation entailment, educational usefulness and independent human review. Model evaluation results do not authorise hosted inference.
