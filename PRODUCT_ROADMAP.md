@@ -84,3 +84,9 @@ The v0.5 model-evaluation gap now has a bounded runner using the actual gateway'
 The local **Progress & evidence** page derives criterion coverage, missing evidence, current versus historical rubric snapshots, latest self-judgements and due follow-ups across all courses. Authored and planned criteria remain separate. An explained, conservative “ready to prepare a review” check requires every latest record to use the current rubric, say meets, have no due follow-up and no future attempt date; it never awards a level or replaces assessment. Reading, quiz self-checks and legacy notes remain distinct. See [the exact rules](platform/README.md#local-progression-diagnostics).
 
 The view changes no stored schema and preserves all attempt history and existing lesson eligibility. Human mentor decisions, delayed evidence validation, appeals and independent assessment remain future private architecture/review work; this does not complete the whole v0.7 gate.
+
+## Original v0.4 — offline CASE interoperability adapter
+
+A public-curriculum CASE 1.1 package exporter maps stable faculty/course/competency identifiers, hierarchy, declared prerequisites and seven-level rubrics. Publisher URLs and the snapshot timestamp are explicit configuration. Exported records remain draft and contain no learner portfolios or awards. Official schema checks and internal reference/identity checks validate the offline package, not a hosted service. See [the adapter and publishing limits](docs/CASE_EXPORT.md).
+
+This completes the offline adapter scope. Network-resolvable publisher URLs, consumer-specific import testing, CASE service conformance/certification and deployment remain separate publishing work. SCORM remains deferred until an actual LMS delivery requirement is identified.
