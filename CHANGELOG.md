@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Model-specific tutor evaluation
+
+- Add an explicit, bounded model runner for eight public, fictional cases using the real gateway grounding, role prompts and citation-ID checks.
+- Record actual responses separately from shareable metadata and blank human-review templates; hash inputs and an optional installed model file. Keep raw runs ignored and never read learner records.
+- Support explicitly selected loopback llama.cpp/Ollama and an optional fixed OpenAI endpoint, without automatic fallback, proxy use or redirects. Mechanical results do not establish answer quality or curriculum approval.
+
 ## Unreleased — Interactive framework practice
 
 - Expand all 104 existing draft framework records with their actual lesson provenance, mapped source locators, scope, worked cases, counterexamples and practice; preserve stable IDs and review status.

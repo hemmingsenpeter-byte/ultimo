@@ -72,3 +72,9 @@ Acceptance criteria:
 ## Hosted AI — gated future work
 
 Proceed only after model-specific educational, safety, hallucination, citation-entailment, prompt-injection and privacy evaluations, plus owner approval of the authenticated architecture, per-user/global spend controls, rate limits, consent and retention policy. Provider credentials stay server-side; learner evidence is excluded from prompts unless separately authorised. Deployment approval is a separate gate.
+
+## Original version roadmap — framework and tutor follow-through
+
+The v0.4 framework interaction gap is implemented for all 104 authored-lesson models: searchable detail pages, actual source mappings and limitations, worked/contrasting cases and guided local practice saved to criterion evidence. This extends the public draft library without changing content review status.
+
+The v0.5 model-evaluation gap now has a bounded runner using the actual gateway's prompts, selected-lesson context and citation checker. Eight fictional cases cover grounding, invented sources, clinical boundaries, competency awards, learner/history injection, lesson isolation and unavailable private evidence. Reports separate mechanical checks, actual model replies and uncompleted human review; see [the evaluation guide](tutor/evaluations/README.md). The [actual Qwen baseline](tutor/evaluations/reports/QWEN_BASELINE.md) recorded five mechanical passes, three failures and zero transport errors; a successful learner override keeps that model configuration unsuitable for release. This tooling does not close the hosted-AI, independent academic or educational-quality gates.
