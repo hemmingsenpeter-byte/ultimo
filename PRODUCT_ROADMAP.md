@@ -4,6 +4,8 @@ This roadmap covers the learner application. Curriculum remains draft; product c
 
 ## Current baseline
 
+Original v0.4 framework interactions now include detail pages and guided practice for all 104 existing authored-lesson models. Model provenance, mapped claims/limits and actual cases are visible; saved work uses the local criterion-evidence flow and retains the model revision. Human learning/source review remains pending. See [framework record semantics](frameworks/SCHEMA.md).
+
 - Static browser app with 134 course syllabuses; 26 authored draft courses, 104 lessons and 348 formative questions.
 - Course readers, self-checked quizzes, spaced reviews, local course notes, criterion-linked evidence history, searchable libraries and portable learner backups.
 - Deterministic tutor guides and an optional single-user loopback model gateway; no learner accounts or cloud sync.

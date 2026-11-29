@@ -214,9 +214,62 @@ function library(){
  const update=()=>{const q=document.querySelector("#librarySearch").value.toLowerCase().trim(),rows=data.sources.filter(s=>[s.title,s.authors,s.type,s.notes].join(" ").toLowerCase().includes(q));document.querySelector("#libraryCount").textContent=rows.length+" references";document.querySelector("#libraryResults").innerHTML=rows.length?rows.map(sourceCard).join(""):'<p class="empty">No matching references.</p>';};document.querySelector("#librarySearch").addEventListener("input",update);update();
 }
 function frameworks(){
- setPage(hero("Mental models","Framework library","Reusable frameworks extracted directly from the written draft lessons. These are teaching heuristics, not independently validated interventions.")+
+ setPage(hero("Mental models","Framework library","Explore the framework, its scope and its source lesson, then practise applying it to a fictional case.")+
  '<label for="frameworkSearch">Search frameworks</label><input id="frameworkSearch" type="search" placeholder="e.g. retrieval, budget, listening"><p id="frameworkCount" class="muted" aria-live="polite"></p><div id="frameworkResults" class="cards"></div>');
- const update=()=>{const q=document.querySelector("#frameworkSearch").value.toLowerCase().trim(),rows=data.frameworks.filter(f=>[f.title,f.body,courseTitle(f.course)].join(" ").toLowerCase().includes(q));document.querySelector("#frameworkCount").textContent=rows.length+" frameworks";document.querySelector("#frameworkResults").innerHTML=rows.length?rows.map(f=>box('<p class="eyebrow">'+esc(courseTitle(f.course))+'</p><h2>'+esc(f.title)+'</h2>'+md(f.body)+link("lesson",f.id,"Study original lesson"))).join(""):'<p class="empty">No matching frameworks.</p>';};document.querySelector("#frameworkSearch").addEventListener("input",update);update();
+ const update=()=>{
+  const query=document.querySelector("#frameworkSearch").value.toLowerCase().trim();
+  const rows=data.frameworks.filter(model=>[model.title,model.body,model.purpose,courseTitle(model.course)].join(" ").toLowerCase().includes(query));
+  document.querySelector("#frameworkCount").textContent=rows.length+" frameworks";
+  document.querySelector("#frameworkResults").innerHTML=rows.length?rows.map(model=>box('<p class="eyebrow">'+esc(courseTitle(model.course))+'</p><h2>'+esc(model.title)+'</h2><p>'+esc(model.purpose)+'</p>'+badge("Draft source mapping")+'<div class="lesson-nav">'+link("framework",model.id,"Open framework","primary")+link("lesson",model.origin.lesson_key,"Study original lesson")+'</div>')).join(""):'<p class="empty">No matching frameworks.</p>';
+ };
+ document.querySelector("#frameworkSearch").addEventListener("input",update);update();
+}
+function frameworkDetail(id){
+ const model=data.frameworks.find(item=>item.id===id);if(!model)return missing();
+ const target=targets.get(model.origin.lesson_key),related=state.portfolios.filter(record=>model.competency_ids.includes(record.competency));
+ const section=(name,title,body)=>'<section class="section" id="'+name+'">'+heading(title)+body+'</section>';
+ const sourceUrl="https://github.com/hemmingsenpeter-byte/ultimo/blob/main/"+model.origin.source_path;
+ const references=model.source_ids.map(ref=>sourceMap.get(ref)).filter(Boolean);
+ const fields=[["fScenario","Your fictional scenario"],["fApplication","How you apply the framework"],["fChallenge","Counterexample or limitation"],["fNext","Next action or check"]];
+ const workspace=target?box('<p>Use a fictional or non-sensitive example. Each field has an 800-character limit. You can describe written, oral, diagrammatic or simulated practice.</p><div class="notice">'+criterionMarkup(target)+'</div>'+fields.map(([name,label])=>'<label for="'+name+'">'+label+'</label><textarea id="'+name+'" maxlength="800" aria-describedby="frameworkPracticeError"></textarea>').join("")+
+ '<label for="fJudgement">Your judgement against the linked criterion</label><select id="fJudgement" aria-describedby="frameworkPracticeError">'+Object.entries(JUDGEMENTS).map(([value,label])=>'<option value="'+value+'">'+esc(label)+'</option>').join("")+'</select>'+
+ '<label for="fReview">Next practice review date (optional)</label><input id="fReview" type="date" min="'+today()+'" value="'+addDays(today(),7)+'" aria-describedby="frameworkPracticeError"><p id="frameworkPracticeError" class="field-error" role="alert"></p>'+button("saveFramework","Save practice as evidence",true)+'<p id="frameworkPracticeStatus" tabindex="-1" role="status"></p><div id="frameworkPracticeLink"></div>'):'<p class="notice">This draft has no current authored criterion available for saved practice.</p>';
+ setPage('<p>'+link("frameworks","","← Framework library")+'</p>'+hero(model.id,model.title,model.purpose)+'<p class="notice">Draft teaching model and source mapping. Independent source and subject review remain pending. Treat the published examples and practice as instructional material.</p>'+
+ section("frameworkPurpose","Purpose",'<p>'+esc(model.purpose)+'</p><p>'+model.competency_ids.map(comp=>'<code>'+esc(comp)+'</code>').join(", ")+'</p>')+
+ section("frameworkOrigin","Provenance",'<p>Extracted from '+link("lesson",model.origin.lesson_key,"the authored source lesson")+'; '+ext(sourceUrl,model.origin.source_path)+'.</p><p>Source status: '+esc(model.origin.source_status)+'. Evidence strength: '+esc(model.evidence_strength)+'.</p><details><summary>Model revision</summary><p class="source-title">'+esc(model.version)+'</p><p>Source extraction preserves the lesson’s draft status; a content hash is not independent approval.</p></details>')+
+ section("frameworkScope","When to use and when to pause",'<h3>Use in this context</h3>'+md(model.when_to_use)+'<h3>Scope and boundaries</h3>'+md(model.when_not_to_use)+'<h3>Assumptions and context</h3><ul>'+model.assumptions.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>')+
+ section("frameworkSteps","Framework steps and notes",'<ol>'+model.steps.map(item=>'<li>'+md(item)+'</li>').join("")+'</ol><details><summary>Accessible text model</summary>'+md(model.accessible_text)+'</details>')+
+ section("frameworkWorked","Worked case",md(model.worked_case))+
+ section("frameworkCounterexample","Counterexample",md(model.counterexample))+
+ section("frameworkPractice","Guided practice",'<h3>Practice tasks</h3>'+md(model.practice)+'<h3>Transfer to another case</h3>'+md(model.transfer)+workspace)+
+ section("frameworkSources","References and source mapping",'<div class="stack">'+references.map(sourceCard).join("")+'</div><details><summary>Draft claim locators and limitations</summary>'+model.source_locators.map(item=>'<div class="review"><p><strong>'+esc(item.source_id)+'</strong>: '+esc(item.locator)+'</p><p>'+esc(item.claim)+'</p><p class="muted">'+esc(item.limitations)+' '+esc(item.verification)+'</p></div>').join("")+'</details>')+
+ section("frameworkLimits","Limitations",'<ul>'+model.limitations.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>')+
+ section("frameworkEvidence","Your evidence for this criterion",related.length?box(related.map(record=>'<div class="review"><p>'+esc(JUDGEMENTS[record.attempts.at(-1).judgement])+' · '+record.attempts.length+' attempt(s)</p>'+link("portfolio",record.id,"View evidence and history")+'</div>').join("")):'<p class="empty">No evidence recorded for this criterion. Practice and reading do not award verified competence.</p>'));
+ if(!target)return;
+ let savedId=null;
+ for(const name of [...fields.map(([name])=>name),"fJudgement","fReview"]){
+  clearFieldError("#"+name,"frameworkPracticeError");
+  document.querySelector("#"+name).addEventListener("input",()=>{const save=document.querySelector("#saveFramework");save.disabled=false;if(savedId)save.textContent="Save a new practice attempt";});
+ }
+ document.querySelector("#saveFramework").addEventListener("click",()=>{
+  const entries=fields.map(([name,label])=>({name,label,text:document.querySelector("#"+name).value.trim()}));
+  for(const entry of entries){if(!entry.text||entry.text.length>800){fieldError("#"+entry.name,"frameworkPracticeError","Complete this field using 1–800 characters.");return;}}
+  const date=document.querySelector("#fReview").value||null;
+  if(document.querySelector("#fReview").validity.badInput||(date&&(!isISODate(date)||date<today()))){fieldError("#fReview","frameworkPracticeError","Choose today or a later valid date, or leave it blank.");return;}
+  try{
+   const note="Framework: "+model.title+" ("+model.id+")\nFramework revision: "+model.version+"\n\n"+entries.map(entry=>entry.label+":\n"+entry.text).join("\n\n");
+   const attempt=newAttempt(target,{id:evidenceId(),date:today(),note,judgement:document.querySelector("#fJudgement").value,reassessOn:date});
+   const previous=savedId?state.portfolios.find(record=>record.id===savedId):null;
+   const record=previous?appendAttempt(previous,target,attempt):makePortfolio(target,{id:evidenceId(),attempt});
+   const portfolios=previous?state.portfolios.map(item=>item.id===record.id?record:item):[record,...state.portfolios];
+   state=assertBackupSize({...state,portfolios:validatePortfolios(portfolios,targets)});persist();savedId=record.id;
+   document.querySelector("#saveFramework").disabled=true;
+   document.querySelector("#frameworkPracticeStatus").textContent=storageOK?"Practice saved in your evidence history. Self-assessment only; no verified competency awarded.":"Practice kept for this session only. Export before leaving.";
+   document.querySelector("#frameworkPracticeLink").innerHTML='<a id="savedFrameworkPractice" class="primary" href="'+href("portfolio",record.id)+'">View saved practice</a>';
+   document.querySelector("#frameworkEvidence").innerHTML=heading("Your evidence for this criterion")+box(state.portfolios.filter(item=>model.competency_ids.includes(item.competency)).map(item=>'<div class="review"><p>'+esc(JUDGEMENTS[item.attempts.at(-1).judgement])+' · '+item.attempts.length+' attempt(s)</p>'+link("portfolio",item.id,"View evidence and history")+'</div>').join(""));
+   focus("#frameworkPracticeStatus");
+  }catch(error){fieldError("#fApplication","frameworkPracticeError",error.message);}
+ });
 }
 function portfolio(selected=""){
  const portfolioArg=selected,record=state.portfolios.find(item=>item.id===selected);
@@ -308,9 +361,9 @@ function missing(){setPage(hero("Ultimo","Page not found","This course or lesson
 function route(focus=true){
  const raw=location.hash.slice(1)==="main"?"home":location.hash.slice(1)||"home";
  let [page,arg=""]=raw.split("/");try{arg=decodeURIComponent(arg);}catch{page="missing";}
- const pages={home,tutor:()=>tutorStudio(arg),courses:catalogue,course:()=>showCourse(arg),lesson:()=>showLesson(arg),planner,library,frameworks,portfolio:()=>portfolio(arg),settings};
+ const pages={home,tutor:()=>tutorStudio(arg),courses:catalogue,course:()=>showCourse(arg),lesson:()=>showLesson(arg),planner,library,frameworks,framework:()=>frameworkDetail(arg),portfolio:()=>portfolio(arg),settings};
  const render=Object.hasOwn(pages,page)?pages[page]:missing;
- document.querySelectorAll("nav a").forEach(a=>{if(a.dataset.nav===(["course","lesson"].includes(page)?"courses":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+ document.querySelectorAll("nav a").forEach(a=>{if(a.dataset.nav===(["course","lesson"].includes(page)?"courses":page==="framework"?"frameworks":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
  document.querySelector("#sidebar").classList.remove("open");document.querySelector("#menu").setAttribute("aria-expanded","false");
  render();document.title=(main.querySelector("h1")?.textContent??"Ultimo")+" · Ultimo";if(focus){main.focus({preventScroll:true});window.scrollTo(0,0);}
 }
