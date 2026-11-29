@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — Interactive framework practice
+
+- Expand all 104 existing draft framework records with their actual lesson provenance, mapped source locators, scope, worked cases, counterexamples and practice; preserve stable IDs and review status.
+- Add searchable framework detail pages and accessible guided workspaces. Save practice to the existing local evidence history with the model revision, criterion rubric, explicit self-judgement and optional follow-up.
+- Keep reading candidates distinct from mapped support and retain nested practice tasks. Content hashes identify revisions without claiming independent approval.
+
 ## Unreleased — Criterion-linked local evidence and reassessment
 
 - Add lesson/competency evidence, explicit self-judgements, reassessment dates and attempt history with saved criterion/rubric snapshots; keep existing course notes separate.

@@ -3,6 +3,8 @@
 A static, dependency-free browser application. Canonical content lives in curriculum/, framework/, library/ and pathways/. Python compiles a public curriculum.json; HTML/CSS/JavaScript consume it. Do not hand-edit generated data.
 
 ## Features
+
+- Framework detail pages expose actual authored examples, counterexamples, scope and draft source locators. Guided practice saves to criterion-linked local evidence with a model revision and optional reassessment; no separate learner-data collection or automatic mastery is added.
 - Responsive dashboard; progress across all sixteen faculties is reading progress, not mastery.
 - Search all 134 courses and preview 536 lesson blueprints. The twenty-six authored courses have full readers.
 - Formative open-answer quizzes with model answer reveal and learner self-marking.

@@ -23,6 +23,7 @@ async function routeHeading(hash) {
   curriculum ??= JSON.parse(await readFile(new URL('../../dist/curriculum.json', import.meta.url), 'utf8'));
   const [name, id] = hash.replace(/^#/, '').split('/');
   if (name === 'course') return curriculum.courses.find(course => course.id === id)?.title;
+  if (name === 'framework') return curriculum.frameworks.find(framework => framework.id === id)?.title;
   if (name === 'lesson') {
     const [course, lesson] = id.split('.');
     return curriculum.courses.find(item => item.id === course)?.lessons.find(item => item.id === lesson)?.title;
