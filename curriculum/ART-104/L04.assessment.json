@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-104.L04",
+  "status": "draft",
+  "competency": "ART-104.L04",
+  "questions": [
+    {
+      "id": "ART-104.L04.Q1",
+      "competency": "ART-104.L04",
+      "prompt": "What can adjacency imply?",
+      "answer": "It can suggest sequence, comparison or causation even when no individual image establishes the link.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It can suggest sequence, comparison or causation even when no individual image establishes the link. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L04.Q2",
+      "competency": "ART-104.L04",
+      "prompt": "Must every portfolio begin with a wide view?",
+      "answer": "No. Establishing context is a function that can be provided in different ways.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Establishing context is a function that can be provided in different ways. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L04.Q3",
+      "competency": "ART-104.L04",
+      "prompt": "How does cohesion differ from evidence?",
+      "answer": "A repeated colour or shape unifies appearance but does not establish shared time or cause.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A repeated colour or shape unifies appearance but does not establish shared time or cause. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L04.Q4",
+      "competency": "ART-104.L04",
+      "prompt": "What demonstrates a responsible revision?",
+      "answer": "An identified misleading inference, a changed order or caption and a reason grounded in the actual image information.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An identified misleading inference, a changed order or caption and a reason grounded in the actual image information. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of sequencing; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create a five-image portfolio using original drawings or text descriptions. Supply two sequences, explain three transitions and revise one misleading temporal or causal implication.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

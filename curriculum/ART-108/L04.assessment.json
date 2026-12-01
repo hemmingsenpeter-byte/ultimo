@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-108.L04",
+  "status": "draft",
+  "competency": "ART-108.L04",
+  "questions": [
+    {
+      "id": "ART-108.L04.Q1",
+      "competency": "ART-108.L04",
+      "prompt": "What does curation do beyond collecting?",
+      "answer": "It selects, orders and interprets relationships for an audience through a specific proposition.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It selects, orders and interprets relationships for an audience through a specific proposition. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L04.Q2",
+      "competency": "ART-108.L04",
+      "prompt": "Why discuss an excluded work?",
+      "answer": "It reveals the criteria and limits of selection rather than treating the display as inevitable.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It reveals the criteria and limits of selection rather than treating the display as inevitable. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L04.Q3",
+      "competency": "ART-108.L04",
+      "prompt": "What should a label separate?",
+      "answer": "Known information, attributed interpretation and unresolved questions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Known information, attributed interpretation and unresolved questions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L04.Q4",
+      "competency": "ART-108.L04",
+      "prompt": "Does a coherent theme establish permission?",
+      "answer": "No. Rights, provenance and cultural authority need their own checks before a real display.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Rights, provenance and cultural authority need their own checks before a real display. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of curation; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a curatorial portfolio of four original or invented works with a thesis, order diagram, labels, source/permission ledger, accessible descriptions and a justified exclusion. Revise one connection after a fictional critique.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

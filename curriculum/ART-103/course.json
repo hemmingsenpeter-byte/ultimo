@@ -1,0 +1,43 @@
+{
+  "id": "ART-103",
+  "title": "Literature and poetry",
+  "faculty": "ART",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "ART-103.L01",
+    "ART-103.L02",
+    "ART-103.L03",
+    "ART-103.L04"
+  ],
+  "reading": [
+    "art-ref-7",
+    "art-ref-4",
+    "art-103-poetry",
+    "art-103-close-reading"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Imagery and voice",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Genre",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Competing interpretations",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Close reading",
+      "path": "L04.md"
+    }
+  ]
+}

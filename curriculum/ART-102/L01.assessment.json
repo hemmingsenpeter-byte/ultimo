@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-102.L01",
+  "status": "draft",
+  "competency": "ART-102.L01",
+  "questions": [
+    {
+      "id": "ART-102.L01.Q1",
+      "competency": "ART-102.L01",
+      "prompt": "How does beat differ from rhythm?",
+      "answer": "Beat is a recurring pulse; rhythm is the arrangement of durations and onsets, which may cross or omit those pulses.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Beat is a recurring pulse; rhythm is the arrangement of durations and onsets, which may cross or omit those pulses. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L01.Q2",
+      "competency": "ART-102.L01",
+      "prompt": "Can several singers be monophonic?",
+      "answer": "Yes. If they sing the same melodic line in unison, number of performers does not create independent parts.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. If they sing the same melodic line in unison, number of performers does not create independent parts. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L01.Q3",
+      "competency": "ART-102.L01",
+      "prompt": "What stays fixed when only an accompanying pitch changes?",
+      "answer": "The melody and its timing can remain fixed while the simultaneous pitch relationships change.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The melody and its timing can remain fixed while the simultaneous pitch relationships change. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L01.Q4",
+      "competency": "ART-102.L01",
+      "prompt": "Why avoid equating major chords with universal happiness?",
+      "answer": "Mood depends on context, performance and cultural listening practices; a pitch category alone does not establish a universal emotional response.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Mood depends on context, performance and cultural listening practices; a pitch category alone does not establish a universal emotional response. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of rhythm melody harmony; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Invent a ten-pulse paper score with at least four melodic events and one contrasting simultaneous layer. Annotate one timing change and one pitch change, explaining their different effects.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

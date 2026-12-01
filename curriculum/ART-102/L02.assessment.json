@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-102.L02",
+  "status": "draft",
+  "competency": "ART-102.L02",
+  "questions": [
+    {
+      "id": "ART-102.L02.Q1",
+      "competency": "ART-102.L02",
+      "prompt": "What does A′ communicate?",
+      "answer": "A recognisable return with a variation; explain what is retained and changed.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A recognisable return with a variation; explain what is retained and changed. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L02.Q2",
+      "competency": "ART-102.L02",
+      "prompt": "Does a new instrument require a new section?",
+      "answer": "No. Timbre may change while phrase, rhythm and harmonic organisation continue.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Timbre may change while phrase, rhythm and harmonic organisation continue. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L02.Q3",
+      "competency": "ART-102.L02",
+      "prompt": "What distinguishes rounded binary from any three-part diagram?",
+      "answer": "Its opening material returns within the second of two main reprises; sectional and harmonic organisation matter.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Its opening material returns within the second of two main reprises; sectional and harmonic organisation matter. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L02.Q4",
+      "competency": "ART-102.L02",
+      "prompt": "Can two form maps both be defensible?",
+      "answer": "Yes, if they analyse different levels or acknowledge ambiguous boundaries with evidence.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes, if they analyse different levels or acknowledge ambiguous boundaries with evidence. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of musical form; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Design a 20-pulse score with return and contrast. Supply a timeline and a rival segmentation; explain which musical evidence favours your chosen reading.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

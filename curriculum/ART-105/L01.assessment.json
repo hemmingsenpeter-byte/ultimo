@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-105.L01",
+  "status": "draft",
+  "competency": "ART-105.L01",
+  "questions": [
+    {
+      "id": "ART-105.L01.Q1",
+      "competency": "ART-105.L01",
+      "prompt": "How is a function more than a room label?",
+      "answer": "It identifies actual activities and relationships, such as waiting, finding help or conversing quietly.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It identifies actual activities and relationships, such as waiting, finding help or conversing quietly. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L01.Q2",
+      "competency": "ART-105.L01",
+      "prompt": "Does a welcoming shape ensure a welcoming experience?",
+      "answer": "No. Approach, information, access and use need to be tested with relevant people.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Approach, information, access and use need to be tested with relevant people. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L01.Q3",
+      "competency": "ART-105.L01",
+      "prompt": "What does discovery precede?",
+      "answer": "It informs definition of the problem before solutions are developed and tested.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It informs definition of the problem before solutions are developed and tested. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L01.Q4",
+      "competency": "ART-105.L01",
+      "prompt": "Why draw an alternative?",
+      "answer": "Comparison makes trade-offs visible and prevents treating the first idea as inevitable.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Comparison makes trade-offs visible and prevents treating the first idea as inevitable. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of form and function; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create an annotated spatial concept for an imaginary reading kiosk. Compare two forms using arrival, use and exit, then identify a question that requires user consultation.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-102.L04",
+  "status": "draft",
+  "competency": "ART-102.L04",
+  "questions": [
+    {
+      "id": "ART-102.L04.Q1",
+      "competency": "ART-102.L04",
+      "prompt": "What makes a constraint useful?",
+      "answer": "It narrows choices so a composer can test a specific intention and explain revisions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It narrows choices so a composer can test a specific intention and explain revisions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L04.Q2",
+      "competency": "ART-102.L04",
+      "prompt": "Is adding more parts always an improvement?",
+      "answer": "No. More parts can obscure an intended focus; texture should serve the project.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. More parts can obscure an intended focus; texture should serve the project. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L04.Q3",
+      "competency": "ART-102.L04",
+      "prompt": "How can a motif change while remaining recognisable?",
+      "answer": "Preserve distinctive contour or rhythm while altering another parameter, then explain the retained relationship.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Preserve distinctive contour or rhythm while altering another parameter, then explain the retained relationship. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L04.Q4",
+      "competency": "ART-102.L04",
+      "prompt": "What evidence demonstrates revision?",
+      "answer": "Two versions with annotated differences and a reason linked to the intended effect, not just a claim that one is better.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Two versions with annotated differences and a reason linked to the intended effect, not just a claim that one is better. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of original composition; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create an original 24-pulse study in any accessible notation. Include a recognisable return, one contrasting passage, two texture decisions and a revision log explaining an alternative you rejected.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

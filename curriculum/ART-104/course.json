@@ -1,0 +1,46 @@
+{
+  "id": "ART-104",
+  "title": "Photography",
+  "faculty": "ART",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "ART-101"
+  ],
+  "competencies": [
+    "ART-104.L01",
+    "ART-104.L02",
+    "ART-104.L03",
+    "ART-104.L04"
+  ],
+  "reading": [
+    "art-ref-5",
+    "art-ref-2",
+    "art-104-photo-exposure",
+    "art-104-art-principles",
+    "art-104-photo-ethics"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Light and exposure",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Framing",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Editing ethics",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Sequencing",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-106.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Character and dilemma can generate plot, while round and flat characters serve different narrative functions.",
+      "source_ids": [
+        "art-106-fiction"
+      ],
+      "locators": [
+        {
+          "source_id": "art-106-fiction",
+          "locator": "1.1 Creating characters; 1.2 Round and flat characters",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Characterisation includes physical, psychological and social dimensions rather than a single label.",
+      "source_ids": [
+        "art-106-fiction-plot"
+      ],
+      "locators": [
+        {
+          "source_id": "art-106-fiction-plot",
+          "locator": "Characterization",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

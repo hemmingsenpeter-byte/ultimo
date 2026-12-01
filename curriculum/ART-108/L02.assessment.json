@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-108.L02",
+  "status": "draft",
+  "competency": "ART-108.L02",
+  "questions": [
+    {
+      "id": "ART-108.L02.Q1",
+      "competency": "ART-108.L02",
+      "prompt": "Can formal analysis establish provenance?",
+      "answer": "No. Visible relationships do not by themselves identify maker, ownership history or authorised use.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Visible relationships do not by themselves identify maker, ownership history or authorised use. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L02.Q2",
+      "competency": "ART-108.L02",
+      "prompt": "Why attribute a context claim?",
+      "answer": "It identifies whose evidence or interpretation supports it and permits its limits to be assessed.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It identifies whose evidence or interpretation supports it and permits its limits to be assessed. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L02.Q3",
+      "competency": "ART-108.L02",
+      "prompt": "Are institutional definitions of art uncontested?",
+      "answer": "No. They are philosophical accounts with objections, not universal permission rules.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. They are philosophical accounts with objections, not universal permission rules. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L02.Q4",
+      "competency": "ART-108.L02",
+      "prompt": "What should an unknown origin produce?",
+      "answer": "An explicit research gap and careful label, not an invented cultural story.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An explicit research gap and careful label, not an invented cultural story. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of cultural context; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Make a context ledger and a revised 100-word label for an invented object with incomplete provenance. Explain one formal observation, one supported contextual claim and two unresolved questions.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

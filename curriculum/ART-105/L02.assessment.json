@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-105.L02",
+  "status": "draft",
+  "competency": "ART-105.L02",
+  "questions": [
+    {
+      "id": "ART-105.L02.Q1",
+      "competency": "ART-105.L02",
+      "prompt": "What is circulation?",
+      "answer": "The connected movement routes and associated transitions or pause points through a space.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The connected movement routes and associated transitions or pause points through a space. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L02.Q2",
+      "competency": "ART-105.L02",
+      "prompt": "Why inspect queues?",
+      "answer": "Actual waiting can obstruct a route that looks clear on a plan.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Actual waiting can obstruct a route that looks clear on a plan. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L02.Q3",
+      "competency": "ART-105.L02",
+      "prompt": "Can a sketch certify material performance?",
+      "answer": "No. It can state intentions and questions; actual assemblies and requirements need qualified assessment.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It can state intentions and questions; actual assemblies and requirements need qualified assessment. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L02.Q4",
+      "competency": "ART-105.L02",
+      "prompt": "Why qualify sustainability claims?",
+      "answer": "Sourcing, durability, maintenance and disposal can change the environmental judgement.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Sourcing, durability, maintenance and disposal can change the environmental judgement. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of materials and circulation; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a route overlay and material intention schedule for an invented exhibition corner. Include maintenance and end-of-life questions, two crossing conflicts and a revision.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

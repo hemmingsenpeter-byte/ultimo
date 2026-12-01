@@ -4,7 +4,7 @@
   "title": "Architecture and design",
   "faculty": "ART",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,9 @@
   ],
   "reading": [
     "art-ref-6",
-    "art-ref-3"
+    "art-ref-3",
+    "art-105-design-process",
+    "art-105-design-access"
   ],
   "competencies": [
     "ART-105.L01",
@@ -39,14 +41,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "art-ref-6",
-        "art-ref-3"
+        "art-ref-3",
+        "art-105-design-process",
+        "art-105-design-access"
       ],
       "teaching_focus": "Form and function",
       "worked_example_brief": "Use a realistic fictional case involving form and function; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to annotated spatial concept.",
       "knowledge_check": "Explain form and function from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of form and function; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +64,16 @@
       ],
       "reading": [
         "art-ref-6",
-        "art-ref-3"
+        "art-ref-3",
+        "art-105-design-access",
+        "art-105-design-process"
       ],
       "teaching_focus": "Materials and circulation",
       "worked_example_brief": "Use a realistic fictional case involving materials and circulation; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to annotated spatial concept.",
       "knowledge_check": "Explain materials and circulation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of materials and circulation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +87,16 @@
       ],
       "reading": [
         "art-ref-6",
-        "art-ref-3"
+        "art-ref-3",
+        "art-105-design-access",
+        "art-105-design-process"
       ],
       "teaching_focus": "Accessibility",
       "worked_example_brief": "Use a realistic fictional case involving accessibility; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to annotated spatial concept.",
       "knowledge_check": "Explain accessibility from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of accessibility; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +110,16 @@
       ],
       "reading": [
         "art-ref-6",
-        "art-ref-3"
+        "art-ref-3",
+        "art-105-design-process",
+        "art-105-design-access"
       ],
       "teaching_focus": "Design response",
       "worked_example_brief": "Use a realistic fictional case involving design response; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to annotated spatial concept.",
       "knowledge_check": "Explain design response from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of design response; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

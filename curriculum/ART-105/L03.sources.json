@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MBIE access guidance considers the whole building journey, including surroundings, entrances, circulation, fixtures and management.",
+      "source_ids": [
+        "art-105-design-access"
+      ],
+      "locators": [
+        {
+          "source_id": "art-105-design-access",
+          "locator": "Design guide for access and usability",
+          "limitations": "Public educational or professional guidance in its stated context; no independent validation or individual safety/compliance assessment."
+        }
+      ],
+      "verification": "Read relevant official or university page text through web extraction on 2026-12-01; direct-fetch limitation recorded. Independent claim and subject review remains pending."
+    },
+    {
+      "claim": "Discovery involves engaging with people affected by the issue rather than assuming the problem.",
+      "source_ids": [
+        "art-105-design-process"
+      ],
+      "locators": [
+        {
+          "source_id": "art-105-design-process",
+          "locator": "DISCOVER",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

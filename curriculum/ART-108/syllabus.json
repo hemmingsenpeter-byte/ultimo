@@ -4,7 +4,7 @@
   "title": "Aesthetic judgement",
   "faculty": "ART",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 5,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,10 @@
   ],
   "reading": [
     "art-ref-2",
-    "art-ref-3"
+    "art-ref-3",
+    "art-108-art-principles",
+    "art-108-aesthetics",
+    "art-108-cultural-art"
   ],
   "competencies": [
     "ART-108.L01",
@@ -39,14 +42,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "art-ref-2",
-        "art-ref-3"
+        "art-ref-3",
+        "art-108-art-principles",
+        "art-108-aesthetics"
       ],
       "teaching_focus": "Formal qualities",
       "worked_example_brief": "Use a realistic fictional case involving formal qualities; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to curatorial portfolio.",
       "knowledge_check": "Explain formal qualities from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of formal qualities; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +65,16 @@
       ],
       "reading": [
         "art-ref-2",
-        "art-ref-3"
+        "art-ref-3",
+        "art-108-cultural-art",
+        "art-108-aesthetics"
       ],
       "teaching_focus": "Cultural context",
       "worked_example_brief": "Use a realistic fictional case involving cultural context; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to curatorial portfolio.",
       "knowledge_check": "Explain cultural context from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of cultural context; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +88,15 @@
       ],
       "reading": [
         "art-ref-2",
-        "art-ref-3"
+        "art-ref-3",
+        "art-108-aesthetics"
       ],
       "teaching_focus": "Aesthetic reasoning",
       "worked_example_brief": "Use a realistic fictional case involving aesthetic reasoning; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to curatorial portfolio.",
       "knowledge_check": "Explain aesthetic reasoning from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of aesthetic reasoning; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +110,16 @@
       ],
       "reading": [
         "art-ref-2",
-        "art-ref-3"
+        "art-ref-3",
+        "art-108-cultural-art",
+        "art-108-art-principles"
       ],
       "teaching_focus": "Curation",
       "worked_example_brief": "Use a realistic fictional case involving curation; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to curatorial portfolio.",
       "knowledge_check": "Explain curation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of curation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

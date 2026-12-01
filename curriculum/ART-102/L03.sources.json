@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Ethnomusicology treats music as a social practice differently shaped by social and cultural environments.",
+      "source_ids": [
+        "art-102-music-world"
+      ],
+      "locators": [
+        {
+          "source_id": "art-102-music-world",
+          "locator": "What is Ethnomusicology?; numbered principles 1–3",
+          "limitations": "Public educational or professional guidance in its stated context; no independent validation or individual safety/compliance assessment."
+        }
+      ],
+      "verification": "Read relevant official or university page text through web extraction on 2026-12-01; direct-fetch limitation recorded. Independent claim and subject review remains pending."
+    },
+    {
+      "claim": "Heterophony consists of simultaneous variations of the same melodic line.",
+      "source_ids": [
+        "art-102-music-texture"
+      ],
+      "locators": [
+        {
+          "source_id": "art-102-music-texture",
+          "locator": "Heterophony",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

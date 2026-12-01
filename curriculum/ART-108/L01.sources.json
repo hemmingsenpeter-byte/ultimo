@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Balance, emphasis and movement describe arrangements of visual elements and paths of attention.",
+      "source_ids": [
+        "art-108-art-principles"
+      ],
+      "locators": [
+        {
+          "source_id": "art-108-art-principles",
+          "locator": "Balance; Emphasis; Movement",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "The relation between subjective response and the normative force of aesthetic judgement is philosophically contested.",
+      "source_ids": [
+        "art-108-aesthetics"
+      ],
+      "locators": [
+        {
+          "source_id": "art-108-aesthetics",
+          "locator": "1.1 Subjectivity; 1.2 Normativity",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

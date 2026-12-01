@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-106.L02",
+  "status": "draft",
+  "competency": "ART-106.L02",
+  "questions": [
+    {
+      "id": "ART-106.L02.Q1",
+      "competency": "ART-106.L02",
+      "prompt": "How do voice and point of view differ?",
+      "answer": "Voice concerns manner and attitude; point of view concerns the position and access from which the account is told.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Voice concerns manner and attitude; point of view concerns the position and access from which the account is told. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L02.Q2",
+      "competency": "ART-106.L02",
+      "prompt": "Can a first-person narrator infer motives?",
+      "answer": "Yes, if the wording identifies them as inferences rather than inaccessible facts.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes, if the wording identifies them as inferences rather than inaccessible facts. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L02.Q3",
+      "competency": "ART-106.L02",
+      "prompt": "Is omniscience automatically better?",
+      "answer": "No. Wider access can reduce ambiguity or intimacy that a limited viewpoint serves.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Wider access can reduce ambiguity or intimacy that a limited viewpoint serves. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L02.Q4",
+      "competency": "ART-106.L02",
+      "prompt": "What makes unreliability readable?",
+      "answer": "Specific discrepancies between a narrator’s account and other textual evidence, not merely a label.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Specific discrepancies between a narrator’s account and other textual evidence, not merely a label. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of narrative voice; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write two 150-word versions of an invented lost-parcel scene with different viewpoints. Annotate three information differences and two features of voice, then defend one choice.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

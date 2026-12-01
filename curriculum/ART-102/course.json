@@ -1,0 +1,45 @@
+{
+  "id": "ART-102",
+  "title": "Music",
+  "faculty": "ART",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "ART-102.L01",
+    "ART-102.L02",
+    "ART-102.L03",
+    "ART-102.L04"
+  ],
+  "reading": [
+    "art-ref-8",
+    "art-ref-4",
+    "art-102-music-rhythm",
+    "art-102-music-texture",
+    "art-102-music-form",
+    "art-102-music-world"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Rhythm melody harmony",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Musical form",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Cultural traditions",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Original composition",
+      "path": "L04.md"
+    }
+  ]
+}

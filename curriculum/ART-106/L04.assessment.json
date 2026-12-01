@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-106.L04",
+  "status": "draft",
+  "competency": "ART-106.L04",
+  "questions": [
+    {
+      "id": "ART-106.L04.Q1",
+      "competency": "ART-106.L04",
+      "prompt": "Why revise structure before spelling?",
+      "answer": "Larger changes may remove or reshape sentences; surface polish does not solve missing narrative logic.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Larger changes may remove or reshape sentences; surface polish does not solve missing narrative logic. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L04.Q2",
+      "competency": "ART-106.L04",
+      "prompt": "What makes feedback actionable?",
+      "answer": "A located feature, its reader effect and a specific possible revision.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A located feature, its reader effect and a specific possible revision. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L04.Q3",
+      "competency": "ART-106.L04",
+      "prompt": "Must every unconventional sentence be corrected?",
+      "answer": "No. Judge whether the choice serves a stated purpose and remains intelligible.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Judge whether the choice serves a stated purpose and remains intelligible. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L04.Q4",
+      "competency": "ART-106.L04",
+      "prompt": "Why record a loss from revision?",
+      "answer": "Edits can improve one effect while reducing another; acknowledging the trade-off supports deliberate choice.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Edits can improve one effect while reducing another; acknowledging the trade-off supports deliberate choice. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of editing; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Revise an original scene or fictional essay in three passes. Submit before/after passages and an edit log with purpose, evidence, change, effect and one choice deliberately retained.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

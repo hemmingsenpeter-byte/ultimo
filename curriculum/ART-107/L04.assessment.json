@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-107.L04",
+  "status": "draft",
+  "competency": "ART-107.L04",
+  "questions": [
+    {
+      "id": "ART-107.L04.Q1",
+      "competency": "ART-107.L04",
+      "prompt": "Does expression prove a performer’s personal emotion?",
+      "answer": "No. A performance can construct an idea, and audience interpretations vary.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. A performance can construct an idea, and audience interpretations vary. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L04.Q2",
+      "competency": "ART-107.L04",
+      "prompt": "Does attendance imply permission to film?",
+      "answer": "No. Recording and sharing require a separate specific choice in this task.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Recording and sharing require a separate specific choice in this task. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L04.Q3",
+      "competency": "ART-107.L04",
+      "prompt": "What makes refusal meaningful?",
+      "answer": "An equivalent route and freedom from penalty or pressure.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An equivalent route and freedom from penalty or pressure. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L04.Q4",
+      "competency": "ART-107.L04",
+      "prompt": "Why separate interpretation from feeling?",
+      "answer": "Feedback should discuss evidence in the work, not require or assess a participant’s inner state.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Feedback should discuss evidence in the work, not require or assess a participant’s inner state. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of expression and consent; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Produce a choreography study expressing an invented idea. Include two possible audience readings, a non-contact score and a consent protocol for rehearsal, changes, recording and withdrawal.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}
