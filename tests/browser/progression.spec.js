@@ -155,8 +155,10 @@ test('progress filters and expanded criteria stay accessible, local and read-onl
   await expect(page.locator('[data-progress-course]')).toHaveCount(data.courses.filter(item => item.authored).length);
   const unchanged = await rawStored(page);
   await page.locator('#progressScope').selectOption('planned');
-  await expect(page.locator('[data-progress-course]')).toHaveCount(data.courses.filter(item => !item.authored).length);
-  await expect(page.locator('[data-progress-course]').first()).toHaveAttribute('data-progress-blockers', blockerPattern('planned'));
+  const plannedCount = data.courses.filter(item => !item.authored).length;
+  await expect(page.locator('[data-progress-course]')).toHaveCount(plannedCount);
+  if (plannedCount) await expect(page.locator('[data-progress-course]').first()).toHaveAttribute('data-progress-blockers', blockerPattern('planned'));
+  else await expect(page.locator('#progressCourses')).toContainText('No courses match your filters.');
   await globalCounters(page, 4, authoredCriteria - 4, 1);
   await page.locator('#progressScope').selectOption('all');
   await expect(page.locator('[data-progress-course]')).toHaveCount(data.courses.length);
@@ -194,4 +196,35 @@ test('progress filters and expanded criteria stay accessible, local and read-onl
   expect(requests.every(request => new URL(request.url).origin === new URL(baseURL).origin)).toBe(true);
   expect(JSON.stringify(requests)).not.toContain(canary);
   expect(errors).toEqual([]);
+});
+
+
+test('a future syllabus-only course keeps its blueprint and evidence boundaries', async ({page}) => {
+  const {data} = await fixture();
+  const planned = structuredClone(data.courses.find(item => item.id === 'PHY-102'));
+  planned.authored = false;
+  planned.content_status = 'planned';
+  for (const lesson of planned.lessons) {
+    lesson.content_status = 'not_authored';
+    delete lesson.sections;
+    delete lesson.evidence_rubric;
+    delete lesson.assessment_record;
+    delete lesson.source_record;
+  }
+  const fixtureData = {...data,
+    courses: data.courses.map(item => item.id === planned.id ? planned : item),
+    frameworks: data.frameworks.filter(item => item.course !== planned.id),
+  };
+  await page.route('**/curriculum.json', route => route.fulfill({json: fixtureData}));
+  await openRoute(page, '#progress');
+  await page.locator('#progressSearch').fill(planned.id);
+  await page.locator('#progressScope').selectOption('planned');
+  const card = page.locator('[data-progress-course="PHY-102"]');
+  await expect(card).toHaveAttribute('data-progress-ready', 'false');
+  await expect(card).toHaveAttribute('data-progress-blockers', blockerPattern('planned'));
+  await card.locator('summary').click();
+  await expect(card.getByRole('link', {name: 'Add evidence', exact: true})).toHaveCount(0);
+  await card.locator('a[href="#lesson/PHY-102.L01"]').click();
+  await expect(page.locator('main')).toContainText('This is a plan, not a completed lesson or approved teaching material.');
+  await expect(page.locator('#quiz')).toHaveCount(0);
 });
