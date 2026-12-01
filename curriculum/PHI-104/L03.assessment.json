@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-104.L03",
+  "status": "draft",
+  "competency": "PHI-104.L03",
+  "questions": [
+    {
+      "id": "PHI-104.L03.Q1",
+      "competency": "PHI-104.L03",
+      "prompt": "Is primary evidence automatically complete?",
+      "answer": "No. It is primary relative to a question and still has genre, purpose and scope limits.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is primary relative to a question and still has genre, purpose and scope limits. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L03.Q2",
+      "competency": "PHI-104.L03",
+      "prompt": "Why check translation?",
+      "answer": "Key terms and interpretive choices can affect what a passage appears to claim.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Key terms and interpretive choices can affect what a passage appears to claim. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L03.Q3",
+      "competency": "PHI-104.L03",
+      "prompt": "What is weak triangulation?",
+      "answer": "Several sources repeating one unexamined claim rather than offering independent evidence.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Several sources repeating one unexamined claim rather than offering independent evidence. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L03.Q4",
+      "competency": "PHI-104.L03",
+      "prompt": "What can an anonymous post establish safely?",
+      "answer": "That the post makes a claim; its truth, representativeness and authority need further evidence.",
+      "points": 1,
+      "feedback": "Look for this reasoning: That the post makes a claim; its truth, representativeness and authority need further evidence. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of source evaluation; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Build a three-source audit for a fictional religious-practice claim. Distinguish text, institution and lived account, identify dependence between sources and write a calibrated conclusion.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

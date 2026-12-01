@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-106.L02",
+  "status": "draft",
+  "competency": "PHI-106.L02",
+  "questions": [
+    {
+      "id": "PHI-106.L02.Q1",
+      "competency": "PHI-106.L02",
+      "prompt": "Does a movement label establish identical beliefs?",
+      "answer": "No. The thinkers differ about religion, freedom, embodiment and ethics.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. The thinkers differ about religion, freedom, embodiment and ethics. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L02.Q2",
+      "competency": "PHI-106.L02",
+      "prompt": "Why avoid reducing Beauvoir to Sartre?",
+      "answer": "Her arguments about ambiguity, situation and others have philosophical content that deserves independent reconstruction.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Her arguments about ambiguity, situation and others have philosophical content that deserves independent reconstruction. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L02.Q3",
+      "competency": "PHI-106.L02",
+      "prompt": "What makes comparison substantive?",
+      "answer": "A defined problem, each thinker’s reasoning and an identified disagreement.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A defined problem, each thinker’s reasoning and an identified disagreement. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L02.Q4",
+      "competency": "PHI-106.L02",
+      "prompt": "Must every thinker have accepted the label?",
+      "answer": "No. Later grouping and a thinker’s self-description are distinct historical matters.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Later grouping and a thinker’s self-description are distinct historical matters. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of existentialist thinkers; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a two-thinker comparison on an invented commitment dilemma. Include a reconstructed argument for each, a real disagreement and a source-context limitation.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

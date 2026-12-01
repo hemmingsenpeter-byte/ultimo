@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-106.L03",
+  "status": "draft",
+  "competency": "PHI-106.L03",
+  "questions": [
+    {
+      "id": "PHI-106.L03.Q1",
+      "competency": "PHI-106.L03",
+      "prompt": "Is authenticity simply sincerity?",
+      "answer": "No. Sincere preference can still evade constraints or responsibility; accounts require more careful reconstruction.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Sincere preference can still evade constraints or responsibility; accounts require more careful reconstruction. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L03.Q2",
+      "competency": "PHI-106.L03",
+      "prompt": "What are two bad-faith evasions here?",
+      "answer": "Treating oneself as fixed fact alone or as unconstrained freedom alone.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Treating oneself as fixed fact alone or as unconstrained freedom alone. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L03.Q3",
+      "competency": "PHI-106.L03",
+      "prompt": "Why include social power?",
+      "answer": "Options and consequences depend on institutions and relationships, not private will alone.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Options and consequences depend on institutions and relationships, not private will alone. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L03.Q4",
+      "competency": "PHI-106.L03",
+      "prompt": "Does analysis diagnose a real person?",
+      "answer": "No. It tests an interpretation of a fictional argument and must not claim privileged access to motives.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It tests an interpretation of a fictional argument and must not claim privileged access to motives. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of authenticity and constraints; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a fictional authenticity analysis including a role, a denied constraint, a denied possibility and effects on another person's agency. Offer a limited practical option and an objection.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-102.L04",
+  "status": "draft",
+  "competency": "PHI-102.L04",
+  "questions": [
+    {
+      "id": "PHI-102.L04.Q1",
+      "competency": "PHI-102.L04",
+      "prompt": "Does a useful exercise prove a whole philosophy?",
+      "answer": "No. Practical usefulness and the truth of a complete metaphysical or ethical system are different claims.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Practical usefulness and the truth of a complete metaphysical or ethical system are different claims. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L04.Q2",
+      "competency": "PHI-102.L04",
+      "prompt": "What is a strong objection?",
+      "answer": "One that targets the view’s actual premises or implications rather than an exaggerated slogan.",
+      "points": 1,
+      "feedback": "Look for this reasoning: One that targets the view’s actual premises or implications rather than an exaggerated slogan. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L04.Q3",
+      "competency": "PHI-102.L04",
+      "prompt": "Why avoid grading distress?",
+      "answer": "Distress is not evidence of moral or philosophical failure, and this course does not diagnose or treat it.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Distress is not evidence of moral or philosophical failure, and this course does not diagnose or treat it. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L04.Q4",
+      "competency": "PHI-102.L04",
+      "prompt": "Can a limited conclusion be worthwhile?",
+      "answer": "Yes. A defensible insight with a stated boundary can be more accurate than a universal prescription.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. A defensible insight with a stated boundary can be more accurate than a universal prescription. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of practical limits; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Produce a two-perspective memo on an invented demanding commitment. Give each view a strong case, one objection, a limited recommendation and a condition requiring qualified practical support.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

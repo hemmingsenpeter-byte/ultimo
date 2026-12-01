@@ -1,59 +1,77 @@
-# PHI-105 — Ethics
+# PHI-105: Ethics
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework: defined; content: draft. Year 2 is indicative. Target Level 2; extension Level 3; 6 indicative hours.
 
-## Prerequisites
-- [INT-102 — Logic and argument](../INT-102/syllabus.md)
+Prerequisites: INT-102.
 
-## Lesson blueprints
+## Learning outcomes
 
-### L01 — Consequences duties virtues
+- Explain consequences duties virtues in the context of ethics.
+- Compare and distinguish facts and values in the context of ethics.
+- Apply rights and interests in the context of ethics.
+- Evaluate and justify decisions about ethical revision in the context of ethics.
 
-- **Outcome:** Explain consequences duties virtues in the context of ethics.
-- **Example brief:** Use a realistic fictional case involving consequences duties virtues; show reasoning, a contrasting case and limitations.
-- **Practice:** Create an annotated explanation with a concrete example and a counterexample. Connect the result to ethical decision memo.
-- **Knowledge check:** Explain consequences duties virtues from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of consequences duties virtues; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-105.L01`
+## Authored draft lessons
 
-### L02 — Facts and values
+- [L01: Consequences duties virtues](L01.md): Explain consequences duties virtues in the context of ethics.
+- [L02: Facts and values](L02.md): Compare and distinguish facts and values in the context of ethics.
+- [L03: Rights and interests](L03.md): Apply rights and interests in the context of ethics.
+- [L04: Ethical revision](L04.md): Evaluate and justify decisions about ethical revision in the context of ethics.
 
-- **Outcome:** Compare and distinguish facts and values in the context of ethics.
-- **Example brief:** Use a realistic fictional case involving facts and values; show reasoning, a contrasting case and limitations.
-- **Practice:** Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to ethical decision memo.
-- **Knowledge check:** Explain facts and values from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of facts and values; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-105.L02`
+### L01 brief
 
-### L03 — Rights and interests
+Consequences duties virtues. Use a realistic fictional case involving consequences duties virtues; show reasoning, a contrasting case and limitations.
 
-- **Outcome:** Apply rights and interests in the context of ethics.
-- **Example brief:** Use a realistic fictional case involving rights and interests; show reasoning, a contrasting case and limitations.
-- **Practice:** Work through a new case or simulation; document assumptions and steps. Connect the result to ethical decision memo.
-- **Knowledge check:** Explain rights and interests from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of rights and interests; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-105.L03`
+Practice: Create an annotated explanation with a concrete example and a counterexample. Connect the result to ethical decision memo.
 
-### L04 — Ethical revision
+Knowledge check: Explain consequences duties virtues from memory and apply it to a different example; state one limitation.
 
-- **Outcome:** Evaluate and justify decisions about ethical revision in the context of ethics.
-- **Example brief:** Use a realistic fictional case involving ethical revision; show reasoning, a contrasting case and limitations.
-- **Practice:** Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to ethical decision memo.
-- **Knowledge check:** Explain ethical revision from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of ethical revision; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-105.L04`
+Evidence: Accurate explanation of consequences duties virtues; correct application to a new case; clear rationale and limits.
 
-## Reading candidates
-- Justice: What’s the Right Thing to Do? — Michael Sandel
-- Nicomachean Ethics — Aristotle
+Reading: phi-ref-7, phi-ref-1, phi-105-consequentialism, phi-105-deontology, phi-105-virtue. Status: draft.
 
-Sources are reading candidates pending claim and chapter review; books are not substitutes for original lessons.
+### L02 brief
 
-## Assessment
-**Artifact:** Ethical decision memo.
+Facts and values. Use a realistic fictional case involving facts and values; show reasoning, a contrasting case and limitations.
 
-All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review. Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required.
+Practice: Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to ethical decision memo.
 
-**Review:** Philosopher or scholar of relevant tradition; avoid treating one tradition as universal.. Respect consent, privacy and applicable rules; source and subject review before publication.
+Knowledge check: Explain facts and values from memory and apply it to a different example; state one limitation.
 
-[Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+Evidence: Accurate explanation of facts and values; correct application to a new case; clear rationale and limits.
+
+Reading: phi-ref-7, phi-ref-1, phi-105-practical-reason, phi-105-consequentialism. Status: draft.
+
+### L03 brief
+
+Rights and interests. Use a realistic fictional case involving rights and interests; show reasoning, a contrasting case and limitations.
+
+Practice: Work through a new case or simulation; document assumptions and steps. Connect the result to ethical decision memo.
+
+Knowledge check: Explain rights and interests from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of rights and interests; correct application to a new case; clear rationale and limits.
+
+Reading: phi-ref-7, phi-ref-1, phi-105-rights. Status: draft.
+
+### L04 brief
+
+Ethical revision. Use a realistic fictional case involving ethical revision; show reasoning, a contrasting case and limitations.
+
+Practice: Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to ethical decision memo.
+
+Knowledge check: Explain ethical revision from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of ethical revision; correct application to a new case; clear rationale and limits.
+
+Reading: phi-ref-7, phi-ref-1, phi-105-virtue, phi-105-moral-dilemmas. Status: draft.
+
+## Capstone and review
+
+[Ethical decision memo](assessment.md). Mode: practical artifact or simulation. All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review.
+
+Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required. Reviewer: Philosopher or scholar of relevant tradition; avoid treating one tradition as universal..
+
+Respect consent, privacy and applicable rules; source and subject review before publication. All new teaching remains draft; independent review pending.
+
+Reading: phi-ref-7, phi-ref-1, phi-105-consequentialism, phi-105-deontology, phi-105-virtue, phi-105-practical-reason, phi-105-rights, phi-105-moral-dilemmas.

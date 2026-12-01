@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Instrumental rationality concerns means to ends while leaving further questions about the ends and value open.",
+      "source_ids": [
+        "phi-108-practical-reason"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-108-practical-reason",
+          "locator": "4. Instrumental and Structural Rationality; 6. Value, Prudence, and Morality",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Deontological theories can constrain choices independently of aggregate beneficial consequences.",
+      "source_ids": [
+        "phi-108-deontology"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-108-deontology",
+          "locator": "2. Deontological Theories",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

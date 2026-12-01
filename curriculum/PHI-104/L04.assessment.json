@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-104.L04",
+  "status": "draft",
+  "competency": "PHI-104.L04",
+  "questions": [
+    {
+      "id": "PHI-104.L04.Q1",
+      "competency": "PHI-104.L04",
+      "prompt": "Does tolerance require theological agreement?",
+      "answer": "No. Practical freedom and disagreement about truth can coexist.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Practical freedom and disagreement about truth can coexist. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L04.Q2",
+      "competency": "PHI-104.L04",
+      "prompt": "How does understanding differ from tolerance?",
+      "answer": "It adds learning about beliefs and practices, rather than merely allowing their existence.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It adds learning about beliefs and practices, rather than merely allowing their existence. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L04.Q3",
+      "competency": "PHI-104.L04",
+      "prompt": "Why avoid compulsory combined worship?",
+      "answer": "It may require assent or participation someone has not freely chosen.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It may require assent or participation someone has not freely chosen. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L04.Q4",
+      "competency": "PHI-104.L04",
+      "prompt": "What should a public arrangement explain?",
+      "answer": "Its task-specific reasons, effects on participants and a route for correction or review.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Its task-specific reasons, effects on participants and a route for correction or review. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of coexistence; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a fictional venue-sharing proposal with four affected perspectives, two options, a reasoned choice and a review mechanism. Preserve disagreement while addressing access and non-coercion.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

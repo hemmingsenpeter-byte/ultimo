@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Stoic ethics is eudaimonist and regards virtue as the strict good while distinguishing preferred indifferents.",
+      "source_ids": [
+        "phi-102-stoicism"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-102-stoicism",
+          "locator": "4. Ethics; 4.3 Indifferents",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Stoic deliberation and the theory of passions concern appropriate action and judgement, not mere inactivity or numbness.",
+      "source_ids": [
+        "phi-102-stoicism"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-102-stoicism",
+          "locator": "4.4 Deliberation; 4.7 Passions",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

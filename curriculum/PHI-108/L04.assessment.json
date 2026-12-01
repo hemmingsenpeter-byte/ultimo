@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-108.L04",
+  "status": "draft",
+  "competency": "PHI-108.L04",
+  "questions": [
+    {
+      "id": "PHI-108.L04.Q1",
+      "competency": "PHI-108.L04",
+      "prompt": "How do expected and actual outcomes differ?",
+      "answer": "One concerns what could reasonably be anticipated; the other concerns what occurred.",
+      "points": 1,
+      "feedback": "Look for this reasoning: One concerns what could reasonably be anticipated; the other concerns what occurred. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L04.Q2",
+      "competency": "PHI-108.L04",
+      "prompt": "What is outcome bias?",
+      "answer": "Assessing the quality of a decision only from its eventual result rather than its evidence and reasoning.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Assessing the quality of a decision only from its eventual result rather than its evidence and reasoning. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L04.Q3",
+      "competency": "PHI-108.L04",
+      "prompt": "Why inspect distribution?",
+      "answer": "An aggregate improvement can coexist with serious exclusion or burdens for a smaller group.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An aggregate improvement can coexist with serious exclusion or burdens for a smaller group. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L04.Q4",
+      "competency": "PHI-108.L04",
+      "prompt": "What should a review change?",
+      "answer": "The causal model, options or safeguards when new evidence exposes a relevant weakness.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The causal model, options or safeguards when new evidence exposes a relevant weakness. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of consequences; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Complete a judgement case portfolio with a forecast, later fictional results and a revision. Separate process from luck, include distribution and identify a duty or constraint that cannot be averaged away.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

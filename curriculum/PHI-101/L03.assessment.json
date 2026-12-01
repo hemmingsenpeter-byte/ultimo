@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-101.L03",
+  "status": "draft",
+  "competency": "PHI-101.L03",
+  "questions": [
+    {
+      "id": "PHI-101.L03.Q1",
+      "competency": "PHI-101.L03",
+      "prompt": "Why is Aristotle’s “cause” broader than a push?",
+      "answer": "It includes material, structure and purpose as explanatory dimensions as well as production.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It includes material, structure and purpose as explanatory dimensions as well as production. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L03.Q2",
+      "competency": "PHI-101.L03",
+      "prompt": "Does final cause always mean conscious planning?",
+      "answer": "No. Aristotle also uses teleological explanation in nature; applications require context.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Aristotle also uses teleological explanation in nature; applications require context. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L03.Q3",
+      "competency": "PHI-101.L03",
+      "prompt": "Is flourishing identical to a pleasant feeling?",
+      "answer": "No. His account concerns virtuous rational activity over a life.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. His account concerns virtuous rational activity over a life. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L03.Q4",
+      "competency": "PHI-101.L03",
+      "prompt": "Is virtue an arithmetic midpoint?",
+      "answer": "No. Judgement of the relevant situation matters; an average quantity alone does not establish a virtuous action.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Judgement of the relevant situation matters; an average quantity alone does not establish a virtuous action. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of aristotle; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Analyse a fictional public artefact through the four causes and a related practical choice through flourishing/virtue questions. Include a counterexample showing why neither a purpose nor a simple average settles the decision.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

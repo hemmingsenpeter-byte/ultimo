@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-108.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Consequentialist debates distinguish actual and expected consequences and the limits of calculation.",
+      "source_ids": [
+        "phi-108-consequentialism"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-108-consequentialism",
+          "locator": "4. Which Consequences? Actual vs. Expected Consequentialisms",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Practical reason includes value and moral considerations beyond instrumental effectiveness alone.",
+      "source_ids": [
+        "phi-108-practical-reason"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-108-practical-reason",
+          "locator": "4. Instrumental and Structural Rationality; 6. Value, Prudence, and Morality",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

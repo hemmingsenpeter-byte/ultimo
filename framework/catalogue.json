@@ -894,7 +894,7 @@
     "id": "PHI-101",
     "faculty": "PHI",
     "title": "Ancient Greek philosophy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-101/syllabus.json",
     "year": 2
@@ -903,7 +903,7 @@
     "id": "PHI-102",
     "faculty": "PHI",
     "title": "Stoicism and Epicureanism",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-102/syllabus.json",
     "year": 3
@@ -912,7 +912,7 @@
     "id": "PHI-103",
     "faculty": "PHI",
     "title": "Eastern philosophy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-103/syllabus.json",
     "year": 3
@@ -921,7 +921,7 @@
     "id": "PHI-104",
     "faculty": "PHI",
     "title": "Comparative religion",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-104/syllabus.json",
     "year": 4
@@ -930,7 +930,7 @@
     "id": "PHI-105",
     "faculty": "PHI",
     "title": "Ethics",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-105/syllabus.json",
     "year": 2
@@ -939,7 +939,7 @@
     "id": "PHI-106",
     "faculty": "PHI",
     "title": "Existentialism",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-106/syllabus.json",
     "year": 5
@@ -948,7 +948,7 @@
     "id": "PHI-107",
     "faculty": "PHI",
     "title": "Mortality and consciousness",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-107/syllabus.json",
     "year": 5
@@ -957,7 +957,7 @@
     "id": "PHI-108",
     "faculty": "PHI",
     "title": "Practical judgement",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHI-108/syllabus.json",
     "year": 5

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-108.L03",
+  "status": "draft",
+  "competency": "PHI-108.L03",
+  "questions": [
+    {
+      "id": "PHI-108.L03.Q1",
+      "competency": "PHI-108.L03",
+      "prompt": "Why examine the aim first?",
+      "answer": "An illegitimate aim is not justified merely by using a mild or effective means.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An illegitimate aim is not justified merely by using a mild or effective means. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L03.Q2",
+      "competency": "PHI-108.L03",
+      "prompt": "What does a causal connection require?",
+      "answer": "A reason the action is likely to address the actual problem, not only a claim that it is stronger.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A reason the action is likely to address the actual problem, not only a claim that it is stronger. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L03.Q3",
+      "competency": "PHI-108.L03",
+      "prompt": "Why identify burden distribution?",
+      "answer": "A small aggregate benefit can conceal serious costs imposed on particular people.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A small aggregate benefit can conceal serious costs imposed on particular people. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L03.Q4",
+      "competency": "PHI-108.L03",
+      "prompt": "Is this a legal proportionality test?",
+      "answer": "No. It is an original ethical reasoning aid; real legal standards require appropriate sources and expertise.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is an original ethical reasoning aid; real legal standards require appropriate sources and expertise. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of proportionality; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a proportional-response comparison for a fictional overdue-book problem. Evaluate three options, a constraint, affected groups and a review trigger without making a real legal determination.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

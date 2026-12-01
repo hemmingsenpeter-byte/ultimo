@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-102.L02",
+  "status": "draft",
+  "competency": "PHI-102.L02",
+  "questions": [
+    {
+      "id": "PHI-102.L02.Q1",
+      "competency": "PHI-102.L02",
+      "prompt": "Is Epicurean pleasure identical to extravagance?",
+      "answer": "No. Stable satisfaction and freedom from disturbance can favour modest and sufficient choices.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Stable satisfaction and freedom from disturbance can favour modest and sufficient choices. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L02.Q2",
+      "competency": "PHI-102.L02",
+      "prompt": "Why consider consequences of a pleasure?",
+      "answer": "A short pleasure can create later disturbance; some discomfort can support a more stable good.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A short pleasure can create later disturbance; some discomfort can support a more stable good. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L02.Q3",
+      "competency": "PHI-102.L02",
+      "prompt": "Does the account prove all values reduce to pleasure?",
+      "answer": "No. That is a substantive philosophical claim open to objection.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. That is a substantive philosophical claim open to objection. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L02.Q4",
+      "competency": "PHI-102.L02",
+      "prompt": "Why state assumptions about equipment?",
+      "answer": "The same item can meet a functional need or an open-ended status desire; context matters.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The same item can meet a functional need or an open-ended status desire; context matters. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of epicurean aims; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write an Epicurean analysis of an invented celebration decision. Explain the pleasure account, distinguish a necessary need from an expanding demand and raise one objection concerning values beyond pleasure.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

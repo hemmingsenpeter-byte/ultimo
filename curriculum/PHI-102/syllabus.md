@@ -1,59 +1,77 @@
-# PHI-102 — Stoicism and Epicureanism
+# PHI-102: Stoicism and Epicureanism
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework: defined; content: draft. Year 3 is indicative. Target Level 2; extension Level 3; 6 indicative hours.
 
-## Prerequisites
-- [PHI-101 — Ancient Greek philosophy](../PHI-101/syllabus.md)
+Prerequisites: PHI-101.
 
-## Lesson blueprints
+## Learning outcomes
 
-### L01 — Stoic aims
+- Explain stoic aims in the context of stoicism and epicureanism.
+- Compare and distinguish epicurean aims in the context of stoicism and epicureanism.
+- Apply control and influence in the context of stoicism and epicureanism.
+- Evaluate and justify decisions about practical limits in the context of stoicism and epicureanism.
 
-- **Outcome:** Explain stoic aims in the context of stoicism and epicureanism.
-- **Example brief:** Use a realistic fictional case involving stoic aims; show reasoning, a contrasting case and limitations.
-- **Practice:** Create an annotated explanation with a concrete example and a counterexample. Connect the result to two-perspective dilemma.
-- **Knowledge check:** Explain stoic aims from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of stoic aims; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-102.L01`
+## Authored draft lessons
 
-### L02 — Epicurean aims
+- [L01: Stoic aims](L01.md): Explain stoic aims in the context of stoicism and epicureanism.
+- [L02: Epicurean aims](L02.md): Compare and distinguish epicurean aims in the context of stoicism and epicureanism.
+- [L03: Control and influence](L03.md): Apply control and influence in the context of stoicism and epicureanism.
+- [L04: Practical limits](L04.md): Evaluate and justify decisions about practical limits in the context of stoicism and epicureanism.
 
-- **Outcome:** Compare and distinguish epicurean aims in the context of stoicism and epicureanism.
-- **Example brief:** Use a realistic fictional case involving epicurean aims; show reasoning, a contrasting case and limitations.
-- **Practice:** Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to two-perspective dilemma.
-- **Knowledge check:** Explain epicurean aims from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of epicurean aims; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-102.L02`
+### L01 brief
 
-### L03 — Control and influence
+Stoic aims. Use a realistic fictional case involving stoic aims; show reasoning, a contrasting case and limitations.
 
-- **Outcome:** Apply control and influence in the context of stoicism and epicureanism.
-- **Example brief:** Use a realistic fictional case involving control and influence; show reasoning, a contrasting case and limitations.
-- **Practice:** Work through a new case or simulation; document assumptions and steps. Connect the result to two-perspective dilemma.
-- **Knowledge check:** Explain control and influence from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of control and influence; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-102.L03`
+Practice: Create an annotated explanation with a concrete example and a counterexample. Connect the result to two-perspective dilemma.
 
-### L04 — Practical limits
+Knowledge check: Explain stoic aims from memory and apply it to a different example; state one limitation.
 
-- **Outcome:** Evaluate and justify decisions about practical limits in the context of stoicism and epicureanism.
-- **Example brief:** Use a realistic fictional case involving practical limits; show reasoning, a contrasting case and limitations.
-- **Practice:** Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to two-perspective dilemma.
-- **Knowledge check:** Explain practical limits from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of practical limits; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `PHI-102.L04`
+Evidence: Accurate explanation of stoic aims; correct application to a new case; clear rationale and limits.
 
-## Reading candidates
-- Meditations — Marcus Aurelius
-- Letter to Menoeceus — Epicurus
+Reading: phi-ref-3, phi-ref-4, phi-102-stoicism. Status: draft.
 
-Sources are reading candidates pending claim and chapter review; books are not substitutes for original lessons.
+### L02 brief
 
-## Assessment
-**Artifact:** Two-perspective dilemma.
+Epicurean aims. Use a realistic fictional case involving epicurean aims; show reasoning, a contrasting case and limitations.
 
-All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review. Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required.
+Practice: Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to two-perspective dilemma.
 
-**Review:** Philosopher or scholar of relevant tradition; avoid treating one tradition as universal.. Respect consent, privacy and applicable rules; source and subject review before publication.
+Knowledge check: Explain epicurean aims from memory and apply it to a different example; state one limitation.
 
-[Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+Evidence: Accurate explanation of epicurean aims; correct application to a new case; clear rationale and limits.
+
+Reading: phi-ref-3, phi-ref-4, phi-102-epicurus. Status: draft.
+
+### L03 brief
+
+Control and influence. Use a realistic fictional case involving control and influence; show reasoning, a contrasting case and limitations.
+
+Practice: Work through a new case or simulation; document assumptions and steps. Connect the result to two-perspective dilemma.
+
+Knowledge check: Explain control and influence from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of control and influence; correct application to a new case; clear rationale and limits.
+
+Reading: phi-ref-3, phi-ref-4, phi-102-stoicism, phi-102-epicurus. Status: draft.
+
+### L04 brief
+
+Practical limits. Use a realistic fictional case involving practical limits; show reasoning, a contrasting case and limitations.
+
+Practice: Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to two-perspective dilemma.
+
+Knowledge check: Explain practical limits from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of practical limits; correct application to a new case; clear rationale and limits.
+
+Reading: phi-ref-3, phi-ref-4, phi-102-stoicism, phi-102-epicurus. Status: draft.
+
+## Capstone and review
+
+[Two-perspective dilemma](assessment.md). Mode: practical artifact or simulation. All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review.
+
+Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required. Reviewer: Philosopher or scholar of relevant tradition; avoid treating one tradition as universal..
+
+Respect consent, privacy and applicable rules; source and subject review before publication. All new teaching remains draft; independent review pending.
+
+Reading: phi-ref-3, phi-ref-4, phi-102-stoicism, phi-102-epicurus.

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-104.L02",
+  "status": "draft",
+  "competency": "PHI-104.L02",
+  "questions": [
+    {
+      "id": "PHI-104.L02.Q1",
+      "competency": "PHI-104.L02",
+      "prompt": "Does a shared text imply a shared interpretation?",
+      "answer": "No. Communities and individuals can interpret and use it differently.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Communities and individuals can interpret and use it differently. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L02.Q2",
+      "competency": "PHI-104.L02",
+      "prompt": "Does exclusivism necessarily predict harassment?",
+      "answer": "No. Truth claims and practical tolerance are different questions, even though they can interact.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Truth claims and practical tolerance are different questions, even though they can interact. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L02.Q3",
+      "competency": "PHI-104.L02",
+      "prompt": "Why can “all religions are the same” be reductive?",
+      "answer": "It can erase substantive differences in belief, authority, practice and self-understanding.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It can erase substantive differences in belief, authority, practice and self-understanding. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L02.Q4",
+      "competency": "PHI-104.L02",
+      "prompt": "What does attendance establish directly?",
+      "answer": "Participation in an occasion, not necessarily agreement with every teaching.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Participation in an occasion, not necessarily agreement with every teaching. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of traditions and diversity; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create a diversity profile of an invented tradition with three internal viewpoints. Attribute each, distinguish doctrine from lived practice and explain why one broad stereotype fails.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

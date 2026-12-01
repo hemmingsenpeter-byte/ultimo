@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-107.L04",
+  "status": "draft",
+  "competency": "PHI-107.L04",
+  "questions": [
+    {
+      "id": "PHI-107.L04.Q1",
+      "competency": "PHI-107.L04",
+      "prompt": "What makes uncertainty informative?",
+      "answer": "Identifying its type, the reason for it and what evidence or argument could reduce it.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Identifying its type, the reason for it and what evidence or argument could reduce it. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L04.Q2",
+      "competency": "PHI-107.L04",
+      "prompt": "Does lack of consensus equal equal support?",
+      "answer": "No. Theories can differ in coherence, explanatory reach and fit with evidence.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Theories can differ in coherence, explanatory reach and fit with evidence. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L04.Q3",
+      "competency": "PHI-107.L04",
+      "prompt": "Why avoid invented confidence percentages?",
+      "answer": "They imply a measurement or calibration that this exercise has not established.",
+      "points": 1,
+      "feedback": "Look for this reasoning: They imply a measurement or calibration that this exercise has not established. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L04.Q4",
+      "competency": "PHI-107.L04",
+      "prompt": "What is wrong with proving an alternative from a gap?",
+      "answer": "Failure of one explanation does not by itself supply evidence for a particular replacement.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Failure of one explanation does not by itself supply evidence for a particular replacement. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of uncertainty; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a philosophy-of-mind mini-essay with an uncertainty ledger, two competing positions and a revised conclusion. Include one empirical question, one conceptual issue and one limit on practical use.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

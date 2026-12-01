@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-103.L04",
+  "status": "draft",
+  "competency": "PHI-103.L04",
+  "questions": [
+    {
+      "id": "PHI-103.L04.Q1",
+      "competency": "PHI-103.L04",
+      "prompt": "What should precede comparison?",
+      "answer": "A fair account of each selected concept in its own textual and historical setting.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A fair account of each selected concept in its own textual and historical setting. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L04.Q2",
+      "competency": "PHI-103.L04",
+      "prompt": "Why identify non-equivalence?",
+      "answer": "It prevents a shared word or loose similarity from erasing substantive differences.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It prevents a shared word or loose similarity from erasing substantive differences. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L04.Q3",
+      "competency": "PHI-103.L04",
+      "prompt": "Can comparison include criticism?",
+      "answer": "Yes, if the criticised argument is accurately reconstructed and the standard is explicit.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes, if the criticised argument is accurately reconstructed and the standard is explicit. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L04.Q4",
+      "competency": "PHI-103.L04",
+      "prompt": "Why mark the workshop applications as extensions?",
+      "answer": "They are new fictional uses, not evidence that historical authors endorsed the modern setting.",
+      "points": 1,
+      "feedback": "Look for this reasoning: They are new fictional uses, not evidence that historical authors endorsed the modern setting. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of comparative interpretation; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a comparative text analysis using two precise scholarly sections from this course. Explain each concept independently, compare one problem, identify a non-equivalence and test a fictional modern extension.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

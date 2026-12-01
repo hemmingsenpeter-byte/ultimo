@@ -4,7 +4,7 @@
   "title": "Ancient Greek philosophy",
   "faculty": "PHI",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "phi-ref-1",
-    "phi-ref-2"
+    "phi-ref-2",
+    "phi-101-socratic-method",
+    "phi-101-socrates",
+    "phi-101-plato",
+    "phi-101-aristotle"
   ],
   "competencies": [
     "PHI-101.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "phi-ref-1",
-        "phi-ref-2"
+        "phi-ref-2",
+        "phi-101-socratic-method",
+        "phi-101-socrates"
       ],
       "teaching_focus": "Socratic inquiry",
       "worked_example_brief": "Use a realistic fictional case involving socratic inquiry; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to comparative philosophy essay.",
       "knowledge_check": "Explain socratic inquiry from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of socratic inquiry; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,15 @@
       ],
       "reading": [
         "phi-ref-1",
-        "phi-ref-2"
+        "phi-ref-2",
+        "phi-101-plato"
       ],
       "teaching_focus": "Plato",
       "worked_example_brief": "Use a realistic fictional case involving plato; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to comparative philosophy essay.",
       "knowledge_check": "Explain plato from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of plato; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +88,15 @@
       ],
       "reading": [
         "phi-ref-1",
-        "phi-ref-2"
+        "phi-ref-2",
+        "phi-101-aristotle"
       ],
       "teaching_focus": "Aristotle",
       "worked_example_brief": "Use a realistic fictional case involving aristotle; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to comparative philosophy essay.",
       "knowledge_check": "Explain aristotle from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of aristotle; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +110,16 @@
       ],
       "reading": [
         "phi-ref-1",
-        "phi-ref-2"
+        "phi-ref-2",
+        "phi-101-socrates",
+        "phi-101-aristotle"
       ],
       "teaching_focus": "Historical argument",
       "worked_example_brief": "Use a realistic fictional case involving historical argument; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to comparative philosophy essay.",
       "knowledge_check": "Explain historical argument from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of historical argument; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-107.L02",
+  "status": "draft",
+  "competency": "PHI-107.L02",
+  "questions": [
+    {
+      "id": "PHI-107.L02.Q1",
+      "competency": "PHI-107.L02",
+      "prompt": "Are thought experiments new observations?",
+      "answer": "No. They explore implications of stipulated possibilities and concepts.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. They explore implications of stipulated possibilities and concepts. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L02.Q2",
+      "competency": "PHI-107.L02",
+      "prompt": "Can empirical findings matter to metaphysics?",
+      "answer": "Yes. They can constrain or motivate theories, though interpretation remains necessary.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. They can constrain or motivate theories, though interpretation remains necessary. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L02.Q3",
+      "competency": "PHI-107.L02",
+      "prompt": "Why use both first- and third-person evidence?",
+      "answer": "They address different aspects of the target and have different limitations.",
+      "points": 1,
+      "feedback": "Look for this reasoning: They address different aspects of the target and have different limitations. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L02.Q4",
+      "competency": "PHI-107.L02",
+      "prompt": "What is an evidence overreach?",
+      "answer": "A conclusion, such as a universal metaphysical result, asserted from data or stipulations that do not establish it.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A conclusion, such as a universal metaphysical result, asserted from data or stipulations that do not establish it. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of empirical and metaphysical questions; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Produce a short argument audit of an invented consciousness claim. Include an observation, a thought-experiment stipulation and a metaphysical conclusion, identifying two missing bridge assumptions.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

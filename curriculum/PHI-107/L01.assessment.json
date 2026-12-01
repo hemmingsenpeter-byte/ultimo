@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-107.L01",
+  "status": "draft",
+  "competency": "PHI-107.L01",
+  "questions": [
+    {
+      "id": "PHI-107.L01.Q1",
+      "competency": "PHI-107.L01",
+      "prompt": "Why define consciousness first?",
+      "answer": "The term covers different phenomena; solving one problem does not automatically solve the others.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The term covers different phenomena; solving one problem does not automatically solve the others. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L01.Q2",
+      "competency": "PHI-107.L01",
+      "prompt": "What distinguishes substance dualism?",
+      "answer": "It treats mind and body as fundamentally distinct kinds of substance.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It treats mind and body as fundamentally distinct kinds of substance. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L01.Q3",
+      "competency": "PHI-107.L01",
+      "prompt": "Are all property-dualist positions identical?",
+      "answer": "No. The terminology and its relation to physicalism are themselves contested.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. The terminology and its relation to physicalism are themselves contested. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L01.Q4",
+      "competency": "PHI-107.L01",
+      "prompt": "Does a correlation settle metaphysics?",
+      "answer": "Not alone. It supplies relevant evidence but requires interpretation within a theory.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Not alone. It supplies relevant evidence but requires interpretation within a theory. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of views of mind; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a two-position map of an invented mind puzzle. Define the consciousness sense, reconstruct physicalist and dualist proposals, and include one challenge and a non-conclusive observation for each.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

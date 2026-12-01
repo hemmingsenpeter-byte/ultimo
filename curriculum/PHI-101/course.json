@@ -1,0 +1,47 @@
+{
+  "id": "PHI-101",
+  "title": "Ancient Greek philosophy",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-102"
+  ],
+  "competencies": [
+    "PHI-101.L01",
+    "PHI-101.L02",
+    "PHI-101.L03",
+    "PHI-101.L04"
+  ],
+  "reading": [
+    "phi-ref-1",
+    "phi-ref-2",
+    "phi-101-socratic-method",
+    "phi-101-socrates",
+    "phi-101-plato",
+    "phi-101-aristotle"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Socratic inquiry",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Plato",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Aristotle",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Historical argument",
+      "path": "L04.md"
+    }
+  ]
+}

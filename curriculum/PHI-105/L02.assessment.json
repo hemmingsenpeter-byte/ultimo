@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-105.L02",
+  "status": "draft",
+  "competency": "PHI-105.L02",
+  "questions": [
+    {
+      "id": "PHI-105.L02.Q1",
+      "competency": "PHI-105.L02",
+      "prompt": "Why is a bridge premise needed?",
+      "answer": "A description alone does not state why it should determine an action.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A description alone does not state why it should determine an action. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L02.Q2",
+      "competency": "PHI-105.L02",
+      "prompt": "Can values be reasoned about?",
+      "answer": "Yes. Their consistency, implications and treatment of affected people can be examined.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. Their consistency, implications and treatment of affected people can be examined. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L02.Q3",
+      "competency": "PHI-105.L02",
+      "prompt": "What can checking a timetable settle?",
+      "answer": "A relevant factual dispute; it may leave a value disagreement unresolved.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A relevant factual dispute; it may leave a value disagreement unresolved. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L02.Q4",
+      "competency": "PHI-105.L02",
+      "prompt": "Why avoid false precision?",
+      "answer": "Assigning exact scores can hide uncertain evidence and contested priorities rather than justify them.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Assigning exact scores can hide uncertain evidence and contested priorities rather than justify them. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of facts and values; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Construct and critique two practical arguments about a fictional shared resource. Label facts, value bridges and conclusions, then show one change of evidence and one change of value priority.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

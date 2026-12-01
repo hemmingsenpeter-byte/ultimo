@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-101.L02",
+  "status": "draft",
+  "competency": "PHI-101.L02",
+  "questions": [
+    {
+      "id": "PHI-101.L02.Q1",
+      "competency": "PHI-101.L02",
+      "prompt": "Is a Form just a flawless physical object?",
+      "answer": "On a common Platonic reading it is an intelligible standard, not another material instance.",
+      "points": 1,
+      "feedback": "Look for this reasoning: On a common Platonic reading it is an intelligible standard, not another material instance. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L02.Q2",
+      "competency": "PHI-101.L02",
+      "prompt": "Does every dialogue speaker state Plato’s view?",
+      "answer": "No. Dramatic setting, argument and Plato’s indirect presentation complicate attribution.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Dramatic setting, argument and Plato’s indirect presentation complicate attribution. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L02.Q3",
+      "competency": "PHI-101.L02",
+      "prompt": "What does the triangle example show directly?",
+      "answer": "That people use a standard to assess imperfect drawings; further premises are needed for a separate Form.",
+      "points": 1,
+      "feedback": "Look for this reasoning: That people use a standard to assess imperfect drawings; further premises are needed for a separate Form. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L02.Q4",
+      "competency": "PHI-101.L02",
+      "prompt": "Why compare interpretations?",
+      "answer": "The role and development of Forms across dialogues are scholarly questions, not a single uncontested system.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The role and development of Forms across dialogues are scholarly questions, not a single uncontested system. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of plato; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a 250-word explanation of a Platonic distinction using an original example of beauty or equality. Separate motivation, argument and objection, and identify a dialogue/source context requiring further reading.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

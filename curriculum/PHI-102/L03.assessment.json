@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-102.L03",
+  "status": "draft",
+  "competency": "PHI-102.L03",
+  "questions": [
+    {
+      "id": "PHI-102.L03.Q1",
+      "competency": "PHI-102.L03",
+      "prompt": "How does influence differ from control?",
+      "answer": "An action can affect a result without determining it.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An action can affect a result without determining it. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L03.Q2",
+      "competency": "PHI-102.L03",
+      "prompt": "Is the three-column map ancient doctrine verbatim?",
+      "answer": "No. It is an original modern aid inspired by philosophical distinctions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is an original modern aid inspired by philosophical distinctions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L03.Q3",
+      "competency": "PHI-102.L03",
+      "prompt": "Why include role and power?",
+      "answer": "Different agents have different authority and options; responsibility depends partly on those facts.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Different agents have different authority and options; responsibility depends partly on those facts. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L03.Q4",
+      "competency": "PHI-102.L03",
+      "prompt": "Does an external condition remove all reason to act?",
+      "answer": "No. Duties and collective influence can remain even when success is not guaranteed.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Duties and collective influence can remain even when success is not guaranteed. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of control and influence; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Analyse a new invented project in three columns, then compare Stoic and Epicurean questions. Identify a structural constraint and a justified collective response.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

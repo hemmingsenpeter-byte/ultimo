@@ -1,0 +1,49 @@
+{
+  "id": "PHI-105",
+  "title": "Ethics",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-102"
+  ],
+  "competencies": [
+    "PHI-105.L01",
+    "PHI-105.L02",
+    "PHI-105.L03",
+    "PHI-105.L04"
+  ],
+  "reading": [
+    "phi-ref-7",
+    "phi-ref-1",
+    "phi-105-consequentialism",
+    "phi-105-deontology",
+    "phi-105-virtue",
+    "phi-105-practical-reason",
+    "phi-105-rights",
+    "phi-105-moral-dilemmas"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Consequences duties virtues",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Facts and values",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Rights and interests",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Ethical revision",
+      "path": "L04.md"
+    }
+  ]
+}

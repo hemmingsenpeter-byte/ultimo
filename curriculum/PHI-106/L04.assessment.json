@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-106.L04",
+  "status": "draft",
+  "competency": "PHI-106.L04",
+  "questions": [
+    {
+      "id": "PHI-106.L04.Q1",
+      "competency": "PHI-106.L04",
+      "prompt": "What makes an objection charitable?",
+      "answer": "It addresses the strongest defensible version of the actual claim.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It addresses the strongest defensible version of the actual claim. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L04.Q2",
+      "competency": "PHI-106.L04",
+      "prompt": "How do internal and external objections differ?",
+      "answer": "Internal objections expose a view’s own tension; external ones assess it using a different standard.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Internal objections expose a view’s own tension; external ones assess it using a different standard. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L04.Q3",
+      "competency": "PHI-106.L04",
+      "prompt": "Does sincere choice guarantee moral rightness?",
+      "answer": "No. Ownership of a decision does not alone justify its consequences or treatment of others.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Ownership of a decision does not alone justify its consequences or treatment of others. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L04.Q4",
+      "competency": "PHI-106.L04",
+      "prompt": "What demonstrates learning from an objection?",
+      "answer": "A reasoned change to a premise, scope or conclusion, with the remaining difficulty stated.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A reasoned change to a premise, scope or conclusion, with the remaining difficulty stated. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of objections; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write an existential dilemma essay with a strong objection from a relational or institutional perspective. Revise a premise and conclusion, and state one disagreement that remains unresolved.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}
