@@ -14,7 +14,13 @@
   ],
   "reading": [
     "emo-ref-7",
-    "men-ref-3"
+    "men-ref-3",
+    "emo-104-emo-moral-emotions",
+    "emo-104-emo-appraisal-jealousy",
+    "emo-104-emotions",
+    "emo-104-emo-assertiveness",
+    "emo-104-nzviolence",
+    "emo-104-emo-apologies"
   ],
   "competencies": [
     "EMO-104.L01",
@@ -39,7 +45,8 @@
       "prerequisite_lessons": [],
       "reading": [
         "emo-ref-7",
-        "men-ref-3"
+        "men-ref-3",
+        "emo-104-emo-moral-emotions"
       ],
       "teaching_focus": "Shame and guilt",
       "worked_example_brief": "Use a realistic fictional case involving shame and guilt; show reasoning, a contrasting case and limitations.",
@@ -60,7 +67,9 @@
       ],
       "reading": [
         "emo-ref-7",
-        "men-ref-3"
+        "men-ref-3",
+        "emo-104-emo-appraisal-jealousy",
+        "emo-104-emotions"
       ],
       "teaching_focus": "Anger fear and jealousy",
       "worked_example_brief": "Use a realistic fictional case involving anger fear and jealousy; show reasoning, a contrasting case and limitations.",
@@ -81,7 +90,9 @@
       ],
       "reading": [
         "emo-ref-7",
-        "men-ref-3"
+        "men-ref-3",
+        "emo-104-emo-assertiveness",
+        "emo-104-nzviolence"
       ],
       "teaching_focus": "Needs versus control",
       "worked_example_brief": "Use a realistic fictional case involving needs versus control; show reasoning, a contrasting case and limitations.",
@@ -102,7 +113,9 @@
       ],
       "reading": [
         "emo-ref-7",
-        "men-ref-3"
+        "men-ref-3",
+        "emo-104-emo-apologies",
+        "emo-104-nzviolence"
       ],
       "teaching_focus": "Repair",
       "worked_example_brief": "Use a realistic fictional case involving repair; show reasoning, a contrasting case and limitations.",

@@ -16,3 +16,7 @@ summary:focus-visible{outline:3px solid #8b6b34}
 aside :focus-visible,.mobile-head :focus-visible{outline-color:#f0d391}
 :where(a,button,input,select,textarea,summary,[tabindex]):focus{scroll-margin-block:6rem}
 .attempt-history{list-style:none;padding:0;display:grid;gap:14px}.evidence-note{white-space:pre-wrap;overflow-wrap:anywhere}.evidence-attempt code,#pCriterion code{overflow-wrap:anywhere}.evidence-attempt>h3{margin-top:0}#portfolioStatus:empty{display:none}
+
+.progress-course,.progress-criterion{overflow-wrap:anywhere}.progress-criterion{border-top:1px solid var(--line);padding:16px 0}.progress-criterion h4{font-size:1.05rem;margin:.4rem 0}.progress-records>li+li{margin-top:16px}.progress-records{padding-left:1.4rem}#progressRules{margin:24px 0}
+
+.progress-summary .stats{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}

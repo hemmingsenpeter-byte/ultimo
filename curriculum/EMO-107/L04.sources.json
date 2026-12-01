@@ -2,35 +2,49 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-107.L04",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Health NZ provides grief education and information about support services.",
+      "claim": "NHS public guidance lists ordinary/peer and qualified support and advises seeking medical help when coping is difficult; its UK routes require local adaptation.",
       "source_ids": [
-        "emo-grief-nz"
+        "emo-107-grief"
       ],
       "locators": [
         {
-          "source_id": "emo-grief-nz",
-          "locator": "Public guidance, varied responses and support options",
-          "limitations": "General NZ guidance, not individual assessment"
+          "source_id": "emo-107-grief",
+          "locator": "Things you can try to help with bereavement, grief and loss; When and where to get medical help",
+          "limitations": "Public guidance; UK service pathways must not be treated as NZ referral instructions."
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Public guidance; UK service pathways must not be treated as NZ referral instructions. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "WHO psychological first aid guidance describes humane practical support and connection to assistance.",
+      "claim": "Current NZ Justice guidance directs immediate danger to Police on111.",
       "source_ids": [
-        "emo-pfa"
+        "emo-107-nzviolence"
       ],
       "locators": [
         {
-          "source_id": "emo-pfa",
-          "locator": "2011, humane practical support and communication principles",
-          "limitations": "Crisis guidance; classroom practice does not certify psychological first aid"
+          "source_id": "emo-107-nzviolence",
+          "locator": "Overview — immediate danger emergency instruction",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "WHO describes practical and supportive help rather than a promise of clinical recovery.",
+      "source_ids": [
+        "emo-107-pfa"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-107-pfa",
+          "locator": "Overview",
+          "limitations": "WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",

@@ -14,7 +14,13 @@
   ],
   "reading": [
     "emo-ref-8",
-    "emo-ref-7"
+    "emo-ref-7",
+    "emo-107-emo-grief-dual",
+    "emo-107-grief",
+    "emo-107-emo-grief-culture",
+    "emo-107-pfa",
+    "emo-107-disclosure",
+    "emo-107-nzviolence"
   ],
   "competencies": [
     "EMO-107.L01",
@@ -39,7 +45,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "emo-ref-8",
-        "emo-ref-7"
+        "emo-ref-7",
+        "emo-107-emo-grief-dual",
+        "emo-107-grief"
       ],
       "teaching_focus": "Grief variability",
       "worked_example_brief": "Use a realistic fictional case involving grief variability; show reasoning, a contrasting case and limitations.",
@@ -60,7 +68,9 @@
       ],
       "reading": [
         "emo-ref-8",
-        "emo-ref-7"
+        "emo-ref-7",
+        "emo-107-emo-grief-culture",
+        "emo-107-pfa"
       ],
       "teaching_focus": "Cultural context",
       "worked_example_brief": "Use a realistic fictional case involving cultural context; show reasoning, a contrasting case and limitations.",
@@ -81,7 +91,9 @@
       ],
       "reading": [
         "emo-ref-8",
-        "emo-ref-7"
+        "emo-ref-7",
+        "emo-107-disclosure",
+        "emo-107-pfa"
       ],
       "teaching_focus": "Voluntary disclosure",
       "worked_example_brief": "Use a realistic fictional case involving voluntary disclosure; show reasoning, a contrasting case and limitations.",
@@ -102,7 +114,10 @@
       ],
       "reading": [
         "emo-ref-8",
-        "emo-ref-7"
+        "emo-ref-7",
+        "emo-107-grief",
+        "emo-107-nzviolence",
+        "emo-107-pfa"
       ],
       "teaching_focus": "Support options",
       "worked_example_brief": "Use a realistic fictional case involving support options; show reasoning, a contrasting case and limitations.",

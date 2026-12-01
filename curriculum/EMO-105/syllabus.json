@@ -13,7 +13,12 @@
     "EMO-101"
   ],
   "reading": [
-    "emo-ref-5"
+    "emo-ref-5",
+    "emo-105-attachment",
+    "emo-105-emo-adult-attachment",
+    "emo-105-emo-caregiver-sensitivity",
+    "emo-105-listen",
+    "emo-105-emo-assertiveness"
   ],
   "competencies": [
     "EMO-105.L01",
@@ -37,7 +42,9 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "emo-ref-5"
+        "emo-ref-5",
+        "emo-105-attachment",
+        "emo-105-emo-adult-attachment"
       ],
       "teaching_focus": "Attachment research",
       "worked_example_brief": "Use a realistic fictional case involving attachment research; show reasoning, a contrasting case and limitations.",
@@ -57,7 +64,9 @@
         "L01"
       ],
       "reading": [
-        "emo-ref-5"
+        "emo-ref-5",
+        "emo-105-emo-caregiver-sensitivity",
+        "emo-105-attachment"
       ],
       "teaching_focus": "Development",
       "worked_example_brief": "Use a realistic fictional case involving development; show reasoning, a contrasting case and limitations.",
@@ -77,7 +86,9 @@
         "L02"
       ],
       "reading": [
-        "emo-ref-5"
+        "emo-ref-5",
+        "emo-105-attachment",
+        "emo-105-emo-adult-attachment"
       ],
       "teaching_focus": "Label limitations",
       "worked_example_brief": "Use a realistic fictional case involving label limitations; show reasoning, a contrasting case and limitations.",
@@ -97,7 +108,9 @@
         "L03"
       ],
       "reading": [
-        "emo-ref-5"
+        "emo-ref-5",
+        "emo-105-listen",
+        "emo-105-emo-assertiveness"
       ],
       "teaching_focus": "Responsive communication",
       "worked_example_brief": "Use a realistic fictional case involving responsive communication; show reasoning, a contrasting case and limitations.",

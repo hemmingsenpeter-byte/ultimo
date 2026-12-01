@@ -26,3 +26,12 @@ Draft · Year 2 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [An Exploration of the Structure of Effective Apologies](https://doi.org/10.1111/ncmr.12073) — 2016, abstract and apology components.
 
 Syllabus reading candidates remain available. Independent source and qualified subject review pending. Educational literacy only, not clinical assessment or treatment.
+
+## Authored outcomes and source audit
+
+- [L01 — Shame and guilt](L01.md): Explain shame and guilt in the context of shame, anger, fear and jealousy.
+- [L02 — Anger fear and jealousy](L02.md): Compare and distinguish anger fear and jealousy in the context of shame, anger, fear and jealousy.
+- [L03 — Needs versus control](L03.md): Apply needs versus control in the context of shame, anger, fear and jealousy.
+- [L04 — Repair](L04.md): Evaluate and justify decisions about repair in the context of shame, anger, fear and jealousy.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

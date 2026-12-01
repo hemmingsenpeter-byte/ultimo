@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-105.L04",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Adult attachment research examines relationship processes and responses to stress.",
+      "claim": "Paraphrasing and clarification can check communicated meaning while leaving the speaker room to correct an interpretation.",
       "source_ids": [
-        "emo-adult-attachment"
+        "emo-105-listen"
       ],
       "locators": [
         {
-          "source_id": "emo-adult-attachment",
-          "locator": "2017, abstract, adult attachment orientations and stress",
-          "limitations": "Review; context and relationship-specific limits"
+          "source_id": "emo-105-listen",
+          "locator": "Becoming a Better Empathetic Listener; Active Listening Behaviors",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
         }
       ],
-      "verification": "Relevant reference located; independent full-text appraisal and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Assertiveness guidance supports communicating needs and limits respectfully.",
+      "claim": "Respectful assertive expression can communicate a need or limit without aggression.",
       "source_ids": [
-        "emo-assertiveness"
+        "emo-105-emo-assertiveness"
       ],
       "locators": [
         {
-          "source_id": "emo-assertiveness",
-          "locator": "Workbook overview, assertiveness, requests and declining",
-          "limitations": "Clinical self-help resource; original classroom scripts are not reproduced therapy"
+          "source_id": "emo-105-emo-assertiveness",
+          "locator": "Assertiveness — clear/direct communication and respect for others",
+          "limitations": "Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text appraisal and exact claim-level review pending."
+      "verification": "Author read Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",

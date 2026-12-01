@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-107.L03",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "WHO psychological first aid guidance describes respectful, practical assistance and communication in crisis settings.",
+      "claim": "Disclosure involves decisions about whether, when, where and how to share information, taking risks and context into account.",
       "source_ids": [
-        "emo-pfa"
+        "emo-107-disclosure"
       ],
       "locators": [
         {
-          "source_id": "emo-pfa",
-          "locator": "2011, humane practical support and communication principles",
-          "limitations": "Crisis guidance; classroom practice does not certify psychological first aid"
+          "source_id": "emo-107-disclosure",
+          "locator": "The Process of Self-Disclosure",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "WHO frames crisis support as humane and practical with respect for dignity and culture; it is not a requirement to recount a loss.",
+      "source_ids": [
+        "emo-107-pfa"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-107-pfa",
+          "locator": "Overview — humane supportive practical help; the no-compelled-disclosure boundary is original course ethics, not a verified manual protocol",
+          "limitations": "WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",

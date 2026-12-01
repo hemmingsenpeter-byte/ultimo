@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-104.L01",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Research distinguishes self-focused shame and behaviour-focused guilt and examines their differing consequences.",
+      "claim": "A commonly supported distinction is that shame evaluates the global self whereas guilt evaluates a particular behaviour; the experiences can overlap.",
       "source_ids": [
-        "emo-moral-emotions"
+        "emo-104-emo-moral-emotions"
       ],
       "locators": [
         {
-          "source_id": "emo-moral-emotions",
-          "locator": "2007, shame and guilt distinction",
-          "limitations": "Review; tendencies, not diagnoses"
+          "source_id": "emo-104-emo-moral-emotions",
+          "locator": "Shame and Guilt — What’s the difference between shame and guilt?",
+          "limitations": "Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text appraisal and exact claim-level review pending."
+      "verification": "Author read Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The review does not support defining shame as inherently public and guilt as inherently private.",
+      "source_ids": [
+        "emo-104-emo-moral-emotions"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emo-moral-emotions",
+          "locator": "What’s the difference between shame and guilt? — public/private distinction discussion",
+          "limitations": "Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. "
+        }
+      ],
+      "verification": "Author read Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",

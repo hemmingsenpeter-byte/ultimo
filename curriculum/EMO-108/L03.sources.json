@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-108.L03",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Empathy theory distinguishes self–other processes and understanding another's experience.",
+      "claim": "An empathy account includes self–other distinction and understanding, which is distinct from establishing the truth of a disputed proposition.",
       "source_ids": [
-        "emo-empathy"
+        "emo-108-emo-empathy"
       ],
       "locators": [
         {
-          "source_id": "emo-empathy",
-          "locator": "2004, abstract and conceptual components",
-          "limitations": "Conceptual and neuroscience review, not a personality test"
+          "source_id": "emo-108-emo-empathy",
+          "locator": "2004 indexed Abstract — recognising and understanding another’s state; proposition-evaluation distinction is original course reasoning",
+          "limitations": "Read Europe PMC indexed abstract on self–other distinction and macrocomponents; full text not appraised. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Europe PMC indexed abstract on self–other distinction and macrocomponents; full text not appraised. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Assertiveness guidance supports respectful expression of needs, views and limits.",
+      "claim": "Assertiveness combines clear expression with respect and does not require agreeing with another person’s view.",
       "source_ids": [
-        "emo-assertiveness"
+        "emo-108-emo-assertiveness"
       ],
       "locators": [
         {
-          "source_id": "emo-assertiveness",
-          "locator": "Workbook overview, assertiveness, requests and declining",
-          "limitations": "Clinical self-help resource; original classroom scripts are not reproduced therapy"
+          "source_id": "emo-108-emo-assertiveness",
+          "locator": "Assertiveness — overview",
+          "limitations": "Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",
