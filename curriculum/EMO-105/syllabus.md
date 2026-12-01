@@ -1,6 +1,6 @@
 # EMO-105 — Attachment and development
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [EMO-101 — Emotional identification](../EMO-101/syllabus.md)
@@ -56,3 +56,18 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** psychology reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Attachment research](L01.md): Explain attachment research in the context of attachment and development.
+- [L02 — Development](L02.md): Compare and distinguish development in the context of attachment and development.
+- [L03 — Label limitations](L03.md): Apply label limitations in the context of attachment and development.
+- [L04 — Responsive communication](L04.md): Evaluate and justify decisions about responsive communication in the context of attachment and development.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `emo-105-attachment` — [Attachment Through the Life Course](https://nobaproject.com/modules/attachment-through-the-life-course)
+- `emo-105-emo-adult-attachment` — [Adult attachment, stress, and romantic relationships](https://pubmed.ncbi.nlm.nih.gov/28813288/)
+- `emo-105-emo-caregiver-sensitivity` — [Maternal and paternal sensitivity: Key determinants of child attachment security examined through meta-analysis](https://pubmed.ncbi.nlm.nih.gov/38709619/)
+- `emo-105-listen` — [5.3 Improving Listening Competence](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence)
+- `emo-105-emo-assertiveness` — [Improving Assertiveness Self-Help Resources](https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness)

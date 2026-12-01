@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Two trust-violation scenario studies found that apologies were not perceived as equally effective and that components and violation type mattered.",
+      "source_ids": [
+        "emo-104-emo-apologies"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emo-apologies",
+          "locator": "2016 publisher-deposited Abstract — two studies and competence/integrity violations",
+          "limitations": "Read publisher-deposited abstract via Crossref API; publisher full text returned HTTP 403; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; publisher full text returned HTTP 403; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Harmful or controlling conduct may be psychological or financial, making safety and appropriate support relevant beyond an ordinary disagreement.",
+      "source_ids": [
+        "emo-104-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-nzviolence",
+          "locator": "Overview; Family violence is a pattern of behaviour",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",
+  "review_required": true
+}

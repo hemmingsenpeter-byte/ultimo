@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Infant observation procedures and adult self-report orientations concern distinct measurements and cannot simply be interchanged.",
+      "source_ids": [
+        "emo-105-attachment"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-105-attachment",
+          "locator": "Individual Differences in Infant Attachment; Attachment in Adulthood",
+          "limitations": "Noba research overview; attachment measurements differ by age and method; associations are not destiny."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Noba research overview; attachment measurements differ by age and method; associations are not destiny. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The adult review examines patterns under specified stressors rather than assigning immutable identities from a single behaviour.",
+      "source_ids": [
+        "emo-105-emo-adult-attachment"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-105-emo-adult-attachment",
+          "locator": "2017 Abstract — orientations in threatening/distressing situations",
+          "limitations": "Read PubMed abstract and Europe PMC indexed abstract; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read PubMed abstract and Europe PMC indexed abstract; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",
+  "review_required": true
+}

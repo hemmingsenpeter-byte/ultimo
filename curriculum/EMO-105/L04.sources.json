@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-105.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Paraphrasing and clarification can check communicated meaning while leaving the speaker room to correct an interpretation.",
+      "source_ids": [
+        "emo-105-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-105-listen",
+          "locator": "Becoming a Better Empathetic Listener; Active Listening Behaviors",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Respectful assertive expression can communicate a need or limit without aggression.",
+      "source_ids": [
+        "emo-105-emo-assertiveness"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-105-emo-assertiveness",
+          "locator": "Assertiveness — clear/direct communication and respect for others",
+          "limitations": "Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. "
+        }
+      ],
+      "verification": "Author read Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",
+  "review_required": true
+}

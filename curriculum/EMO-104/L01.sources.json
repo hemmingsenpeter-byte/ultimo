@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A commonly supported distinction is that shame evaluates the global self whereas guilt evaluates a particular behaviour; the experiences can overlap.",
+      "source_ids": [
+        "emo-104-emo-moral-emotions"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emo-moral-emotions",
+          "locator": "Shame and Guilt — What’s the difference between shame and guilt?",
+          "limitations": "Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. "
+        }
+      ],
+      "verification": "Author read Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The review does not support defining shame as inherently public and guilt as inherently private.",
+      "source_ids": [
+        "emo-104-emo-moral-emotions"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emo-moral-emotions",
+          "locator": "What’s the difference between shame and guilt? — public/private distinction discussion",
+          "limitations": "Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. "
+        }
+      ],
+      "verification": "Author read Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",
+  "review_required": true
+}

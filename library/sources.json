@@ -1978,5 +1978,286 @@
     "type": "reference",
     "review_status": "reference_located",
     "access_date": "2026-11-26"
+  },
+  {
+    "id": "emo-104-emo-apologies",
+    "title": "An Exploration of the Structure of Effective Apologies",
+    "authors": "Lewicki, Polin and Lount",
+    "url": "https://doi.org/10.1111/ncmr.12073",
+    "locator": "2016, abstract and apology components",
+    "limitations": "Scenario studies of perceived effectiveness; no guarantee of reconciliation",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read publisher-deposited abstract via Crossref API; publisher full text returned HTTP 403; full text not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-104-emo-appraisal-jealousy",
+    "title": "Love, hate, anger, and jealousy in close relationships: a prototype and cognitive appraisal analysis",
+    "authors": "Fitness and Fletcher",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8246116/",
+    "locator": "1993, abstract, appraisal analysis",
+    "limitations": "Close relationship research; no universal individual prediction",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read PubMed abstract via web retrieval and Europe PMC indexed abstract; full text not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-104-emo-assertiveness",
+    "title": "Improving Assertiveness Self-Help Resources",
+    "authors": "Centre for Clinical Interventions, Government of Western Australia",
+    "url": "https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness",
+    "locator": "Workbook overview, assertiveness, requests and declining",
+    "limitations": "Clinical self-help resource; original classroom scripts are not reproduced therapy",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-104-emo-moral-emotions",
+    "title": "Moral Emotions and Moral Behavior",
+    "authors": "Tangney, Stuewig and Mashek",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+    "locator": "2007, shame and guilt distinction",
+    "limitations": "Review; tendencies, not diagnoses",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read full-text sections “What’s the difference between shame and guilt?” and “Shame and guilt are not equally moral emotions”.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-104-emotions",
+    "title": "Functions of Emotions",
+    "authors": [
+      "David Matsumoto",
+      "Hyisung C. Hwang"
+    ],
+    "type": "resource",
+    "url": "https://nobaproject.com/modules/functions-of-emotions",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Noba educational module; functions are explanatory tendencies, not a way to read minds. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-104-nzviolence",
+    "title": "Understand family violence",
+    "authors": [
+      "New Zealand Ministry of Justice"
+    ],
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-105-attachment",
+    "title": "Attachment Through the Life Course",
+    "authors": [
+      "R. Chris Fraley"
+    ],
+    "type": "resource",
+    "url": "https://nobaproject.com/modules/attachment-through-the-life-course",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Noba research overview; attachment measurements differ by age and method; associations are not destiny. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-105-emo-adult-attachment",
+    "title": "Adult attachment, stress, and romantic relationships",
+    "authors": "Simpson and Rholes",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28813288/",
+    "locator": "2017, abstract, adult attachment orientations and stress",
+    "limitations": "Review; context and relationship-specific limits",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read PubMed abstract and Europe PMC indexed abstract; full text not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-105-emo-assertiveness",
+    "title": "Improving Assertiveness Self-Help Resources",
+    "authors": "Centre for Clinical Interventions, Government of Western Australia",
+    "url": "https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness",
+    "locator": "Workbook overview, assertiveness, requests and declining",
+    "limitations": "Clinical self-help resource; original classroom scripts are not reproduced therapy",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-105-emo-caregiver-sensitivity",
+    "title": "Maternal and paternal sensitivity: Key determinants of child attachment security examined through meta-analysis",
+    "authors": "See author metadata in PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38709619/",
+    "locator": "2024, abstract, pooled association r=.25",
+    "limitations": "Group-level association; no individual causal prediction",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read PubMed abstract via web retrieval; pooled r=.25 and 95% CI .22–.28 checked; full meta-analysis not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-105-listen",
+    "title": "5.3 Improving Listening Competence",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-107-disclosure",
+    "title": "6.4 Self-Disclosure and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.04%3A_Self-Disclosure_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-107-emo-grief-culture",
+    "title": "Grief, Bereavement, and Coping With Loss (PDQ), Health Professional Version",
+    "authors": "NCI PDQ Supportive and Palliative Care Editorial Board",
+    "url": "https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq",
+    "locator": "Cross-cultural responses to grief and mourning",
+    "limitations": "Cancer-related context; not a universal cultural protocol",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read NCI PDQ sections “Definitions of Terms” and “Cross-Cultural Responses to Grief and Mourning”; oncology context.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-107-emo-grief-dual",
+    "title": "The dual process model of coping with bereavement: rationale and description",
+    "authors": "Stroebe and Schut",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+    "locator": "1999, abstract, loss and restoration orientation",
+    "limitations": "Conceptual model; not a prescribed sequence or schedule",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read PubMed abstract via web retrieval, including loss/restoration orientations and oscillation; full text not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-107-grief",
+    "title": "Get help with grief after bereavement or loss",
+    "authors": [
+      "NHS"
+    ],
+    "type": "resource",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Public guidance; UK service pathways must not be treated as NZ referral instructions. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-107-nzviolence",
+    "title": "Understand family violence",
+    "authors": [
+      "New Zealand Ministry of Justice"
+    ],
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-107-pfa",
+    "title": "Psychological first aid: Guide for field workers — Overview",
+    "authors": [
+      "World Health Organization",
+      "War Trauma Foundation",
+      "World Vision International"
+    ],
+    "type": "resource",
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-108-emo-assertiveness",
+    "title": "Improving Assertiveness Self-Help Resources",
+    "authors": "Centre for Clinical Interventions, Government of Western Australia",
+    "url": "https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness",
+    "locator": "Workbook overview, assertiveness, requests and declining",
+    "limitations": "Clinical self-help resource; original classroom scripts are not reproduced therapy",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-108-emo-empathy",
+    "title": "The functional architecture of human empathy",
+    "authors": "Decety and Jackson",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15537986/",
+    "locator": "2004, abstract and conceptual components",
+    "limitations": "Conceptual and neuroscience review, not a personality test",
+    "type": "reference",
+    "review_status": "reference_located",
+    "access_date": "2026-12-01",
+    "notes": "Author check 2026-12-01: Read Europe PMC indexed abstract on self–other distinction and macrocomponents; full text not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-108-listen",
+    "title": "5.3 Improving Listening Competence",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-108-perception",
+    "title": "2.2 Perceiving Others",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/02%3A_Communication_and_Perception/2.02%3A_Perceiving_Others",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-108-pfa",
+    "title": "Psychological first aid: Guide for field workers — Overview",
+    "authors": [
+      "World Health Organization",
+      "War Trauma Foundation",
+      "World Vision International"
+    ],
+    "type": "resource",
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "emo-108-socialanxiety",
+    "title": "Social Anxiety Disorder: What You Need to Know",
+    "authors": [
+      "National Institute of Mental Health"
+    ],
+    "type": "resource",
+    "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read named relevant public sections on 2026-12-01. Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol. Independent claim-level and subject review pending."
   }
 ]

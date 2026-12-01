@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Three studies of recalled, hypothetical and classified marital events found distinguishable prototypes and appraisals for love, hate, anger and jealousy.",
+      "source_ids": [
+        "emo-104-emo-appraisal-jealousy"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emo-appraisal-jealousy",
+          "locator": "1993 Abstract — Studies 1–3",
+          "limitations": "Read PubMed abstract via web retrieval and Europe PMC indexed abstract; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read PubMed abstract via web retrieval and Europe PMC indexed abstract; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Emotions can prepare actions, but emotion-related tendencies do not make a proposed act ethically justified.",
+      "source_ids": [
+        "emo-104-emotions"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emotions",
+          "locator": "Intrapersonal Functions of Emotion; Emotions Prepare the Body for Immediate Action",
+          "limitations": "Noba educational module; functions are explanatory tendencies, not a way to read minds."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Noba educational module; functions are explanatory tendencies, not a way to read minds. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",
+  "review_required": true
+}

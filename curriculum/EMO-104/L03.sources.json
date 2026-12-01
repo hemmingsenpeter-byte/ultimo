@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Assertive communication involves expressing a view clearly and directly while respecting others; it differs from aggression.",
+      "source_ids": [
+        "emo-104-emo-assertiveness"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-emo-assertiveness",
+          "locator": "Assertiveness — public overview paragraph",
+          "limitations": "Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. "
+        }
+      ],
+      "verification": "Author read Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Family violence can involve controlling finances, contacts, clothing or time and need not include physical violence.",
+      "source_ids": [
+        "emo-104-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-104-nzviolence",
+          "locator": "Family violence is a pattern of behaviour; Examples of controlling behaviour and emotional abuse",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",
+  "review_required": true
+}

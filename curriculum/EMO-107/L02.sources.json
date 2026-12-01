@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-107.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Mourning is socially and culturally situated, and shared ritual practices vary within and between cultural contexts.",
+      "source_ids": [
+        "emo-107-emo-grief-culture"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-107-emo-grief-culture",
+          "locator": "Definitions of Terms — Mourning; Cross-Cultural Responses to Grief and Mourning",
+          "limitations": "Read NCI PDQ sections “Definitions of Terms” and “Cross-Cultural Responses to Grief and Mourning”; oncology context. "
+        }
+      ],
+      "verification": "Author read Read NCI PDQ sections “Definitions of Terms” and “Cross-Cultural Responses to Grief and Mourning”; oncology context. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The WHO overview describes humane practical support that respects dignity, culture and abilities.",
+      "source_ids": [
+        "emo-107-pfa"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-107-pfa",
+          "locator": "Overview — scope of psychological first aid",
+          "limitations": "WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; WHO publication overview read; PDF download was blocked with HTTP 403. Only overview claims about practical support and dignity/culture/abilities are used; no full-manual verification claimed. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",
+  "review_required": true
+}

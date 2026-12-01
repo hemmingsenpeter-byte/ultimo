@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "EMO-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The dual-process model proposes loss-oriented and restoration-oriented stressors and movement between them rather than a fixed linear sequence.",
+      "source_ids": [
+        "emo-107-emo-grief-dual"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-107-emo-grief-dual",
+          "locator": "1999 PubMed Abstract — loss/restoration orientations and oscillation",
+          "limitations": "Read PubMed abstract via web retrieval, including loss/restoration orientations and oscillation; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read PubMed abstract via web retrieval, including loss/restoration orientations and oscillation; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Grief may include different and unexpectedly recurring feelings; named stages need not all occur or follow an order.",
+      "source_ids": [
+        "emo-107-grief"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-107-grief",
+          "locator": "Symptoms of bereavement, grief and loss; Stages of bereavement or grief",
+          "limitations": "Public guidance; UK service pathways must not be treated as NZ referral instructions."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Public guidance; UK service pathways must not be treated as NZ referral instructions. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",
+  "review_required": true
+}

@@ -1,6 +1,6 @@
 # EMO-104 — Shame, anger, fear and jealousy
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [EMO-103 — Emotional regulation](../EMO-103/syllabus.md)
@@ -57,3 +57,19 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** psychology reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Shame and guilt](L01.md): Explain shame and guilt in the context of shame, anger, fear and jealousy.
+- [L02 — Anger fear and jealousy](L02.md): Compare and distinguish anger fear and jealousy in the context of shame, anger, fear and jealousy.
+- [L03 — Needs versus control](L03.md): Apply needs versus control in the context of shame, anger, fear and jealousy.
+- [L04 — Repair](L04.md): Evaluate and justify decisions about repair in the context of shame, anger, fear and jealousy.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `emo-104-emo-moral-emotions` — [Moral Emotions and Moral Behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/)
+- `emo-104-emo-appraisal-jealousy` — [Love, hate, anger, and jealousy in close relationships: a prototype and cognitive appraisal analysis](https://pubmed.ncbi.nlm.nih.gov/8246116/)
+- `emo-104-emotions` — [Functions of Emotions](https://nobaproject.com/modules/functions-of-emotions)
+- `emo-104-emo-assertiveness` — [Improving Assertiveness Self-Help Resources](https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness)
+- `emo-104-nzviolence` — [Understand family violence](https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/)
+- `emo-104-emo-apologies` — [An Exploration of the Structure of Effective Apologies](https://doi.org/10.1111/ncmr.12073)
