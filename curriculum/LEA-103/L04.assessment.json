@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-103.L04",
+  "status": "draft",
+  "competency": "LEA-103.L04",
+  "questions": [
+    {
+      "id": "LEA-103.L04.Q1",
+      "competency": "LEA-103.L04",
+      "prompt": "Is escalation necessarily failure?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It can be the correct use of a defined boundary."
+    },
+    {
+      "id": "LEA-103.L04.Q2",
+      "competency": "LEA-103.L04",
+      "prompt": "What distinguishes information from a decision request?",
+      "answer": "A clear authorised choice and required response time.",
+      "points": 1,
+      "feedback": "Otherwise the receiver may not know action is needed."
+    },
+    {
+      "id": "LEA-103.L04.Q3",
+      "competency": "LEA-103.L04",
+      "prompt": "Does no reply create permission?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Use the agreed fallback and preserve scope limits."
+    },
+    {
+      "id": "LEA-103.L04.Q4",
+      "competency": "LEA-103.L04",
+      "prompt": "Why avoid escalating every ordinary choice?",
+      "answer": "It removes the autonomy delegation intended.",
+      "points": 1,
+      "feedback": "Escalate material boundary issues, not all discretion."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A trigger-based escalation with facts, options, decision owner, timing, backup and a safe no-reply disposition.",
+    "transfer": "Prepare a fictional escalation matrix covering data quality, access delay and a safeguard concern. Include an independent route where the ordinary approver is implicated.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

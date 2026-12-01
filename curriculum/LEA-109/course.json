@@ -1,0 +1,47 @@
+{
+  "id": "LEA-109",
+  "title": "Governance",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "LEA-106"
+  ],
+  "competencies": [
+    "LEA-109.L01",
+    "LEA-109.L02",
+    "LEA-109.L03",
+    "LEA-109.L04"
+  ],
+  "reading": [
+    "lea-ref-6",
+    "lea-ref-1",
+    "lea-109-governance2",
+    "lea-109-conflictbasics",
+    "lea-109-conflicts",
+    "lea-109-goals"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Governance versus management",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Oversight",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Conflicts of interest",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Reporting",
+      "path": "L04.md"
+    }
+  ]
+}

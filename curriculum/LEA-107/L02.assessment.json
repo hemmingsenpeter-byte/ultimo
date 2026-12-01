@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-107.L02",
+  "status": "draft",
+  "competency": "LEA-107.L02",
+  "questions": [
+    {
+      "id": "LEA-107.L02.Q1",
+      "competency": "LEA-107.L02",
+      "prompt": "What makes alternatives strategic?",
+      "answer": "They offer coherent choices about achieving purpose under constraints.",
+      "points": 1,
+      "feedback": "A task list alone may lack trade-offs."
+    },
+    {
+      "id": "LEA-107.L02.Q2",
+      "competency": "LEA-107.L02",
+      "prompt": "Can a high score offset a mandatory safeguard?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Apply non-negotiable boundaries before scoring."
+    },
+    {
+      "id": "LEA-107.L02.Q3",
+      "competency": "LEA-107.L02",
+      "prompt": "What is opportunity cost here?",
+      "answer": "The work or option forgone when resources are committed.",
+      "points": 1,
+      "feedback": "Make the sacrifice visible."
+    },
+    {
+      "id": "LEA-107.L02.Q4",
+      "competency": "LEA-107.L02",
+      "prompt": "Why include a reversal condition?",
+      "answer": "The preferred option depends on uncertain facts.",
+      "points": 1,
+      "feedback": "A conditional choice supports later adaptation."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A coherent alternative comparison, explicit constraints, opportunity cost and a justified conditional choice.",
+    "transfer": "Prepare a three-option decision table for a fictional library service with a fixed staff-time budget. Include an option you reject and explain the opportunity cost.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

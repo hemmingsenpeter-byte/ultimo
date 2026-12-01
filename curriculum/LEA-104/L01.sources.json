@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "ICF defines coaching as partnership and requires an engagement agreement about roles, responsibilities and confidentiality.",
+      "source_ids": [
+        "lea-104-coaching"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-104-coaching",
+          "locator": "Appendix: Coaching; Ethical Standards 1.1",
+          "limitations": "Read 2025 Code ethical standards 1–5 and definitions; professional normative code, not evidence that coaching is effective."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The code requires disclosure when acting in a different professional capacity and attention to power/status differentials.",
+      "source_ids": [
+        "lea-104-coaching"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-104-coaching",
+          "locator": "Ethical Standards 3.7; 4.1",
+          "limitations": "Read 2025 Code ethical standards 1–5 and definitions; professional normative code, not evidence that coaching is effective."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

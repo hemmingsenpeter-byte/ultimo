@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-104.L04",
+  "status": "draft",
+  "competency": "LEA-104.L04",
+  "questions": [
+    {
+      "id": "LEA-104.L04.Q1",
+      "competency": "LEA-104.L04",
+      "prompt": "Is coaching automatically legally privileged?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Use clear, appropriate agreements and qualified advice where needed."
+    },
+    {
+      "id": "LEA-104.L04.Q2",
+      "competency": "LEA-104.L04",
+      "prompt": "What should sponsors receive?",
+      "answer": "Only information authorised under the clear agreement and applicable obligations.",
+      "points": 1,
+      "feedback": "Progress reporting need not include private content."
+    },
+    {
+      "id": "LEA-104.L04.Q3",
+      "competency": "LEA-104.L04",
+      "prompt": "How should an out-of-scope diagnosis request be handled?",
+      "answer": "State the limit and offer a qualified route.",
+      "points": 1,
+      "feedback": "Do not conduct an informal assessment."
+    },
+    {
+      "id": "LEA-104.L04.Q4",
+      "competency": "LEA-104.L04",
+      "prompt": "Can ending coaching be ethical?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "Conflict, competence or changed value may require it."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A boundary/role agreement, proportionate reporting and a respectful out-of-scope referral or independent alternative.",
+    "transfer": "Analyse a fictional coach who also allocates promotion opportunities. Recommend safeguards or an independent alternative and state what would require ending the arrangement.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

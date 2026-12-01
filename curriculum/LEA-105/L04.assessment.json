@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-105.L04",
+  "status": "draft",
+  "competency": "LEA-105.L04",
+  "questions": [
+    {
+      "id": "LEA-105.L04.Q1",
+      "competency": "LEA-105.L04",
+      "prompt": "How does implementation differ from effectiveness?",
+      "answer": "One shows the change occurred; the other concerns the intended result.",
+      "points": 1,
+      "feedback": "Attendance alone is not an outcome."
+    },
+    {
+      "id": "LEA-105.L04.Q2",
+      "competency": "LEA-105.L04",
+      "prompt": "What is a confounder?",
+      "answer": "Another factor that clouds interpretation of the relationship.",
+      "points": 1,
+      "feedback": "A before/after change may have multiple explanations."
+    },
+    {
+      "id": "LEA-105.L04.Q3",
+      "competency": "LEA-105.L04",
+      "prompt": "Why use a stop rule?",
+      "answer": "To limit harm and make review actionable.",
+      "points": 1,
+      "feedback": "Commitment to learning includes abandoning a poor proposal."
+    },
+    {
+      "id": "LEA-105.L04.Q4",
+      "competency": "LEA-105.L04",
+      "prompt": "Does this exercise authorise a workplace trial?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Actual changes need proper authority and ethical/qualified review."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A bounded mechanism/evaluation proposal with distinct measures, comparison limits, safeguards and a stop/revision rule.",
+    "transfer": "Compare two fictional intervention proposals for repeated scheduling errors: individual motivation training and a shared booking-control change. Explain the evidence needed and an uncertainty that could reverse your recommendation.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

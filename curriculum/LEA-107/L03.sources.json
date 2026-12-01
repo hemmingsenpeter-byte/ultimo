@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Goals provide direction and a standard for judging organisational activity.",
+      "source_ids": [
+        "lea-107-goals"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-107-goals",
+          "locator": "17.4 Goals or Outcome Statements: purposes of goals",
+          "limitations": "Read section 17.4 official/operative goals and goal hierarchy; textbook synthesis, original numerical examples."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Planning requires roles, resources and oversight of work against goals.",
+      "source_ids": [
+        "lea-107-implementation"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-107-implementation",
+          "locator": "9.5 Planning Firm Actions to Implement Strategies: opening planning description",
+          "limitations": "Read Goal Setting, Planning Process and Implementing Planned Strategies in section 9.5; textbook synthesis, fictional calculations not empirical findings."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

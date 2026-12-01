@@ -1047,7 +1047,7 @@
     "id": "LEA-101",
     "faculty": "LEA",
     "title": "Personal responsibility",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-101/syllabus.json",
     "year": 2
@@ -1056,7 +1056,7 @@
     "id": "LEA-102",
     "faculty": "LEA",
     "title": "Team dynamics",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-102/syllabus.json",
     "year": 3
@@ -1065,7 +1065,7 @@
     "id": "LEA-103",
     "faculty": "LEA",
     "title": "Delegation",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-103/syllabus.json",
     "year": 4
@@ -1074,7 +1074,7 @@
     "id": "LEA-104",
     "faculty": "LEA",
     "title": "Coaching",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-104/syllabus.json",
     "year": 3
@@ -1083,7 +1083,7 @@
     "id": "LEA-105",
     "faculty": "LEA",
     "title": "Organisational psychology",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-105/syllabus.json",
     "year": 4
@@ -1092,7 +1092,7 @@
     "id": "LEA-106",
     "faculty": "LEA",
     "title": "Power and institutions",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-106/syllabus.json",
     "year": 4
@@ -1101,7 +1101,7 @@
     "id": "LEA-107",
     "faculty": "LEA",
     "title": "Strategy and execution",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-107/syllabus.json",
     "year": 4
@@ -1110,7 +1110,7 @@
     "id": "LEA-108",
     "faculty": "LEA",
     "title": "Crisis leadership",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-108/syllabus.json",
     "year": 4
@@ -1119,7 +1119,7 @@
     "id": "LEA-109",
     "faculty": "LEA",
     "title": "Governance",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/LEA-109/syllabus.json",
     "year": 5

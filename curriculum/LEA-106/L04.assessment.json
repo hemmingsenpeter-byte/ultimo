@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L04",
+  "status": "draft",
+  "competency": "LEA-106.L04",
+  "questions": [
+    {
+      "id": "LEA-106.L04.Q1",
+      "competency": "LEA-106.L04",
+      "prompt": "Does a conflict prove corruption?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It identifies a situation needing proper management."
+    },
+    {
+      "id": "LEA-106.L04.Q2",
+      "competency": "LEA-106.L04",
+      "prompt": "Why is disclosure alone often insufficient?",
+      "answer": "The organisation may need to limit or manage its effects.",
+      "points": 1,
+      "feedback": "An interest can still affect participation after being named."
+    },
+    {
+      "id": "LEA-106.L04.Q3",
+      "competency": "LEA-106.L04",
+      "prompt": "Who decides management?",
+      "answer": "The proper organisational authority under applicable rules.",
+      "points": 1,
+      "feedback": "The affected person should not simply self-exempt."
+    },
+    {
+      "id": "LEA-106.L04.Q4",
+      "competency": "LEA-106.L04",
+      "prompt": "Why avoid a universal recusal rule?",
+      "answer": "Entity-specific law and policy can differ.",
+      "points": 1,
+      "feedback": "Use current qualified guidance for real decisions."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A specific conflict/safeguard record with disclosure, independent decision, rule checking and no unsupported accusation.",
+    "transfer": "Analyse a different fictional institutional decision with a perceived conflict and a leader implicated. Propose a proportionate independent process and explain privacy/fairness limits.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

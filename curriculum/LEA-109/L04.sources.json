@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-109.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Official and operational goals differ and lower-level goals should support broader organisational goals.",
+      "source_ids": [
+        "lea-109-goals"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-109-goals",
+          "locator": "17.4 Goals or Outcome Statements; Multiple Goals and the Goal Hierarchy",
+          "limitations": "Read section 17.4 official/operative goals and goal hierarchy; textbook synthesis, original numerical examples."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Relevant accurate up-to-date information and regular review are features of effective governance.",
+      "source_ids": [
+        "lea-109-governance2"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-109-governance2",
+          "locator": "Effective governance: Infrastructure; Monitor and review",
+          "limitations": "Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

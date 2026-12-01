@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-109.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Relevant accurate up-to-date information and independent oversight support governance.",
+      "source_ids": [
+        "lea-109-governance2"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-109-governance2",
+          "locator": "Effective governance: Infrastructure; Application",
+          "limitations": "Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Governors should review implementation, key risks and effectiveness of controls.",
+      "source_ids": [
+        "lea-109-governance2"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-109-governance2",
+          "locator": "Effective governance: Monitor and review",
+          "limitations": "Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

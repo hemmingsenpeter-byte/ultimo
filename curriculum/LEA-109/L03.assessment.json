@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-109.L03",
+  "status": "draft",
+  "competency": "LEA-109.L03",
+  "questions": [
+    {
+      "id": "LEA-109.L03.Q1",
+      "competency": "LEA-109.L03",
+      "prompt": "Does a conflict establish corruption?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It is a situation requiring proper disclosure and management."
+    },
+    {
+      "id": "LEA-109.L03.Q2",
+      "competency": "LEA-109.L03",
+      "prompt": "Why focus on the particular decision?",
+      "answer": "The interest must overlap relevant duties to create the concern.",
+      "points": 1,
+      "feedback": "Outside interests alone are ordinary."
+    },
+    {
+      "id": "LEA-109.L03.Q3",
+      "competency": "LEA-109.L03",
+      "prompt": "Is disclosure always the final step?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Further organisational action may be needed."
+    },
+    {
+      "id": "LEA-109.L03.Q4",
+      "competency": "LEA-109.L03",
+      "prompt": "What if the chair is implicated?",
+      "answer": "Use an appropriate independent authorised route.",
+      "points": 1,
+      "feedback": "The concern should not be judged solely by an affected person."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A decision-specific conflict record, proper disclosure, independent rule checking and documented management/review.",
+    "transfer": "Analyse a fictional perceived conflict involving a former adviser and a grant applicant. Explain uncertainty, management questions and a privacy-preserving record.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-103.L02",
+  "status": "draft",
+  "competency": "LEA-103.L02",
+  "questions": [
+    {
+      "id": "LEA-103.L02.Q1",
+      "competency": "LEA-103.L02",
+      "prompt": "What is missing from a time-only capacity check?",
+      "answer": "Skills, access, dependencies and support.",
+      "points": 1,
+      "feedback": "A free hour may not be usable for the task."
+    },
+    {
+      "id": "LEA-103.L02.Q2",
+      "competency": "LEA-103.L02",
+      "prompt": "What is nine hours demand minus six hours available?",
+      "answer": "A three-hour gap.",
+      "points": 1,
+      "feedback": "Make it explicit before accepting the promise."
+    },
+    {
+      "id": "LEA-103.L02.Q3",
+      "competency": "LEA-103.L02",
+      "prompt": "What can change when capacity is short?",
+      "answer": "Scope, resources, sequence or agreed deadline.",
+      "points": 1,
+      "feedback": "Do not silently transfer the cost to the person."
+    },
+    {
+      "id": "LEA-103.L02.Q4",
+      "competency": "LEA-103.L02",
+      "prompt": "Does low output prove low motivation?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Role, ability and environment may constrain performance."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A capacity calculation plus skill/access checks and a transparent trade-off resolving the gap.",
+    "transfer": "Produce a capacity comparison for a fictional novice and experienced volunteer with different access and support needs. Justify allocation without grading personal worth or assuming unlimited availability.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Organisational culture concerns shared patterns of thinking/behaving and underlying beliefs/assumptions.",
+      "source_ids": [
+        "lea-105-change"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-105-change",
+          "locator": "Types of Change: culture change",
+          "limitations": "Read Types of Change and Dimensions of Change in section 16.2; textbook synthesis, no validated intervention claim."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Self-selection, non-response, undue influence and non-representative samples can undermine conclusions.",
+      "source_ids": [
+        "lea-105-sampling"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-105-sampling",
+          "locator": "Critical Evaluation",
+          "limitations": "Read section 1.2 sampling methods, bias and variation; introductory statistics, no validated culture survey or causal conclusion."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Protecting participants’ privacy requires more than assuming de-identification is sufficient.",
+      "source_ids": [
+        "lea-105-design"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-105-design",
+          "locator": "Ethics: participant protection and privacy discussion",
+          "limitations": "Read section 1.4 experimental design, comparison, confounding and ethics; introductory statistics, not a workplace intervention approval."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

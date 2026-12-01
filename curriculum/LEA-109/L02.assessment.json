@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-109.L02",
+  "status": "draft",
+  "competency": "LEA-109.L02",
+  "questions": [
+    {
+      "id": "LEA-109.L02.Q1",
+      "competency": "LEA-109.L02",
+      "prompt": "How does oversight differ from micromanagement?",
+      "answer": "It questions delivery and controls while respecting delegated ordinary decisions.",
+      "points": 1,
+      "feedback": "The board need not redo every task."
+    },
+    {
+      "id": "LEA-109.L02.Q2",
+      "competency": "LEA-109.L02",
+      "prompt": "Does a report equal independent assurance?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Source and scope differ."
+    },
+    {
+      "id": "LEA-109.L02.Q3",
+      "competency": "LEA-109.L02",
+      "prompt": "Why examine omissions?",
+      "answer": "A reassuring total may leave material risks invisible.",
+      "points": 1,
+      "feedback": "What is absent can matter as much as what is counted."
+    },
+    {
+      "id": "LEA-109.L02.Q4",
+      "competency": "LEA-109.L02",
+      "prompt": "What makes follow-up complete?",
+      "answer": "Evidence addressing the recorded question/action.",
+      "points": 1,
+      "feedback": "A repeat assurance phrase is insufficient."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A purpose-based oversight critique, scoped assurance questions and owned evidence-based follow-up.",
+    "transfer": "Create an oversight agenda for a fictional programme with strong attendance but an unresolved complaint and uncertain future costs. Distinguish management explanation from independent assurance needs.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "LEA-107",
+  "title": "Strategy and execution",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "LEA-102",
+    "INT-106"
+  ],
+  "competencies": [
+    "LEA-107.L01",
+    "LEA-107.L02",
+    "LEA-107.L03",
+    "LEA-107.L04"
+  ],
+  "reading": [
+    "bus-ref-4",
+    "lea-ref-1",
+    "lea-107-strategy",
+    "lea-107-implementation",
+    "lea-107-goals",
+    "lea-107-design"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Diagnosis",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Strategic alternatives",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Execution measures",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Adaptation",
+      "path": "L04.md"
+    }
+  ]
+}

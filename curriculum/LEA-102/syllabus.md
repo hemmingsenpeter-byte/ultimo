@@ -1,6 +1,6 @@
 # LEA-102 — Team dynamics
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [SOC-106 — Group dynamics](../SOC-106/syllabus.md)
@@ -57,3 +57,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Experienced leader, governance or organisational psychology reviewer.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+- [L01 — Team purpose](L01.md)
+- [L02 — Role clarity](L02.md)
+- [L03 — Psychological safety](L03.md)
+- [L04 — Feedback](L04.md)
+
+[Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.

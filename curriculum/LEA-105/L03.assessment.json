@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-105.L03",
+  "status": "draft",
+  "competency": "LEA-105.L03",
+  "questions": [
+    {
+      "id": "LEA-105.L03.Q1",
+      "competency": "LEA-105.L03",
+      "prompt": "Is culture identical to satisfaction?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "A satisfaction item is one limited indicator."
+    },
+    {
+      "id": "LEA-105.L03.Q2",
+      "competency": "LEA-105.L03",
+      "prompt": "What proportion is five of fifty?",
+      "answer": "10%.",
+      "points": 1,
+      "feedback": "Report the denominator and selection process."
+    },
+    {
+      "id": "LEA-105.L03.Q3",
+      "competency": "LEA-105.L03",
+      "prompt": "Does a high response rate remove influence bias?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Collection conditions may shape answers."
+    },
+    {
+      "id": "LEA-105.L03.Q4",
+      "competency": "LEA-105.L03",
+      "prompt": "Does removing names guarantee anonymity?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Other details can identify people, especially small groups."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A construct/indicator/sampling audit with correct denominator, limited conclusion and privacy-preserving review plan.",
+    "transfer": "Design a fictional culture-evidence plan about speaking up. Include two limited indicators, population/sample description, confidentiality limits and a cautious reporting sentence.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

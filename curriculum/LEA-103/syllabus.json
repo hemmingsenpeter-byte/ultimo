@@ -4,7 +4,7 @@
   "title": "Delegation",
   "faculty": "LEA",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "bus-ref-3",
-    "lea-ref-1"
+    "lea-ref-1",
+    "lea-103-authority",
+    "lea-103-motivation",
+    "lea-103-implementation",
+    "lea-103-governance2"
   ],
   "competencies": [
     "LEA-103.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-3",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-103-authority",
+        "lea-103-implementation"
       ],
       "teaching_focus": "Outcomes and decision rights",
       "worked_example_brief": "Use a realistic fictional case involving outcomes and decision rights; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to delegation brief.",
       "knowledge_check": "Explain outcomes and decision rights from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of outcomes and decision rights; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "bus-ref-3",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-103-motivation",
+        "lea-103-implementation"
       ],
       "teaching_focus": "Capacity",
       "worked_example_brief": "Use a realistic fictional case involving capacity; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to delegation brief.",
       "knowledge_check": "Explain capacity from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of capacity; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "bus-ref-3",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-103-implementation",
+        "lea-103-governance2"
       ],
       "teaching_focus": "Checkpoints",
       "worked_example_brief": "Use a realistic fictional case involving checkpoints; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to delegation brief.",
       "knowledge_check": "Explain checkpoints from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of checkpoints; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "bus-ref-3",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-103-authority",
+        "lea-103-governance2"
       ],
       "teaching_focus": "Escalation",
       "worked_example_brief": "Use a realistic fictional case involving escalation; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to delegation brief.",
       "knowledge_check": "Explain escalation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of escalation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

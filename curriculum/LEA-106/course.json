@@ -1,0 +1,47 @@
+{
+  "id": "LEA-106",
+  "title": "Power and institutions",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-105"
+  ],
+  "competencies": [
+    "LEA-106.L01",
+    "LEA-106.L02",
+    "LEA-106.L03",
+    "LEA-106.L04"
+  ],
+  "reading": [
+    "lea-ref-6",
+    "lea-ref-3",
+    "lea-106-structure",
+    "lea-106-governance2",
+    "lea-106-conflictbasics",
+    "lea-106-conflicts"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Formal and informal power",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Stakeholders",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Accountability",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Ethical safeguards",
+      "path": "L04.md"
+    }
+  ]
+}

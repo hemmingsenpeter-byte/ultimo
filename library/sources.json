@@ -5692,5 +5692,425 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant HTML read at AR6 Synthesis Report, Summary for Policymakers: B.1–B.4, C.3.2 and C.5. Assessment synthesis with calibrated confidence and scenarios; no precise local projection or engineering recommendation. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "lea-101-authority",
+    "title": "7.4 Authority—Establishing Organizational Relationships - Introduction to Business 2e | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business-2e/pages/7-4-authority-establishing-organizational-relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 7.4 authority, delegation, managerial hierarchy and span of control; textbook synthesis, no causal guarantee. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-101-feedback",
+    "title": "8.3 Feedback - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/8-3-feedback",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 8.3 feedback and its effects/context; textbook synthesis, no universal feedback formula. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-101-governance2",
+    "title": "What good looks like: Governance — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/resources/good-practice/governance-risk-and-assurance/governance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-102-feedback",
+    "title": "8.3 Feedback - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/8-3-feedback",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 8.3 feedback and its effects/context; textbook synthesis, no universal feedback formula. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-102-psychsafe",
+    "title": "Psychological Safety and Learning Behavior in Work Teams",
+    "authors": [
+      "Amy Edmondson"
+    ],
+    "type": "resource",
+    "url": "https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read the Harvard repository abstract of Edmondson (1999), Administrative Science Quarterly 44(2), 350–383, DOI 10.2307/2666999. Field study of 51 manufacturing teams; association, not proof of a universally effective intervention. Full text not appraised. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-102-roles",
+    "title": "9.2 Work Group Structure - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/9-2-work-group-structure",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Work Roles and Work Group Norms in section 9.2; role conflict/ambiguity and shared expectations; textbook synthesis. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-102-teams",
+    "title": "15.1 Teamwork in the Workplace - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/15-1-teamwork-in-the-workplace",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 15.1 team definition, shared purpose, mutual accountability and team types; textbook synthesis. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-103-authority",
+    "title": "7.4 Authority—Establishing Organizational Relationships - Introduction to Business 2e | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business-2e/pages/7-4-authority-establishing-organizational-relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 7.4 authority, delegation, managerial hierarchy and span of control; textbook synthesis, no causal guarantee. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-103-governance2",
+    "title": "What good looks like: Governance — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/resources/good-practice/governance-risk-and-assurance/governance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-103-implementation",
+    "title": "9.5 Planning Firm Actions to Implement Strategies - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-5-planning-firm-actions-to-implement-strategies",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Goal Setting, Planning Process and Implementing Planned Strategies in section 9.5; textbook synthesis, fictional calculations not empirical findings. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-103-motivation",
+    "title": "7.1 Motivation: Direction and Intensity - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/7-1-motivation-direction-and-intensity",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 7.1 direction/intensity, determinants of performance and intrinsic/extrinsic motivation; textbook synthesis, not individual diagnosis. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-104-coaching",
+    "title": "ICF Code of Ethics | International Coaching Federation",
+    "authors": [
+      "International Coaching Federation"
+    ],
+    "type": "resource",
+    "url": "https://coachingfederation.org/credentialing/coaching-ethics/icf-code-of-ethics/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read 2025 Code ethical standards 1–5 and definitions; professional normative code, not evidence that coaching is effective. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-104-feedback",
+    "title": "8.3 Feedback - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/8-3-feedback",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 8.3 feedback and its effects/context; textbook synthesis, no universal feedback formula. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-104-implementation",
+    "title": "9.5 Planning Firm Actions to Implement Strategies - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-5-planning-firm-actions-to-implement-strategies",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Goal Setting, Planning Process and Implementing Planned Strategies in section 9.5; textbook synthesis, fictional calculations not empirical findings. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-105-change",
+    "title": "16.2 Organizational Change - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/16-2-organizational-change",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Types of Change and Dimensions of Change in section 16.2; textbook synthesis, no validated intervention claim. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-105-design",
+    "title": "1.4 Experimental Design and Ethics - Introductory Statistics 2e | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 1.4 experimental design, comparison, confounding and ethics; introductory statistics, not a workplace intervention approval. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-105-motivation",
+    "title": "7.1 Motivation: Direction and Intensity - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/7-1-motivation-direction-and-intensity",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 7.1 direction/intensity, determinants of performance and intrinsic/extrinsic motivation; textbook synthesis, not individual diagnosis. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-105-roles",
+    "title": "9.2 Work Group Structure - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/9-2-work-group-structure",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Work Roles and Work Group Norms in section 9.2; role conflict/ambiguity and shared expectations; textbook synthesis. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-105-sampling",
+    "title": "1.2 Data, Sampling, and Variation in Data and Sampling - Introductory Statistics 2e | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 1.2 sampling methods, bias and variation; introductory statistics, no validated culture survey or causal conclusion. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-106-conflictbasics",
+    "title": "Part 2: The nature of conflicts of interest — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/2020/conflicts/part2.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Part 2 definition, interests versus conflicts and public confidence; NZ public-sector guidance, not a determination of wrongdoing. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-106-conflicts",
+    "title": "Part 4: Dealing with conflicts of interest when they arise — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/2020/conflicts/part4.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Part 4 disclosure, seriousness assessment and mitigation options; NZ public-sector guidance, rules differ by entity. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-106-governance2",
+    "title": "What good looks like: Governance — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/resources/good-practice/governance-risk-and-assurance/governance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-106-structure",
+    "title": "10.1 Organizational Structures and Design - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read formal/informal structure, coordination and mechanistic/organic structures; textbook synthesis, context varies. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-107-design",
+    "title": "1.4 Experimental Design and Ethics - Introductory Statistics 2e | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 1.4 experimental design, comparison, confounding and ethics; introductory statistics, not a workplace intervention approval. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-107-goals",
+    "title": "17.4 Goals or Outcome Statements - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/17-4-goals-or-outcome-statements",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 17.4 official/operative goals and goal hierarchy; textbook synthesis, original numerical examples. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-107-implementation",
+    "title": "9.5 Planning Firm Actions to Implement Strategies - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-5-planning-firm-actions-to-implement-strategies",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Goal Setting, Planning Process and Implementing Planned Strategies in section 9.5; textbook synthesis, fictional calculations not empirical findings. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-107-strategy",
+    "title": "9.1 Strategic Management - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-1-strategic-management",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 9.1 strategy activities and concurrent strategy cycle; textbook synthesis, business context adapted explicitly to fictional services. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-108-alerts",
+    "title": "Emergency Mobile Alert — Get Ready (NZ Civil Defence) — Emergency preparedness in New Zealand",
+    "authors": [
+      "National Emergency Management Agency"
+    ],
+    "type": "resource",
+    "url": "https://getready.govt.nz/prepared/ema",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read About Emergency Mobile Alert, How it works and Other ways to stay informed; current NZ public guidance, not a live alert feed. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-108-cims",
+    "title": "Coordinated Incident Management System (CIMS) third edition » National Emergency Management Agency",
+    "authors": [
+      "National Emergency Management Agency"
+    ],
+    "type": "resource",
+    "url": "https://www.civildefence.govt.nz/strategy-capability/cims",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read official CIMS 3rd edition overview, functions/role-card descriptions and three phase summaries; full manual not appraised. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-108-firstcall",
+    "title": "What happens when you call 111 | Hato Hone St John",
+    "authors": [
+      "Hato Hone St John"
+    ],
+    "type": "resource",
+    "url": "https://www.stjohn.org.nz/what-we-do/st-john-ambulance-services/about-emergency-ambulance-services/what-happens-when-you-call-111/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-108-governance2",
+    "title": "What good looks like: Governance — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/resources/good-practice/governance-risk-and-assurance/governance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-109-conflictbasics",
+    "title": "Part 2: The nature of conflicts of interest — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/2020/conflicts/part2.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Part 2 definition, interests versus conflicts and public confidence; NZ public-sector guidance, not a determination of wrongdoing. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-109-conflicts",
+    "title": "Part 4: Dealing with conflicts of interest when they arise — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/2020/conflicts/part4.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Part 4 disclosure, seriousness assessment and mitigation options; NZ public-sector guidance, rules differ by entity. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-109-goals",
+    "title": "17.4 Goals or Outcome Statements - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/17-4-goals-or-outcome-statements",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read section 17.4 official/operative goals and goal hierarchy; textbook synthesis, original numerical examples. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "lea-109-governance2",
+    "title": "What good looks like: Governance — The Audit Office",
+    "authors": [
+      "Controller and Auditor-General"
+    ],
+    "type": "resource",
+    "url": "https://ao.parliament.nz/resources/good-practice/governance-risk-and-assurance/governance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice. Independent claim, subject and learner review pending."
   }
 ]

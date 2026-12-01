@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-102.L04",
+  "status": "draft",
+  "competency": "LEA-102.L04",
+  "questions": [
+    {
+      "id": "LEA-102.L04.Q1",
+      "competency": "LEA-102.L04",
+      "prompt": "How is feedback different from a label?",
+      "answer": "It concerns specific actions/results and standards.",
+      "points": 1,
+      "feedback": "A personality judgement is not necessary."
+    },
+    {
+      "id": "LEA-102.L04.Q2",
+      "competency": "LEA-102.L04",
+      "prompt": "Why ask for the other account?",
+      "answer": "The observer may lack context.",
+      "points": 1,
+      "feedback": "It can reveal constraints without erasing accountability."
+    },
+    {
+      "id": "LEA-102.L04.Q3",
+      "competency": "LEA-102.L04",
+      "prompt": "Can a script guarantee improvement?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Evidence, fairness and context affect response."
+    },
+    {
+      "id": "LEA-102.L04.Q4",
+      "competency": "LEA-102.L04",
+      "prompt": "What should follow the discussion?",
+      "answer": "A feasible action or clear unresolved disagreement and follow-up.",
+      "points": 1,
+      "feedback": "Feeling better is not the only outcome to check."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A specific feedback exchange with evidence, fair standard, inquiry, process action and observable follow-up.",
+    "transfer": "Write two feedback options for a fictional remote team missing a handover, compare their evidence/fairness and select one with a follow-up measure.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

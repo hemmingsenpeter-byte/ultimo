@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-102.L01",
+  "status": "draft",
+  "competency": "LEA-102.L01",
+  "questions": [
+    {
+      "id": "LEA-102.L01.Q1",
+      "competency": "LEA-102.L01",
+      "prompt": "How is an activity different from a purpose?",
+      "answer": "An activity is what is done; purpose is the useful result and beneficiary.",
+      "points": 1,
+      "feedback": "Meetings can occur without delivering value."
+    },
+    {
+      "id": "LEA-102.L01.Q2",
+      "competency": "LEA-102.L01",
+      "prompt": "What makes mutual accountability relevant?",
+      "answer": "Members depend on one another’s contributions to the shared result.",
+      "points": 1,
+      "feedback": "It is not collective blame for every action."
+    },
+    {
+      "id": "LEA-102.L01.Q3",
+      "competency": "LEA-102.L01",
+      "prompt": "Must every group be organised as a team?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "The work may need coordinated individual outputs."
+    },
+    {
+      "id": "LEA-102.L01.Q4",
+      "competency": "LEA-102.L01",
+      "prompt": "Does shared purpose require agreement on every method?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Dissent can improve how the purpose is met."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A beneficiary/output purpose statement, justified coordination structure and clear scope/quality boundaries.",
+    "transfer": "Create a purpose and scope statement for a fictional volunteer repair-information newsletter. Identify the beneficiary, useful output, interdependence and an activity that lies outside scope.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

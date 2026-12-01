@@ -4,7 +4,7 @@
   "title": "Strategy and execution",
   "faculty": "LEA",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,11 @@
   ],
   "reading": [
     "bus-ref-4",
-    "lea-ref-1"
+    "lea-ref-1",
+    "lea-107-strategy",
+    "lea-107-implementation",
+    "lea-107-goals",
+    "lea-107-design"
   ],
   "competencies": [
     "LEA-107.L01",
@@ -40,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-4",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-107-strategy",
+        "lea-107-design"
       ],
       "teaching_focus": "Diagnosis",
       "worked_example_brief": "Use a realistic fictional case involving diagnosis; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to strategy brief.",
       "knowledge_check": "Explain diagnosis from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of diagnosis; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +67,16 @@
       ],
       "reading": [
         "bus-ref-4",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-107-implementation",
+        "lea-107-goals"
       ],
       "teaching_focus": "Strategic alternatives",
       "worked_example_brief": "Use a realistic fictional case involving strategic alternatives; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to strategy brief.",
       "knowledge_check": "Explain strategic alternatives from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of strategic alternatives; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +90,16 @@
       ],
       "reading": [
         "bus-ref-4",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-107-goals",
+        "lea-107-implementation"
       ],
       "teaching_focus": "Execution measures",
       "worked_example_brief": "Use a realistic fictional case involving execution measures; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to strategy brief.",
       "knowledge_check": "Explain execution measures from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of execution measures; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +113,16 @@
       ],
       "reading": [
         "bus-ref-4",
-        "lea-ref-1"
+        "lea-ref-1",
+        "lea-107-strategy",
+        "lea-107-design"
       ],
       "teaching_focus": "Adaptation",
       "worked_example_brief": "Use a realistic fictional case involving adaptation; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to strategy brief.",
       "knowledge_check": "Explain adaptation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of adaptation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

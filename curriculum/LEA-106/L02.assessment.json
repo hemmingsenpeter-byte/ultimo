@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L02",
+  "status": "draft",
+  "competency": "LEA-106.L02",
+  "questions": [
+    {
+      "id": "LEA-106.L02.Q1",
+      "competency": "LEA-106.L02",
+      "prompt": "Can a low-influence group be highly important?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "Consequences and rights differ from political power."
+    },
+    {
+      "id": "LEA-106.L02.Q2",
+      "competency": "LEA-106.L02",
+      "prompt": "Does consultation guarantee the preferred outcome?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Explain scope and decision rights honestly."
+    },
+    {
+      "id": "LEA-106.L02.Q3",
+      "competency": "LEA-106.L02",
+      "prompt": "Why check representation?",
+      "answer": "One speaker may not reflect diverse affected views.",
+      "points": 1,
+      "feedback": "Participation is not automatically representative."
+    },
+    {
+      "id": "LEA-106.L02.Q4",
+      "competency": "LEA-106.L02",
+      "prompt": "What makes engagement reviewable?",
+      "answer": "Clear scope, access, use of input, reasons and response route.",
+      "points": 1,
+      "feedback": "A meeting alone does not show influence was considered."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A stakeholder table including low-power affected people, access barriers, honest engagement scope and a fair response route.",
+    "transfer": "Build a stakeholder table for a fictional library-hours change. Include people unable to attend meetings and state which decisions are genuinely open to input.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

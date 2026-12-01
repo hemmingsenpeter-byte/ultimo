@@ -1,6 +1,6 @@
 # LEA-108 — Crisis leadership
 
-Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [LEA-107 — Strategy and execution](../LEA-107/syllabus.md)
@@ -58,3 +58,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Experienced leader, governance or organisational psychology reviewer.. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+- [L01 — Crisis roles](L01.md)
+- [L02 — Safety and information](L02.md)
+- [L03 — Escalation](L03.md)
+- [L04 — After-action review](L04.md)
+
+[Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.

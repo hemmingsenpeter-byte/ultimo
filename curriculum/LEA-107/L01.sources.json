@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Strategic management combines analysis, formulation and execution, often concurrently.",
+      "source_ids": [
+        "lea-107-strategy"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-107-strategy",
+          "locator": "9.1 Strategic Management: strategy cycle",
+          "limitations": "Read section 9.1 strategy activities and concurrent strategy cycle; textbook synthesis, business context adapted explicitly to fictional services."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Observed relationships can be clouded by other variables.",
+      "source_ids": [
+        "lea-107-design"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-107-design",
+          "locator": "1.4 Experimental Design and Ethics: lurking-variable discussion",
+          "limitations": "Read section 1.4 experimental design, comparison, confounding and ethics; introductory statistics, not a workplace intervention approval."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

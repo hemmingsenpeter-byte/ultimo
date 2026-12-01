@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-101.L03",
+  "status": "draft",
+  "competency": "LEA-101.L03",
+  "questions": [
+    {
+      "id": "LEA-101.L03.Q1",
+      "competency": "LEA-101.L03",
+      "prompt": "What makes a commitment observable?",
+      "answer": "A defined deliverable, owner, time and acceptance evidence.",
+      "points": 1,
+      "feedback": "Vague intent cannot be checked fairly."
+    },
+    {
+      "id": "LEA-101.L03.Q2",
+      "competency": "LEA-101.L03",
+      "prompt": "Why record dependencies?",
+      "answer": "They limit what one person can promise.",
+      "points": 1,
+      "feedback": "Make conditions visible before reliance grows."
+    },
+    {
+      "id": "LEA-101.L03.Q3",
+      "competency": "LEA-101.L03",
+      "prompt": "Is changing a private date renegotiation?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Affected people need to agree or respond."
+    },
+    {
+      "id": "LEA-101.L03.Q4",
+      "competency": "LEA-101.L03",
+      "prompt": "Why report risk early?",
+      "answer": "There may still be feasible alternatives.",
+      "points": 1,
+      "feedback": "Late disclosure removes others’ choices."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A commitment card with acceptance evidence, dependencies, early warning and an explicit revised agreement.",
+    "transfer": "Create a commitment card for a fictional shared report, then introduce an unexpected data delay and renegotiate without hiding the impact on the recipient.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

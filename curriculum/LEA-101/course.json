@@ -1,0 +1,46 @@
+{
+  "id": "LEA-101",
+  "title": "Personal responsibility",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-105"
+  ],
+  "competencies": [
+    "LEA-101.L01",
+    "LEA-101.L02",
+    "LEA-101.L03",
+    "LEA-101.L04"
+  ],
+  "reading": [
+    "lea-ref-1",
+    "lea-ref-6",
+    "lea-101-authority",
+    "lea-101-governance2",
+    "lea-101-feedback"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Responsibility versus blame",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Authority and obligations",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Commitments",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Repair",
+      "path": "L04.md"
+    }
+  ]
+}

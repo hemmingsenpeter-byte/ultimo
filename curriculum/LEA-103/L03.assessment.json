@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-103.L03",
+  "status": "draft",
+  "competency": "LEA-103.L03",
+  "questions": [
+    {
+      "id": "LEA-103.L03.Q1",
+      "competency": "LEA-103.L03",
+      "prompt": "What distinguishes a checkpoint from surveillance?",
+      "answer": "It reviews agreed task evidence for a decision.",
+      "points": 1,
+      "feedback": "It need not monitor private behaviour continuously."
+    },
+    {
+      "id": "LEA-103.L03.Q2",
+      "competency": "LEA-103.L03",
+      "prompt": "Why can percentages mislead?",
+      "answer": "They may hide unmet acceptance requirements.",
+      "points": 1,
+      "feedback": "Show actual artifacts and remaining work."
+    },
+    {
+      "id": "LEA-103.L03.Q3",
+      "competency": "LEA-103.L03",
+      "prompt": "When should an uncertain assumption be checked?",
+      "answer": "Before it drives expensive or irreversible work.",
+      "points": 1,
+      "feedback": "Timing determines the value of feedback."
+    },
+    {
+      "id": "LEA-103.L03.Q4",
+      "competency": "LEA-103.L03",
+      "prompt": "Can a checkpoint erase delegated rights?",
+      "answer": "It should not do so silently.",
+      "points": 1,
+      "feedback": "Intervention boundaries need clarity and appropriate authority."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "Checkpoint artifacts, timing, reviewers and decisions matched to uncertainty and commitment risk.",
+    "transfer": "Create a checkpoint plan for a different fictional delegated project with one reversible and one irreversible step. Explain why the review intensity differs.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

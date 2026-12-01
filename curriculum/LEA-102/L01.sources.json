@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Teamwork includes common purpose, complementary skills and mutual accountability.",
+      "source_ids": [
+        "lea-102-teams"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-102-teams",
+          "locator": "15.1 Teamwork in the Workplace: team definition and five elements",
+          "limitations": "Read section 15.1 team definition, shared purpose, mutual accountability and team types; textbook synthesis."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Work roles differentiate contributions and responsibilities within a group.",
+      "source_ids": [
+        "lea-102-roles"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-102-roles",
+          "locator": "Work Roles",
+          "limitations": "Read Work Roles and Work Group Norms in section 9.2; role conflict/ambiguity and shared expectations; textbook synthesis."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

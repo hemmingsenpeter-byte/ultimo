@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A conflict concerns overlap of duties and another interest and does not necessarily mean wrongdoing.",
+      "source_ids": [
+        "lea-106-conflictbasics"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-106-conflictbasics",
+          "locator": "What is a conflict of interest?; Why might having a conflict of interest be a problem?",
+          "limitations": "Read Part 2 definition, interests versus conflicts and public confidence; NZ public-sector guidance, not a determination of wrongdoing."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Disclosure is not usually enough; organisations should assess applicable rules and appropriate further action.",
+      "source_ids": [
+        "lea-106-conflicts"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-106-conflicts",
+          "locator": "Deciding on further action; Action that should be taken to avoid or mitigate",
+          "limitations": "Read Part 4 disclosure, seriousness assessment and mitigation options; NZ public-sector guidance, rules differ by entity."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

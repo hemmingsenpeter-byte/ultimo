@@ -1,0 +1,47 @@
+{
+  "id": "LEA-102",
+  "title": "Team dynamics",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "SOC-106"
+  ],
+  "competencies": [
+    "LEA-102.L01",
+    "LEA-102.L02",
+    "LEA-102.L03",
+    "LEA-102.L04"
+  ],
+  "reading": [
+    "lea-ref-3",
+    "lea-ref-6",
+    "lea-102-teams",
+    "lea-102-roles",
+    "lea-102-psychsafe",
+    "lea-102-feedback"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Team purpose",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Role clarity",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Psychological safety",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Feedback",
+      "path": "L04.md"
+    }
+  ]
+}

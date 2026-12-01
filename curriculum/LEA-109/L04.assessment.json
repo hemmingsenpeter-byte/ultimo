@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-109.L04",
+  "status": "draft",
+  "competency": "LEA-109.L04",
+  "questions": [
+    {
+      "id": "LEA-109.L04.Q1",
+      "competency": "LEA-109.L04",
+      "prompt": "Can accurate activity reporting be insufficient?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "It may omit purpose, costs, access and risks."
+    },
+    {
+      "id": "LEA-109.L04.Q2",
+      "competency": "LEA-109.L04",
+      "prompt": "What is $22,000 minus $20,000 as a percentage of budget?",
+      "answer": "10% overspend.",
+      "points": 1,
+      "feedback": "The difference is $2,000 divided by $20,000."
+    },
+    {
+      "id": "LEA-109.L04.Q3",
+      "competency": "LEA-109.L04",
+      "prompt": "Why separate forecasts from actuals?",
+      "answer": "They have different evidential status.",
+      "points": 1,
+      "feedback": "A predicted result is not yet realised."
+    },
+    {
+      "id": "LEA-109.L04.Q4",
+      "competency": "LEA-109.L04",
+      "prompt": "What should a decision request make explicit?",
+      "answer": "The authorised choice, rationale, owner and follow-up.",
+      "points": 1,
+      "feedback": "A report should support action and accountability."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A concise report with correct budget arithmetic, purpose-linked evidence, fact/forecast distinction and owned follow-up.",
+    "transfer": "Produce a one-page report for a different fictional service with an uncertain future liability and a disputed outcome measure. Separate actuals, forecasts, recommendations and review evidence.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

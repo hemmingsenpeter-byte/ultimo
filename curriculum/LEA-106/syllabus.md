@@ -1,6 +1,6 @@
 # LEA-106 — Power and institutions
 
-Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [PHI-105 — Ethics](../PHI-105/syllabus.md)
@@ -57,3 +57,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Experienced leader, governance or organisational psychology reviewer.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+- [L01 — Formal and informal power](L01.md)
+- [L02 — Stakeholders](L02.md)
+- [L03 — Accountability](L03.md)
+- [L04 — Ethical safeguards](L04.md)
+
+[Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.

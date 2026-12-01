@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-107.L03",
+  "status": "draft",
+  "competency": "LEA-107.L03",
+  "questions": [
+    {
+      "id": "LEA-107.L03.Q1",
+      "competency": "LEA-107.L03",
+      "prompt": "How does an output differ from an outcome?",
+      "answer": "An output is produced; an outcome is the useful effect.",
+      "points": 1,
+      "feedback": "Publishing a page is not proof of access."
+    },
+    {
+      "id": "LEA-107.L03.Q2",
+      "competency": "LEA-107.L03",
+      "prompt": "Why show denominators?",
+      "answer": "They give a count its comparison context.",
+      "points": 1,
+      "feedback": "Ten bookings can mean different things from different enquiry totals."
+    },
+    {
+      "id": "LEA-107.L03.Q3",
+      "competency": "LEA-107.L03",
+      "prompt": "What is a balancing measure?",
+      "answer": "A check on displaced cost or harm.",
+      "points": 1,
+      "feedback": "Improvement should not hide burden/exclusion."
+    },
+    {
+      "id": "LEA-107.L03.Q4",
+      "competency": "LEA-107.L03",
+      "prompt": "Does a favourable dashboard prove causation?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Other changes and measurement limits remain."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A precisely defined implementation/result/balancing dashboard with calculations, owners and cautious interpretation.",
+    "transfer": "Create a small execution dashboard for a fictional appointment-reminder proposal. Define measures and explain the decision each could support without collecting real records.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}
