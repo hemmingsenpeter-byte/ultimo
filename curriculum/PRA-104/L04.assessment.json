@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-104.L04",
+  "status": "draft",
+  "competency": "PRA-104.L04",
+  "questions": [
+    {
+      "id": "PRA-104.L04.Q1",
+      "competency": "PRA-104.L04",
+      "prompt": "Why list bystanders?",
+      "answer": "They may share exposure without controlling the task.",
+      "points": 1,
+      "feedback": "Risk is not limited to the operator."
+    },
+    {
+      "id": "PRA-104.L04.Q2",
+      "competency": "PRA-104.L04",
+      "prompt": "Does a named control prove it works?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Suitability and functioning need verification."
+    },
+    {
+      "id": "PRA-104.L04.Q3",
+      "competency": "PRA-104.L04",
+      "prompt": "What does residual risk mean?",
+      "answer": "Risk remaining after the proposed controls.",
+      "points": 1,
+      "feedback": "It prevents a binary safe/unsafe label hiding uncertainty."
+    },
+    {
+      "id": "PRA-104.L04.Q4",
+      "competency": "PRA-104.L04",
+      "prompt": "What should an unresolved hazardous gap trigger?",
+      "answer": "Stop or refer for competent review.",
+      "points": 1,
+      "feedback": "Do not conduct an exposure experiment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A pathway-based hazard table, control comparison, verification needs and an explicit stop/referral decision.",
+    "transfer": "Critique a fictional project checklist that lists gloves and goggles but omits dust, bystanders and competency. Produce a revised document with a stop decision for one unresolved hazard.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The area should be checked for safety before assessing the patient.",
+      "source_ids": [
+        "pra-102-firstscene"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-102-firstscene",
+          "locator": "Assessment of the area",
+          "limitations": "Read Assessment of the area and training referral; procedural patient-assessment material is not reproduced or assessed here."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Emergency calls should describe what happened and follow call-handler instructions.",
+      "source_ids": [
+        "pra-102-firstcall"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-102-firstcall",
+          "locator": "What to do when your 111 call is answered",
+          "limitations": "Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

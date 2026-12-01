@@ -1,0 +1,42 @@
+{
+  "id": "PRA-107",
+  "title": "Gardening",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-107.L01",
+    "PRA-107.L02",
+    "PRA-107.L03",
+    "PRA-107.L04"
+  ],
+  "reading": [
+    "pra-ref-7",
+    "pra-107-garden",
+    "pra-107-gardensafe"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Soil light water",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Seasonal constraints",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Garden design",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Pest management",
+      "path": "L04.md"
+    }
+  ]
+}

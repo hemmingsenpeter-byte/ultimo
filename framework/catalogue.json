@@ -966,7 +966,7 @@
     "id": "PRA-101",
     "faculty": "PRA",
     "title": "Cooking",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-101/syllabus.json",
     "year": 1
@@ -975,7 +975,7 @@
     "id": "PRA-102",
     "faculty": "PRA",
     "title": "First aid",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-102/syllabus.json",
     "year": 1
@@ -984,7 +984,7 @@
     "id": "PRA-103",
     "faculty": "PRA",
     "title": "Household maintenance",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-103/syllabus.json",
     "year": 1
@@ -993,7 +993,7 @@
     "id": "PRA-104",
     "faculty": "PRA",
     "title": "Tools and carpentry",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-104/syllabus.json",
     "year": 2
@@ -1002,7 +1002,7 @@
     "id": "PRA-105",
     "faculty": "PRA",
     "title": "Driving and mechanics",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-105/syllabus.json",
     "year": 2
@@ -1011,7 +1011,7 @@
     "id": "PRA-106",
     "faculty": "PRA",
     "title": "Navigation and outdoor skills",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-106/syllabus.json",
     "year": 2
@@ -1020,7 +1020,7 @@
     "id": "PRA-107",
     "faculty": "PRA",
     "title": "Gardening",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-107/syllabus.json",
     "year": 2
@@ -1029,7 +1029,7 @@
     "id": "PRA-108",
     "faculty": "PRA",
     "title": "Digital security",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-108/syllabus.json",
     "year": 1
@@ -1038,7 +1038,7 @@
     "id": "PRA-109",
     "faculty": "PRA",
     "title": "Emergency preparedness",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PRA-109/syllabus.json",
     "year": 1

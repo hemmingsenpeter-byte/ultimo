@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Cleaning hands/equipment and separating raw meat from ready-to-eat food reduce contamination routes.",
+      "source_ids": [
+        "pra-101-food"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-101-food",
+          "locator": "The full resource: Clean",
+          "limitations": "Official NZ public food-safety leaflet, reviewed May 2024; specific guidance, not an individual allergy plan."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Declared allergens appear in ingredient information and a separate contains statement; may contain statements address possible unintended presence and are voluntary.",
+      "source_ids": [
+        "pra-101-allergy2"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-101-allergy2",
+          "locator": "What must be declared; “May contain” statements",
+          "limitations": "Australia/New Zealand consumer allergen-labelling guidance; read What must be declared and May contain statements; not personalised allergy advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

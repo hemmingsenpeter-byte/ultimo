@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "For a medical emergency in NZ, call 111 and ask for Ambulance.",
+      "source_ids": [
+        "pra-102-firstcall"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-102-firstcall",
+          "locator": "Quick Help",
+          "limitations": "Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Callers should provide location and callback, follow instructions, and call again if the condition worsens.",
+      "source_ids": [
+        "pra-102-firstcall"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-102-firstcall",
+          "locator": "What to do when your 111 call is answered; If you are waiting for a call back or an ambulance",
+          "limitations": "Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

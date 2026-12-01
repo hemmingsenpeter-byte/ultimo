@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-104.L01",
+  "status": "draft",
+  "competency": "PRA-104.L01",
+  "questions": [
+    {
+      "id": "PRA-104.L01.Q1",
+      "competency": "PRA-104.L01",
+      "prompt": "What comes before tool selection?",
+      "answer": "The task, material and required outcome.",
+      "points": 1,
+      "feedback": "Power is not a substitute for suitability."
+    },
+    {
+      "id": "PRA-104.L01.Q2",
+      "competency": "PRA-104.L01",
+      "prompt": "Does a guard control wood dust?",
+      "answer": "Not necessarily.",
+      "points": 1,
+      "feedback": "Different hazards need their own controls."
+    },
+    {
+      "id": "PRA-104.L01.Q3",
+      "competency": "PRA-104.L01",
+      "prompt": "What does unknown coating history require?",
+      "answer": "Competent assessment or a suitable known alternative.",
+      "points": 1,
+      "feedback": "Do not create exposure to investigate it."
+    },
+    {
+      "id": "PRA-104.L01.Q4",
+      "competency": "PRA-104.L01",
+      "prompt": "Does reading a manual prove competence?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Training, supervision and observed safe practice are different evidence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A task-specific materials comparison, tool requirements, omitted hazard-generating steps and supervisor questions.",
+    "transfer": "Prepare a materials/tool requirements list for a fictional lightweight notice holder, with one uncertain material and a lower-exposure alternative.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

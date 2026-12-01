@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Cooking methods differ in duration and preparation demands, including slow cooking and quick stir-frying.",
+      "source_ids": [
+        "pra-101-cook"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-101-cook",
+          "locator": "Slow cooking; Stir-frying or sautéing",
+          "limitations": "Public cooking-method descriptions; Canadian context; NZ food-safety rules use the HealthEd source."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Hand hygiene, equipment separation and safe storage are part of food preparation.",
+      "source_ids": [
+        "pra-101-food"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-101-food",
+          "locator": "Clean; Chill",
+          "limitations": "Official NZ public food-safety leaflet, reviewed May 2024; specific guidance, not an individual allergy plan."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

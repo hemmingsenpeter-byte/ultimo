@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-109.L02",
+  "status": "draft",
+  "competency": "PRA-109.L02",
+  "questions": [
+    {
+      "id": "PRA-109.L02.Q1",
+      "competency": "PRA-109.L02",
+      "prompt": "Why start with needs rather than products?",
+      "answer": "Needs reveal dependencies the kit may miss.",
+      "points": 1,
+      "feedback": "Preparedness is about functioning under disruption."
+    },
+    {
+      "id": "PRA-109.L02.Q2",
+      "competency": "PRA-109.L02",
+      "prompt": "What is wrong with phone-only contacts?",
+      "answer": "Power or device loss may remove access.",
+      "points": 1,
+      "feedback": "Use suitable agreed alternatives."
+    },
+    {
+      "id": "PRA-109.L02.Q3",
+      "competency": "PRA-109.L02",
+      "prompt": "Who advises clinical equipment continuity?",
+      "answer": "The relevant qualified provider.",
+      "points": 1,
+      "feedback": "A generic lesson cannot select a safe system."
+    },
+    {
+      "id": "PRA-109.L02.Q4",
+      "competency": "PRA-109.L02",
+      "prompt": "Does a kit confirm support availability?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "People must agree to roles."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A needs-based resource/role table with fallback communications and a properly referred specialist dependency.",
+    "transfer": "Produce a fictional preparedness inventory for separated household members during work hours. Include one affordable organisational improvement and one unresolved specialist question.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

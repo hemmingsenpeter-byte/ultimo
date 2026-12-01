@@ -4,14 +4,17 @@
   "title": "Emergency preparedness",
   "faculty": "PRA",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 1,
   "target_level": 2,
   "extension_target_level": 3,
   "estimated_hours": 6,
   "prerequisites": [],
   "reading": [
-    "pra-ref-9"
+    "pra-ref-9",
+    "pra-109-plan2",
+    "pra-109-disabled",
+    "pra-109-alerts"
   ],
   "competencies": [
     "PRA-109.L01",
@@ -35,14 +38,15 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "pra-ref-9"
+        "pra-ref-9",
+        "pra-109-alerts"
       ],
       "teaching_focus": "Local hazards and alerts",
       "worked_example_brief": "Use a realistic fictional case involving local hazards and alerts; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to household emergency plan.",
       "knowledge_check": "Explain local hazards and alerts from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of local hazards and alerts; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -55,14 +59,16 @@
         "L01"
       ],
       "reading": [
-        "pra-ref-9"
+        "pra-ref-9",
+        "pra-109-plan2",
+        "pra-109-disabled"
       ],
       "teaching_focus": "Supplies and communication",
       "worked_example_brief": "Use a realistic fictional case involving supplies and communication; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to household emergency plan.",
       "knowledge_check": "Explain supplies and communication from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of supplies and communication; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -75,14 +81,16 @@
         "L02"
       ],
       "reading": [
-        "pra-ref-9"
+        "pra-ref-9",
+        "pra-109-plan2",
+        "pra-109-disabled"
       ],
       "teaching_focus": "Evacuation and shelter",
       "worked_example_brief": "Use a realistic fictional case involving evacuation and shelter; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to household emergency plan.",
       "knowledge_check": "Explain evacuation and shelter from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of evacuation and shelter; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -95,14 +103,16 @@
         "L03"
       ],
       "reading": [
-        "pra-ref-9"
+        "pra-ref-9",
+        "pra-109-disabled",
+        "pra-109-plan2"
       ],
       "teaching_focus": "Accessibility",
       "worked_example_brief": "Use a realistic fictional case involving accessibility; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to household emergency plan.",
       "knowledge_check": "Explain accessibility from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of accessibility; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

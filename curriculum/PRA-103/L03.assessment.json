@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-103.L03",
+  "status": "draft",
+  "competency": "PRA-103.L03",
+  "questions": [
+    {
+      "id": "PRA-103.L03.Q1",
+      "competency": "PRA-103.L03",
+      "prompt": "Why can cost not be the only ranking factor?",
+      "answer": "Low-cost visible issues can distract from serious harm.",
+      "points": 1,
+      "feedback": "Priority concerns exposure and consequences as well as resources."
+    },
+    {
+      "id": "PRA-103.L03.Q2",
+      "competency": "PRA-103.L03",
+      "prompt": "What closes a concern?",
+      "answer": "Suitable evidence of assessment or completed action.",
+      "points": 1,
+      "feedback": "Silence alone does not show resolution."
+    },
+    {
+      "id": "PRA-103.L03.Q3",
+      "competency": "PRA-103.L03",
+      "prompt": "Are the worksheet categories legal deadlines?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Check applicable rules and qualified advice separately."
+    },
+    {
+      "id": "PRA-103.L03.Q4",
+      "competency": "PRA-103.L03",
+      "prompt": "When should priorities change?",
+      "answer": "When relevant observations, exposure or competent findings change.",
+      "points": 1,
+      "feedback": "A register is a live decision record."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A justified priority queue with owners, follow-up, escalation triggers and no unsafe workarounds.",
+    "transfer": "Create a six-item fictional register with a fixed budget. Explain what is deferred, what cannot safely await routine budgeting and what evidence could change each priority.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

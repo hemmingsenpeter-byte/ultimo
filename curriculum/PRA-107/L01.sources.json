@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Containers need drainage and regular maintenance because root space is restricted.",
+      "source_ids": [
+        "pra-107-garden"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-107-garden",
+          "locator": "Quick facts; Aftercare; Problem solving",
+          "limitations": "Full relevant web text read through web open after direct request was blocked; Choosing containers/compost, Planting, Aftercare, Problem solving. UK seasons must not be transferred to NZ dates."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01 through the web reading tool after direct HTTP access was blocked. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Soil, compost and potting mix can contain organisms including legionella.",
+      "source_ids": [
+        "pra-107-gardensafe"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-107-gardensafe",
+          "locator": "Organisms in garden soil, mulches, compost or potting mix; Legionella",
+          "limitations": "Read soil/potting-mix hazards, pests and diseases and general safety; NZ public guidance, not pesticide prescription."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

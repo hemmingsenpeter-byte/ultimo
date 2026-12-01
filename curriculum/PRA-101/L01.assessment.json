@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L01",
+  "status": "draft",
+  "competency": "PRA-101.L01",
+  "questions": [
+    {
+      "id": "PRA-101.L01.Q1",
+      "competency": "PRA-101.L01",
+      "prompt": "Why are hygiene and allergen checks separate?",
+      "answer": "They control different hazards.",
+      "points": 1,
+      "feedback": "A food can have no harmful microbial contamination yet contain an allergen."
+    },
+    {
+      "id": "PRA-101.L01.Q2",
+      "competency": "PRA-101.L01",
+      "prompt": "Does “may contain” mean the ingredient is deliberately included?",
+      "answer": "No; it describes possible unintended presence.",
+      "points": 1,
+      "feedback": "FSANZ describes precautionary statements as voluntary; a missing statement does not establish safety."
+    },
+    {
+      "id": "PRA-101.L01.Q3",
+      "competency": "PRA-101.L01",
+      "prompt": "Why is removing visible cheese insufficient?",
+      "answer": "Milk may remain elsewhere in the dish or through contact.",
+      "points": 1,
+      "feedback": "Suitability concerns the whole preparation and service process."
+    },
+    {
+      "id": "PRA-101.L01.Q4",
+      "competency": "PRA-101.L01",
+      "prompt": "What should replace a guess about an unlabelled sauce?",
+      "answer": "Verified information or a suitable alternative.",
+      "points": 1,
+      "feedback": "Uncertainty is not evidence of absence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "Two distinct hazard pathways, product-specific checks, a service-stage control and an explicit response to missing information.",
+    "transfer": "Prepare an illustrated or written plan for a fictional picnic with a sesame allergy, one missing ingredient label and no confirmed cold storage. Decide which items need replacement or a verified storage arrangement.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

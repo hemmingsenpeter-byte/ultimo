@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-107.L01",
+  "status": "draft",
+  "competency": "PRA-107.L01",
+  "questions": [
+    {
+      "id": "PRA-107.L01.Q1",
+      "competency": "PRA-107.L01",
+      "prompt": "Why does waterlogging matter?",
+      "answer": "It can reduce air available around roots.",
+      "points": 1,
+      "feedback": "Water and drainage must be considered together."
+    },
+    {
+      "id": "PRA-107.L01.Q2",
+      "competency": "PRA-107.L01",
+      "prompt": "Does “herb” specify one light requirement?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Use the known plant’s requirements."
+    },
+    {
+      "id": "PRA-107.L01.Q3",
+      "competency": "PRA-107.L01",
+      "prompt": "What does restricted root space change?",
+      "answer": "Plants depend on planned container maintenance.",
+      "points": 1,
+      "feedback": "A pot is not simply a small piece of open ground."
+    },
+    {
+      "id": "PRA-107.L01.Q4",
+      "competency": "PRA-107.L01",
+      "prompt": "Why is a paper task sufficient here?",
+      "answer": "The assessed outcome is planning and explanation.",
+      "points": 1,
+      "feedback": "Handling soil is unnecessary for the evidence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A plant/site table that connects light, limited root space, water/drainage and a local safety check.",
+    "transfer": "Produce a two-container plan for a fictional balcony with supplied light and access data. Explain a water/drainage trade-off and a safety enquiry.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

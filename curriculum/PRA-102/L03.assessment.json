@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L03",
+  "status": "draft",
+  "competency": "PRA-102.L03",
+  "questions": [
+    {
+      "id": "PRA-102.L03.Q1",
+      "competency": "PRA-102.L03",
+      "prompt": "Can an authoritative source be irrelevant?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "Authority and question fit are different checks."
+    },
+    {
+      "id": "PRA-102.L03.Q2",
+      "competency": "PRA-102.L03",
+      "prompt": "What is missing from an anonymous screenshot?",
+      "answer": "Verifiable origin, context and currency.",
+      "points": 1,
+      "feedback": "A logo alone is not an audit trail."
+    },
+    {
+      "id": "PRA-102.L03.Q3",
+      "competency": "PRA-102.L03",
+      "prompt": "Does reading a guide demonstrate practical skill?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Skill needs appropriate instruction and observed evidence."
+    },
+    {
+      "id": "PRA-102.L03.Q4",
+      "competency": "PRA-102.L03",
+      "prompt": "What should a resource note record?",
+      "answer": "Issuer, jurisdiction, question, date/availability and scope limits.",
+      "points": 1,
+      "feedback": "These make later checking possible."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "Two question-specific source notes, jurisdiction/currency checks and a clear practical-training referral.",
+    "transfer": "Prepare a resource note for a fictional childcare venue. Identify the questions a child-specific recognised training provider must answer rather than adapting adult material yourself.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

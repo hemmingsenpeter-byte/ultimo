@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The public assessment guide directs learners to a first-aid course for practical skills.",
+      "source_ids": [
+        "pra-102-firstscene"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-102-firstscene",
+          "locator": "Learn the practical skills to help save a life; Book a first aid course",
+          "limitations": "Read Assessment of the area and training referral; procedural patient-assessment material is not reproduced or assessed here."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Emergency call handlers provide instructions tailored to the reported event.",
+      "source_ids": [
+        "pra-102-firstcall"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-102-firstcall",
+          "locator": "What to do when your 111 call is answered",
+          "limitations": "Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

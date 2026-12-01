@@ -1,6 +1,6 @@
 # PRA-106 — Navigation and outdoor skills
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 None; prior learning may be demonstrated.
@@ -56,3 +56,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** qualified practical safety reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+- [L01 — Maps and scale](L01.md)
+- [L02 — Weather and terrain](L02.md)
+- [L03 — Communication and turnaround](L03.md)
+- [L04 — Local advice](L04.md)
+
+[Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.

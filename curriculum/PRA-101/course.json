@@ -1,0 +1,44 @@
+{
+  "id": "PRA-101",
+  "title": "Cooking",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-101.L01",
+    "PRA-101.L02",
+    "PRA-101.L03",
+    "PRA-101.L04"
+  ],
+  "reading": [
+    "pra-ref-1",
+    "pra-ref-2",
+    "pra-101-food",
+    "pra-101-allergy2",
+    "pra-101-cook"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Food hygiene and allergens",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Cooking methods",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Timing and ingredients",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Waste reduction",
+      "path": "L04.md"
+    }
+  ]
+}

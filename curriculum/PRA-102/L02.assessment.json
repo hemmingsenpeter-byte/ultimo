@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L02",
+  "status": "draft",
+  "competency": "PRA-102.L02",
+  "questions": [
+    {
+      "id": "PRA-102.L02.Q1",
+      "competency": "PRA-102.L02",
+      "prompt": "Who determines the clinical response?",
+      "answer": "The emergency service through triage.",
+      "points": 1,
+      "feedback": "The caller supplies facts and follows instructions."
+    },
+    {
+      "id": "PRA-102.L02.Q2",
+      "competency": "PRA-102.L02",
+      "prompt": "Why give a callback number?",
+      "answer": "The service may need to reconnect.",
+      "points": 1,
+      "feedback": "Keep the nominated phone available."
+    },
+    {
+      "id": "PRA-102.L02.Q3",
+      "competency": "PRA-102.L02",
+      "prompt": "Should a script be finished before answering questions?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Follow the call handler’s information needs."
+    },
+    {
+      "id": "PRA-102.L02.Q4",
+      "competency": "PRA-102.L02",
+      "prompt": "What if the condition worsens after the call?",
+      "answer": "Call 111 again and explain the change.",
+      "points": 1,
+      "feedback": "The original assessment depends on information that may have changed."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A fact-only call card, explicit unknowns, safe access details and a changed-condition update.",
+    "transfer": "Create a call card for a fictional sports-ground incident with two entrances and a subsequent worsening-condition update. Explain what changes between the first and second message.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

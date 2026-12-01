@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-103.L01",
+  "status": "draft",
+  "competency": "PRA-103.L01",
+  "questions": [
+    {
+      "id": "PRA-103.L01.Q1",
+      "competency": "PRA-103.L01",
+      "prompt": "What is a system classification for?",
+      "answer": "Organising observations and referrals.",
+      "points": 1,
+      "feedback": "It does not establish the failed component."
+    },
+    {
+      "id": "PRA-103.L01.Q2",
+      "competency": "PRA-103.L01",
+      "prompt": "What does the envelope do?",
+      "answer": "Separates the interior from external weather.",
+      "points": 1,
+      "feedback": "Weather exclusion can involve roofs, walls and openings."
+    },
+    {
+      "id": "PRA-103.L01.Q3",
+      "competency": "PRA-103.L01",
+      "prompt": "Why record timing?",
+      "answer": "It helps investigation distinguish possible causes.",
+      "points": 1,
+      "feedback": "An observation after rain is useful without proving a roof failure."
+    },
+    {
+      "id": "PRA-103.L01.Q4",
+      "competency": "PRA-103.L01",
+      "prompt": "Who should decide restricted-work requirements?",
+      "answer": "An appropriate qualified/licensed practitioner and relevant authority.",
+      "points": 1,
+      "feedback": "A learner’s sketch cannot determine legal scope."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A labelled system map with observations separated from hypotheses, plausible interactions and appropriate contacts.",
+    "transfer": "Create a system map for a fictional community centre with a draught, a reported drain problem and an inaccessible maintenance record. Include cross-system questions and the responsible enquiry route.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-108.L02",
+  "status": "draft",
+  "competency": "PRA-108.L02",
+  "questions": [
+    {
+      "id": "PRA-108.L02.Q1",
+      "competency": "PRA-108.L02",
+      "prompt": "Are two passwords necessarily MFA?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "They can be the same factor type."
+    },
+    {
+      "id": "PRA-108.L02.Q2",
+      "competency": "PRA-108.L02",
+      "prompt": "Why compare recovery as well as login?",
+      "answer": "Legitimate access can be lost or weakly restored.",
+      "points": 1,
+      "feedback": "Recovery can become the weakest path."
+    },
+    {
+      "id": "PRA-108.L02.Q3",
+      "competency": "PRA-108.L02",
+      "prompt": "What does the NZ guidance prefer over SMS where possible?",
+      "answer": "Another supported 2FA method.",
+      "points": 1,
+      "feedback": "Suitability and access still need checking."
+    },
+    {
+      "id": "PRA-108.L02.Q4",
+      "competency": "PRA-108.L02",
+      "prompt": "Should recovery codes appear in coursework?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Document the arrangement without exposing secrets."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A method comparison addressing independent factors, accessibility, service support and protected recovery.",
+    "transfer": "Design a fictional authentication/recovery plan for a volunteer who uses assistive technology and may lose a phone. Justify the method using supported options rather than assumptions about ability.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

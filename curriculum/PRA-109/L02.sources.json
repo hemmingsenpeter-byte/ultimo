@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-109.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A household plan should consider daily needs, strengths, gaps and other places’ plans.",
+      "source_ids": [
+        "pra-109-plan2"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-109-plan2",
+          "locator": "Make a household emergency plan",
+          "limitations": "Read household-plan questions and preparation information; NZ preparedness, not live incident direction."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Support networks and supplies should account for power, medicine/equipment and communication disruption.",
+      "source_ids": [
+        "pra-109-disabled"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-109-disabled",
+          "locator": "Build a personal support network; Make sure you have any supplies you may need",
+          "limitations": "Read support networks, supplies and planning questions; preferences and medical arrangements need consent and qualified advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

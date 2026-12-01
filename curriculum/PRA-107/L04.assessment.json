@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-107.L04",
+  "status": "draft",
+  "competency": "PRA-107.L04",
+  "questions": [
+    {
+      "id": "PRA-107.L04.Q1",
+      "competency": "PRA-107.L04",
+      "prompt": "Do holes prove a particular pest?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "A symptom can have several causes."
+    },
+    {
+      "id": "PRA-107.L04.Q2",
+      "competency": "PRA-107.L04",
+      "prompt": "Is “natural” a safety guarantee?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Mixtures can still be hazardous."
+    },
+    {
+      "id": "PRA-107.L04.Q3",
+      "competency": "PRA-107.L04",
+      "prompt": "What should happen to an unlabelled chemical?",
+      "answer": "Do not use or test it; seek appropriate local disposal guidance.",
+      "points": 1,
+      "feedback": "Identity and instructions are missing."
+    },
+    {
+      "id": "PRA-107.L04.Q4",
+      "competency": "PRA-107.L04",
+      "prompt": "What makes monitoring defensible?",
+      "answer": "A stated problem, impact assessment and review trigger.",
+      "points": 1,
+      "feedback": "It is an active conditional decision, not neglect."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A symptom/identification distinction, proportional option comparison, exposure controls and an explicit no-use decision for unknown products.",
+    "transfer": "Prepare a fictional pest-decision note for a shared garden with children and pets. Compare monitoring and a suitable identified-problem option, including exposure and review conditions.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

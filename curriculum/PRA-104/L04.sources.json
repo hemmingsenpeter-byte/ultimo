@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Extraction captures and removes dust before it spreads.",
+      "source_ids": [
+        "pra-104-wooddust"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-104-wooddust",
+          "locator": "Extraction",
+          "limitations": "Read wood-dust health risks and extraction; UK workplace context, no NZ legal thresholds adopted."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Training includes control awareness and machine/material-specific hazards.",
+      "source_ids": [
+        "pra-104-woodtrain"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-104-woodtrain",
+          "locator": "General skills; Machine-specific skills; Competence checklist",
+          "limitations": "Read Training schemes, Familiarisation and Demonstrating competence; UK context, not a NZ qualification."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

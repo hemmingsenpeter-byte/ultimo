@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-106.L02",
+  "status": "draft",
+  "competency": "PRA-106.L02",
+  "questions": [
+    {
+      "id": "PRA-106.L02.Q1",
+      "competency": "PRA-106.L02",
+      "prompt": "Why can a town forecast be insufficient?",
+      "answer": "Route elevation and exposure can differ.",
+      "points": 1,
+      "feedback": "Match information to the actual route and time."
+    },
+    {
+      "id": "PRA-106.L02.Q2",
+      "competency": "PRA-106.L02",
+      "prompt": "Does equipment alone establish suitability?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Terrain, skills and group needs matter."
+    },
+    {
+      "id": "PRA-106.L02.Q3",
+      "competency": "PRA-106.L02",
+      "prompt": "What is wrong with inventing a crossing threshold?",
+      "answer": "It claims competence and certainty the lesson does not provide.",
+      "points": 1,
+      "feedback": "Choose a safer alternative or qualified advice."
+    },
+    {
+      "id": "PRA-106.L02.Q4",
+      "competency": "PRA-106.L02",
+      "prompt": "What can postponement demonstrate?",
+      "answer": "A justified response to unresolved conditions.",
+      "points": 1,
+      "feedback": "Completion of a trip is not the assessment target."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A route comparison connecting weather and terrain, dated information gaps and a justified alternative/postponement.",
+    "transfer": "Prepare a dry-land comparison for a fictional coastal path during a warning and an inland alternative with different access constraints. Explain one condition that would change the choice.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-105.L01",
+  "status": "draft",
+  "competency": "PRA-105.L01",
+  "questions": [
+    {
+      "id": "PRA-105.L01.Q1",
+      "competency": "PRA-105.L01",
+      "prompt": "Is a speed limit a target for poor weather?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It is a maximum in good conditions; actual conditions may require less."
+    },
+    {
+      "id": "PRA-105.L01.Q2",
+      "competency": "PRA-105.L01",
+      "prompt": "Why separate driver and vehicle readiness?",
+      "answer": "Each can independently make a plan unsuitable.",
+      "points": 1,
+      "feedback": "One cannot offset the other."
+    },
+    {
+      "id": "PRA-105.L01.Q3",
+      "competency": "PRA-105.L01",
+      "prompt": "What is wrong with a mandatory arrival promise?",
+      "answer": "It can create pressure to ignore changed conditions.",
+      "points": 1,
+      "feedback": "Include delay and stopping options."
+    },
+    {
+      "id": "PRA-105.L01.Q4",
+      "competency": "PRA-105.L01",
+      "prompt": "What should fatigue change?",
+      "answer": "The decision whether and when to travel.",
+      "points": 1,
+      "feedback": "Do not treat it as a scheduling inconvenience."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A four-part readiness decision with independent constraints, current-information needs and an explicit alternative.",
+    "transfer": "Prepare a document-only readiness decision for a fictional daytime journey affected by a closure and an inexperienced driver. Explain what differs from the evening case.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-106.L01",
+  "status": "draft",
+  "competency": "PRA-106.L01",
+  "questions": [
+    {
+      "id": "PRA-106.L01.Q1",
+      "competency": "PRA-106.L01",
+      "prompt": "What does 1:50,000 mean?",
+      "answer": "One map unit represents 50,000 of the same ground units.",
+      "points": 1,
+      "feedback": "Keep units consistent before converting."
+    },
+    {
+      "id": "PRA-106.L01.Q2",
+      "competency": "PRA-106.L01",
+      "prompt": "How far is 6 cm at that scale?",
+      "answer": "3 km.",
+      "points": 1,
+      "feedback": "Six times 500 m equals 3,000 m."
+    },
+    {
+      "id": "PRA-106.L01.Q3",
+      "competency": "PRA-106.L01",
+      "prompt": "Do equal distances imply equal difficulty?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Terrain and other conditions differ."
+    },
+    {
+      "id": "PRA-106.L01.Q4",
+      "competency": "PRA-106.L01",
+      "prompt": "Can a map prove a bridge is open today?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Current route information is a separate check."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "Correct scale/units calculation, terrain interpretation and explicit limits on route/time/current-condition conclusions.",
+    "transfer": "Draw a fictional route at a declared scale with a legend, contour interpretation and two current-information gaps. Include a screen-reader-compatible text description.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

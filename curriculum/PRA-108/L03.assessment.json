@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-108.L03",
+  "status": "draft",
+  "competency": "PRA-108.L03",
+  "questions": [
+    {
+      "id": "PRA-108.L03.Q1",
+      "competency": "PRA-108.L03",
+      "prompt": "Why not use the callback number in a suspicious message?",
+      "answer": "It may lead to the sender’s own deception.",
+      "points": 1,
+      "feedback": "Verify through an independently trusted route."
+    },
+    {
+      "id": "PRA-108.L03.Q2",
+      "competency": "PRA-108.L03",
+      "prompt": "Does perfect spelling prove legitimacy?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Surface quality is not authentication."
+    },
+    {
+      "id": "PRA-108.L03.Q3",
+      "competency": "PRA-108.L03",
+      "prompt": "Why test a backup?",
+      "answer": "A completed copy may not be usable for recovery.",
+      "points": 1,
+      "feedback": "Check access, content and restoration."
+    },
+    {
+      "id": "PRA-108.L03.Q4",
+      "competency": "PRA-108.L03",
+      "prompt": "Why disconnect a physical backup when not used?",
+      "answer": "It reduces shared exposure to device/network incidents.",
+      "points": 1,
+      "feedback": "The NZ guidance recommends offline storage for such copies."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A verification decision and separate backup/restore plan using harmless fictional material and no live message interaction.",
+    "transfer": "Produce a fictional audit for a stolen laptop and an unrelated password-reset email. Separate identity checks from the plan to recover harmless documents.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

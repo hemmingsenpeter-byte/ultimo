@@ -1,0 +1,42 @@
+{
+  "id": "PRA-106",
+  "title": "Navigation and outdoor skills",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-106.L01",
+    "PRA-106.L02",
+    "PRA-106.L03",
+    "PRA-106.L04"
+  ],
+  "reading": [
+    "pra-ref-6",
+    "pra-106-outdoor",
+    "pra-106-prepared"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Maps and scale",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Weather and terrain",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Communication and turnaround",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Local advice",
+      "path": "L04.md"
+    }
+  ]
+}

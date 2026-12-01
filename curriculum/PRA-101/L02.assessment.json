@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L02",
+  "status": "draft",
+  "competency": "PRA-101.L02",
+  "questions": [
+    {
+      "id": "PRA-101.L02.Q1",
+      "competency": "PRA-101.L02",
+      "prompt": "What distinguishes poaching from baking?",
+      "answer": "Poaching heats through liquid; baking uses oven heat.",
+      "points": 1,
+      "feedback": "The medium helps explain moisture and texture differences."
+    },
+    {
+      "id": "PRA-101.L02.Q2",
+      "competency": "PRA-101.L02",
+      "prompt": "Why can the quickest recipe take longer in practice?",
+      "answer": "Batching, preparation and equipment limits add time.",
+      "points": 1,
+      "feedback": "Elapsed time includes the whole workflow."
+    },
+    {
+      "id": "PRA-101.L02.Q3",
+      "competency": "PRA-101.L02",
+      "prompt": "Does a browned surface prove every food is safe?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "The relevant safety check depends on the food and instructions."
+    },
+    {
+      "id": "PRA-101.L02.Q4",
+      "competency": "PRA-101.L02",
+      "prompt": "What would justify changing a method?",
+      "answer": "A changed objective, ingredient, equipment or access constraint.",
+      "points": 1,
+      "feedback": "A method is chosen for conditions, not loyalty to a favourite technique."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A two-method comparison covering heat, texture, attention and equipment, with a defensible choice and reversal condition.",
+    "transfer": "For a fictional lunch with no oven, compare one no-cook option and one hob option. Specify ingredients that are suitable for the chosen method and the instruction source you would consult.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

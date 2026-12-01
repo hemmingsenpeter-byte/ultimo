@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-109.L04",
+  "status": "draft",
+  "competency": "PRA-109.L04",
+  "questions": [
+    {
+      "id": "PRA-109.L04.Q1",
+      "competency": "PRA-109.L04",
+      "prompt": "Why ask preferences?",
+      "answer": "People know their own useful support and retain agency.",
+      "points": 1,
+      "feedback": "A label is not an access assessment."
+    },
+    {
+      "id": "PRA-109.L04.Q2",
+      "competency": "PRA-109.L04",
+      "prompt": "Why avoid relying on one supporter?",
+      "answer": "They may be unavailable or unreachable.",
+      "points": 1,
+      "feedback": "NEMA recommends a support network."
+    },
+    {
+      "id": "PRA-109.L04.Q3",
+      "competency": "PRA-109.L04",
+      "prompt": "Does help require public medical details?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Share only necessary information with consent."
+    },
+    {
+      "id": "PRA-109.L04.Q4",
+      "competency": "PRA-109.L04",
+      "prompt": "What can several supporters still share?",
+      "answer": "A common dependency such as one route or network.",
+      "points": 1,
+      "feedback": "Count independent options, not just names."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A consent-based access audit covering information, transport/support, backups, common dependencies and specialist referral.",
+    "transfer": "Audit a different fictional household plan for hearing, mobility or language information barriers. Produce a revised plan showing preferences, communication backup and one common dependency.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

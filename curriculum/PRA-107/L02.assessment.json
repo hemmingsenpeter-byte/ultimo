@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-107.L02",
+  "status": "draft",
+  "competency": "PRA-107.L02",
+  "questions": [
+    {
+      "id": "PRA-107.L02.Q1",
+      "competency": "PRA-107.L02",
+      "prompt": "Why is a foreign month insufficient?",
+      "answer": "Climate, hemisphere and local site may differ.",
+      "points": 1,
+      "feedback": "The condition behind the date matters."
+    },
+    {
+      "id": "PRA-107.L02.Q2",
+      "competency": "PRA-107.L02",
+      "prompt": "What is a microclimate?",
+      "answer": "The distinctive conditions of a small site.",
+      "points": 1,
+      "feedback": "Exposure or shelter can alter plant fit."
+    },
+    {
+      "id": "PRA-107.L02.Q3",
+      "competency": "PRA-107.L02",
+      "prompt": "Is catalogue harvest time guaranteed?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It depends on variety and growing conditions."
+    },
+    {
+      "id": "PRA-107.L02.Q4",
+      "competency": "PRA-107.L02",
+      "prompt": "What should an unsuitable window trigger?",
+      "answer": "A verified alternative or delay.",
+      "points": 1,
+      "feedback": "Planning need not force the original plant."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A locally scoped condition calendar with distinct stages, microclimate limits and a verified-information fallback.",
+    "transfer": "Create a season-aware plan for a fictional container garden with one frost-sensitive plant and an uncertain travel period. Show how care and timing change the choice.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

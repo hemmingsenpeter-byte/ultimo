@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-105.L04",
+  "status": "draft",
+  "competency": "PRA-105.L04",
+  "questions": [
+    {
+      "id": "PRA-105.L04.Q1",
+      "competency": "PRA-105.L04",
+      "prompt": "What must a local-rule check specify?",
+      "answer": "Jurisdiction and driver/vehicle/route context.",
+      "points": 1,
+      "feedback": "Rules are not context-free slogans."
+    },
+    {
+      "id": "PRA-105.L04.Q2",
+      "competency": "PRA-105.L04",
+      "prompt": "Can a route estimate override a temporary limit?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Estimated time is not legal authority."
+    },
+    {
+      "id": "PRA-105.L04.Q3",
+      "competency": "PRA-105.L04",
+      "prompt": "Does legal eligibility prove readiness?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Fatigue, conditions and vehicle concerns remain."
+    },
+    {
+      "id": "PRA-105.L04.Q4",
+      "competency": "PRA-105.L04",
+      "prompt": "What counts as a completed source check?",
+      "answer": "A current relevant passage applied to the specific question.",
+      "points": 1,
+      "feedback": "A familiar URL alone is insufficient."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A dated rule-verification card with context, relevant official passage, temporary restrictions and unresolved questions.",
+    "transfer": "Compare a fictional overseas driving guide and current NZ official guidance for a changed vehicle/driver context. Produce a source-specific decision without assuming international equivalence.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-107.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Chemical and non-chemical pest mixtures can be hazardous if used, stored or disposed of incorrectly.",
+      "source_ids": [
+        "pra-107-gardensafe"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-107-gardensafe",
+          "locator": "Controlling pests and diseases",
+          "limitations": "Read soil/potting-mix hazards, pests and diseases and general safety; NZ public guidance, not pesticide prescription."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Container plants can suffer pests, diseases and water-related problems, requiring observation and maintenance.",
+      "source_ids": [
+        "pra-107-garden"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-107-garden",
+          "locator": "Problem solving",
+          "limitations": "Full relevant web text read through web open after direct request was blocked; Choosing containers/compost, Planting, Aftercare, Problem solving. UK seasons must not be transferred to NZ dates."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01 through the web reading tool after direct HTTP access was blocked. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

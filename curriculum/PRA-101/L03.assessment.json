@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L03",
+  "status": "draft",
+  "competency": "PRA-101.L03",
+  "questions": [
+    {
+      "id": "PRA-101.L03.Q1",
+      "competency": "PRA-101.L03",
+      "prompt": "What is the scaling factor from four to six portions?",
+      "answer": "1.5.",
+      "points": 1,
+      "feedback": "Divide required portions by original portions; do not apply it automatically to cooking time."
+    },
+    {
+      "id": "PRA-101.L03.Q2",
+      "competency": "PRA-101.L03",
+      "prompt": "Why record equipment beside a task?",
+      "answer": "Shared equipment can prevent overlap.",
+      "points": 1,
+      "feedback": "Durations alone do not show resource conflicts."
+    },
+    {
+      "id": "PRA-101.L03.Q3",
+      "competency": "PRA-101.L03",
+      "prompt": "Which tasks must survive a shortened schedule?",
+      "answer": "Ingredient verification and safe handling/cooking checks.",
+      "points": 1,
+      "feedback": "Simplify the menu instead of removing controls."
+    },
+    {
+      "id": "PRA-101.L03.Q4",
+      "competency": "PRA-101.L03",
+      "prompt": "How does a substitute affect planning?",
+      "answer": "It can change function, timing and allergen information.",
+      "points": 1,
+      "feedback": "Check the actual replacement rather than assume equivalence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A quantity calculation, timed dependency chart, shared-equipment check, buffer and explicit fallback.",
+    "transfer": "Plan a fictional lunch for three from a two-portion recipe, with one ring unavailable and a guest arriving fifteen minutes late. Show quantities, dependencies and a safe serving/storage decision.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}
