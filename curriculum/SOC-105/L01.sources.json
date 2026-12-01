@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-105.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Warmth and competence are dimensions of social perception; perceived intentions and capacity are distinct from verified conduct or skill.",
+      "source_ids": [
+        "soc-105-soc-warmth"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-105-soc-warmth",
+          "locator": "2007 indexed Abstract — two dimensions of social cognition",
+          "limitations": "Read Europe PMC indexed abstract on warmth and competence as perceived dimensions; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read Europe PMC indexed abstract on warmth and competence as perceived dimensions; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Referring accurately to previous statements and checking meaning are observable listening behaviours.",
+      "source_ids": [
+        "soc-105-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-105-listen",
+          "locator": "Active Listening Behaviors; Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

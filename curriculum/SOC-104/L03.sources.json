@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The feedback review says learning effects can be positive or negative and depend on type and circumstances.",
+      "source_ids": [
+        "soc-104-soc-feedback"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-104-soc-feedback",
+          "locator": "Publisher-deposited Abstract — conceptual analysis and context-dependent effects",
+          "limitations": "Read publisher-deposited abstract via Crossref API; positive and negative effects depend on feedback type and context; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; positive and negative effects depend on feedback type and context; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The debrief meta-analysis describes structured reflection, discussion and goal-setting with effects varying by design and alignment.",
+      "source_ids": [
+        "soc-104-men-debrief-review"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-104-men-debrief-review",
+          "locator": "2013 indexed Abstract — Background; Results; Application",
+          "limitations": "Read Europe PMC indexed abstract of meta-analysis; did not appraise included studies or import its headline average as an individual promise. "
+        }
+      ],
+      "verification": "Author read Read Europe PMC indexed abstract of meta-analysis; did not appraise included studies or import its headline average as an individual promise. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

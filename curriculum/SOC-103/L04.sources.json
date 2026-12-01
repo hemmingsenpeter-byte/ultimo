@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-103.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Apology research found differing perceived effectiveness across apology components and trust-violation scenarios; it does not promise reconciliation.",
+      "source_ids": [
+        "soc-103-emo-apologies"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-emo-apologies",
+          "locator": "2016 publisher-deposited Abstract",
+          "limitations": "Read publisher-deposited abstract via Crossref API; publisher full text returned HTTP 403; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; publisher full text returned HTTP 403; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Checking meaning with paraphrasing and clarification can reveal a specific misunderstanding before deciding on a correction.",
+      "source_ids": [
+        "soc-103-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-listen",
+          "locator": "Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

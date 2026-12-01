@@ -1,6 +1,6 @@
 # SOC-105 — Charisma and humour
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [COM-104 — Storytelling](../COM-104/syllabus.md)
@@ -57,3 +57,19 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Social psychologist or experienced facilitator.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Warmth and attention](L01.md): Explain warmth and attention in the context of charisma and humour.
+- [L02 — Humour](L02.md): Compare and distinguish humour in the context of charisma and humour.
+- [L03 — Engaging stories](L03.md): Apply engaging stories in the context of charisma and humour.
+- [L04 — Authenticity](L04.md): Evaluate and justify decisions about authenticity in the context of charisma and humour.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `soc-105-soc-warmth` — [Universal dimensions of social cognition: warmth and competence](https://pubmed.ncbi.nlm.nih.gov/17188552/)
+- `soc-105-listen` — [5.3 Improving Listening Competence](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence)
+- `soc-105-humourpaper` — [Personality, Humor Styles and Happiness: Happy People Have Positive Humor Styles](https://pmc.ncbi.nlm.nih.gov/articles/PMC4991042/)
+- `soc-105-soc-narrative` — [Narrative transportation: A systematic literature review and future research agenda](https://doi.org/10.1002/mar.22011)
+- `soc-105-disclosure` — [6.4 Self-Disclosure and Interpersonal Communication](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.04%3A_Self-Disclosure_and_Interpersonal_Communication)
+- `soc-105-authenticpaper` — [The Authentic Personality: A Theoretical and Empirical Conceptualization and the Development of the Authenticity Scale](https://www.stir.ac.uk/research/hub/publication/711475)

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Intercultural dialogue concerns engagement across differences; identity alone does not establish an individual’s preferred etiquette.",
+      "source_ids": [
+        "soc-107-soc-intercultural"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-107-soc-intercultural",
+          "locator": "Public framework overview — dialogue and cultural diversity",
+          "limitations": "Read UNESCO public framework overview; policy concept rather than an individual cultural protocol. "
+        }
+      ],
+      "verification": "Author read Read UNESCO public framework overview; policy concept rather than an individual cultural protocol. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Norm literature distinguishes common practices from approval or obligation, and identifies both informational and social-pressure pathways.",
+      "source_ids": [
+        "soc-107-normreview"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-107-normreview",
+          "locator": "Norms providing value-neutral information; Norms creating external obligations",
+          "limitations": "Overview across disciplines; normative definitions and pathways vary; does not validate a specific classroom intervention."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Overview across disciplines; normative definitions and pathways vary; does not validate a specific classroom intervention. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

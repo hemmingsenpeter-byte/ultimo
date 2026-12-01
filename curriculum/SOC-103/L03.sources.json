@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-103.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "W3C guidance recommends asking about accessibility requirements and communicating accessible materials rather than presuming one format suits everyone.",
+      "source_ids": [
+        "soc-103-soc-access-events"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-soc-access-events",
+          "locator": "Organizers: Planning the Event — Ask speakers and participants about their accessibility requirements",
+          "limitations": "Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. "
+        }
+      ],
+      "verification": "Author read Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "MSD guidance includes registration and pre-event information as part of enabling participation.",
+      "source_ids": [
+        "soc-103-soc-nz-event-access"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-soc-nz-event-access",
+          "locator": "Section3: Registration form and pre-event information — Registration checklist",
+          "limitations": "Read MSD Planning, Registration form and pre-event information, Workshop presenters and facilitators and Accessible information checklists. "
+        }
+      ],
+      "verification": "Author read Read MSD Planning, Registration form and pre-event information, Workshop presenters and facilitators and Accessible information checklists. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

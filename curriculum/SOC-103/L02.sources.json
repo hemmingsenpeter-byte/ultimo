@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-103.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Friendship accounts distinguish different relational functions and forms of support across the life span.",
+      "source_ids": [
+        "soc-103-friends"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-friends",
+          "locator": "Defining and Classifying Friends; Friendships across the Life Span",
+          "limitations": "Textbook synthesis; friendship patterns vary with culture, disability, resources and life stage."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook synthesis; friendship patterns vary with culture, disability, resources and life stage. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Shared activities and reported closeness were associated in Hall’s studies, but these observations do not make an unsolicited favour a debt.",
+      "source_ids": [
+        "soc-103-soc-friendship-hours"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-soc-friendship-hours",
+          "locator": "Publisher-deposited Abstract — leisure activities and closeness; no-debt rule is original course ethics",
+          "limitations": "Read publisher-deposited abstract via Crossref API; observational time/activity and closeness associations; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; observational time/activity and closeness associations; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

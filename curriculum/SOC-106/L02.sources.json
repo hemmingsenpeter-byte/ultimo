@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Normative influence concerns fitting in, while informational influence treats others as a source of evidence; conformity varies by context.",
+      "source_ids": [
+        "soc-106-soc-conformity"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-106-soc-conformity",
+          "locator": "Conformity — normative and informational social influence",
+          "limitations": "Read OpenStax Conformity and Groupthink sections, including normative/informational influence. "
+        }
+      ],
+      "verification": "Author read Read OpenStax Conformity and Groupthink sections, including normative/informational influence. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Edmondson’s study defines psychological safety as a shared interpersonal-risk belief and reports association with learning behaviour in51 manufacturing teams.",
+      "source_ids": [
+        "soc-106-soc-psych-safety"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-106-soc-psych-safety",
+          "locator": "1999 publisher-deposited Abstract — construct and field study",
+          "limitations": "Read publisher-deposited abstract via Crossref API: shared interpersonal-risk belief and association with learning in 51 manufacturing teams; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read publisher-deposited abstract via Crossref API: shared interpersonal-risk belief and association with learning in 51 manufacturing teams; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

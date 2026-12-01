@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The UNESCO framework treats intercultural dialogue as engagement that can improve understanding across differences.",
+      "source_ids": [
+        "soc-102-soc-intercultural"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-soc-intercultural",
+          "locator": "Public publication overview — dialogue/cultural diversity",
+          "limitations": "Read UNESCO public framework overview; policy concept rather than an individual cultural protocol. "
+        }
+      ],
+      "verification": "Author read Read UNESCO public framework overview; policy concept rather than an individual cultural protocol. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "A dialectical approach considers cultural and individual influences together rather than reducing a person to a group category.",
+      "source_ids": [
+        "soc-102-culture"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-culture",
+          "locator": "Intercultural Communication: A Dialectical Approach",
+          "limitations": "Conceptual textbook account; cultural categories are not predictions about individuals."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Conceptual textbook account; cultural categories are not predictions about individuals. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

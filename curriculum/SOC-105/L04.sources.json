@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-105.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Wood and colleagues operationalised authenticity with authentic living, self-alienation and accepting external influence; this is one research model.",
+      "source_ids": [
+        "soc-105-authenticpaper"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-105-authenticpaper",
+          "locator": "Abstract — tripartite conception and scale development",
+          "limitations": "Author university record and abstract; one operationalisation, not a test used or validated by this course."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Author university record and abstract; one operationalisation, not a test used or validated by this course. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Disclosure depends on decisions about situation, risks, timing and recipients, so choosing privacy is distinct from making a false claim.",
+      "source_ids": [
+        "soc-105-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-105-disclosure",
+          "locator": "The Process of Self-Disclosure; privacy/truth distinction is original course reasoning",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

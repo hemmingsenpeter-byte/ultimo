@@ -4,7 +4,7 @@
   "title": "Etiquette and presentation",
   "faculty": "SOC",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,12 @@
   ],
   "reading": [
     "soc-ref-5",
-    "soc-ref-6"
+    "soc-ref-6",
+    "soc-107-soc-intercultural",
+    "soc-107-normreview",
+    "soc-107-soc-warmth",
+    "soc-107-soc-access-events",
+    "soc-107-soc-nz-event-access"
   ],
   "competencies": [
     "SOC-107.L01",
@@ -39,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-intercultural",
+        "soc-107-normreview"
       ],
       "teaching_focus": "Contextual etiquette",
       "worked_example_brief": "Use a realistic fictional case involving contextual etiquette; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to event checklist.",
       "knowledge_check": "Explain contextual etiquette from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of contextual etiquette; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +67,16 @@
       ],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-warmth",
+        "soc-107-soc-access-events"
       ],
       "teaching_focus": "Presentation",
       "worked_example_brief": "Use a realistic fictional case involving presentation; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to event checklist.",
       "knowledge_check": "Explain presentation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of presentation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,16 @@
       ],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-access-events",
+        "soc-107-soc-nz-event-access"
       ],
       "teaching_focus": "Hosting",
       "worked_example_brief": "Use a realistic fictional case involving hosting; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to event checklist.",
       "knowledge_check": "Explain hosting from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of hosting; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +113,16 @@
       ],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-intercultural",
+        "soc-107-soc-nz-event-access"
       ],
       "teaching_focus": "Unfamiliar norms",
       "worked_example_brief": "Use a realistic fictional case involving unfamiliar norms; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to event checklist.",
       "knowledge_check": "Explain unfamiliar norms from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of unfamiliar norms; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

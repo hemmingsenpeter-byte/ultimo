@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Five email experiments found overconfidence in conveying tone, with sender egocentrism as a proposed explanation; this does not establish every message’s meaning.",
+      "source_ids": [
+        "soc-102-soc-email-cues"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-soc-email-cues",
+          "locator": "2005 PubMed Abstract — five experiments and Studies4–5",
+          "limitations": "Read PubMed abstract via web retrieval; five experiments and sender egocentrism; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read PubMed abstract via web retrieval; five experiments and sender egocentrism; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Behaviour can be attributed to internal or situational causes; impressions are interpretations rather than direct access to motives.",
+      "source_ids": [
+        "soc-102-perception"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-perception",
+          "locator": "Attribution and Interpretation — Attribution",
+          "limitations": "Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

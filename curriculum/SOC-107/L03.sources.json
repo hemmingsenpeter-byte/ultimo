@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "W3C planning guidance covers accessible venues/platforms, information, support arrangements and schedule design.",
+      "source_ids": [
+        "soc-107-soc-access-events"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-107-soc-access-events",
+          "locator": "Organizers: Planning the Event",
+          "limitations": "Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. "
+        }
+      ],
+      "verification": "Author read Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "MSD’s NZ checklists cover planning, arrival/venue, registration, accessible information and follow-up.",
+      "source_ids": [
+        "soc-107-soc-nz-event-access"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-107-soc-nz-event-access",
+          "locator": "Sections1–5 — Planning; Venue; Registration; Workshop presenters and facilitators; Accessible information",
+          "limitations": "Read MSD Planning, Registration form and pre-event information, Workshop presenters and facilitators and Accessible information checklists. "
+        }
+      ],
+      "verification": "Author read Read MSD Planning, Registration form and pre-event information, Workshop presenters and facilitators and Accessible information checklists. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

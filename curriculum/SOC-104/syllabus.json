@@ -4,7 +4,7 @@
   "title": "Social confidence",
   "faculty": "SOC",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,12 @@
   ],
   "reading": [
     "soc-ref-4",
-    "soc-ref-3"
+    "soc-ref-3",
+    "soc-104-efficacy",
+    "soc-104-socialanxiety",
+    "soc-104-soc-feedback",
+    "soc-104-men-debrief-review",
+    "soc-104-men-who-work"
   ],
   "competencies": [
     "SOC-104.L01",
@@ -39,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-efficacy",
+        "soc-104-socialanxiety"
       ],
       "teaching_focus": "Confidence versus skill",
       "worked_example_brief": "Use a realistic fictional case involving confidence versus skill; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to low-stakes practice plan.",
       "knowledge_check": "Explain confidence versus skill from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of confidence versus skill; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +67,16 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-efficacy",
+        "soc-104-socialanxiety"
       ],
       "teaching_focus": "Voluntary graded practice",
       "worked_example_brief": "Use a realistic fictional case involving voluntary graded practice; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to low-stakes practice plan.",
       "knowledge_check": "Explain voluntary graded practice from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of voluntary graded practice; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,16 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-soc-feedback",
+        "soc-104-men-debrief-review"
       ],
       "teaching_focus": "Feedback",
       "worked_example_brief": "Use a realistic fictional case involving feedback; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to low-stakes practice plan.",
       "knowledge_check": "Explain feedback from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of feedback; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +113,16 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-socialanxiety",
+        "soc-104-men-who-work"
       ],
       "teaching_focus": "Support needs",
       "worked_example_brief": "Use a realistic fictional case involving support needs; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to low-stakes practice plan.",
       "knowledge_check": "Explain support needs from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of support needs; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ Principle11 generally limits agency disclosure of personal information and provides specified grounds, including authorisation by the individual.",
+      "source_ids": [
+        "soc-108-soc-nz-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-108-soc-nz-disclosure",
+          "locator": "Information privacy principle11 — subsection1, especially1(c)",
+          "limitations": "Read Privacy Commissioner Principle 11 public explanation and grounds/exceptions. Not a legal ruling about an individual disclosure. "
+        }
+      ],
+      "verification": "Author read Read Privacy Commissioner Principle 11 public explanation and grounds/exceptions. Not a legal ruling about an individual disclosure. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The public-source ground includes a fairness/reasonableness condition; being publicly available is not an unlimited permission to circulate information.",
+      "source_ids": [
+        "soc-108-soc-nz-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-108-soc-nz-disclosure",
+          "locator": "Information privacy principle11 — subsection1(d); facts and other rules still matter",
+          "limitations": "Read Privacy Commissioner Principle 11 public explanation and grounds/exceptions. Not a legal ruling about an individual disclosure. "
+        }
+      ],
+      "verification": "Author read Read Privacy Commissioner Principle 11 public explanation and grounds/exceptions. Not a legal ruling about an individual disclosure. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

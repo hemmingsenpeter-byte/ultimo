@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Assertiveness involves clear direct expression while respecting others, supporting a bounded request rather than guilt-based pressure.",
+      "source_ids": [
+        "soc-108-emo-assertiveness"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-108-emo-assertiveness",
+          "locator": "Assertiveness — public overview",
+          "limitations": "Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. "
+        }
+      ],
+      "verification": "Author read Read CCI public overview defining clear/direct expression with respect for others; workbook therapy activities not used. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Disclosure choices depend on the situation, risks and recipient; familiarity does not automatically justify requesting private information.",
+      "source_ids": [
+        "soc-108-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-108-disclosure",
+          "locator": "The Process of Self-Disclosure",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

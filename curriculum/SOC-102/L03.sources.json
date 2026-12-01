@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Descriptive norms provide information about what is common; approval/obligation pathways are analytically different.",
+      "source_ids": [
+        "soc-102-normreview"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-normreview",
+          "locator": "Norms providing value-neutral information; Norms creating external obligations",
+          "limitations": "Overview across disciplines; normative definitions and pathways vary; does not validate a specific classroom intervention."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Overview across disciplines; normative definitions and pathways vary; does not validate a specific classroom intervention. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Explicit rules and informal group norms coordinate conduct and can be taught or reinforced through socialisation.",
+      "source_ids": [
+        "soc-102-groups"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-groups",
+          "locator": "Socializing Group Members",
+          "limitations": "Group concepts are context dependent; cohesion and conformity are not sufficient evidence of a sound decision."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Group concepts are context dependent; cohesion and conformity are not sufficient evidence of a sound decision. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

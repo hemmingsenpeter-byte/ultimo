@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The LinkedIn experiments varied recommended connections and found a nonlinear relation between tie strength and job transmission, with benefits only to a point.",
+      "source_ids": [
+        "soc-108-soc-weak-ties-causal"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-108-soc-weak-ties-causal",
+          "locator": "2022 indexed Abstract — randomised recommendation experiments and nonlinear result",
+          "limitations": "Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "The reported tie-strength effects differed by measurement and industry, limiting a universal prescription to seek the weakest possible ties.",
+      "source_ids": [
+        "soc-108-soc-weak-ties-causal"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-108-soc-weak-ties-causal",
+          "locator": "2022 indexed Abstract — mutual connections/interaction intensity and industry variation",
+          "limitations": "Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised. "
+        }
+      ],
+      "verification": "Author read Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",
+  "review_required": true
+}

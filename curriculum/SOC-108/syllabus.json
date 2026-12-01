@@ -4,7 +4,7 @@
   "title": "Networking",
   "faculty": "SOC",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "soc-ref-3",
-    "soc-ref-1"
+    "soc-ref-1",
+    "soc-108-soc-weak-ties-causal",
+    "soc-108-emo-assertiveness",
+    "soc-108-disclosure",
+    "soc-108-soc-nz-disclosure"
   ],
   "competencies": [
     "SOC-108.L01",
@@ -39,14 +43,15 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-soc-weak-ties-causal"
       ],
       "teaching_focus": "Reciprocal networks",
       "worked_example_brief": "Use a realistic fictional case involving reciprocal networks; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to ethical networking plan.",
       "knowledge_check": "Explain reciprocal networks from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reciprocal networks; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +65,16 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-emo-assertiveness",
+        "soc-108-disclosure"
       ],
       "teaching_focus": "Low-pressure requests",
       "worked_example_brief": "Use a realistic fictional case involving low-pressure requests; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to ethical networking plan.",
       "knowledge_check": "Explain low-pressure requests from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of low-pressure requests; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +88,15 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-soc-nz-disclosure"
       ],
       "teaching_focus": "Consent-based introductions",
       "worked_example_brief": "Use a realistic fictional case involving consent-based introductions; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to ethical networking plan.",
       "knowledge_check": "Explain consent-based introductions from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of consent-based introductions; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +110,16 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-soc-weak-ties-causal",
+        "soc-108-soc-nz-disclosure"
       ],
       "teaching_focus": "Follow-up",
       "worked_example_brief": "Use a realistic fictional case involving follow-up; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to ethical networking plan.",
       "knowledge_check": "Explain follow-up from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of follow-up; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

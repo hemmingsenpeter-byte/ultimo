@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Self-efficacy concerns perceived task capability and can differ from demonstrated capability.",
+      "source_ids": [
+        "soc-104-efficacy"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-104-efficacy",
+          "locator": "University research summary — self-efficacy definition; Author Abstract",
+          "limitations": "University research summary and author abstract; clinical historical study is not an authorised classroom therapy protocol."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; University research summary and author abstract; clinical historical study is not an authorised classroom therapy protocol. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Ordinary shyness or stress differs from a condition requiring professional assessment; quietness alone cannot establish a disorder.",
+      "source_ids": [
+        "soc-104-socialanxiety"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-104-socialanxiety",
+          "locator": "Is it normal stress or an anxiety disorder?; How is social anxiety disorder diagnosed?",
+          "limitations": "Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

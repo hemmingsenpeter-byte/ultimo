@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-102.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Clarifying questions and paraphrasing can test communicated meaning, with the speaker’s response supplying corrective information.",
+      "source_ids": [
+        "soc-102-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-listen",
+          "locator": "Active Listening Behaviors; Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Dispositional and situational attributions can produce different responses to the same behaviour, supporting explicit uncertainty before inquiry.",
+      "source_ids": [
+        "soc-102-perception"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-102-perception",
+          "locator": "Attribution and Interpretation — Attribution",
+          "limitations": "Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

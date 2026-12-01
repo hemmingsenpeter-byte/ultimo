@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "SOC-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Bandura’s theory identifies performance experience among sources of efficacy information; it does not validate this course’s original non-clinical practice sequence.",
+      "source_ids": [
+        "soc-104-efficacy"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-104-efficacy",
+          "locator": "Author Abstract — four sources of efficacy information",
+          "limitations": "University research summary and author abstract; clinical historical study is not an authorised classroom therapy protocol."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; University research summary and author abstract; clinical historical study is not an authorised classroom therapy protocol. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "NIMH describes qualified treatment for social anxiety; a classroom communication simulation is not equivalent to clinical care.",
+      "source_ids": [
+        "soc-104-socialanxiety"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-104-socialanxiety",
+          "locator": "How is social anxiety disorder treated?; Psychotherapy",
+          "limitations": "Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",
+  "review_required": true
+}

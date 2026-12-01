@@ -1,6 +1,6 @@
 # SOC-102 — Social awareness
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [SOC-101 — Conversation](../SOC-101/syllabus.md)
@@ -57,3 +57,20 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Social psychologist or experienced facilitator.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Ambiguous cues](L01.md): Explain ambiguous cues in the context of social awareness.
+- [L02 — Culture and context](L02.md): Compare and distinguish culture and context in the context of social awareness.
+- [L03 — Group norms](L03.md): Apply group norms in the context of social awareness.
+- [L04 — Clarifying questions](L04.md): Evaluate and justify decisions about clarifying questions in the context of social awareness.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `soc-102-soc-email-cues` — [Egocentrism over e-mail: can we communicate as well as we think?](https://pubmed.ncbi.nlm.nih.gov/16393025/)
+- `soc-102-perception` — [2.2 Perceiving Others](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/02%3A_Communication_and_Perception/2.02%3A_Perceiving_Others)
+- `soc-102-soc-intercultural` — [Measuring intercultural dialogue: a conceptual and technical framework](https://www.unesco.org/en/articles/measuring-intercultural-dialogue-conceptual-and-technical-framework)
+- `soc-102-culture` — [8.3 Intercultural Communication](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/08%3A_Culture_and_Communication/8.03%3A_Intercultural_Communication)
+- `soc-102-normreview` — [Mapping the Social-Norms Literature: An Overview of Reviews](https://pmc.ncbi.nlm.nih.gov/articles/PMC6970459/)
+- `soc-102-groups` — [13.3 Small Group Dynamics](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/13%3A_Small_Group_Communication/13.03%3A_Small_Group_Dynamics)
+- `soc-102-listen` — [5.3 Improving Listening Competence](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence)
