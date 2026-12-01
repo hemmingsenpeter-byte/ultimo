@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-110.L01",
+  "status": "draft",
+  "competency": "BUS-110.L01",
+  "questions": [
+    {
+      "id": "BUS-110.L01.Q1",
+      "competency": "BUS-110.L01",
+      "prompt": "What does a structure arrange?",
+      "answer": "Work, responsibilities and relationships, including how people coordinate and report.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Work, responsibilities and relationships, including how people coordinate and report."
+    },
+    {
+      "id": "BUS-110.L01.Q2",
+      "competency": "BUS-110.L01",
+      "prompt": "Why can functional grouping create a problem?",
+      "answer": "Expertise may become separated across handoffs, requiring deliberate coordination.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Expertise may become separated across handoffs, requiring deliberate coordination."
+    },
+    {
+      "id": "BUS-110.L01.Q3",
+      "competency": "BUS-110.L01",
+      "prompt": "What challenge can a matrix create?",
+      "answer": "Dual priorities or reporting can produce conflicting instructions unless decision and escalation rights are clear.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Dual priorities or reporting can produce conflicting instructions unless decision and escalation rights are clear."
+    },
+    {
+      "id": "BUS-110.L01.Q4",
+      "competency": "BUS-110.L01",
+      "prompt": "Why is a chart insufficient?",
+      "answer": "It does not itself provide capacity, skills, information or the actual handoff process.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It does not itself provide capacity, skills, information or the actual handoff process."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Explains structure options and their contextual trade-offs and links the chosen grouping to actual work dependencies and capacity.",
+    "transfer": "Propose two structures for a new fictional service, describe their trade-offs and select one with a text chart and a critical handoff. Identify one informal relationship the formal chart does not capture.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

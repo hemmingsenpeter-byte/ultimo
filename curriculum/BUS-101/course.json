@@ -1,0 +1,45 @@
+{
+  "id": "BUS-101",
+  "title": "Career design",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-101"
+  ],
+  "competencies": [
+    "BUS-101.L01",
+    "BUS-101.L02",
+    "BUS-101.L03",
+    "BUS-101.L04"
+  ],
+  "reading": [
+    "bus-ref-6",
+    "bus-ref-1",
+    "bus-101-career",
+    "bus-101-careerplan"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Skills and constraints",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Role research",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Career experiments",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Development plan",
+      "path": "L04.md"
+    }
+  ]
+}

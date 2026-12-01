@@ -1,6 +1,6 @@
 # BUS-101 — Career design
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [INT-101 — Learning how to learn](../INT-101/syllabus.md)
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Skills and constraints](L01.md): Explain skills and constraints in the context of career design.
+- [L02 — Role research](L02.md): Compare and distinguish role research in the context of career design.
+- [L03 — Career experiments](L03.md): Apply career experiments in the context of career design.
+- [L04 — Development plan](L04.md): Evaluate and justify decisions about development plan in the context of career design.
+
+See [capstone and observable rubric](assessment.md).

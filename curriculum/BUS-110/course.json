@@ -1,0 +1,48 @@
+{
+  "id": "BUS-110",
+  "title": "Organisational design",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-106",
+    "LEA-102"
+  ],
+  "competencies": [
+    "BUS-110.L01",
+    "BUS-110.L02",
+    "BUS-110.L03",
+    "BUS-110.L04"
+  ],
+  "reading": [
+    "bus-ref-3",
+    "bus-ref-4",
+    "bus-110-structure",
+    "bus-110-authority",
+    "bus-110-privacy5",
+    "bus-110-strategyeval"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Organisation structures",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Decision rights",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Coordination",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Accountability",
+      "path": "L04.md"
+    }
+  ]
+}

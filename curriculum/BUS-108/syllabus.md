@@ -1,6 +1,6 @@
 # BUS-108 — AI and automation
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BUS-104 — Digital literacy](../BUS-104/syllabus.md)
@@ -58,3 +58,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Automation versus AI](L01.md): Explain automation versus AI in the context of ai and automation.
+- [L02 — Data boundaries](L02.md): Compare and distinguish data boundaries in the context of ai and automation.
+- [L03 — Human review and evals](L03.md): Apply human review and evals in the context of ai and automation.
+- [L04 — Build buy fallback](L04.md): Evaluate and justify decisions about build buy fallback in the context of ai and automation.
+
+See [capstone and observable rubric](assessment.md).

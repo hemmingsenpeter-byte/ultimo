@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-109.L01",
+  "status": "draft",
+  "competency": "BUS-109.L01",
+  "questions": [
+    {
+      "id": "BUS-109.L01.Q1",
+      "competency": "BUS-109.L01",
+      "prompt": "Why is “grow faster” not a diagnosis?",
+      "answer": "It states a desired outcome without explaining the challenge or mechanism that must be addressed.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It states a desired outcome without explaining the challenge or mechanism that must be addressed."
+    },
+    {
+      "id": "BUS-109.L01.Q2",
+      "competency": "BUS-109.L01",
+      "prompt": "Can one symptom have several causes?",
+      "answer": "Yes. Evidence is needed to distinguish low awareness, poor fit, capacity and other mechanisms.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Evidence is needed to distinguish low awareness, poor fit, capacity and other mechanisms."
+    },
+    {
+      "id": "BUS-109.L01.Q3",
+      "competency": "BUS-109.L01",
+      "prompt": "What makes a diagnosis useful?",
+      "answer": "It identifies a consequential challenge clearly enough to guide and coordinate choices.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It identifies a consequential challenge clearly enough to guide and coordinate choices."
+    },
+    {
+      "id": "BUS-109.L01.Q4",
+      "competency": "BUS-109.L01",
+      "prompt": "Why name disconfirming evidence?",
+      "answer": "It makes uncertainty actionable and reduces attachment to a convenient but unsupported story.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It makes uncertainty actionable and reduces attachment to a convenient but unsupported story."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes ambition and symptom from an explanatory diagnosis, connects capabilities with external conditions and identifies evidence that could change the account.",
+    "transfer": "Write a strategic diagnosis for a different fictional service using a symptom, two plausible causes, internal and external conditions and a disconfirming observation.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

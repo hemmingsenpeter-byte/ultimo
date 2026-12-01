@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-102.L04",
+  "status": "draft",
+  "competency": "BUS-102.L04",
+  "questions": [
+    {
+      "id": "BUS-102.L04.Q1",
+      "competency": "BUS-102.L04",
+      "prompt": "What must be defined before unit economics?",
+      "answer": "The unit and cost scope; an order, customer and hour are not interchangeable.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The unit and cost scope; an order, customer and hour are not interchangeable."
+    },
+    {
+      "id": "BUS-102.L04.Q2",
+      "competency": "BUS-102.L04",
+      "prompt": "What is simplified break-even when contribution is positive?",
+      "answer": "Fixed costs divided by contribution per unit, under the stated linear assumptions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Fixed costs divided by contribution per unit, under the stated linear assumptions."
+    },
+    {
+      "id": "BUS-102.L04.Q3",
+      "competency": "BUS-102.L04",
+      "prompt": "Does positive contribution guarantee profit?",
+      "answer": "No. Volume may be insufficient to cover fixed and other costs, and cash or capacity may be constrained.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Volume may be insufficient to cover fixed and other costs, and cash or capacity may be constrained."
+    },
+    {
+      "id": "BUS-102.L04.Q4",
+      "competency": "BUS-102.L04",
+      "prompt": "What does sensitivity analysis show?",
+      "answer": "How a result changes when assumptions change; it is not a forecast or personalised investment recommendation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: How a result changes when assumptions change; it is not a forecast or personalised investment recommendation."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Defines the unit, computes contribution and break-even correctly, tests an assumption and states demand, capacity and excluded-cost limitations.",
+    "transfer": "Build a unit-economics table for a new fictional offering with base, lower-price and higher-cost cases. Include capacity and explain which assumption most needs evidence before any real commitment.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

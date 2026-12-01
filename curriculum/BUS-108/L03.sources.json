@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NIST calls for defined human-AI oversight roles and evaluation of validity, safety, privacy and fairness.",
+      "source_ids": [
+        "bus-108-airmfpdf"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-airmfpdf",
+          "locator": "Table 1, GOVERN 3.2, p. 23; Table 3, MEASURE 2.5–2.11, pp. 29–30",
+          "limitations": "Voluntary framework, not proof that a small test suite establishes compliance or safety."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "NZ OPC guidance identifies human review before action as a way to mitigate inaccurate or biased output risks.",
+      "source_ids": [
+        "bus-108-ai"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-ai",
+          "locator": "Ensure human review prior to acting",
+          "limitations": "Human review can mitigate risk; it is not a guarantee."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

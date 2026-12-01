@@ -1,0 +1,47 @@
+{
+  "id": "BUS-104",
+  "title": "Digital literacy",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "BUS-104.L01",
+    "BUS-104.L02",
+    "BUS-104.L03",
+    "BUS-104.L04"
+  ],
+  "reading": [
+    "bus-ref-1",
+    "bus-ref-8",
+    "bus-104-networks",
+    "bus-104-toolselection",
+    "bus-104-privacy1",
+    "bus-104-privacy5",
+    "bus-104-privacy9",
+    "bus-104-filepaths"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Files networks and data",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Digital tools",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Access and privacy",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Reproducible workflow",
+      "path": "L04.md"
+    }
+  ]
+}

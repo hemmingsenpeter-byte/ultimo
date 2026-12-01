@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-109.L04",
+  "status": "draft",
+  "competency": "BUS-109.L04",
+  "questions": [
+    {
+      "id": "BUS-109.L04.Q1",
+      "competency": "BUS-109.L04",
+      "prompt": "Why use several scenarios?",
+      "answer": "They reveal dependence on assumptions that a single optimistic projection can hide.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They reveal dependence on assumptions that a single optimistic projection can hide."
+    },
+    {
+      "id": "BUS-109.L04.Q2",
+      "competency": "BUS-109.L04",
+      "prompt": "Does a scenario state probability?",
+      "answer": "No. It describes a possible condition; likelihood needs separate evidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It describes a possible condition; likelihood needs separate evidence."
+    },
+    {
+      "id": "BUS-109.L04.Q3",
+      "competency": "BUS-109.L04",
+      "prompt": "Why ignore sunk costs in the next commitment?",
+      "answer": "Past spending cannot be recovered by making an otherwise unjustified future decision.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Past spending cannot be recovered by making an otherwise unjustified future decision."
+    },
+    {
+      "id": "BUS-109.L04.Q4",
+      "competency": "BUS-109.L04",
+      "prompt": "Can profit override a consent or honesty boundary?",
+      "answer": "No. Financial attractiveness does not justify coercion, deception or inappropriate data use.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Financial attractiveness does not justify coercion, deception or inappropriate data use."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Calculates a downside transparently, separates uncertainty from invented probability and integrates ethical boundaries and an actionable review trigger.",
+    "transfer": "Write a risk section for a new fictional strategy with three assumptions, two downside scenarios, affected stakeholders, a non-negotiable boundary and an explicit continue/revise/stop decision rule.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

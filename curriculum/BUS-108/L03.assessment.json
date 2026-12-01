@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L03",
+  "status": "draft",
+  "competency": "BUS-108.L03",
+  "questions": [
+    {
+      "id": "BUS-108.L03.Q1",
+      "competency": "BUS-108.L03",
+      "prompt": "Why test refusal or escalation?",
+      "answer": "A safe bounded system must recognise cases where it lacks information or authority, rather than answer every input.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A safe bounded system must recognise cases where it lacks information or authority, rather than answer every input."
+    },
+    {
+      "id": "BUS-108.L03.Q2",
+      "competency": "BUS-108.L03",
+      "prompt": "What makes human review meaningful?",
+      "answer": "Relevant expertise, source access, time and authority to stop or correct the action.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Relevant expertise, source access, time and authority to stop or correct the action."
+    },
+    {
+      "id": "BUS-108.L03.Q3",
+      "competency": "BUS-108.L03",
+      "prompt": "Can an average score hide a blocker?",
+      "answer": "Yes. A serious privacy or unauthorised-action failure must be assessed separately.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. A serious privacy or unauthorised-action failure must be assessed separately."
+    },
+    {
+      "id": "BUS-108.L03.Q4",
+      "competency": "BUS-108.L03",
+      "prompt": "When should evaluation be revisited?",
+      "answer": "After relevant model, prompt, data, tool or workflow changes and when new failures appear.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: After relevant model, prompt, data, tool or workflow changes and when new failures appear."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Defines task-relevant evaluations and serious failures, gives human review meaningful authority and avoids interpreting test success as complete safety or competence.",
+    "transfer": "Create an eight-case evaluation sheet for a different fictional workflow, with expected behaviours, severity, reviewer checklist and a retest trigger. Include at least two cases where escalation is the correct outcome.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

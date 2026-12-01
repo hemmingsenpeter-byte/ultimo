@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-107.L01",
+  "status": "draft",
+  "competency": "BUS-107.L01",
+  "questions": [
+    {
+      "id": "BUS-107.L01.Q1",
+      "competency": "BUS-107.L01",
+      "prompt": "Why avoid “build an app” as the problem?",
+      "answer": "It selects a solution before establishing the user’s task and barrier.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It selects a solution before establishing the user’s task and barrier."
+    },
+    {
+      "id": "BUS-107.L01.Q2",
+      "competency": "BUS-107.L01",
+      "prompt": "Is a pause proof of confusion?",
+      "answer": "No. It is an observation that may have several explanations.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It is an observation that may have several explanations."
+    },
+    {
+      "id": "BUS-107.L01.Q3",
+      "competency": "BUS-107.L01",
+      "prompt": "Why consider the wider journey?",
+      "answer": "A screen problem may originate in staff processes or information outside the interface.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A screen problem may originate in staff processes or information outside the interface."
+    },
+    {
+      "id": "BUS-107.L01.Q4",
+      "competency": "BUS-107.L01",
+      "prompt": "What makes a frame testable?",
+      "answer": "It specifies the user, task, barrier and consequence and identifies evidence that could challenge it.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It specifies the user, task, barrier and consequence and identifies evidence that could challenge it."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Frames a user task and evidenced barrier independently of a chosen solution, distinguishes observation from inference and states a decision-relevant unknown.",
+    "transfer": "Write a problem frame for a fictional equipment-return service using three labelled observations, one interpretation and two possible response types. Include an access constraint and a question that could disconfirm your diagnosis.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

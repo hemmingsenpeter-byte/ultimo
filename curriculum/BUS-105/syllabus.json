@@ -4,7 +4,7 @@
   "title": "Marketing",
   "faculty": "BUS",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,12 @@
   ],
   "reading": [
     "bus-ref-7",
-    "bus-ref-1"
+    "bus-ref-1",
+    "bus-105-position",
+    "bus-105-metrics",
+    "bus-105-research",
+    "bus-105-profit",
+    "bus-105-marketingethics"
   ],
   "competencies": [
     "BUS-105.L01",
@@ -39,14 +44,15 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-7",
-        "bus-ref-1"
+        "bus-ref-1",
+        "bus-105-position"
       ],
       "teaching_focus": "Audience and positioning",
       "worked_example_brief": "Use a realistic fictional case involving audience and positioning; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to campaign test brief.",
       "knowledge_check": "Explain audience and positioning from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of audience and positioning; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "bus-ref-7",
-        "bus-ref-1"
+        "bus-ref-1",
+        "bus-105-metrics",
+        "bus-105-research"
       ],
       "teaching_focus": "Acquisition channels",
       "worked_example_brief": "Use a realistic fictional case involving acquisition channels; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to campaign test brief.",
       "knowledge_check": "Explain acquisition channels from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of acquisition channels; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "bus-ref-7",
-        "bus-ref-1"
+        "bus-ref-1",
+        "bus-105-metrics",
+        "bus-105-profit"
       ],
       "teaching_focus": "Funnel metrics",
       "worked_example_brief": "Use a realistic fictional case involving funnel metrics; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to campaign test brief.",
       "knowledge_check": "Explain funnel metrics from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of funnel metrics; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "bus-ref-7",
-        "bus-ref-1"
+        "bus-ref-1",
+        "bus-105-research",
+        "bus-105-marketingethics"
       ],
       "teaching_focus": "Marketing experiments",
       "worked_example_brief": "Use a realistic fictional case involving marketing experiments; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to campaign test brief.",
       "knowledge_check": "Explain marketing experiments from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of marketing experiments; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

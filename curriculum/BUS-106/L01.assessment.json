@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-106.L01",
+  "status": "draft",
+  "competency": "BUS-106.L01",
+  "questions": [
+    {
+      "id": "BUS-106.L01.Q1",
+      "competency": "BUS-106.L01",
+      "prompt": "How does a process map differ from an organisation chart?",
+      "answer": "It follows work and decisions through time, rather than primarily showing reporting relationships.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It follows work and decisions through time, rather than primarily showing reporting relationships."
+    },
+    {
+      "id": "BUS-106.L01.Q2",
+      "competency": "BUS-106.L01",
+      "prompt": "Why define boundaries?",
+      "answer": "They determine what delays and outcomes the map can legitimately explain.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They determine what delays and outcomes the map can legitimately explain."
+    },
+    {
+      "id": "BUS-106.L01.Q3",
+      "competency": "BUS-106.L01",
+      "prompt": "Why include rework?",
+      "answer": "It consumes time and resources that a simple ideal sequence would hide.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It consumes time and resources that a simple ideal sequence would hide."
+    },
+    {
+      "id": "BUS-106.L01.Q4",
+      "competency": "BUS-106.L01",
+      "prompt": "What should happen to missing information?",
+      "answer": "A defined clarification or exception route should handle it rather than guessing or pretending the case is complete.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A defined clarification or exception route should handle it rather than guessing or pretending the case is complete."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Defines process boundaries, shows decisions and exceptions and identifies the information and owner at a consequential handoff.",
+    "transfer": "Produce a text process map for a different fictional service. Trace a normal case and an exception, identify a handoff risk and state which parts are observed case assumptions rather than verified workplace facts.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

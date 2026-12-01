@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-101.L03",
+  "status": "draft",
+  "competency": "BUS-101.L03",
+  "questions": [
+    {
+      "id": "BUS-101.L03.Q1",
+      "competency": "BUS-101.L03",
+      "prompt": "What distinguishes an experiment from general exploration?",
+      "answer": "It tests a specific uncertainty with a planned observable signal and a next decision.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It tests a specific uncertainty with a planned observable signal and a next decision."
+    },
+    {
+      "id": "BUS-101.L03.Q2",
+      "competency": "BUS-101.L03",
+      "prompt": "Can an unsuccessful trial be useful?",
+      "answer": "Yes. It can reveal a mismatch or a skill gap before a larger commitment.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. It can reveal a mismatch or a skill gap before a larger commitment."
+    },
+    {
+      "id": "BUS-101.L03.Q3",
+      "competency": "BUS-101.L03",
+      "prompt": "Why use synthetic records?",
+      "answer": "They permit realistic practice without exposing private customer or employer information.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They permit realistic practice without exposing private customer or employer information."
+    },
+    {
+      "id": "BUS-101.L03.Q4",
+      "competency": "BUS-101.L03",
+      "prompt": "What can a short simulation not establish?",
+      "answer": "It cannot reproduce all workplace conditions or certify professional ability.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It cannot reproduce all workplace conditions or certify professional ability."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Aligns a safe bounded activity with a specific uncertainty and uses both favourable and unfavourable evidence without claiming job competence from a simulation.",
+    "transfer": "Propose two experiments for different fictional career options. Include the uncertainty, materials, time limit, success and stop conditions, limitations and a next decision under mixed results.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

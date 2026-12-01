@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-107.L03",
+  "status": "draft",
+  "competency": "BUS-107.L03",
+  "questions": [
+    {
+      "id": "BUS-107.L03.Q1",
+      "competency": "BUS-107.L03",
+      "prompt": "Why avoid naming the button in the task?",
+      "answer": "It gives away the path and prevents testing whether the design supports discovery.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It gives away the path and prevents testing whether the design supports discovery."
+    },
+    {
+      "id": "BUS-107.L03.Q2",
+      "competency": "BUS-107.L03",
+      "prompt": "What is the test’s object?",
+      "answer": "The design and task interaction, not a judgement of the participant’s worth or intelligence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The design and task interaction, not a judgement of the participant’s worth or intelligence."
+    },
+    {
+      "id": "BUS-107.L03.Q3",
+      "competency": "BUS-107.L03",
+      "prompt": "Why separate observations from interpretations?",
+      "answer": "It preserves what actually happened and allows alternative explanations to be considered.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It preserves what actually happened and allows alternative explanations to be considered."
+    },
+    {
+      "id": "BUS-107.L03.Q4",
+      "competency": "BUS-107.L03",
+      "prompt": "Can a solo walkthrough be reported as user research?",
+      "answer": "No. It can be useful practice but must be labelled a simulation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It can be useful practice but must be labelled a simulation."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses non-leading tasks and consent, records actual evidence separately from inference and states the limits of small or simulated testing.",
+    "transfer": "Prepare a fictional three-task usability session with synthetic records, neutral prompts, an accessible format, consent wording and a table separating observations, interpretations and unresolved questions.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

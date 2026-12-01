@@ -1,6 +1,6 @@
 # BUS-109 — Entrepreneurship and strategy
 
-Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BUS-105 — Marketing](../BUS-105/syllabus.md)
@@ -58,3 +58,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Strategic diagnosis](L01.md): Explain strategic diagnosis in the context of entrepreneurship and strategy.
+- [L02 — Competitive options](L02.md): Compare and distinguish competitive options in the context of entrepreneurship and strategy.
+- [L03 — Coherent actions](L03.md): Apply coherent actions in the context of entrepreneurship and strategy.
+- [L04 — Ethical and financial risks](L04.md): Evaluate and justify decisions about ethical and financial risks in the context of entrepreneurship and strategy.
+
+See [capstone and observable rubric](assessment.md).

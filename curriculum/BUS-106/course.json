@@ -1,0 +1,48 @@
+{
+  "id": "BUS-106",
+  "title": "Operations",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-102",
+    "INT-106"
+  ],
+  "competencies": [
+    "BUS-106.L01",
+    "BUS-106.L02",
+    "BUS-106.L03",
+    "BUS-106.L04"
+  ],
+  "reading": [
+    "bus-ref-3",
+    "bus-ref-4",
+    "bus-106-operations",
+    "bus-106-control",
+    "bus-106-privacy5",
+    "bus-106-strategyeval"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Process mapping",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Capacity and throughput",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Controls",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Improvement metrics",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-103.L02",
+  "status": "draft",
+  "competency": "BUS-103.L02",
+  "questions": [
+    {
+      "id": "BUS-103.L02.Q1",
+      "competency": "BUS-103.L02",
+      "prompt": "How does a leading question weaken discovery?",
+      "answer": "It encourages the desired response instead of revealing the customer’s actual situation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It encourages the desired response instead of revealing the customer’s actual situation."
+    },
+    {
+      "id": "BUS-103.L02.Q2",
+      "competency": "BUS-103.L02",
+      "prompt": "Does an optional field automatically justify collection?",
+      "answer": "No. Relevance, necessity and the applicable lawful purpose still matter.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Relevance, necessity and the applicable lawful purpose still matter."
+    },
+    {
+      "id": "BUS-103.L02.Q3",
+      "competency": "BUS-103.L02",
+      "prompt": "Why ask for functional needs rather than diagnoses?",
+      "answer": "The product-fit task often needs an access requirement, not intimate medical information.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The product-fit task often needs an access requirement, not intimate medical information."
+    },
+    {
+      "id": "BUS-103.L02.Q4",
+      "competency": "BUS-103.L02",
+      "prompt": "Does consent to discovery authorise repeated marketing?",
+      "answer": "No. The permitted purpose and contact preference need to be clear; do not infer unlimited permission.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The permitted purpose and contact preference need to be clear; do not infer unlimited permission."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses non-leading consented questions, minimises personal information and checks understanding without treating a conversation as blanket permission for future contact.",
+    "transfer": "Design a fictional discovery form with five fields, a plain-language purpose, a refusal route and a retention-review question. Mark why each field is needed and remove one tempting but irrelevant field.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

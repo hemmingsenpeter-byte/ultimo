@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-104.L01",
+  "status": "draft",
+  "competency": "BUS-104.L01",
+  "questions": [
+    {
+      "id": "BUS-104.L01.Q1",
+      "competency": "BUS-104.L01",
+      "prompt": "Does changing an extension convert a file?",
+      "answer": "No. The representation must actually be converted by an appropriate process.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The representation must actually be converted by an appropriate process."
+    },
+    {
+      "id": "BUS-104.L01.Q2",
+      "competency": "BUS-104.L01",
+      "prompt": "Is a link the same as a copy?",
+      "answer": "No. It points to a target, which may be shared and may change.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It points to a target, which may be shared and may change."
+    },
+    {
+      "id": "BUS-104.L01.Q3",
+      "competency": "BUS-104.L01",
+      "prompt": "What does a network permit?",
+      "answer": "Communication between connected devices or services, subject to their access and availability conditions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Communication between connected devices or services, subject to their access and availability conditions."
+    },
+    {
+      "id": "BUS-104.L01.Q4",
+      "competency": "BUS-104.L01",
+      "prompt": "Why is sync not a complete recovery plan?",
+      "answer": "Unwanted changes or deletions can propagate; recovery requires a separate suitable version or backup process.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Unwanted changes or deletions can propagate; recovery requires a separate suitable version or backup process."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes content, format, location and link, explains local versus shared changes and identifies a recovery or stale-copy risk.",
+    "transfer": "Draw a text map for a fictional team’s master file, link and exported copy. Label format, location, owner, access conditions and the risk of confusing each item with another.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

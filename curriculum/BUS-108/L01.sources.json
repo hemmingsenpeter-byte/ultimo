@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NIST describes AI systems as machine-based systems generating outputs such as predictions, recommendations or decisions with varying autonomy.",
+      "source_ids": [
+        "bus-108-airmfpdf"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-airmfpdf",
+          "locator": "Executive Summary, p. 1 — definition of AI system",
+          "limitations": "Voluntary risk framework definition; the deterministic/AI comparison is an original instructional distinction."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "NZ OPC guidance asks agencies to consider whether generative AI is necessary and proportionate or an alternative is appropriate.",
+      "source_ids": [
+        "bus-108-ai"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-ai",
+          "locator": "Review whether a generative AI tool is necessary and proportionate",
+          "limitations": "Official NZ public guidance, not approval of a particular tool."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-109.L03",
+  "status": "draft",
+  "competency": "BUS-109.L03",
+  "questions": [
+    {
+      "id": "BUS-109.L03.Q1",
+      "competency": "BUS-109.L03",
+      "prompt": "What makes actions coherent?",
+      "answer": "They reinforce the chosen approach and one another rather than compete with or undermine the central promise.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They reinforce the chosen approach and one another rather than compete with or undermine the central promise."
+    },
+    {
+      "id": "BUS-109.L03.Q2",
+      "competency": "BUS-109.L03",
+      "prompt": "Why show dependencies?",
+      "answer": "An action may fail unless another capability, input or decision is available first.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: An action may fail unless another capability, input or decision is available first."
+    },
+    {
+      "id": "BUS-109.L03.Q3",
+      "competency": "BUS-109.L03",
+      "prompt": "Does activity completion prove strategic success?",
+      "answer": "No. The intended customer or operational effect must also be checked.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The intended customer or operational effect must also be checked."
+    },
+    {
+      "id": "BUS-109.L03.Q4",
+      "competency": "BUS-109.L03",
+      "prompt": "What should happen to a contradictory project?",
+      "answer": "Revise, postpone or reject it, or explicitly reconsider the strategy rather than hide the conflict.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Revise, postpone or reject it, or explicitly reconsider the strategy rather than hide the conflict."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Links actions to the diagnosis and chosen option, exposes resource dependencies and contradictions and assigns useful measures and decision ownership.",
+    "transfer": "Create a six-action plan for a different fictional strategy. Draw dependencies in text, identify one tempting contradictory action and define a measure and owner for the three most important actions.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

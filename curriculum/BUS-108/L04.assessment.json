@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L04",
+  "status": "draft",
+  "competency": "BUS-108.L04",
+  "questions": [
+    {
+      "id": "BUS-108.L04.Q1",
+      "competency": "BUS-108.L04",
+      "prompt": "What does build cost include beyond coding?",
+      "answer": "Maintenance, security, operations, evaluation, support and staff continuity.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Maintenance, security, operations, evaluation, support and staff continuity."
+    },
+    {
+      "id": "BUS-108.L04.Q2",
+      "competency": "BUS-108.L04",
+      "prompt": "Why inspect an exit route before buying?",
+      "answer": "It checks whether the organisation can retain usable data and replace a dependency.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It checks whether the organisation can retain usable data and replace a dependency."
+    },
+    {
+      "id": "BUS-108.L04.Q3",
+      "competency": "BUS-108.L04",
+      "prompt": "What makes a fallback credible?",
+      "answer": "It remains accessible and workable under the failure scenario and has a named owner.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It remains accessible and workable under the failure scenario and has a named owner."
+    },
+    {
+      "id": "BUS-108.L04.Q4",
+      "competency": "BUS-108.L04",
+      "prompt": "When can manual handling be preferable?",
+      "answer": "When volume and risk make a simple authorised process more proportionate than building or buying automation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When volume and risk make a simple authorised process more proportionate than building or buying automation."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Compares lifecycle obligations and control, verifies a feasible exit/fallback in simulation and defines when to pause rather than act on uncertain output.",
+    "transfer": "Write a build/buy/manual decision memo for a new fictional workflow, with shared criteria, a no-deploy condition, exit plan and a fallback walkthrough for one outage and one unsafe-output event.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

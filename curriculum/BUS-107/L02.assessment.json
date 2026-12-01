@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-107.L02",
+  "status": "draft",
+  "competency": "BUS-107.L02",
+  "questions": [
+    {
+      "id": "BUS-107.L02.Q1",
+      "competency": "BUS-107.L02",
+      "prompt": "What is a prototype for?",
+      "answer": "To answer a design or feasibility question through a representation, not necessarily to become the final product.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: To answer a design or feasibility question through a representation, not necessarily to become the final product."
+    },
+    {
+      "id": "BUS-107.L02.Q2",
+      "competency": "BUS-107.L02",
+      "prompt": "Does visual polish imply working behaviour?",
+      "answer": "No. Appearance, interaction and underlying systems can have different fidelity.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Appearance, interaction and underlying systems can have different fidelity."
+    },
+    {
+      "id": "BUS-107.L02.Q3",
+      "competency": "BUS-107.L02",
+      "prompt": "Why label simulation status?",
+      "answer": "Participants must not mistake invented data or confirmations for real service actions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Participants must not mistake invented data or confirmations for real service actions."
+    },
+    {
+      "id": "BUS-107.L02.Q4",
+      "competency": "BUS-107.L02",
+      "prompt": "When should a prototype be discarded?",
+      "answer": "When evidence rejects its assumptions or another approach is more useful; prior effort alone is not a reason to retain it.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When evidence rejects its assumptions or another approach is more useful; prior effort alone is not a reason to retain it."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Selects prototype fidelity to match a learning question, makes alternatives inspectable and distinguishes a test representation from a production service.",
+    "transfer": "Describe two low-cost prototypes for a new fictional service question. Include a text alternative, synthetic data, a participant task and a statement of what each version cannot establish.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

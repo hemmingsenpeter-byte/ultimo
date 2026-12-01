@@ -4872,5 +4872,485 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "bus-101-career",
+    "title": "12.2 Your Map to Success: The Career Planning Cycle - College Success | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/college-success/pages/12-2-your-map-to-success-the-career-planning-cycle",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-101-careerplan",
+    "title": "4.3 Making a Plan - College Success | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/college-success/pages/4-3-making-a-plan",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-102-breakeven",
+    "title": "3.2 Calculate a Break-Even Point in Units and Dollars - Principles of Accounting, Volume 2: Managerial Accounting | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-102-operations",
+    "title": "10.1 Production and Operations Management—An Overview - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/10-1-production-and-operations-management-an-overview",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-102-profit",
+    "title": "1.1 The Nature of Business - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/1-1-the-nature-of-business",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-102-value",
+    "title": "11.1 The Marketing Concept - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/11-1-the-marketing-concept",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-103-marketingethics",
+    "title": "2.5 Ethical Issues in Developing a Marketing Strategy - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/2-5-ethical-issues-in-developing-a-marketing-strategy",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-103-privacy1",
+    "title": "Office of the Privacy Commissioner | Principle 1 - Purpose for collection of personal information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/1/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-103-sales",
+    "title": "15.3 Steps in the Personal Selling Process - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-103-value",
+    "title": "11.1 The Marketing Concept - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/11-1-the-marketing-concept",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-104-filepaths",
+    "title": "Dealing with files - Learn web development | MDN",
+    "authors": [
+      "MDN contributors"
+    ],
+    "type": "resource",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-104-networks",
+    "title": "13.2 Linking Up: Computer Networks - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/13-2-linking-up-computer-networks",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-104-privacy1",
+    "title": "Office of the Privacy Commissioner | Principle 1 - Purpose for collection of personal information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/1/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-104-privacy5",
+    "title": "Office of the Privacy Commissioner | Principle 5 - Storage and security of information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/5/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-104-privacy9",
+    "title": "Office of the Privacy Commissioner | Principle 9 - Retention of personal information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/9/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-104-toolselection",
+    "title": "Choosing technology: an introduction - Service Manual - GOV.UK",
+    "type": "resource",
+    "url": "https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-105-marketingethics",
+    "title": "2.5 Ethical Issues in Developing a Marketing Strategy - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/2-5-ethical-issues-in-developing-a-marketing-strategy",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-105-metrics",
+    "title": "2.4 Marketing Plan Progress Using Metrics - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/2-4-marketing-plan-progress-using-metrics",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-105-position",
+    "title": "5.6 Product Positioning - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-105-profit",
+    "title": "1.1 The Nature of Business - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/1-1-the-nature-of-business",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-105-research",
+    "title": "6.3 Steps in a Successful Marketing Research Plan - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/6-3-steps-in-a-successful-marketing-research-plan",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-106-control",
+    "title": "10.6 Looking for a Better Way: Improving Production and Operations - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/10-6-looking-for-a-better-way-improving-production-and-operations",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-106-operations",
+    "title": "10.1 Production and Operations Management—An Overview - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/10-1-production-and-operations-management-an-overview",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-106-privacy5",
+    "title": "Office of the Privacy Commissioner | Principle 5 - Storage and security of information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/5/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-106-strategyeval",
+    "title": "9.6 Measuring and Evaluating Strategic Performance - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-6-measuring-and-evaluating-strategic-performance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-107-govalpha",
+    "title": "How the alpha phase works - Service Manual - GOV.UK",
+    "type": "resource",
+    "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-107-govresearch",
+    "title": "Using moderated usability testing - Service Manual - GOV.UK",
+    "type": "resource",
+    "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-107-product",
+    "title": "11.1 Avoiding the “Field of Dreams” Approach - Entrepreneurship | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/entrepreneurship/pages/11-1-avoiding-the-field-of-dreams-approach",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-108-ai",
+    "title": "Office of the Privacy Commissioner | Generative Artificial Intelligence",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/generative-artificial-intelligence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-108-airmfpdf",
+    "title": "NIST AI Risk Management Framework (AI RMF 1.0), 2023",
+    "authors": [
+      "National Institute of Standards and Technology"
+    ],
+    "type": "resource",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-108-privacy1",
+    "title": "Office of the Privacy Commissioner | Principle 1 - Purpose for collection of personal information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/1/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-108-toolselection",
+    "title": "Choosing technology: an introduction - Service Manual - GOV.UK",
+    "type": "resource",
+    "url": "https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-109-breakeven",
+    "title": "3.2 Calculate a Break-Even Point in Units and Dollars - Principles of Accounting, Volume 2: Managerial Accounting | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-109-marketingethics",
+    "title": "2.5 Ethical Issues in Developing a Marketing Strategy - Principles of Marketing | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-marketing/pages/2-5-ethical-issues-in-developing-a-marketing-strategy",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-109-operations",
+    "title": "10.1 Production and Operations Management—An Overview - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/10-1-production-and-operations-management-an-overview",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-109-strategy",
+    "title": "9.3 The Role of Strategic Analysis in Formulating a Strategy - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-3-the-role-of-strategic-analysis-in-formulating-a-strategy",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-109-strategyeval",
+    "title": "9.6 Measuring and Evaluating Strategic Performance - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-6-measuring-and-evaluating-strategic-performance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-110-authority",
+    "title": "7.4 Authority—Establishing Organizational Relationships - Introduction to Business | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/introduction-business/pages/7-4-authority-establishing-organizational-relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-110-privacy5",
+    "title": "Office of the Privacy Commissioner | Principle 5 - Storage and security of information",
+    "authors": [
+      "Office of the Privacy Commissioner, New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.privacy.org.nz/privacy-principles/5/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-110-strategyeval",
+    "title": "9.6 Measuring and Evaluating Strategic Performance - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/9-6-measuring-and-evaluating-strategic-performance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "bus-110-structure",
+    "title": "10.1 Organizational Structures and Design - Principles of Management | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
   }
 ]

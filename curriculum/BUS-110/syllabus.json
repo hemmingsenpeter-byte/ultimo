@@ -4,7 +4,7 @@
   "title": "Organisational design",
   "faculty": "BUS",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,11 @@
   ],
   "reading": [
     "bus-ref-3",
-    "bus-ref-4"
+    "bus-ref-4",
+    "bus-110-structure",
+    "bus-110-authority",
+    "bus-110-privacy5",
+    "bus-110-strategyeval"
   ],
   "competencies": [
     "BUS-110.L01",
@@ -40,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-3",
-        "bus-ref-4"
+        "bus-ref-4",
+        "bus-110-structure",
+        "bus-110-authority"
       ],
       "teaching_focus": "Organisation structures",
       "worked_example_brief": "Use a realistic fictional case involving organisation structures; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to organisation design proposal.",
       "knowledge_check": "Explain organisation structures from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of organisation structures; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +67,16 @@
       ],
       "reading": [
         "bus-ref-3",
-        "bus-ref-4"
+        "bus-ref-4",
+        "bus-110-authority",
+        "bus-110-structure"
       ],
       "teaching_focus": "Decision rights",
       "worked_example_brief": "Use a realistic fictional case involving decision rights; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to organisation design proposal.",
       "knowledge_check": "Explain decision rights from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of decision rights; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +90,16 @@
       ],
       "reading": [
         "bus-ref-3",
-        "bus-ref-4"
+        "bus-ref-4",
+        "bus-110-structure",
+        "bus-110-privacy5"
       ],
       "teaching_focus": "Coordination",
       "worked_example_brief": "Use a realistic fictional case involving coordination; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to organisation design proposal.",
       "knowledge_check": "Explain coordination from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of coordination; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +113,16 @@
       ],
       "reading": [
         "bus-ref-3",
-        "bus-ref-4"
+        "bus-ref-4",
+        "bus-110-authority",
+        "bus-110-strategyeval"
       ],
       "teaching_focus": "Accountability",
       "worked_example_brief": "Use a realistic fictional case involving accountability; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to organisation design proposal.",
       "knowledge_check": "Explain accountability from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of accountability; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

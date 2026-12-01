@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-105.L03",
+  "status": "draft",
+  "competency": "BUS-105.L03",
+  "questions": [
+    {
+      "id": "BUS-105.L03.Q1",
+      "competency": "BUS-105.L03",
+      "prompt": "What is a conversion rate?",
+      "answer": "A defined next-stage count divided by the eligible prior-stage count for a consistent cohort and period.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A defined next-stage count divided by the eligible prior-stage count for a consistent cohort and period."
+    },
+    {
+      "id": "BUS-105.L03.Q2",
+      "competency": "BUS-105.L03",
+      "prompt": "Why name the acquisition unit?",
+      "answer": "A booking, a unique customer and a repeat purchase differ; the denominator changes the meaning of cost per acquisition.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A booking, a unique customer and a repeat purchase differ; the denominator changes the meaning of cost per acquisition."
+    },
+    {
+      "id": "BUS-105.L03.Q3",
+      "competency": "BUS-105.L03",
+      "prompt": "Can a high conversion rate prove profitability?",
+      "answer": "No. Price, costs, repeat behaviour and other business conditions still matter.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Price, costs, repeat behaviour and other business conditions still matter."
+    },
+    {
+      "id": "BUS-105.L03.Q4",
+      "competency": "BUS-105.L03",
+      "prompt": "Why use a guardrail?",
+      "answer": "It checks whether a desired metric improves while access, quality or workload worsens.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It checks whether a desired metric improves while access, quality or workload worsens."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses matched stage definitions and denominators, handles duplicate or delayed records explicitly and distinguishes acquisition cost from revenue, contribution and causal effect.",
+    "transfer": "Build a synthetic three-stage funnel with one duplicate and one delayed outcome. Show cleaning rules, valid rates, direct cost per outcome and a guardrail. Explain which result remains uncertain.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

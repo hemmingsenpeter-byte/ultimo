@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-109.L02",
+  "status": "draft",
+  "competency": "BUS-109.L02",
+  "questions": [
+    {
+      "id": "BUS-109.L02.Q1",
+      "competency": "BUS-109.L02",
+      "prompt": "Why include the status quo?",
+      "answer": "It is a real alternative with its own costs and benefits, not an absence of decision.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It is a real alternative with its own costs and benefits, not an absence of decision."
+    },
+    {
+      "id": "BUS-109.L02.Q2",
+      "competency": "BUS-109.L02",
+      "prompt": "Does matching a competitor’s price ensure viability?",
+      "answer": "No. Cost structure, scale, capability and customer mix can differ.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Cost structure, scale, capability and customer mix can differ."
+    },
+    {
+      "id": "BUS-109.L02.Q3",
+      "competency": "BUS-109.L02",
+      "prompt": "What is a strategic trade-off?",
+      "answer": "A choice to prioritise some benefits or activities while declining others that compete for resources or conflict with the approach.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A choice to prioritise some benefits or activities while declining others that compete for resources or conflict with the approach."
+    },
+    {
+      "id": "BUS-109.L02.Q4",
+      "competency": "BUS-109.L02",
+      "prompt": "Can a premium offer have lower profit?",
+      "answer": "Yes. Higher delivery or acquisition costs can exceed its higher price.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Higher delivery or acquisition costs can exceed its higher price."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Compares credible options under shared criteria, quantifies a relevant trade-off and links the conditional choice to the diagnosis and capability limits.",
+    "transfer": "Build a three-option strategy table for a new fictional venture, including status quo. Choose an option conditionally, identify what it declines and specify the most important assumption to test.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

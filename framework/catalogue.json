@@ -660,7 +660,7 @@
     "id": "BUS-101",
     "faculty": "BUS",
     "title": "Career design",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-101/syllabus.json",
     "year": 1
@@ -669,7 +669,7 @@
     "id": "BUS-102",
     "faculty": "BUS",
     "title": "Business fundamentals",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-102/syllabus.json",
     "year": 3
@@ -678,7 +678,7 @@
     "id": "BUS-103",
     "faculty": "BUS",
     "title": "Sales",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-103/syllabus.json",
     "year": 3
@@ -687,7 +687,7 @@
     "id": "BUS-104",
     "faculty": "BUS",
     "title": "Digital literacy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-104/syllabus.json",
     "year": 1
@@ -696,7 +696,7 @@
     "id": "BUS-105",
     "faculty": "BUS",
     "title": "Marketing",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-105/syllabus.json",
     "year": 3
@@ -705,7 +705,7 @@
     "id": "BUS-106",
     "faculty": "BUS",
     "title": "Operations",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-106/syllabus.json",
     "year": 3
@@ -714,7 +714,7 @@
     "id": "BUS-107",
     "faculty": "BUS",
     "title": "Product development",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-107/syllabus.json",
     "year": 3
@@ -723,7 +723,7 @@
     "id": "BUS-108",
     "faculty": "BUS",
     "title": "AI and automation",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-108/syllabus.json",
     "year": 3
@@ -732,7 +732,7 @@
     "id": "BUS-109",
     "faculty": "BUS",
     "title": "Entrepreneurship and strategy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-109/syllabus.json",
     "year": 4
@@ -741,7 +741,7 @@
     "id": "BUS-110",
     "faculty": "BUS",
     "title": "Organisational design",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BUS-110/syllabus.json",
     "year": 4

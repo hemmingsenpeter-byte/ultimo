@@ -1,0 +1,48 @@
+{
+  "id": "BUS-103",
+  "title": "Sales",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-102",
+    "COM-103"
+  ],
+  "competencies": [
+    "BUS-103.L01",
+    "BUS-103.L02",
+    "BUS-103.L03",
+    "BUS-103.L04"
+  ],
+  "reading": [
+    "bus-ref-2",
+    "bus-ref-1",
+    "bus-103-sales",
+    "bus-103-value",
+    "bus-103-privacy1",
+    "bus-103-marketingethics"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Customer problems",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Ethical discovery",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Value proposition",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Objections",
+      "path": "L04.md"
+    }
+  ]
+}

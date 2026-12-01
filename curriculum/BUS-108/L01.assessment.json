@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L01",
+  "status": "draft",
+  "competency": "BUS-108.L01",
+  "questions": [
+    {
+      "id": "BUS-108.L01.Q1",
+      "competency": "BUS-108.L01",
+      "prompt": "Can automation exist without AI?",
+      "answer": "Yes. Explicit rules can automate a task without model-based inference.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Explicit rules can automate a task without model-based inference."
+    },
+    {
+      "id": "BUS-108.L01.Q2",
+      "competency": "BUS-108.L01",
+      "prompt": "Does an AI draft need to act autonomously?",
+      "answer": "No. It can remain a proposal requiring authorised human review and action.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It can remain a proposal requiring authorised human review and action."
+    },
+    {
+      "id": "BUS-108.L01.Q3",
+      "competency": "BUS-108.L01",
+      "prompt": "Why prefer a reliable lookup for exact hours?",
+      "answer": "It can preserve a current authoritative fact without introducing unnecessary generative uncertainty.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It can preserve a current authoritative fact without introducing unnecessary generative uncertainty."
+    },
+    {
+      "id": "BUS-108.L01.Q4",
+      "competency": "BUS-108.L01",
+      "prompt": "What determines who owns a decision?",
+      "answer": "The organisation’s legitimate authority and task responsibility, not which tool produces fluent text.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The organisation’s legitimate authority and task responsibility, not which tool produces fluent text."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes rules, AI inference and human decisions and chooses a bounded method based on task needs rather than assuming AI is necessary.",
+    "transfer": "Create a workflow comparison for a new fictional administrative task using manual, deterministic and AI-assisted options. Explain the uncertainty, error consequence and human authority for each.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

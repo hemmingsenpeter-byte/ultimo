@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-110.L04",
+  "status": "draft",
+  "competency": "BUS-110.L04",
+  "questions": [
+    {
+      "id": "BUS-110.L04.Q1",
+      "competency": "BUS-110.L04",
+      "prompt": "Why pair responsibility with authority?",
+      "answer": "A person needs legitimate power and resources to influence the result for which they are answerable.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A person needs legitimate power and resources to influence the result for which they are answerable."
+    },
+    {
+      "id": "BUS-110.L04.Q2",
+      "competency": "BUS-110.L04",
+      "prompt": "Should every missed target be treated as individual failure?",
+      "answer": "No. Examine commitments, resources, process and changed conditions before deciding the response.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Examine commitments, resources, process and changed conditions before deciding the response."
+    },
+    {
+      "id": "BUS-110.L04.Q3",
+      "competency": "BUS-110.L04",
+      "prompt": "How can a metric cause harm?",
+      "answer": "It can reward concealment or sacrifice quality and access if used without guardrails.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It can reward concealment or sacrifice quality and access if used without guardrails."
+    },
+    {
+      "id": "BUS-110.L04.Q4",
+      "competency": "BUS-110.L04",
+      "prompt": "Why include an appeal route?",
+      "answer": "Evidence and judgements can be incomplete or mistaken; a fair process permits correction and independent review.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Evidence and judgements can be incomplete or mistaken; a fair process permits correction and independent review."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Pairs responsibility with authority and resources, evaluates evidence and context and defines proportionate feedback and a challenge route without personal blame or automatic competency claims.",
+    "transfer": "Create an accountability plan for a new fictional role with three commitments, resources, measures, a context review and an appeal route. Include one scenario where the plan itself must change.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

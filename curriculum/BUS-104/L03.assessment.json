@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-104.L03",
+  "status": "draft",
+  "competency": "BUS-104.L03",
+  "questions": [
+    {
+      "id": "BUS-104.L03.Q1",
+      "competency": "BUS-104.L03",
+      "prompt": "How do privacy and security differ?",
+      "answer": "Security protects information; privacy also asks whether collection, use, sharing and retention are appropriate.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Security protects information; privacy also asks whether collection, use, sharing and retention are appropriate."
+    },
+    {
+      "id": "BUS-104.L03.Q2",
+      "competency": "BUS-104.L03",
+      "prompt": "Why separate view and edit rights?",
+      "answer": "A person may need information without needing power to alter or administer it.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A person may need information without needing power to alter or administer it."
+    },
+    {
+      "id": "BUS-104.L03.Q3",
+      "competency": "BUS-104.L03",
+      "prompt": "Does removing names guarantee anonymity?",
+      "answer": "No. Other details can permit re-identification.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Other details can permit re-identification."
+    },
+    {
+      "id": "BUS-104.L03.Q4",
+      "competency": "BUS-104.L03",
+      "prompt": "Can this lesson set a universal retention period?",
+      "answer": "No. Purpose and applicable obligations vary; use official guidance and qualified review for a real decision.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Purpose and applicable obligations vary; use official guidance and qualified review for a real decision."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Justifies fields and role access by purpose, recognises export and retention risks and avoids claiming that a permission matrix alone establishes legal compliance.",
+    "transfer": "Design a synthetic permissions and retention plan for a fictional equipment register. Show master and export fields, view/edit/admin roles, a review trigger and one accidental-disclosure scenario the plan addresses.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

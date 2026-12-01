@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-101.L01",
+  "status": "draft",
+  "competency": "BUS-101.L01",
+  "questions": [
+    {
+      "id": "BUS-101.L01.Q1",
+      "competency": "BUS-101.L01",
+      "prompt": "How does a skill differ from a job title?",
+      "answer": "A skill describes an ability used in a task; a title describes a role that may contain many different tasks.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A skill describes an ability used in a task; a title describes a role that may contain many different tasks."
+    },
+    {
+      "id": "BUS-101.L01.Q2",
+      "competency": "BUS-101.L01",
+      "prompt": "Why separate proficiency from enjoyment?",
+      "answer": "Being able to do something does not mean wanting it as a major part of future work.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Being able to do something does not mean wanting it as a major part of future work."
+    },
+    {
+      "id": "BUS-101.L01.Q3",
+      "competency": "BUS-101.L01",
+      "prompt": "What makes skill evidence bounded?",
+      "answer": "It states the task, conditions and result rather than claiming competence in every context.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It states the task, conditions and result rather than claiming competence in every context."
+    },
+    {
+      "id": "BUS-101.L01.Q4",
+      "competency": "BUS-101.L01",
+      "prompt": "Can a constraint change?",
+      "answer": "Yes. Record its present effect and review conditions rather than treating it as a permanent identity.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Record its present effect and review conditions rather than treating it as a permanent identity."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses observable skill evidence, separates constraints from preferences and explains both transfer potential and the limits of each example.",
+    "transfer": "Create a fictional skill inventory with four demonstrated abilities, evidence and limits, then screen three invented roles against two constraints and two preferences.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

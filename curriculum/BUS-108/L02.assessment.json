@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L02",
+  "status": "draft",
+  "competency": "BUS-108.L02",
+  "questions": [
+    {
+      "id": "BUS-108.L02.Q1",
+      "competency": "BUS-108.L02",
+      "prompt": "What does a data boundary cover?",
+      "answer": "Inputs, destinations, access, retention and outputs across the whole workflow.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Inputs, destinations, access, retention and outputs across the whole workflow."
+    },
+    {
+      "id": "BUS-108.L02.Q2",
+      "competency": "BUS-108.L02",
+      "prompt": "Does “do not reveal secrets” secure a system?",
+      "answer": "No. Instructions alone do not replace access controls, architecture or provider/data review.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Instructions alone do not replace access controls, architecture or provider/data review."
+    },
+    {
+      "id": "BUS-108.L02.Q3",
+      "competency": "BUS-108.L02",
+      "prompt": "Does name removal guarantee anonymity?",
+      "answer": "No. Context and combinations of details may still identify a person.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Context and combinations of details may still identify a person."
+    },
+    {
+      "id": "BUS-108.L02.Q4",
+      "competency": "BUS-108.L02",
+      "prompt": "What should happen if retention terms are unknown?",
+      "answer": "Do not send the data; obtain appropriate review or use an authorised alternative.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Do not send the data; obtain appropriate review or use an authorised alternative."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Traces data beyond the prompt, minimises inputs, identifies re-identification and logging risks and halts a flow when authorisation or terms are unclear.",
+    "transfer": "Produce a synthetic data-flow map for another AI-assisted task, with field-level justification, destinations, retention questions, prohibited outputs and an owner for boundary changes.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-110.L03",
+  "status": "draft",
+  "competency": "BUS-110.L03",
+  "questions": [
+    {
+      "id": "BUS-110.L03.Q1",
+      "competency": "BUS-110.L03",
+      "prompt": "Why are more meetings not always better?",
+      "answer": "They consume attention and may not resolve the actual dependency or establish an authoritative decision.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They consume attention and may not resolve the actual dependency or establish an authoritative decision."
+    },
+    {
+      "id": "BUS-110.L03.Q2",
+      "competency": "BUS-110.L03",
+      "prompt": "What is a handoff signal?",
+      "answer": "A defined indication that required information or work is ready for the next role.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A defined indication that required information or work is ready for the next role."
+    },
+    {
+      "id": "BUS-110.L03.Q3",
+      "competency": "BUS-110.L03",
+      "prompt": "Why identify an authoritative record?",
+      "answer": "It reduces confusion when messages or copies conflict.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It reduces confusion when messages or copies conflict."
+    },
+    {
+      "id": "BUS-110.L03.Q4",
+      "competency": "BUS-110.L03",
+      "prompt": "When is direct discussion especially useful?",
+      "answer": "When work is uncertain or novel and standard rules do not cover the interdependence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When work is uncertain or novel and standard rules do not cover the interdependence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Matches coordination mechanisms to dependencies, defines readiness and authoritative information and handles exceptions with proportionate communication and privacy.",
+    "transfer": "Produce a coordination plan for a new fictional multi-role task, including two handoffs, a shared status convention, an exception and one meeting you would remove or replace.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

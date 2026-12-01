@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-106.L03",
+  "status": "draft",
+  "competency": "BUS-106.L03",
+  "questions": [
+    {
+      "id": "BUS-106.L03.Q1",
+      "competency": "BUS-106.L03",
+      "prompt": "What is a detective control?",
+      "answer": "A measure that reveals a failure or mismatch, such as comparing packed items with a confirmed order.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A measure that reveals a failure or mismatch, such as comparing packed items with a confirmed order."
+    },
+    {
+      "id": "BUS-106.L03.Q2",
+      "competency": "BUS-106.L03",
+      "prompt": "Why name an exception response?",
+      "answer": "Detection alone does not say who resolves the issue or whether the next step should pause.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Detection alone does not say who resolves the issue or whether the next step should pause."
+    },
+    {
+      "id": "BUS-106.L03.Q3",
+      "competency": "BUS-106.L03",
+      "prompt": "Can a control create a problem?",
+      "answer": "Yes. It may add delay, confusion or unnecessary data exposure, so proportionality and testing matter.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. It may add delay, confusion or unnecessary data exposure, so proportionality and testing matter."
+    },
+    {
+      "id": "BUS-106.L03.Q4",
+      "competency": "BUS-106.L03",
+      "prompt": "Why avoid blaming a person first?",
+      "answer": "The process may contain ambiguous inputs or weak safeguards that contribute to repeated errors.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The process may contain ambiguous inputs or weak safeguards that contribute to repeated errors."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Links each control to a defined failure, assigns an owner and response and evaluates burden and remaining risk rather than treating paperwork as proof.",
+    "transfer": "Create a control plan for a different fictional order process with one preventive, one detective and one corrective measure. Test an exception and explain the cost and residual risk.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

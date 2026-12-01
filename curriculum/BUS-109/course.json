@@ -1,0 +1,49 @@
+{
+  "id": "BUS-109",
+  "title": "Entrepreneurship and strategy",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-105",
+    "BUS-106"
+  ],
+  "competencies": [
+    "BUS-109.L01",
+    "BUS-109.L02",
+    "BUS-109.L03",
+    "BUS-109.L04"
+  ],
+  "reading": [
+    "bus-ref-4",
+    "bus-ref-5",
+    "bus-109-strategy",
+    "bus-109-strategyeval",
+    "bus-109-breakeven",
+    "bus-109-operations",
+    "bus-109-marketingethics"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Strategic diagnosis",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Competitive options",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Coherent actions",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Ethical and financial risks",
+      "path": "L04.md"
+    }
+  ]
+}
