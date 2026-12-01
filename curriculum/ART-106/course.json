@@ -1,0 +1,47 @@
+{
+  "id": "ART-106",
+  "title": "Creative writing",
+  "faculty": "ART",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "COM-102"
+  ],
+  "competencies": [
+    "ART-106.L01",
+    "ART-106.L02",
+    "ART-106.L03",
+    "ART-106.L04"
+  ],
+  "reading": [
+    "art-ref-7",
+    "art-ref-4",
+    "art-106-fiction",
+    "art-106-fiction-plot",
+    "art-106-close-reading",
+    "art-106-poetry"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Character and scene",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Narrative voice",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Imagery and dialogue",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Editing",
+      "path": "L04.md"
+    }
+  ]
+}

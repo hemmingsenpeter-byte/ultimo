@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-104.L02",
+  "status": "draft",
+  "competency": "ART-104.L02",
+  "questions": [
+    {
+      "id": "ART-104.L02.Q1",
+      "competency": "ART-104.L02",
+      "prompt": "Is balance always symmetry?",
+      "answer": "No. Unequal elements can produce an intentional balance or tension through differing visual weights.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Unequal elements can produce an intentional balance or tension through differing visual weights. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L02.Q2",
+      "competency": "ART-104.L02",
+      "prompt": "How can a crop mislead without adding pixels?",
+      "answer": "It can exclude evidence that materially changes the event a viewer infers.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It can exclude evidence that materially changes the event a viewer infers. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L02.Q3",
+      "competency": "ART-104.L02",
+      "prompt": "Is the rule of thirds mandatory?",
+      "answer": "No. It is one optional convention whose use needs a purpose.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is one optional convention whose use needs a purpose. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L02.Q4",
+      "competency": "ART-104.L02",
+      "prompt": "Why compare several frames?",
+      "answer": "The comparison exposes inclusion, exclusion and emphasis choices that a single image can conceal.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The comparison exposes inclusion, exclusion and emphasis choices that a single image can conceal. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of framing; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare three annotated paper frames of a fictional workshop. Defend one for visual focus and another for contextual completeness, showing how a caption limits each claim.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

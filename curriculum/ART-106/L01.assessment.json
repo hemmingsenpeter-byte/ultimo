@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-106.L01",
+  "status": "draft",
+  "competency": "ART-106.L01",
+  "questions": [
+    {
+      "id": "ART-106.L01.Q1",
+      "competency": "ART-106.L01",
+      "prompt": "How does a scene differ from summary?",
+      "answer": "It presents a particular unfolding occasion; summary compresses events or repeated patterns.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It presents a particular unfolding occasion; summary compresses events or repeated patterns. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L01.Q2",
+      "competency": "ART-106.L01",
+      "prompt": "Must conflict be violent?",
+      "answer": "No. Conflicting wishes, delays or uncertainty can create narrative pressure.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Conflicting wishes, delays or uncertainty can create narrative pressure. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L01.Q3",
+      "competency": "ART-106.L01",
+      "prompt": "Why show a specific action?",
+      "answer": "It lets readers infer character in context rather than rely solely on a trait label.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It lets readers infer character in context rather than rely solely on a trait label. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L01.Q4",
+      "competency": "ART-106.L01",
+      "prompt": "What should a scene change?",
+      "answer": "Knowledge, relationships, options or circumstances should shift in a way connected to the character’s action.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Knowledge, relationships, options or circumstances should shift in a way connected to the character’s action. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of character and scene; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a 250-word original scene about returning an ordinary object. Annotate the desire, obstacle, choice and changed situation, then propose a different choice consistent with the same character.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

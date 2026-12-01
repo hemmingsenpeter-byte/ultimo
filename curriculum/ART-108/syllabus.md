@@ -1,59 +1,77 @@
-# ART-108 — Aesthetic judgement
+# ART-108: Aesthetic judgement
 
-Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework: defined; content: draft. Year 5 is indicative. Target Level 2; extension Level 3; 6 indicative hours.
 
-## Prerequisites
-- [ART-103 — Literature and poetry](../ART-103/syllabus.md)
+Prerequisites: ART-103.
 
-## Lesson blueprints
+## Learning outcomes
 
-### L01 — Formal qualities
+- Explain formal qualities in the context of aesthetic judgement.
+- Compare and distinguish cultural context in the context of aesthetic judgement.
+- Apply aesthetic reasoning in the context of aesthetic judgement.
+- Evaluate and justify decisions about curation in the context of aesthetic judgement.
 
-- **Outcome:** Explain formal qualities in the context of aesthetic judgement.
-- **Example brief:** Use a realistic fictional case involving formal qualities; show reasoning, a contrasting case and limitations.
-- **Practice:** Create an annotated explanation with a concrete example and a counterexample. Connect the result to curatorial portfolio.
-- **Knowledge check:** Explain formal qualities from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of formal qualities; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-108.L01`
+## Authored draft lessons
 
-### L02 — Cultural context
+- [L01: Formal qualities](L01.md): Explain formal qualities in the context of aesthetic judgement.
+- [L02: Cultural context](L02.md): Compare and distinguish cultural context in the context of aesthetic judgement.
+- [L03: Aesthetic reasoning](L03.md): Apply aesthetic reasoning in the context of aesthetic judgement.
+- [L04: Curation](L04.md): Evaluate and justify decisions about curation in the context of aesthetic judgement.
 
-- **Outcome:** Compare and distinguish cultural context in the context of aesthetic judgement.
-- **Example brief:** Use a realistic fictional case involving cultural context; show reasoning, a contrasting case and limitations.
-- **Practice:** Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to curatorial portfolio.
-- **Knowledge check:** Explain cultural context from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of cultural context; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-108.L02`
+### L01 brief
 
-### L03 — Aesthetic reasoning
+Formal qualities. Use a realistic fictional case involving formal qualities; show reasoning, a contrasting case and limitations.
 
-- **Outcome:** Apply aesthetic reasoning in the context of aesthetic judgement.
-- **Example brief:** Use a realistic fictional case involving aesthetic reasoning; show reasoning, a contrasting case and limitations.
-- **Practice:** Work through a new case or simulation; document assumptions and steps. Connect the result to curatorial portfolio.
-- **Knowledge check:** Explain aesthetic reasoning from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of aesthetic reasoning; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-108.L03`
+Practice: Create an annotated explanation with a concrete example and a counterexample. Connect the result to curatorial portfolio.
 
-### L04 — Curation
+Knowledge check: Explain formal qualities from memory and apply it to a different example; state one limitation.
 
-- **Outcome:** Evaluate and justify decisions about curation in the context of aesthetic judgement.
-- **Example brief:** Use a realistic fictional case involving curation; show reasoning, a contrasting case and limitations.
-- **Practice:** Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to curatorial portfolio.
-- **Knowledge check:** Explain curation from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of curation; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-108.L04`
+Evidence: Accurate explanation of formal qualities; correct application to a new case; clear rationale and limits.
 
-## Reading candidates
-- Ways of Seeing — John Berger
-- The Story of Art — E. H. Gombrich
+Reading: art-ref-2, art-ref-3, art-108-art-principles, art-108-aesthetics. Status: draft.
 
-Sources are reading candidates pending claim and chapter review; books are not substitutes for original lessons.
+### L02 brief
 
-## Assessment
-**Artifact:** Curatorial portfolio.
+Cultural context. Use a realistic fictional case involving cultural context; show reasoning, a contrasting case and limitations.
 
-All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review. Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required.
+Practice: Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to curatorial portfolio.
 
-**Review:** Practising artist or arts educator; cultural expertise where relevant.. Respect consent, privacy and applicable rules; source and subject review before publication.
+Knowledge check: Explain cultural context from memory and apply it to a different example; state one limitation.
 
-[Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+Evidence: Accurate explanation of cultural context; correct application to a new case; clear rationale and limits.
+
+Reading: art-ref-2, art-ref-3, art-108-cultural-art, art-108-aesthetics. Status: draft.
+
+### L03 brief
+
+Aesthetic reasoning. Use a realistic fictional case involving aesthetic reasoning; show reasoning, a contrasting case and limitations.
+
+Practice: Work through a new case or simulation; document assumptions and steps. Connect the result to curatorial portfolio.
+
+Knowledge check: Explain aesthetic reasoning from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of aesthetic reasoning; correct application to a new case; clear rationale and limits.
+
+Reading: art-ref-2, art-ref-3, art-108-aesthetics. Status: draft.
+
+### L04 brief
+
+Curation. Use a realistic fictional case involving curation; show reasoning, a contrasting case and limitations.
+
+Practice: Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to curatorial portfolio.
+
+Knowledge check: Explain curation from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of curation; correct application to a new case; clear rationale and limits.
+
+Reading: art-ref-2, art-ref-3, art-108-cultural-art, art-108-art-principles. Status: draft.
+
+## Capstone and review
+
+[Curatorial portfolio](assessment.md). Mode: practical artifact or simulation. All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review.
+
+Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required. Reviewer: Practising artist or arts educator; cultural expertise where relevant..
+
+Respect consent, privacy and applicable rules; source and subject review before publication. All new teaching remains draft; independent review pending.
+
+Reading: art-ref-2, art-ref-3, art-108-art-principles, art-108-aesthetics, art-108-cultural-art.

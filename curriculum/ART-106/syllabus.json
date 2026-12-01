@@ -4,7 +4,7 @@
   "title": "Creative writing",
   "faculty": "ART",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "art-ref-7",
-    "art-ref-4"
+    "art-ref-4",
+    "art-106-fiction",
+    "art-106-fiction-plot",
+    "art-106-close-reading",
+    "art-106-poetry"
   ],
   "competencies": [
     "ART-106.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-106-fiction",
+        "art-106-fiction-plot"
       ],
       "teaching_focus": "Character and scene",
       "worked_example_brief": "Use a realistic fictional case involving character and scene; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to original story or essay.",
       "knowledge_check": "Explain character and scene from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of character and scene; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-106-fiction-plot",
+        "art-106-close-reading"
       ],
       "teaching_focus": "Narrative voice",
       "worked_example_brief": "Use a realistic fictional case involving narrative voice; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to original story or essay.",
       "knowledge_check": "Explain narrative voice from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of narrative voice; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-106-fiction-plot",
+        "art-106-poetry"
       ],
       "teaching_focus": "Imagery and dialogue",
       "worked_example_brief": "Use a realistic fictional case involving imagery and dialogue; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to original story or essay.",
       "knowledge_check": "Explain imagery and dialogue from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of imagery and dialogue; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-106-fiction",
+        "art-106-fiction-plot"
       ],
       "teaching_focus": "Editing",
       "worked_example_brief": "Use a realistic fictional case involving editing; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to original story or essay.",
       "knowledge_check": "Explain editing from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of editing; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,46 @@
+{
+  "id": "ART-108",
+  "title": "Aesthetic judgement",
+  "faculty": "ART",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "ART-103"
+  ],
+  "competencies": [
+    "ART-108.L01",
+    "ART-108.L02",
+    "ART-108.L03",
+    "ART-108.L04"
+  ],
+  "reading": [
+    "art-ref-2",
+    "art-ref-3",
+    "art-108-art-principles",
+    "art-108-aesthetics",
+    "art-108-cultural-art"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Formal qualities",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Cultural context",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Aesthetic reasoning",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Curation",
+      "path": "L04.md"
+    }
+  ]
+}

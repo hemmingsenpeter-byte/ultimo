@@ -4,7 +4,7 @@
   "title": "Literature and poetry",
   "faculty": "ART",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -12,7 +12,9 @@
   "prerequisites": [],
   "reading": [
     "art-ref-7",
-    "art-ref-4"
+    "art-ref-4",
+    "art-103-poetry",
+    "art-103-close-reading"
   ],
   "competencies": [
     "ART-103.L01",
@@ -37,14 +39,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-103-poetry",
+        "art-103-close-reading"
       ],
       "teaching_focus": "Imagery and voice",
       "worked_example_brief": "Use a realistic fictional case involving imagery and voice; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to essay and original poem.",
       "knowledge_check": "Explain imagery and voice from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of imagery and voice; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -58,14 +62,16 @@
       ],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-103-poetry",
+        "art-103-close-reading"
       ],
       "teaching_focus": "Genre",
       "worked_example_brief": "Use a realistic fictional case involving genre; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to essay and original poem.",
       "knowledge_check": "Explain genre from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of genre; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -79,14 +85,16 @@
       ],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-103-close-reading",
+        "art-103-poetry"
       ],
       "teaching_focus": "Competing interpretations",
       "worked_example_brief": "Use a realistic fictional case involving competing interpretations; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to essay and original poem.",
       "knowledge_check": "Explain competing interpretations from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of competing interpretations; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -100,14 +108,16 @@
       ],
       "reading": [
         "art-ref-7",
-        "art-ref-4"
+        "art-ref-4",
+        "art-103-close-reading",
+        "art-103-poetry"
       ],
       "teaching_focus": "Close reading",
       "worked_example_brief": "Use a realistic fictional case involving close reading; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to essay and original poem.",
       "knowledge_check": "Explain close reading from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of close reading; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

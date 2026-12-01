@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-108.L01",
+  "status": "draft",
+  "competency": "ART-108.L01",
+  "questions": [
+    {
+      "id": "ART-108.L01.Q1",
+      "competency": "ART-108.L01",
+      "prompt": "How does evaluation differ from description?",
+      "answer": "Evaluation judges success or value; description identifies features and cannot alone establish that judgement.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Evaluation judges success or value; description identifies features and cannot alone establish that judgement. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L01.Q2",
+      "competency": "ART-108.L01",
+      "prompt": "Is imbalance always failure?",
+      "answer": "No. Deliberate tension may serve a work’s purpose.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Deliberate tension may serve a work’s purpose. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L01.Q3",
+      "competency": "ART-108.L01",
+      "prompt": "What can a formal vocabulary do?",
+      "answer": "It makes evidence and relationships discussable without guaranteeing one aesthetic verdict.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It makes evidence and relationships discussable without guaranteeing one aesthetic verdict. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L01.Q4",
+      "competency": "ART-108.L01",
+      "prompt": "Why include an alternative effect?",
+      "answer": "It tests whether the judgement is responsive to the work rather than asserted as inevitable.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It tests whether the judgement is responsive to the work rather than asserted as inevitable. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of formal qualities; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create or describe an original abstract work. Analyse three formal relationships and defend one evaluative claim against a plausible alternative, stating its conditions.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

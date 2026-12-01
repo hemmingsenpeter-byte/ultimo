@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-104.L01",
+  "status": "draft",
+  "competency": "ART-104.L01",
+  "questions": [
+    {
+      "id": "ART-104.L01.Q1",
+      "competency": "ART-104.L01",
+      "prompt": "What does shutter time control?",
+      "answer": "Capture duration, affecting collected light and how movement is recorded.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Capture duration, affecting collected light and how movement is recorded. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L01.Q2",
+      "competency": "ART-104.L01",
+      "prompt": "Does raising ISO add photons?",
+      "answer": "No. It changes signal handling/rendering; aperture, duration and scene light determine incoming light.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It changes signal handling/rendering; aperture, duration and scene light determine incoming light. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L01.Q3",
+      "competency": "ART-104.L01",
+      "prompt": "What happens from 1/125 to 1/250 at fixed conditions?",
+      "answer": "Time and collected light halve, requiring about one stop of compensation for comparable rendering.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Time and collected light halve, requiring about one stop of compensation for comparable rendering. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-104.L01.Q4",
+      "competency": "ART-104.L01",
+      "prompt": "Why can blur be purposeful?",
+      "answer": "Motion blur may serve an intention such as flow; technical sharpness alone does not define artistic success.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Motion blur may serve an intention such as flow; technical sharpness alone does not define artistic success. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of light and exposure; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create a fictional three-frame exposure plan for a stationary cup and moving fabric. Annotate controls, intended motion and a trade-off; no camera purchase or physical shoot is required.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-103.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Close reading begins with comprehension and uses selective highlighting, notes and reflection to develop an interpretation.",
+      "source_ids": [
+        "art-103-close-reading"
+      ],
+      "locators": [
+        {
+          "source_id": "art-103-close-reading",
+          "locator": "Close Reading a Text",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Poetry criticism should sustain a specific argument about elements and their relationships.",
+      "source_ids": [
+        "art-103-poetry"
+      ],
+      "locators": [
+        {
+          "source_id": "art-103-poetry",
+          "locator": "What's the Point?; What Can I Write About?",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

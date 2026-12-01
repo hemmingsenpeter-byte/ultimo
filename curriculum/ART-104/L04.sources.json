@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Formal emphasis and visual movement can guide attention within an image.",
+      "source_ids": [
+        "art-104-art-principles"
+      ],
+      "locators": [
+        {
+          "source_id": "art-104-art-principles",
+          "locator": "Emphasis; Movement",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Context and comprehensive representation matter to visual-journalism integrity.",
+      "source_ids": [
+        "art-104-photo-ethics"
+      ],
+      "locators": [
+        {
+          "source_id": "art-104-photo-ethics",
+          "locator": "NPPA Code of Ethics",
+          "limitations": "Public educational or professional guidance in its stated context; no independent validation or individual safety/compliance assessment."
+        }
+      ],
+      "verification": "Read relevant official or university page text through web extraction on 2026-12-01; direct-fetch limitation recorded. Independent claim and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Aesthetic judgements involve questions of normativity beyond reporting a private pleasurable response.",
+      "source_ids": [
+        "art-108-aesthetics"
+      ],
+      "locators": [
+        {
+          "source_id": "art-108-aesthetics",
+          "locator": "1.1 Subjectivity; 1.2 Normativity; 1.3 Recasting Normativity",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "There are disputes about whether non-aesthetic features yield general predictive principles of aesthetic value.",
+      "source_ids": [
+        "art-108-aesthetics"
+      ],
+      "locators": [
+        {
+          "source_id": "art-108-aesthetics",
+          "locator": "2.4 Dependence and Lawlessness",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

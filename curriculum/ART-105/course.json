@@ -1,0 +1,45 @@
+{
+  "id": "ART-105",
+  "title": "Architecture and design",
+  "faculty": "ART",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "ART-101"
+  ],
+  "competencies": [
+    "ART-105.L01",
+    "ART-105.L02",
+    "ART-105.L03",
+    "ART-105.L04"
+  ],
+  "reading": [
+    "art-ref-6",
+    "art-ref-3",
+    "art-105-design-process",
+    "art-105-design-access"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Form and function",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Materials and circulation",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Accessibility",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Design response",
+      "path": "L04.md"
+    }
+  ]
+}

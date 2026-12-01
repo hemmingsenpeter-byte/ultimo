@@ -4,14 +4,16 @@
   "title": "Dance",
   "faculty": "ART",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
   "estimated_hours": 6,
   "prerequisites": [],
   "reading": [
-    "art-ref-4"
+    "art-ref-4",
+    "art-107-dance-elements",
+    "art-107-dance-context"
   ],
   "competencies": [
     "ART-107.L01",
@@ -35,14 +37,16 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "art-ref-4"
+        "art-ref-4",
+        "art-107-dance-elements",
+        "art-107-dance-context"
       ],
       "teaching_focus": "Rhythm and space",
       "worked_example_brief": "Use a realistic fictional case involving rhythm and space; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to choreography study.",
       "knowledge_check": "Explain rhythm and space from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of rhythm and space; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -55,14 +59,16 @@
         "L01"
       ],
       "reading": [
-        "art-ref-4"
+        "art-ref-4",
+        "art-107-dance-elements",
+        "art-107-dance-context"
       ],
       "teaching_focus": "Dance traditions",
       "worked_example_brief": "Use a realistic fictional case involving dance traditions; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to choreography study.",
       "knowledge_check": "Explain dance traditions from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of dance traditions; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -75,14 +81,16 @@
         "L02"
       ],
       "reading": [
-        "art-ref-4"
+        "art-ref-4",
+        "art-107-dance-context",
+        "art-107-dance-elements"
       ],
       "teaching_focus": "Accessible movement",
       "worked_example_brief": "Use a realistic fictional case involving accessible movement; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to choreography study.",
       "knowledge_check": "Explain accessible movement from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of accessible movement; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -95,14 +103,16 @@
         "L03"
       ],
       "reading": [
-        "art-ref-4"
+        "art-ref-4",
+        "art-107-dance-elements",
+        "art-107-dance-context"
       ],
       "teaching_focus": "Expression and consent",
       "worked_example_brief": "Use a realistic fictional case involving expression and consent; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to choreography study.",
       "knowledge_check": "Explain expression and consent from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of expression and consent; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

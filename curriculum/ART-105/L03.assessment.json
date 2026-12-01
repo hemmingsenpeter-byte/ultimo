@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-105.L03",
+  "status": "draft",
+  "competency": "ART-105.L03",
+  "questions": [
+    {
+      "id": "ART-105.L03.Q1",
+      "competency": "ART-105.L03",
+      "prompt": "Why is a step-free entrance insufficient?",
+      "answer": "A person must also orient, reach services, use facilities and leave; barriers can occur anywhere in that chain.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A person must also orient, reach services, use facilities and leave; barriers can occur anywhere in that chain. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L03.Q2",
+      "competency": "ART-105.L03",
+      "prompt": "Should a user need to reveal a diagnosis?",
+      "answer": "No. Ask about access tasks and preferences while protecting privacy.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Ask about access tasks and preferences while protecting privacy. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L03.Q3",
+      "competency": "ART-105.L03",
+      "prompt": "What is comparable access?",
+      "answer": "An alternative that considers dignity, choice and actual usability as well as physical entry.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An alternative that considers dignity, choice and actual usability as well as physical entry. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-105.L03.Q4",
+      "competency": "ART-105.L03",
+      "prompt": "Can this lesson certify a public building?",
+      "answer": "No. It teaches a paper access analysis; real compliance and safety require qualified local assessment.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It teaches a paper access analysis; real compliance and safety require qualified local assessment. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of accessibility; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Make a five-stage access journey for an imaginary community room. Offer at least three forms of access support, a user-consultation plan and one limit requiring qualified review.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

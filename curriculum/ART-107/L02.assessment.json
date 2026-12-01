@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-107.L02",
+  "status": "draft",
+  "competency": "ART-107.L02",
+  "questions": [
+    {
+      "id": "ART-107.L02.Q1",
+      "competency": "ART-107.L02",
+      "prompt": "Why identify a particular occasion?",
+      "answer": "It limits the description and avoids treating one performance as an entire tradition.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It limits the description and avoids treating one performance as an entire tradition. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L02.Q2",
+      "competency": "ART-107.L02",
+      "prompt": "Can a recording establish all cultural meanings?",
+      "answer": "No. It selects visible material and may omit teaching, occasion and authority.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It selects visible material and may omit teaching, occasion and authority. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L02.Q3",
+      "competency": "ART-107.L02",
+      "prompt": "Does social dance lack technique?",
+      "answer": "No. Participation context does not determine the complexity or skill of a practice.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Participation context does not determine the complexity or skill of a practice. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L02.Q4",
+      "competency": "ART-107.L02",
+      "prompt": "What should replace unsupported cultural inference?",
+      "answer": "A narrower attributed description and an explicit question for relevant practitioners or scholars.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A narrower attributed description and an explicit question for relevant practitioners or scholars. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of dance traditions; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare two sourced or explicitly invented dance context cards. Compare purpose and one movement feature, state the limits of the evidence and identify whose permission or expertise would be needed for adaptation.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

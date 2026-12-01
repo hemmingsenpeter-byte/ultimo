@@ -2952,5 +2952,245 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant text read on 2026-12-01: 10.6: Endurance Exercise; Resistance Exercise. Use for contrasting general adaptations; introductory text simplifies overlapping adaptations and is not a dosing source. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "art-102-music-form",
+    "title": "Binary Form – Open Music Theory",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-102-music-rhythm",
+    "title": "Simple Meter and Time Signatures – Open Music Theory",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/simple-meter-and-time-signatures/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-102-music-texture",
+    "title": "Texture – Open Music Theory",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/texture/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-102-music-world",
+    "title": "What is Ethnomusicology? – University of Toronto",
+    "authors": [
+      "University of Toronto Faculty of Music"
+    ],
+    "type": "resource",
+    "url": "https://ethnomusicology.music.utoronto.ca/whatisethno/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read the University of Toronto public page through web extraction: global study of music, social practice shaped by cultural environments, ethnographic and historical inquiry. Direct requests failed with proxy 403."
+  },
+  {
+    "id": "art-103-close-reading",
+    "title": "Close Reading - \n\t\t\t Purdue OWL® -  Purdue University",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/writing_about_fiction/index.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-103-poetry",
+    "title": "Writing About Poetry - \n\t\t\t Purdue OWL® -  Purdue University",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/writing_about_poetry.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-104-art-principles",
+    "title": "Understanding Formal Analysis",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-104-photo-ethics",
+    "title": "NPPA Best of Photojournalism: Visual Integrity",
+    "authors": [
+      "National Press Photographers Association"
+    ],
+    "type": "resource",
+    "url": "https://bop.secure-platform.com/a/page/guidelines/visual",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read the public NPPA competition page through web extraction, including accurate context, dignity, non-interference and editing integrity requirements. Main NPPA page exposed only a loading shell."
+  },
+  {
+    "id": "art-104-photo-exposure",
+    "title": "Camera Exposure: Aperture, ISO & Shutter Speed",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-105-design-access",
+    "title": "Buildings for everyone: Designing for access and usability",
+    "authors": [
+      "Ministry of Business, Innovation and Employment"
+    ],
+    "type": "resource",
+    "url": "https://www.building.govt.nz/building-code-compliance/d-access/accessible-buildings",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read current MBIE public guide overview through web extraction, including summaries of user activity, circulation, entrances and fixtures. Requests returned an empty shell. Overview only; no dimensions, compliance certification or full standard appraised."
+  },
+  {
+    "id": "art-105-design-process",
+    "title": "The Double Diamond - Design Council",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-106-close-reading",
+    "title": "Close Reading - \n\t\t\t Purdue OWL® -  Purdue University",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/writing_about_fiction/index.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-106-fiction",
+    "title": "Start writing fiction: View as single page | OpenLearn",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1622&printable=1",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-106-fiction-plot",
+    "title": "Four Basic Principles in Writing Fiction - Writing Commons",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://writingcommons.org/article/four-basic-principles-in-writing-fiction/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-106-poetry",
+    "title": "Writing About Poetry - \n\t\t\t Purdue OWL® -  Purdue University",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/writing_in_literature/writing_about_poetry.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-107-dance-context",
+    "title": "Dance examples of knowledge and skills – Australian Curriculum V9",
+    "authors": [
+      "Australian Curriculum, Assessment and Reporting Authority"
+    ],
+    "type": "resource",
+    "url": "https://www.australiancurriculum.edu.au/support-resources/learning-area-resources/dance_examples_of_knowledge_and_skills/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read official page introduction through web extraction: movement vocabulary, contexts, safe practice and differentiated pace; suggestions explicitly non-prescriptive. PDF not independently appraised."
+  },
+  {
+    "id": "art-107-dance-elements",
+    "title": "The Arts: Dance – Australian Curriculum V9",
+    "authors": [
+      "Australian Curriculum, Assessment and Reporting Authority"
+    ],
+    "type": "resource",
+    "url": "https://www.australiancurriculum.edu.au/curriculum-information/understand-this-learning-area/the-arts/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read official Dance section through web extraction, lines 389–488: time, space, dynamics, relationships; choreography, performance, responding; cultural contexts and safe practice. Requests returned a shell. School curriculum exposition, not adult physical instruction."
+  },
+  {
+    "id": "art-108-aesthetics",
+    "title": "Aesthetic Judgment (Stanford Encyclopedia of Philosophy)",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/aesthetic-judgment/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-108-art-principles",
+    "title": "Understanding Formal Analysis",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "art-108-cultural-art",
+    "title": "The Definition of Art (Stanford Encyclopedia of Philosophy)",
+    "authors": [
+      "Named institutional or scholarly authors; see linked resource"
+    ],
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/art-definition/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
   }
 ]

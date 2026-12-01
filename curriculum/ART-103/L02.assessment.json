@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-103.L02",
+  "status": "draft",
+  "competency": "ART-103.L02",
+  "questions": [
+    {
+      "id": "ART-103.L02.Q1",
+      "competency": "ART-103.L02",
+      "prompt": "Why call genres evolving conventions?",
+      "answer": "Communities change their practices, and works can combine or challenge inherited expectations.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Communities change their practices, and works can combine or challenge inherited expectations. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-103.L02.Q2",
+      "competency": "ART-103.L02",
+      "prompt": "Does repetition prove that a text is poetry?",
+      "answer": "No. It is one feature whose function depends on context and other conventions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is one feature whose function depends on context and other conventions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-103.L02.Q3",
+      "competency": "ART-103.L02",
+      "prompt": "What makes a genre label useful?",
+      "answer": "It clarifies a supported expectation or departure and helps explain a textual choice.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It clarifies a supported expectation or departure and helps explain a textual choice. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-103.L02.Q4",
+      "competency": "ART-103.L02",
+      "prompt": "Can two genre readings coexist?",
+      "answer": "Yes. A hybrid may support different organising questions if each is grounded in the work.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. A hybrid may support different organising questions if each is grounded in the work. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of genre; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create two brief original versions of one premise in different genres. Supply a comparison showing two conventions, a deliberate departure and its effect on a reader's questions.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-107.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Dance education considers diverse purposes, traditions, histories and cultures, including performance, participatory and ceremonial types.",
+      "source_ids": [
+        "art-107-dance-elements"
+      ],
+      "locators": [
+        {
+          "source_id": "art-107-dance-elements",
+          "locator": "Dance: Aims; Types of dance",
+          "limitations": "Public educational or professional guidance in its stated context; no independent validation or individual safety/compliance assessment."
+        }
+      ],
+      "verification": "Read relevant official or university page text through web extraction on 2026-12-01; direct-fetch limitation recorded. Independent claim and subject review remains pending."
+    },
+    {
+      "claim": "Dance inquiry can use cultural and personal viewpoints, and examples are not exhaustive prescriptions.",
+      "source_ids": [
+        "art-107-dance-context"
+      ],
+      "locators": [
+        {
+          "source_id": "art-107-dance-context",
+          "locator": "Introduction",
+          "limitations": "Public educational or professional guidance in its stated context; no independent validation or individual safety/compliance assessment."
+        }
+      ],
+      "verification": "Read relevant official or university page text through web extraction on 2026-12-01; direct-fetch limitation recorded. Independent claim and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

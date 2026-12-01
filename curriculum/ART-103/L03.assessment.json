@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-103.L03",
+  "status": "draft",
+  "competency": "ART-103.L03",
+  "questions": [
+    {
+      "id": "ART-103.L03.Q1",
+      "competency": "ART-103.L03",
+      "prompt": "How does motive differ from action?",
+      "answer": "An action is described behaviour; motive is often an inference that needs additional textual support.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An action is described behaviour; motive is often an inference that needs additional textual support. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-103.L03.Q2",
+      "competency": "ART-103.L03",
+      "prompt": "Does ambiguity make every interpretation valid?",
+      "answer": "No. Readings still need evidence and must address details they do not readily explain.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Readings still need evidence and must address details they do not readily explain. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-103.L03.Q3",
+      "competency": "ART-103.L03",
+      "prompt": "Why include resistant evidence?",
+      "answer": "It tests the scope of a claim and can produce a more precise, less selective interpretation.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It tests the scope of a claim and can produce a more precise, less selective interpretation. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-103.L03.Q4",
+      "competency": "ART-103.L03",
+      "prompt": "What should happen when the wording changes?",
+      "answer": "Reassess the interpretation; evidence should constrain the conclusion.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Reassess the interpretation; evidence should constrain the conclusion. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of competing interpretations; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a 200-word comparison of two readings of an original fragment in this course or your own invented paragraph. Include a resistant detail and a revised claim for each reading.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

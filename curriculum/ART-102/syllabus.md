@@ -1,59 +1,77 @@
-# ART-102 — Music
+# ART-102: Music
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework: defined; content: draft. Year 2 is indicative. Target Level 2; extension Level 3; 6 indicative hours.
 
-## Prerequisites
-None; prior learning may be demonstrated.
+Prerequisites: none.
 
-## Lesson blueprints
+## Learning outcomes
 
-### L01 — Rhythm melody harmony
+- Explain rhythm melody harmony in the context of music.
+- Compare and distinguish musical form in the context of music.
+- Apply cultural traditions in the context of music.
+- Evaluate and justify decisions about original composition in the context of music.
 
-- **Outcome:** Explain rhythm melody harmony in the context of music.
-- **Example brief:** Use a realistic fictional case involving rhythm melody harmony; show reasoning, a contrasting case and limitations.
-- **Practice:** Create an annotated explanation with a concrete example and a counterexample. Connect the result to listening and composition study.
-- **Knowledge check:** Explain rhythm melody harmony from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of rhythm melody harmony; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-102.L01`
+## Authored draft lessons
 
-### L02 — Musical form
+- [L01: Rhythm melody harmony](L01.md): Explain rhythm melody harmony in the context of music.
+- [L02: Musical form](L02.md): Compare and distinguish musical form in the context of music.
+- [L03: Cultural traditions](L03.md): Apply cultural traditions in the context of music.
+- [L04: Original composition](L04.md): Evaluate and justify decisions about original composition in the context of music.
 
-- **Outcome:** Compare and distinguish musical form in the context of music.
-- **Example brief:** Use a realistic fictional case involving musical form; show reasoning, a contrasting case and limitations.
-- **Practice:** Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to listening and composition study.
-- **Knowledge check:** Explain musical form from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of musical form; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-102.L02`
+### L01 brief
 
-### L03 — Cultural traditions
+Rhythm melody harmony. Use a realistic fictional case involving rhythm melody harmony; show reasoning, a contrasting case and limitations.
 
-- **Outcome:** Apply cultural traditions in the context of music.
-- **Example brief:** Use a realistic fictional case involving cultural traditions; show reasoning, a contrasting case and limitations.
-- **Practice:** Work through a new case or simulation; document assumptions and steps. Connect the result to listening and composition study.
-- **Knowledge check:** Explain cultural traditions from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of cultural traditions; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-102.L03`
+Practice: Create an annotated explanation with a concrete example and a counterexample. Connect the result to listening and composition study.
 
-### L04 — Original composition
+Knowledge check: Explain rhythm melody harmony from memory and apply it to a different example; state one limitation.
 
-- **Outcome:** Evaluate and justify decisions about original composition in the context of music.
-- **Example brief:** Use a realistic fictional case involving original composition; show reasoning, a contrasting case and limitations.
-- **Practice:** Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to listening and composition study.
-- **Knowledge check:** Explain original composition from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of original composition; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `ART-102.L04`
+Evidence: Accurate explanation of rhythm melody harmony; correct application to a new case; clear rationale and limits.
 
-## Reading candidates
-- The Rest Is Noise — Alex Ross
-- The Creative Act: A Way of Being — Rick Rubin
+Reading: art-ref-8, art-ref-4, art-102-music-rhythm, art-102-music-texture. Status: draft.
 
-Sources are reading candidates pending claim and chapter review; books are not substitutes for original lessons.
+### L02 brief
 
-## Assessment
-**Artifact:** Listening and composition study.
+Musical form. Use a realistic fictional case involving musical form; show reasoning, a contrasting case and limitations.
 
-All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review. Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required.
+Practice: Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to listening and composition study.
 
-**Review:** Practising artist or arts educator; cultural expertise where relevant.. Respect consent, privacy and applicable rules; source and subject review before publication.
+Knowledge check: Explain musical form from memory and apply it to a different example; state one limitation.
 
-[Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+Evidence: Accurate explanation of musical form; correct application to a new case; clear rationale and limits.
+
+Reading: art-ref-8, art-ref-4, art-102-music-form, art-102-music-texture. Status: draft.
+
+### L03 brief
+
+Cultural traditions. Use a realistic fictional case involving cultural traditions; show reasoning, a contrasting case and limitations.
+
+Practice: Work through a new case or simulation; document assumptions and steps. Connect the result to listening and composition study.
+
+Knowledge check: Explain cultural traditions from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of cultural traditions; correct application to a new case; clear rationale and limits.
+
+Reading: art-ref-8, art-ref-4, art-102-music-world, art-102-music-texture. Status: draft.
+
+### L04 brief
+
+Original composition. Use a realistic fictional case involving original composition; show reasoning, a contrasting case and limitations.
+
+Practice: Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to listening and composition study.
+
+Knowledge check: Explain original composition from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of original composition; correct application to a new case; clear rationale and limits.
+
+Reading: art-ref-8, art-ref-4, art-102-music-texture, art-102-music-form. Status: draft.
+
+## Capstone and review
+
+[Listening and composition study](assessment.md). Mode: practical artifact or simulation. All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review.
+
+Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required. Reviewer: Practising artist or arts educator; cultural expertise where relevant..
+
+Respect consent, privacy and applicable rules; source and subject review before publication. All new teaching remains draft; independent review pending.
+
+Reading: art-ref-8, art-ref-4, art-102-music-rhythm, art-102-music-texture, art-102-music-form, art-102-music-world.

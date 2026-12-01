@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-108.L03",
+  "status": "draft",
+  "competency": "ART-108.L03",
+  "questions": [
+    {
+      "id": "ART-108.L03.Q1",
+      "competency": "ART-108.L03",
+      "prompt": "How does a warrant help?",
+      "answer": "It explains the link between a detail and an evaluative criterion rather than leaving the connection assumed.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It explains the link between a detail and an evaluative criterion rather than leaving the connection assumed. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L03.Q2",
+      "competency": "ART-108.L03",
+      "prompt": "Does popularity establish quality?",
+      "answer": "No. It indicates reception and may prompt inquiry, but a specific aesthetic judgement still needs reasons.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It indicates reception and may prompt inquiry, but a specific aesthetic judgement still needs reasons. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L03.Q3",
+      "competency": "ART-108.L03",
+      "prompt": "Can criteria conflict?",
+      "answer": "Yes. For example, economy can trade off against complexity; explain the priority in this context.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. For example, economy can trade off against complexity; explain the priority in this context. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-108.L03.Q4",
+      "competency": "ART-108.L03",
+      "prompt": "Why revise the scope of a conclusion?",
+      "answer": "A narrower conditional claim can fit evidence better than a universal verdict.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A narrower conditional claim can fit evidence better than a universal verdict. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of aesthetic reasoning; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a 250-word reasoned judgement of an original or text-described work. Use two criteria, three specific details, a strong objection and a revised conditional conclusion.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

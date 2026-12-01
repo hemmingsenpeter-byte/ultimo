@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-107.L01",
+  "status": "draft",
+  "competency": "ART-107.L01",
+  "questions": [
+    {
+      "id": "ART-107.L01.Q1",
+      "competency": "ART-107.L01",
+      "prompt": "What are the four dance elements used here?",
+      "answer": "Time, space, dynamics and relationships; they interact rather than operate as isolated ingredients.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Time, space, dynamics and relationships; they interact rather than operate as isolated ingredients. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L01.Q2",
+      "competency": "ART-107.L01",
+      "prompt": "Is stillness the absence of choreography?",
+      "answer": "No. Its duration and placement can create relationships and emphasis.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Its duration and placement can create relationships and emphasis. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L01.Q3",
+      "competency": "ART-107.L01",
+      "prompt": "Must rhythm use counted music?",
+      "answer": "No. Spoken cues, breath or unmeasured duration can organise time.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Spoken cues, breath or unmeasured duration can organise time. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-107.L01.Q4",
+      "competency": "ART-107.L01",
+      "prompt": "Does a paper pathway establish physical safety?",
+      "answer": "No. It represents an intention; actual movement needs suitable adaptation and qualified guidance.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It represents an intention; actual movement needs suitable adaptation and qualified guidance. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of rhythm and space; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Design a twelve-cue text choreography for imagined figures. Include stillness, two spatial relationships and a timing variation, with an explanation usable without movement or sound.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

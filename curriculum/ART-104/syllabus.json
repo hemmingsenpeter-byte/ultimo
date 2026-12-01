@@ -4,7 +4,7 @@
   "title": "Photography",
   "faculty": "ART",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,10 @@
   ],
   "reading": [
     "art-ref-5",
-    "art-ref-2"
+    "art-ref-2",
+    "art-104-photo-exposure",
+    "art-104-art-principles",
+    "art-104-photo-ethics"
   ],
   "competencies": [
     "ART-104.L01",
@@ -39,14 +42,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "art-ref-5",
-        "art-ref-2"
+        "art-ref-2",
+        "art-104-photo-exposure",
+        "art-104-art-principles"
       ],
       "teaching_focus": "Light and exposure",
       "worked_example_brief": "Use a realistic fictional case involving light and exposure; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to photo portfolio.",
       "knowledge_check": "Explain light and exposure from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of light and exposure; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +65,16 @@
       ],
       "reading": [
         "art-ref-5",
-        "art-ref-2"
+        "art-ref-2",
+        "art-104-art-principles",
+        "art-104-photo-ethics"
       ],
       "teaching_focus": "Framing",
       "worked_example_brief": "Use a realistic fictional case involving framing; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to photo portfolio.",
       "knowledge_check": "Explain framing from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of framing; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +88,16 @@
       ],
       "reading": [
         "art-ref-5",
-        "art-ref-2"
+        "art-ref-2",
+        "art-104-photo-ethics",
+        "art-104-photo-exposure"
       ],
       "teaching_focus": "Editing ethics",
       "worked_example_brief": "Use a realistic fictional case involving editing ethics; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to photo portfolio.",
       "knowledge_check": "Explain editing ethics from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of editing ethics; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +111,16 @@
       ],
       "reading": [
         "art-ref-5",
-        "art-ref-2"
+        "art-ref-2",
+        "art-104-art-principles",
+        "art-104-photo-ethics"
       ],
       "teaching_focus": "Sequencing",
       "worked_example_brief": "Use a realistic fictional case involving sequencing; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to photo portfolio.",
       "knowledge_check": "Explain sequencing from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of sequencing; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-106.L03",
+  "status": "draft",
+  "competency": "ART-106.L03",
+  "questions": [
+    {
+      "id": "ART-106.L03.Q1",
+      "competency": "ART-106.L03",
+      "prompt": "What is subtext?",
+      "answer": "A possible aim or meaning beneath the surface exchange, inferred from context and responses.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A possible aim or meaning beneath the surface exchange, inferred from context and responses. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L03.Q2",
+      "competency": "ART-106.L03",
+      "prompt": "Why select details rather than catalogue them?",
+      "answer": "Selection directs attention and supports the scene’s stakes and viewpoint.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Selection directs attention and supports the scene’s stakes and viewpoint. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L03.Q3",
+      "competency": "ART-106.L03",
+      "prompt": "Does a gesture prove a motive?",
+      "answer": "No. Context can support a reading, but gestures can have multiple meanings.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Context can support a reading, but gestures can have multiple meanings. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-106.L03.Q4",
+      "competency": "ART-106.L03",
+      "prompt": "When might explicit language be preferable?",
+      "answer": "When clarity is the purpose, including instructions or when ambiguity would obscure essential scene information.",
+      "points": 1,
+      "feedback": "Look for this reasoning: When clarity is the purpose, including instructions or when ambiguity would obscure essential scene information. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of imagery and dialogue; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write an original 200-word scene at a quiet public counter. Use dialogue, two sensory details and one unanswered question. Explain how the details affect the exchange and offer a plausible alternate reading.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

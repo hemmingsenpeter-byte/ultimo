@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "ART-102.L03",
+  "status": "draft",
+  "competency": "ART-102.L03",
+  "questions": [
+    {
+      "id": "ART-102.L03.Q1",
+      "competency": "ART-102.L03",
+      "prompt": "What does a context card add to a sound description?",
+      "answer": "It identifies people, purposes, authority and gaps that cannot be inferred from pitches alone.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It identifies people, purposes, authority and gaps that cannot be inferred from pitches alone. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L03.Q2",
+      "competency": "ART-102.L03",
+      "prompt": "Does heterophony mean players failed to stay together?",
+      "answer": "No. Simultaneous variants of a shared melody can be an intentional texture.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Simultaneous variants of a shared melody can be an intentional texture. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L03.Q3",
+      "competency": "ART-102.L03",
+      "prompt": "Why identify an occasion and performer?",
+      "answer": "It limits the claim to evidence from a particular practice rather than an entire population.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It limits the claim to evidence from a particular practice rather than an entire population. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "ART-102.L03.Q4",
+      "competency": "ART-102.L03",
+      "prompt": "Does public availability establish reuse permission?",
+      "answer": "No. Listening access, copyright and cultural permission are different questions; check the intended use.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Listening access, copyright and cultural permission are different questions; check the intended use. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of cultural traditions; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Choose two openly documented, specifically identified musical practices or use two invented context cards. Compare one musical feature and one social role, cite the account and state a limit on representativeness.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

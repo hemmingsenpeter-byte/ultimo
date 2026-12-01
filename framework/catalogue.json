@@ -759,7 +759,7 @@
     "id": "ART-102",
     "faculty": "ART",
     "title": "Music",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-102/syllabus.json",
     "year": 2
@@ -768,7 +768,7 @@
     "id": "ART-103",
     "faculty": "ART",
     "title": "Literature and poetry",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-103/syllabus.json",
     "year": 2
@@ -777,7 +777,7 @@
     "id": "ART-104",
     "faculty": "ART",
     "title": "Photography",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-104/syllabus.json",
     "year": 2
@@ -786,7 +786,7 @@
     "id": "ART-105",
     "faculty": "ART",
     "title": "Architecture and design",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-105/syllabus.json",
     "year": 3
@@ -795,7 +795,7 @@
     "id": "ART-106",
     "faculty": "ART",
     "title": "Creative writing",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-106/syllabus.json",
     "year": 3
@@ -804,7 +804,7 @@
     "id": "ART-107",
     "faculty": "ART",
     "title": "Dance",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-107/syllabus.json",
     "year": 2
@@ -813,7 +813,7 @@
     "id": "ART-108",
     "faculty": "ART",
     "title": "Aesthetic judgement",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/ART-108/syllabus.json",
     "year": 5
