@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-105.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MedlinePlus distinguishes inherited, somatic, de novo and mosaic variants.",
+      "source_ids": [
+        "bio-105-variants"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-105-variants",
+          "locator": "Inherited and non-inherited variants; de novo variants; most variants",
+          "limitations": "MedlinePlus Genetics educational explanation; no individual variant classification or ancestry inference."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/variants.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Many gene variants do not cause disease; sequence difference alone does not establish clinical consequence.",
+      "source_ids": [
+        "bio-105-variants"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-105-variants",
+          "locator": "Inherited and non-inherited variants; de novo variants; most variants",
+          "limitations": "MedlinePlus Genetics educational explanation; no individual variant classification or ancestry inference."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/variants.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

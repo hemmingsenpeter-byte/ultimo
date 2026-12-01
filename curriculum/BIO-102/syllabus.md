@@ -1,6 +1,6 @@
 # BIO-102 — Nutrition and metabolism
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BIO-101 — Human biology](../BIO-101/syllabus.md)
@@ -57,3 +57,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** clinical reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Nutrients](L01.md) — Explain nutrients in the context of nutrition and metabolism.
+- [L02: Energy balance](L02.md) — Compare and distinguish energy balance in the context of nutrition and metabolism.
+- [L03: Dietary patterns](L03.md) — Apply dietary patterns in the context of nutrition and metabolism.
+- [L04: Food labels and evidence](L04.md) — Evaluate and justify decisions about food labels and evidence in the context of nutrition and metabolism.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

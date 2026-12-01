@@ -1,0 +1,46 @@
+{
+  "id": "BIO-104",
+  "title": "Endocrinology and male physiology",
+  "faculty": "BIO",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BIO-101"
+  ],
+  "competencies": [
+    "BIO-104.L01",
+    "BIO-104.L02",
+    "BIO-104.L03",
+    "BIO-104.L04"
+  ],
+  "reading": [
+    "bio-ref-5",
+    "bio-ref-1",
+    "bio-104-hormones",
+    "bio-104-reproduction",
+    "bio-104-labtest"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Hormone signalling",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Reproductive feedback",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Normal variability",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Clinical interpretation",
+      "path": "L04.md"
+    }
+  ]
+}

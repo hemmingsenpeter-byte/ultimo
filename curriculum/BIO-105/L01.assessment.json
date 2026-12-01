@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-105.L01",
+  "status": "draft",
+  "competency": "BIO-105.L01",
+  "questions": [
+    {
+      "id": "BIO-105.L01.Q1",
+      "competency": "BIO-105.L01",
+      "prompt": "Does variant mean disease-causing?",
+      "answer": "No. Many variants do not cause disease; consequence needs evidence.",
+      "points": 1,
+      "feedback": "No. Many variants do not cause disease; consequence needs evidence. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L01.Q2",
+      "competency": "BIO-105.L01",
+      "prompt": "How do somatic and inherited variants differ?",
+      "answer": "Somatic variants arise in non-germline cells during life; inherited variants pass through reproductive cells.",
+      "points": 1,
+      "feedback": "Somatic variants arise in non-germline cells during life; inherited variants pass through reproductive cells. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L01.Q3",
+      "competency": "BIO-105.L01",
+      "prompt": "What is mosaicism?",
+      "answer": "Different cell populations have different genetic variants, so one sample may not describe all cells.",
+      "points": 1,
+      "feedback": "Different cell populations have different genetic variants, so one sample may not describe all cells. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L01.Q4",
+      "competency": "BIO-105.L01",
+      "prompt": "Does de novo prove parental blame?",
+      "answer": "No. It describes a newly identified variant context, not fault or a moral explanation.",
+      "points": 1,
+      "feedback": "No. It describes a newly identified variant context, not fault or a moral explanation. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of dna variation; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a fictional report that equates any DNA difference with disease. Produce a four-part change/origin/distribution/meaning table and list three questions before any clinical interpretation.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

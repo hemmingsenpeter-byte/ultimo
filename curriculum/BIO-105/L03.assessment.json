@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-105.L03",
+  "status": "draft",
+  "competency": "BIO-105.L03",
+  "questions": [
+    {
+      "id": "BIO-105.L03.Q1",
+      "competency": "BIO-105.L03",
+      "prompt": "What is missing from “double risk”?",
+      "answer": "Baseline absolute risk, outcome, population and time period; without these the size is unclear.",
+      "points": 1,
+      "feedback": "Baseline absolute risk, outcome, population and time period; without these the size is unclear. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L03.Q2",
+      "competency": "BIO-105.L03",
+      "prompt": "What is penetrance?",
+      "answer": "The proportion with a variant who exhibit the defined features, under the relevant context.",
+      "points": 1,
+      "feedback": "The proportion with a variant who exhibit the defined features, under the relevant context. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L03.Q3",
+      "competency": "BIO-105.L03",
+      "prompt": "How does expressivity differ?",
+      "answer": "It concerns variation in features or severity, rather than simply whether the condition appears.",
+      "points": 1,
+      "feedback": "It concerns variation in features or severity, rather than simply whether the condition appears. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L03.Q4",
+      "competency": "BIO-105.L03",
+      "prompt": "Does a group probability predict one person?",
+      "answer": "No. It describes a group under assumptions and leaves individual uncertainty.",
+      "points": 1,
+      "feedback": "No. It describes a group under assumptions and leaves individual uncertainty. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of absolute risk and penetrance; correct application to a new case; clear rationale and limits.",
+    "transfer": "Rewrite a fictional “three times the genetic risk” headline using invented absolute counts, a period, population and uncertainty statement. Explain penetrance versus expressivity with a separate non-disease-specific example.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

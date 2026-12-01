@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MedlinePlus explains that healthy people may have out-of-range results and people with health problems may have in-range results.",
+      "source_ids": [
+        "bio-106-results"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-results",
+          "locator": "What is a reference range?; positive/negative/inconclusive; context",
+          "limitations": "MedlinePlus consumer overview; use the actual laboratory report and clinician interpretation for real results."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/results.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Laboratories can use different methods, units and reference ranges, which must be checked on the actual report.",
+      "source_ids": [
+        "bio-106-results"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-results",
+          "locator": "What is a reference range?; positive/negative/inconclusive; context",
+          "limitations": "MedlinePlus consumer overview; use the actual laboratory report and clinician interpretation for real results."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/results.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

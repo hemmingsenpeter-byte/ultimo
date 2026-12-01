@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L01",
+  "status": "draft",
+  "competency": "BIO-106.L01",
+  "questions": [
+    {
+      "id": "BIO-106.L01.Q1",
+      "competency": "BIO-106.L01",
+      "prompt": "What distinguishes a symptom from a sign?",
+      "answer": "A symptom is experienced/reported by the person; a sign is an observable examination or test finding.",
+      "points": 1,
+      "feedback": "A symptom is experienced/reported by the person; a sign is an observable examination or test finding. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L01.Q2",
+      "competency": "BIO-106.L01",
+      "prompt": "Does subjective mean imaginary?",
+      "answer": "No. It identifies the source of evidence, not its validity or importance.",
+      "points": 1,
+      "feedback": "No. It identifies the source of evidence, not its validity or importance. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L01.Q3",
+      "competency": "BIO-106.L01",
+      "prompt": "Can one sign establish the cause?",
+      "answer": "Usually not by itself; clinical context and other evidence matter.",
+      "points": 1,
+      "feedback": "Usually not by itself; clinical context and other evidence matter. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L01.Q4",
+      "competency": "BIO-106.L01",
+      "prompt": "Why separate times of observations?",
+      "answer": "Different times can explain apparent disagreement and prevent inaccurate causal stories.",
+      "points": 1,
+      "feedback": "Different times can explain apparent disagreement and prevent inaccurate causal stories. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of symptoms and signs; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a fictional consultation timeline with two symptom reports, two signs, their timing and three neutral clinician questions. Include a communication accommodation and a statement that urgent concerns require appropriate local help rather than waiting for an assignment.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

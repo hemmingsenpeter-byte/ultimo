@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-107.L02",
+  "status": "draft",
+  "competency": "BIO-107.L02",
+  "questions": [
+    {
+      "id": "BIO-107.L02.Q1",
+      "competency": "BIO-107.L02",
+      "prompt": "Can an STI be asymptomatic?",
+      "answer": "Yes. Lack of symptoms cannot establish absence of infection.",
+      "points": 1,
+      "feedback": "Yes. Lack of symptoms cannot establish absence of infection. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-107.L02.Q2",
+      "competency": "BIO-107.L02",
+      "prompt": "Does all contraception prevent STIs equally?",
+      "answer": "No. Pregnancy and infection prevention are distinct aims; method properties differ.",
+      "points": 1,
+      "feedback": "No. Pregnancy and infection prevention are distinct aims; method properties differ. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-107.L02.Q3",
+      "competency": "BIO-107.L02",
+      "prompt": "What limits a negative test?",
+      "answer": "Targets, sites, timing and method; it does not cover every infection or future exposure.",
+      "points": 1,
+      "feedback": "Targets, sites, timing and method; it does not cover every infection or future exposure. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-107.L02.Q4",
+      "competency": "BIO-107.L02",
+      "prompt": "What if symptoms or a time-sensitive concern are present?",
+      "answer": "Seek appropriate prompt professional advice rather than waiting on a generic internet testing rule.",
+      "points": 1,
+      "feedback": "Seek appropriate prompt professional advice rather than waiting on a generic internet testing rule. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of prevention and testing; correct application to a new case; clear rationale and limits.",
+    "transfer": "Produce a fictional sexual-health resource comparison with infection/pregnancy aims, asymptomatic infection, test scope/timing questions and a clinician referral route. Do not include actual exposure histories or prescribe a method.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

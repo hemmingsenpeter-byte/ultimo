@@ -1,0 +1,80 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ HealthEd ageing guidance covers activity, nutrition, senses, oral care, medicines, screening and fall prevention.",
+      "source_ids": [
+        "bio-108-ageNZ"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-ageNZ",
+          "locator": "Staying active; senses; screening; medicines; safety/fall prevention",
+          "limitations": "NZ HealthEd HE1148 reviewedSeptember 2025; broad preventive-care topics, not individual screening eligibility or treatment instructions."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/ageNZ.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "WHO highlights supportive environments and unequal opportunities as important for healthy ageing.",
+      "source_ids": [
+        "bio-108-age"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-age",
+          "locator": "Ageing explained; Factors influencing healthy ageing; Challenges",
+          "limitations": "WHO population-level overview; no individual prognosis. Chronological age does not determine function."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/age.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Primary prevention aims to prevent an adverse health outcome from occurring, before the target condition develops.",
+      "source_ids": [
+        "bio-108-prevention-levels"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-prevention-levels",
+          "locator": "2.5 Levels of Prevention: paragraph beginning Primary prevention",
+          "limitations": "Population-health teaching taxonomy; the chapter also discusses primordial/quaternary categories. The three categories taught here are not exhaustive, and examples do not prescribe personal care or NZ schedules."
+        }
+      ],
+      "verification": "Actual relevant technical text fetched and read on 2026-12-01; cached research/health/prevention-levels.txt. Exact definitions/relationship checked, without adopting source-specific clinical thresholds. Independent claim-level and qualified subject review remain pending."
+    },
+    {
+      "claim": "Secondary prevention focuses on early detection and prompt action to stop or slow progression and minimise impact; screening is a principal activity.",
+      "source_ids": [
+        "bio-108-prevention-levels"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-prevention-levels",
+          "locator": "2.5 Levels of Prevention: paragraph beginning Secondary prevention",
+          "limitations": "Population-health teaching taxonomy; the chapter also discusses primordial/quaternary categories. The three categories taught here are not exhaustive, and examples do not prescribe personal care or NZ schedules."
+        }
+      ],
+      "verification": "Actual relevant technical text fetched and read on 2026-12-01; cached research/health/prevention-levels.txt. Exact definitions/relationship checked, without adopting source-specific clinical thresholds. Independent claim-level and qualified subject review remain pending."
+    },
+    {
+      "claim": "Tertiary prevention aims to reduce the negative impact and complications of an established condition, including rehabilitation approaches.",
+      "source_ids": [
+        "bio-108-prevention-levels"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-prevention-levels",
+          "locator": "2.5 Levels of Prevention: paragraph beginning Tertiary prevention",
+          "limitations": "Population-health teaching taxonomy; the chapter also discusses primordial/quaternary categories. The three categories taught here are not exhaustive, and examples do not prescribe personal care or NZ schedules."
+        }
+      ],
+      "verification": "Actual relevant technical text fetched and read on 2026-12-01; cached research/health/prevention-levels.txt. Exact definitions/relationship checked, without adopting source-specific clinical thresholds. Independent claim-level and qualified subject review remain pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

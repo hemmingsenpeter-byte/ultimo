@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-103.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NHLBI distinguishes circadian timing from the homeostatic need for sleep that increases with wakefulness.",
+      "source_ids": [
+        "bio-103-clock"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-103-clock",
+          "locator": "Your body’s need for sleep; Light-dark cycle; out-of-sync sleep/wake cycles",
+          "limitations": "NHLBI mechanism overview; no light-therapy, supplement or shift-work treatment protocol."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/clock.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Light-dark cues help synchronise clocks, and shift work or jet lag can misalign desired sleep with internal timing.",
+      "source_ids": [
+        "bio-103-clock"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-103-clock",
+          "locator": "Your body’s need for sleep; Light-dark cycle; out-of-sync sleep/wake cycles",
+          "limitations": "NHLBI mechanism overview; no light-therapy, supplement or shift-work treatment protocol."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/clock.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

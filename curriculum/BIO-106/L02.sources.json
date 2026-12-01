@@ -1,0 +1,80 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NCI distinguishes screening before symptoms from diagnostic follow-up and lists false-positive/false-negative risks.",
+      "source_ids": [
+        "bio-106-screen"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-screen",
+          "locator": "What Is Cancer Screening?; risks; Informed and Shared Decision-Making",
+          "limitations": "NCI patient overview; cancer-screening principles only, not NZ eligibility rules or a recommendation for a particular test."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/screen.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NCI explains overdiagnosis and the need to discuss screening benefits, harms and unknowns.",
+      "source_ids": [
+        "bio-106-screen"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-screen",
+          "locator": "What Is Cancer Screening?; risks; Informed and Shared Decision-Making",
+          "limitations": "NCI patient overview; cancer-screening principles only, not NZ eligibility rules or a recommendation for a particular test."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/screen.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Sensitivity is the proportion testing positive among those with the target condition, TP/(TP+FN); specificity is the proportion testing negative among those without it, TN/(TN+FP).",
+      "source_ids": [
+        "bio-106-diagnostic-accuracy"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-diagnostic-accuracy",
+          "locator": "8. Glossary: sensitivity; specificity",
+          "limitations": "2007 US technical reporting guidance used only for statistical definitions and denominators, not NZ screening policy or individual diagnostic decisions."
+        }
+      ],
+      "verification": "Actual relevant technical text fetched and read on 2026-12-01; cached research/health/diagnostic-accuracy.txt. Exact definitions/relationship checked, without adopting source-specific clinical thresholds. Independent claim-level and qualified subject review remain pending."
+    },
+    {
+      "claim": "Positive predictive value is the proportion with the condition among positive results, TP/(TP+FP); prevalence is the fraction with the condition in a specified group at a given point in time.",
+      "source_ids": [
+        "bio-106-diagnostic-accuracy"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-diagnostic-accuracy",
+          "locator": "8. Glossary: predictive value of a positive result; prevalence",
+          "limitations": "2007 US technical reporting guidance used only for statistical definitions and denominators, not NZ screening policy or individual diagnostic decisions."
+        }
+      ],
+      "verification": "Actual relevant technical text fetched and read on 2026-12-01; cached research/health/diagnostic-accuracy.txt. Exact definitions/relationship checked, without adopting source-specific clinical thresholds. Independent claim-level and qualified subject review remain pending."
+    },
+    {
+      "claim": "With test operating characteristics held fixed, positive predictive value changes with pretest probability, including changes in the prevalence of the target condition in the tested population.",
+      "source_ids": [
+        "bio-106-diagnostic-predictive-values"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-diagnostic-predictive-values",
+          "locator": "5. Predictive Values vs. Pretest Probability; Table 3",
+          "limitations": "2021 methodological article. Use the conditional prevalence/predictive-value relationship, not its prostate-test thresholds or an assumption that sensitivity/specificity are invariant across all clinical populations."
+        }
+      ],
+      "verification": "Actual relevant technical text fetched and read on 2026-12-01; cached research/health/diagnostic-predictive-values.txt. Exact definitions/relationship checked, without adopting source-specific clinical thresholds. Independent claim-level and qualified subject review remain pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

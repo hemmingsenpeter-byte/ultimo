@@ -1,0 +1,50 @@
+{
+  "id": "BIO-106",
+  "title": "Medical literacy",
+  "faculty": "BIO",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-103"
+  ],
+  "competencies": [
+    "BIO-106.L01",
+    "BIO-106.L02",
+    "BIO-106.L03",
+    "BIO-106.L04"
+  ],
+  "reading": [
+    "bio-ref-7",
+    "bio-ref-9",
+    "bio-106-symptom",
+    "bio-106-sign",
+    "bio-106-screen",
+    "bio-106-results",
+    "bio-106-rights",
+    "bio-106-diagnostic-accuracy",
+    "bio-106-diagnostic-predictive-values"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Symptoms and signs",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Screening",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Reference intervals",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Shared decisions",
+      "path": "L04.md"
+    }
+  ]
+}

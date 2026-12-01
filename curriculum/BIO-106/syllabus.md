@@ -1,6 +1,6 @@
 # BIO-106 — Medical literacy
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [INT-103 — Probability and statistics](../INT-103/syllabus.md)
@@ -57,3 +57,19 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** clinical reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Symptoms and signs](L01.md) — Explain symptoms and signs in the context of medical literacy.
+- [L02: Screening](L02.md) — Compare and distinguish screening in the context of medical literacy.
+- [L03: Reference intervals](L03.md) — Apply reference intervals in the context of medical literacy.
+- [L04: Shared decisions](L04.md) — Evaluate and justify decisions about shared decisions in the context of medical literacy.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.
+
+
+## Additional checked references for L02 (draft)
+
+- [FDA: Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests (2007)](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) — 8. Glossary: sensitivity; specificity; predictive value of a positive result; prevalence; 2007 US technical reporting guidance used only for statistical definitions and denominators, not NZ screening policy or individual diagnostic decisions.
+- [Foundational Statistical Principles in Medical Research: Sensitivity, Specificity, Positive Predictive Value, and Negative Predictive Value](https://pmc.ncbi.nlm.nih.gov/articles/PMC8156826/) — 2. Sensitivity and Specificity, Table 1; 4. Positive Predictive Value and Negative Predictive Value; 5. Predictive Values vs. Pretest Probability; 2021 methodological article. Use the conditional prevalence/predictive-value relationship, not its prostate-test thresholds or an assumption that sensitivity/specificity are invariant across all clinical populations.

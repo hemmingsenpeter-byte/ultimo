@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-102.L01",
+  "status": "draft",
+  "competency": "BIO-102.L01",
+  "questions": [
+    {
+      "id": "BIO-102.L01.Q1",
+      "competency": "BIO-102.L01",
+      "prompt": "How does catabolism differ from anabolism?",
+      "answer": "Catabolism breaks molecules down; anabolism builds them and requires energy. Both are parts of metabolism.",
+      "points": 1,
+      "feedback": "Catabolism breaks molecules down; anabolism builds them and requires energy. Both are parts of metabolism. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L01.Q2",
+      "competency": "BIO-102.L01",
+      "prompt": "Do vitamins provide dietary energy like carbohydrate?",
+      "answer": "No. They support processes but are not energy substrates in the same way.",
+      "points": 1,
+      "feedback": "No. They support processes but are not energy substrates in the same way. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L01.Q3",
+      "competency": "BIO-102.L01",
+      "prompt": "Why analyse meals rather than moralise foods?",
+      "answer": "Foods are mixtures within a wider pattern, and access/culture/clinical context matter; moral labels do not establish nutrient adequacy.",
+      "points": 1,
+      "feedback": "Foods are mixtures within a wider pattern, and access/culture/clinical context matter; moral labels do not establish nutrient adequacy. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L01.Q4",
+      "competency": "BIO-102.L01",
+      "prompt": "Can one meal diagnose deficiency?",
+      "answer": "No. The record lacks longer-term intake, requirements and clinical assessment.",
+      "points": 1,
+      "feedback": "No. The record lacks longer-term intake, requirements and clinical assessment. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of nutrients; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create an annotated nutrient-role map for a different fictional meal using at least three components, two non-energy roles and two limits of inference. Offer an allergy-aware alternative without prescribing it to a real person.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

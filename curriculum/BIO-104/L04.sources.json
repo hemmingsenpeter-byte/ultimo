@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A testosterone level test alone cannot diagnose a health condition and results need symptom/test context.",
+      "source_ids": [
+        "bio-104-labtest"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-labtest",
+          "locator": "What is a testosterone levels test?; What happens?; What do the results mean?",
+          "limitations": "MedlinePlus consumer test information; interpretation depends on test, timing, symptoms and clinician assessment, not a universal target."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/labtest.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Receptor signalling and feedback mean endocrine function cannot be reduced to an isolated concentration target.",
+      "source_ids": [
+        "bio-104-hormones"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-hormones",
+          "locator": "17.2: target cells/receptors; Types of Hormones; Regulation of Hormone Secretion",
+          "limitations": "Basic signalling and negative feedback only; not evidence for hormonal optimisation or a clinical diagnosis."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/hormones.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

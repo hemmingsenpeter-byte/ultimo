@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-102.L03",
+  "status": "draft",
+  "competency": "BIO-102.L03",
+  "questions": [
+    {
+      "id": "BIO-102.L03.Q1",
+      "competency": "BIO-102.L03",
+      "prompt": "What is a dietary pattern?",
+      "answer": "A combination of foods/drinks over time, rather than a single isolated nutrient or meal.",
+      "points": 1,
+      "feedback": "A combination of foods/drinks over time, rather than a single isolated nutrient or meal. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L03.Q2",
+      "competency": "BIO-102.L03",
+      "prompt": "Why consider substitution?",
+      "answer": "What replaces a food matters to the resulting pattern, so removing an item alone does not describe the outcome.",
+      "points": 1,
+      "feedback": "What replaces a food matters to the resulting pattern, so removing an item alone does not describe the outcome. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L03.Q3",
+      "competency": "BIO-102.L03",
+      "prompt": "Are all alternatives nutritionally identical?",
+      "answer": "No. Fortification, protein and other composition vary; product details matter.",
+      "points": 1,
+      "feedback": "No. Fortification, protein and other composition vary; product details matter. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L03.Q4",
+      "competency": "BIO-102.L03",
+      "prompt": "Can limited lunch data establish the whole diet?",
+      "answer": "No. Other meals, quantities, time and clinical context remain unknown.",
+      "points": 1,
+      "feedback": "No. Other meals, quantities, time and clinical context remain unknown. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of dietary patterns; correct application to a new case; clear rationale and limits.",
+    "transfer": "Compare two fictional weekly lunch patterns under a fixed access constraint. Identify represented groups, a feasible substitution, an allergy/sensory consideration and two information gaps. Explain why your judgement is about the record rather than the person.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

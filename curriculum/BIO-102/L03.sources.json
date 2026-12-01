@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "HealthEd HE1518 encourages variety across vegetables/fruit, grains, milk/alternatives and protein-food choices.",
+      "source_ids": [
+        "bio-102-food"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-102-food",
+          "locator": "Eat a variety from the four food groups; An eating pattern for lifelong health",
+          "limitations": "NZ HealthEd HE1518 reviewed May 2026. Population guidance, not medical nutrition therapy or a requirement to disclose food intake."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/food.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The same guidance recognises sensory preferences and suggests flexible ways of introducing or preparing foods.",
+      "source_ids": [
+        "bio-102-food"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-102-food",
+          "locator": "Eat a variety from the four food groups; An eating pattern for lifelong health",
+          "limitations": "NZ HealthEd HE1518 reviewed May 2026. Population guidance, not medical nutrition therapy or a requirement to disclose food intake."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/food.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

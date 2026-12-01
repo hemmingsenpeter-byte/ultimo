@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L03",
+  "status": "draft",
+  "competency": "BIO-106.L03",
+  "questions": [
+    {
+      "id": "BIO-106.L03.Q1",
+      "competency": "BIO-106.L03",
+      "prompt": "Is a reference interval a disease boundary?",
+      "answer": "No. It is contextual information from a reference population and method, while decision thresholds may serve different purposes.",
+      "points": 1,
+      "feedback": "No. It is contextual information from a reference population and method, while decision thresholds may serve different purposes. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L03.Q2",
+      "competency": "BIO-106.L03",
+      "prompt": "Can healthy people have flagged results?",
+      "answer": "Yes. A flag needs interpretation with other evidence.",
+      "points": 1,
+      "feedback": "Yes. A flag needs interpretation with other evidence. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L03.Q3",
+      "competency": "BIO-106.L03",
+      "prompt": "Why keep units?",
+      "answer": "The numerical value alone is meaningless without the quantity and unit system.",
+      "points": 1,
+      "feedback": "The numerical value alone is meaningless without the quantity and unit system. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L03.Q4",
+      "competency": "BIO-106.L03",
+      "prompt": "Does an in-range result rule out every problem?",
+      "answer": "No. It covers one test and cannot replace clinical assessment of concerns.",
+      "points": 1,
+      "feedback": "No. It covers one test and cannot replace clinical assessment of concerns. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of reference intervals; correct application to a new case; clear rationale and limits.",
+    "transfer": "Audit three fictional report snippets: missing units, an isolated flag and an in-range result with ongoing concern. Write the missing-information questions and a bounded interpretation for each without diagnosing.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

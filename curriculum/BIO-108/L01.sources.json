@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "WHO describes ageing-related changes as variable and only loosely associated with age in years.",
+      "source_ids": [
+        "bio-108-age"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-age",
+          "locator": "Ageing explained; Factors influencing healthy ageing; Challenges",
+          "limitations": "WHO population-level overview; no individual prognosis. Chronological age does not determine function."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/age.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Supportive physical/social environments can enable valued activities despite losses in capacity.",
+      "source_ids": [
+        "bio-108-age"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-age",
+          "locator": "Ageing explained; Factors influencing healthy ageing; Challenges",
+          "limitations": "WHO population-level overview; no individual prognosis. Chronological age does not determine function."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/age.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

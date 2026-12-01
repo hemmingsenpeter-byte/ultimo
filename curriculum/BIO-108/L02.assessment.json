@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-108.L02",
+  "status": "draft",
+  "competency": "BIO-108.L02",
+  "questions": [
+    {
+      "id": "BIO-108.L02.Q1",
+      "competency": "BIO-108.L02",
+      "prompt": "How do primary and secondary prevention differ?",
+      "answer": "Primary seeks to reduce occurrence; secondary seeks earlier detection/action.",
+      "points": 1,
+      "feedback": "Primary seeks to reduce occurrence; secondary seeks earlier detection/action. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-108.L02.Q2",
+      "competency": "BIO-108.L02",
+      "prompt": "What is tertiary prevention?",
+      "answer": "Reducing impact or supporting function after a condition is established.",
+      "points": 1,
+      "feedback": "Reducing impact or supporting function after a condition is established. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-108.L02.Q3",
+      "competency": "BIO-108.L02",
+      "prompt": "Why are categories not a prescription?",
+      "answer": "Suitability and schedules depend on context, current guidance and qualified judgement.",
+      "points": 1,
+      "feedback": "Suitability and schedules depend on context, current guidance and qualified judgement. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-108.L02.Q4",
+      "competency": "BIO-108.L02",
+      "prompt": "Why include access?",
+      "answer": "Opportunity to use care depends on transport, communication, cost and other structural conditions.",
+      "points": 1,
+      "feedback": "Opportunity to use care depends on transport, communication, cost and other structural conditions. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of prevention; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional preventive-care question list with three distinct purposes, access questions, responsible professional roles and follow-up. Include a medicine-review question without recommending any medicine change.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

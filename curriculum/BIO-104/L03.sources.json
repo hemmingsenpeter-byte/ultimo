@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MedlinePlus distinguishes total, free and bioavailable testosterone tests and describes protein binding.",
+      "source_ids": [
+        "bio-104-labtest"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-labtest",
+          "locator": "What is a testosterone levels test?; What happens?; What do the results mean?",
+          "limitations": "MedlinePlus consumer test information; interpretation depends on test, timing, symptoms and clinician assessment, not a universal target."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/labtest.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Testosterone testing commonly uses morning collection, and interpretation depends on test, age, symptoms and other results.",
+      "source_ids": [
+        "bio-104-labtest"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-labtest",
+          "locator": "What is a testosterone levels test?; What happens?; What do the results mean?",
+          "limitations": "MedlinePlus consumer test information; interpretation depends on test, timing, symptoms and clinician assessment, not a universal target."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/labtest.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

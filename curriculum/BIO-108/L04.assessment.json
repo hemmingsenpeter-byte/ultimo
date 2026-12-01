@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-108.L04",
+  "status": "draft",
+  "competency": "BIO-108.L04",
+  "questions": [
+    {
+      "id": "BIO-108.L04.Q1",
+      "competency": "BIO-108.L04",
+      "prompt": "Does sending a referral complete care?",
+      "answer": "No. Receipt, access, assessment and communication may still need confirmation.",
+      "points": 1,
+      "feedback": "No. Receipt, access, assessment and communication may still need confirmation. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-108.L04.Q2",
+      "competency": "BIO-108.L04",
+      "prompt": "Why assign responsible roles?",
+      "answer": "Unclear ownership allows follow-up to fall between services.",
+      "points": 1,
+      "feedback": "Unclear ownership allows follow-up to fall between services. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-108.L04.Q3",
+      "competency": "BIO-108.L04",
+      "prompt": "Should a learner change medicines?",
+      "answer": "No. The appropriate prescriber/pharmacist/clinician handles review and changes.",
+      "points": 1,
+      "feedback": "No. The appropriate prescriber/pharmacist/clinician handles review and changes. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-108.L04.Q4",
+      "competency": "BIO-108.L04",
+      "prompt": "Does continuity require unlimited sharing?",
+      "answer": "No. Relevant information, consent and appropriate care/privacy requirements still matter.",
+      "points": 1,
+      "feedback": "No. Relevant information, consent and appropriate care/privacy requirements still matter. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of continuity of care; correct application to a new case; clear rationale and limits.",
+    "transfer": "Prepare a fictional preventive-care coordination sheet with three issues, responsible roles, follow-up questions, accessible communication options and a consent/privacy boundary. Include a separate note for new urgent concerns.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

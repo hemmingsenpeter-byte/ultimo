@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-103.L01",
+  "status": "draft",
+  "competency": "BIO-103.L01",
+  "questions": [
+    {
+      "id": "BIO-103.L01.Q1",
+      "competency": "BIO-103.L01",
+      "prompt": "What distinguishes non-REM and REM here?",
+      "answer": "They are sleep phases classified using physiological signals; non-REM has three commonly described stages.",
+      "points": 1,
+      "feedback": "They are sleep phases classified using physiological signals; non-REM has three commonly described stages. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-103.L01.Q2",
+      "competency": "BIO-103.L01",
+      "prompt": "Is dream recall a stage measurement?",
+      "answer": "No. Recall after waking does not directly establish which stages occurred.",
+      "points": 1,
+      "feedback": "No. Recall after waking does not directly establish which stages occurred. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-103.L01.Q3",
+      "competency": "BIO-103.L01",
+      "prompt": "Why can one quota mislead?",
+      "answer": "Patterns vary with age, night and context; an overview does not create an individual target.",
+      "points": 1,
+      "feedback": "Patterns vary with age, night and context; an overview does not create an individual target. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-103.L01.Q4",
+      "competency": "BIO-103.L01",
+      "prompt": "Is a wearable chart automatically a sleep study?",
+      "answer": "No. Its indirect estimation method and validation must be examined separately.",
+      "points": 1,
+      "feedback": "No. Its indirect estimation method and validation must be examined separately. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of sleep stages; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a fictional sleep-stage advertisement. Produce a labelled text timeline, identify the classification method it would need and explain two limits of inferring health from a single consumer chart.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

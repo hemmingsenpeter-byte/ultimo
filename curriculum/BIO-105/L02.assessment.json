@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-105.L02",
+  "status": "draft",
+  "competency": "BIO-105.L02",
+  "questions": [
+    {
+      "id": "BIO-105.L02.Q1",
+      "competency": "BIO-105.L02",
+      "prompt": "What does autosomal recessive mean in this model?",
+      "answer": "Two relevant altered copies are needed for the condition; one-copy carriers are distinct.",
+      "points": 1,
+      "feedback": "Two relevant altered copies are needed for the condition; one-copy carriers are distinct. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L02.Q2",
+      "competency": "BIO-105.L02",
+      "prompt": "Does 25% mean exactly one of four children?",
+      "answer": "No. It is a probability for each conception under the model, not a schedule.",
+      "points": 1,
+      "feedback": "No. It is a probability for each conception under the model, not a schedule. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L02.Q3",
+      "competency": "BIO-105.L02",
+      "prompt": "Why define allele symbols?",
+      "answer": "Without definitions the letters can imply unsupported claims about function or inheritance.",
+      "points": 1,
+      "feedback": "Without definitions the letters can imply unsupported claims about function or inheritance. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L02.Q4",
+      "competency": "BIO-105.L02",
+      "prompt": "Can a square establish symptoms?",
+      "answer": "No. Clinical expression and the validity of the model require additional evidence.",
+      "points": 1,
+      "feedback": "No. Clinical expression and the validity of the model require additional evidence. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of inheritance; correct application to a new case; clear rationale and limits.",
+    "transfer": "Explain a new fictional inheritance cross with stated assumptions and a text Punnett square. Include a per-conception interpretation, one counterexample to a scheduled-sequence claim and two real-world limitations.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

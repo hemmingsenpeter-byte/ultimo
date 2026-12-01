@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-107.L01",
+  "status": "draft",
+  "competency": "BIO-107.L01",
+  "questions": [
+    {
+      "id": "BIO-107.L01.Q1",
+      "competency": "BIO-107.L01",
+      "prompt": "Where are sperm produced in the typical model?",
+      "answer": "In the testes; they mature/store in the epididymis before duct transport.",
+      "points": 1,
+      "feedback": "In the testes; they mature/store in the epididymis before duct transport. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-107.L01.Q2",
+      "competency": "BIO-107.L01",
+      "prompt": "Is semen volume a sperm count?",
+      "answer": "No. Semen contains fluids as well as sperm, so the measurements differ.",
+      "points": 1,
+      "feedback": "No. Semen contains fluids as well as sperm, so the measurements differ. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-107.L01.Q3",
+      "competency": "BIO-107.L01",
+      "prompt": "How do vulva and vagina differ?",
+      "answer": "Vulva names external structures; vagina is an internal canal.",
+      "points": 1,
+      "feedback": "Vulva names external structures; vagina is an internal canal. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-107.L01.Q4",
+      "competency": "BIO-107.L01",
+      "prompt": "Does anatomy determine consent or identity?",
+      "answer": "No. These are separate questions; care should use respectful individual information.",
+      "points": 1,
+      "feedback": "No. These are separate questions; care should use respectful individual information. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of reproductive anatomy; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create an accessible anatomy glossary for a fictional health-resource comparison. Include six structures, two corrected misconceptions, one typical-model limitation and a respectful question that does not assume anatomy from identity.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

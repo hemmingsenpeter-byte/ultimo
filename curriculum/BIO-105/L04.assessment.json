@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-105.L04",
+  "status": "draft",
+  "competency": "BIO-105.L04",
+  "questions": [
+    {
+      "id": "BIO-105.L04.Q1",
+      "competency": "BIO-105.L04",
+      "prompt": "What does analytical scope describe?",
+      "answer": "The sample, targets and kinds of change the test can assess.",
+      "points": 1,
+      "feedback": "The sample, targets and kinds of change the test can assess. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L04.Q2",
+      "competency": "BIO-105.L04",
+      "prompt": "Why can a negative result leave risk?",
+      "answer": "Untested variants, method limitations and non-genetic causes may remain.",
+      "points": 1,
+      "feedback": "Untested variants, method limitations and non-genetic causes may remain. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L04.Q3",
+      "competency": "BIO-105.L04",
+      "prompt": "Does uncertain significance mean confirmed disease?",
+      "answer": "No. It explicitly indicates that clinical meaning is unresolved.",
+      "points": 1,
+      "feedback": "No. It explicitly indicates that clinical meaning is unresolved. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-105.L04.Q4",
+      "competency": "BIO-105.L04",
+      "prompt": "Why consider relatives and privacy?",
+      "answer": "Genetic findings can reveal information relevant to others, so consent and careful professional discussion matter.",
+      "points": 1,
+      "feedback": "Genetic findings can reveal information relevant to others, so consent and careful professional discussion matter. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of testing limitations; correct application to a new case; clear rationale and limits.",
+    "transfer": "Prepare a fictional genetic-report critique with analytical scope, result, clinical uncertainty, absolute-risk communication, privacy/family implications and six questions for a genetics professional.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

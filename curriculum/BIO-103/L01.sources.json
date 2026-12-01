@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-103.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NHLBI describes three non-REM stages and REM, classified using physiological sleep-study measurements.",
+      "source_ids": [
+        "bio-103-sleep"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-103-sleep",
+          "locator": "Non-REM sleep; Rapid eye movement sleep; sleep studies",
+          "limitations": "NHLBI educational overview updated 24 March 2022; stage patterns are not personal quotas or wearable validation."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/sleep.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The relative distribution of deep sleep and REM changes over the night and with age.",
+      "source_ids": [
+        "bio-103-sleep"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-103-sleep",
+          "locator": "Non-REM sleep; Rapid eye movement sleep; sleep studies",
+          "limitations": "NHLBI educational overview updated 24 March 2022; stage patterns are not personal quotas or wearable validation."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/sleep.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

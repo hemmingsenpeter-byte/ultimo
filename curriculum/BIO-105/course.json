@@ -1,0 +1,48 @@
+{
+  "id": "BIO-105",
+  "title": "Genetics and disease",
+  "faculty": "BIO",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BIO-101",
+    "INT-103"
+  ],
+  "competencies": [
+    "BIO-105.L01",
+    "BIO-105.L02",
+    "BIO-105.L03",
+    "BIO-105.L04"
+  ],
+  "reading": [
+    "bio-ref-6",
+    "bio-ref-7",
+    "bio-105-variants",
+    "bio-105-inheritance",
+    "bio-105-penetrance",
+    "bio-105-genetest"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "DNA variation",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Inheritance",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Absolute risk and penetrance",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Testing limitations",
+      "path": "L04.md"
+    }
+  ]
+}
