@@ -15,7 +15,9 @@
   "reading": [
     "fin-ref-1",
     "fin104-behaviour",
-    "fin104-econ"
+    "fin104-econ",
+    "fin104-present-bias",
+    "fin104-social-norms"
   ],
   "competencies": [
     "FIN-104.L01",
@@ -41,7 +43,8 @@
       "reading": [
         "fin-ref-1",
         "fin104-behaviour",
-        "fin104-econ"
+        "fin104-econ",
+        "fin104-present-bias"
       ],
       "teaching_focus": "Present bias",
       "worked_example_brief": "Use a realistic fictional case involving present bias; show reasoning, a contrasting case and limitations.",
@@ -63,7 +66,8 @@
       "reading": [
         "fin-ref-1",
         "fin104-behaviour",
-        "fin104-econ"
+        "fin104-econ",
+        "fin104-social-norms"
       ],
       "teaching_focus": "Social pressure",
       "worked_example_brief": "Use a realistic fictional case involving social pressure; show reasoning, a contrasting case and limitations.",

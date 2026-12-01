@@ -5,7 +5,7 @@
   "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Crimes Act1961 section48(1) frames self-defence in terms of force reasonable in the circumstances as the person believes them to be.",
+      "claim": "Crimes Act 1961 section 48(1) frames self-defence in terms of force reasonable in the circumstances as the person believes them to be.",
       "source_ids": [
         "phy-106-law"
       ],
@@ -27,7 +27,7 @@
         {
           "source_id": "phy-106-police",
           "locator": "Walking alone at night; If you think someone is following you; What to do if you are attacked",
-          "limitations": "Actual NZ Police page read via search_service after direct HTTP403. General guidance cannot guarantee safety or replace individual professional assistance."
+          "limitations": "Actual NZ Police page read via search_service after direct HTTP 403. General guidance cannot guarantee safety or replace individual professional assistance."
         }
       ],
       "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/police.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."

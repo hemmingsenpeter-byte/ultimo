@@ -65,3 +65,7 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 - [L04 — Accredited training](L04.md)
 
 [Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.
+
+## Targeted source follow-up
+
+[L04 source addition: Find Education Organisations - First Aid](https://www.nzqa.govt.nz/providers/results.do?frameworkId=1415815793). NZQA First Aid education-organisation search snapshot read on 2026-12-01: heading and Name/Location/Consent to assess for columns. Confirms a listed consent scope, not that every advertised session is assessed or fits a particular venue, employer or regulated role. Entries can change; check the exact course and current record. Source located and relevant section read on 2026-12-01; independent review remains pending.
