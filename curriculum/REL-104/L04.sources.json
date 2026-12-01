@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Implementation planning includes deciding in advance how and when a solution’s effectiveness will be assessed.",
+      "source_ids": [
+        "rel-104-decisions"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-decisions",
+          "locator": "Step 5: Implement and Assess the Solution",
+          "limitations": "Textbook decision processes; local authority, rights and feasibility constrain possible choices."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Reflective listening uses paraphrasing and questions to check meaning and permit correction.",
+      "source_ids": [
+        "rel-104-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-listen",
+          "locator": "Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

@@ -4,7 +4,7 @@
   "title": "Conflict repair",
   "faculty": "REL",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,13 @@
   ],
   "reading": [
     "rel-ref-1",
-    "rel-ref-2"
+    "rel-ref-2",
+    "rel-105-conflict",
+    "rel-105-nzviolence",
+    "rel-105-apologies",
+    "rel-105-shame",
+    "rel-105-nzconsent",
+    "rel-105-nzsafety"
   ],
   "competencies": [
     "REL-105.L01",
@@ -40,14 +46,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-105-conflict",
+        "rel-105-nzviolence"
       ],
       "teaching_focus": "Escalation patterns",
       "worked_example_brief": "Use a realistic fictional case involving escalation patterns; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to conflict simulation.",
       "knowledge_check": "Explain escalation patterns from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of escalation patterns; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +69,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-105-apologies",
+        "rel-105-shame"
       ],
       "teaching_focus": "Accountability and apology",
       "worked_example_brief": "Use a realistic fictional case involving accountability and apology; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to conflict simulation.",
       "knowledge_check": "Explain accountability and apology from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of accountability and apology; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +92,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-105-conflict",
+        "rel-105-nzconsent"
       ],
       "teaching_focus": "Repair and boundaries",
       "worked_example_brief": "Use a realistic fictional case involving repair and boundaries; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to conflict simulation.",
       "knowledge_check": "Explain repair and boundaries from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of repair and boundaries; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +115,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-105-nzviolence",
+        "rel-105-nzsafety"
       ],
       "teaching_focus": "Coercion and safety",
       "worked_example_brief": "Use a realistic fictional case involving coercion and safety; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to conflict simulation.",
       "knowledge_check": "Explain coercion and safety from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of coercion and safety; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

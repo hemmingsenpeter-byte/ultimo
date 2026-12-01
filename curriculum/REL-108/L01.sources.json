@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MSD identifies practical support domains including transport, help at home, work/study balance and looking after the carer.",
+      "source_ids": [
+        "rel108-carers"
+      ],
+      "locators": [
+        {
+          "source_id": "rel108-carers",
+          "locator": "Information for Carers: A Guide for Carers — He Aratohu mā ngā Kaitiaki, listed support topics",
+          "limitations": "Directory/guide description read; no benefit eligibility, amounts or clinical care instructions inferred."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "WHO’s publication overview describes humane supportive practical help that respects dignity, culture and abilities; it does not establish clinical training.",
+      "source_ids": [
+        "rel108-care"
+      ],
+      "locators": [
+        {
+          "source_id": "rel108-care",
+          "locator": "Psychological first aid: Guide for field workers, publication page Overview",
+          "limitations": "Only publication overview read, not full 62-page manual or training; used for humane practical support and dignity/culture/abilities principles only."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

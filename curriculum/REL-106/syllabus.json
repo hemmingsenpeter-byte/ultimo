@@ -4,7 +4,7 @@
   "title": "Long-term partnership",
   "faculty": "REL",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,12 @@
   ],
   "reading": [
     "rel-ref-1",
-    "rel-ref-6"
+    "rel-ref-6",
+    "rel-106-labour",
+    "rel-106-romantic",
+    "rel-106-nzconsent",
+    "rel-106-conflict",
+    "rel-106-listen"
   ],
   "competencies": [
     "REL-106.L01",
@@ -40,14 +45,15 @@
       "prerequisite_lessons": [],
       "reading": [
         "rel-ref-1",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel-106-labour"
       ],
       "teaching_focus": "Visible and invisible labour",
       "worked_example_brief": "Use a realistic fictional case involving visible and invisible labour; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to household partnership plan.",
       "knowledge_check": "Explain visible and invisible labour from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of visible and invisible labour; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +67,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel-106-romantic",
+        "rel-106-nzconsent"
       ],
       "teaching_focus": "Connection routines",
       "worked_example_brief": "Use a realistic fictional case involving connection routines; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to household partnership plan.",
       "knowledge_check": "Explain connection routines from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of connection routines; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +90,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel-106-conflict",
+        "rel-106-labour"
       ],
       "teaching_focus": "Renegotiation",
       "worked_example_brief": "Use a realistic fictional case involving renegotiation; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to household partnership plan.",
       "knowledge_check": "Explain renegotiation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of renegotiation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +113,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel-106-labour",
+        "rel-106-listen"
       ],
       "teaching_focus": "Shared review",
       "worked_example_brief": "Use a realistic fictional case involving shared review; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to household partnership plan.",
       "knowledge_check": "Explain shared review from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of shared review; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

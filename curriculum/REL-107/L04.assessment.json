@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L04",
+  "status": "draft",
+  "competency": "REL-107.L04",
+  "questions": [
+    {
+      "id": "REL-107.L04.Q1",
+      "competency": "REL-107.L04",
+      "prompt": "Does concern require learner proof of abuse?",
+      "answer": "No; current Oranga Tamariki guidance permits advice/reporting when worried or unsure.",
+      "points": 1,
+      "feedback": "Do not create a private investigation step."
+    },
+    {
+      "id": "REL-107.L04.Q2",
+      "competency": "REL-107.L04",
+      "prompt": "Can a child’s demeanour establish credibility?",
+      "answer": "No; eye contact, fluency or emotional style cannot settle the concern.",
+      "points": 1,
+      "feedback": "Use facts and qualified processes."
+    },
+    {
+      "id": "REL-107.L04.Q3",
+      "competency": "REL-107.L04",
+      "prompt": "How do developmental and safeguarding routes differ?",
+      "answer": "They address different questions, although both may be relevant.",
+      "points": 1,
+      "feedback": "A developmental difference is not itself proof of harm."
+    },
+    {
+      "id": "REL-107.L04.Q4",
+      "competency": "REL-107.L04",
+      "prompt": "What changes in immediate danger?",
+      "answer": "Emergency assistance takes priority; current NZ guidance identifies 111.",
+      "points": 1,
+      "feedback": "Do not delay for routine paperwork or class review."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Sort fictional notes into facts and interpretations: A, “The child said they were frightened”; B, “The caregiver must be guilty”; C, “The volunteer does not know whether there is immediate danger”; D, “A report can wait until the volunteer proves it”. Select a route.\n\nFeedback: A is reported information, B is an unsupported verdict, C marks an important uncertainty and D wrongly makes the volunteer an investigator. Use appropriate safeguarding policy/contact and seek advice when unsure; immediate danger requires emergency assistance. State what information is necessary and what should not be put into a public exercise. No learner contacts authorities about this fictional case or collects real child information.",
+    "transfer": "Complete a fictional caregiving plan with a separate safeguarding decision page. Include a developmental-support case, a harm concern with incomplete facts and an immediate-danger variation. For each state observations, unknowns, role limits, current NZ route and privacy boundary. Explain why neither stereotyping nor waiting for proof is acceptable.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

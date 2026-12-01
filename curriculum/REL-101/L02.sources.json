@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-101.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Positive relationship guidance identifies possessiveness, monitoring and sexual pressure as unhealthy or controlling conduct.",
+      "source_ids": [
+        "rel-101-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-101-nzconsent",
+          "locator": "An unhealthy or controlling relationship includes; Consent",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "NZ public guidance recognises emotional and controlling harm as family violence without requiring physical violence.",
+      "source_ids": [
+        "rel-101-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-101-nzviolence",
+          "locator": "Overview; Examples of controlling behaviour and emotional abuse",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

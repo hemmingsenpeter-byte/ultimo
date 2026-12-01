@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L01",
+  "status": "draft",
+  "competency": "REL-107.L01",
+  "questions": [
+    {
+      "id": "REL-107.L01.Q1",
+      "competency": "REL-107.L01",
+      "prompt": "Are milestone differences moral failures?",
+      "answer": "No; development varies and dignity is independent of performance.",
+      "points": 1,
+      "feedback": "Avoid ranking children or caregivers."
+    },
+    {
+      "id": "REL-107.L01.Q2",
+      "competency": "REL-107.L01",
+      "prompt": "Does variation mean every concern should be ignored?",
+      "answer": "No; persistent or serious concerns merit appropriate qualified advice.",
+      "points": 1,
+      "feedback": "Do not use “normal variation” as a diagnosis."
+    },
+    {
+      "id": "REL-107.L01.Q3",
+      "competency": "REL-107.L01",
+      "prompt": "Why record context?",
+      "answer": "Language, access, familiarity and support can affect observed performance.",
+      "points": 1,
+      "feedback": "Consider alternatives to a character explanation."
+    },
+    {
+      "id": "REL-107.L01.Q4",
+      "competency": "REL-107.L01",
+      "prompt": "Can this worksheet screen a real child?",
+      "answer": "No; it teaches bounded literacy using fictional information.",
+      "points": 1,
+      "feedback": "Use qualified health/education processes for assessment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Analyse a fictional note: “The child did not answer in a new group, used gestures with a familiar adult and completed a task after a visual instruction.” Separate three observations from interpretations, identify two contextual factors and one support question.\n\nFeedback: the note supports differences across setting and format; it does not establish inability, intentional refusal or a diagnostic category. Ask what communication format helps participation and whether the caregiver has concerns across other relevant contexts. A suitable plan preserves access and identifies a professional route if needed. Do not ask the learner to administer a developmental task to a child. Explain why one successful task also cannot rule out a concern.",
+    "transfer": "Produce a fictional developmental-context comparison for two different activities. Include at least two domains, observed strengths, contextual uncertainties, an accessible expectation/support and a qualified NZ advice route. State why a theory or milestone list cannot determine an individual diagnosis or future.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

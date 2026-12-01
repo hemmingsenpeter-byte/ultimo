@@ -1,0 +1,49 @@
+{
+  "id": "REL-106",
+  "title": "Long-term partnership",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "REL-104",
+    "REL-105"
+  ],
+  "competencies": [
+    "REL-106.L01",
+    "REL-106.L02",
+    "REL-106.L03",
+    "REL-106.L04"
+  ],
+  "reading": [
+    "rel-ref-1",
+    "rel-ref-6",
+    "rel-106-labour",
+    "rel-106-romantic",
+    "rel-106-nzconsent",
+    "rel-106-conflict",
+    "rel-106-listen"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Visible and invisible labour",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Connection routines",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Renegotiation",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Shared review",
+      "path": "L04.md"
+    }
+  ]
+}

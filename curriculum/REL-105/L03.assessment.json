@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L03",
+  "status": "draft",
+  "competency": "REL-105.L03",
+  "questions": [
+    {
+      "id": "REL-105.L03.Q1",
+      "competency": "REL-105.L03",
+      "prompt": "Are repair and renewed trust identical?",
+      "answer": "No; a correction can occur while trust or contact remains declined.",
+      "points": 1,
+      "feedback": "Assess actions within the actor’s control."
+    },
+    {
+      "id": "REL-105.L03.Q2",
+      "competency": "REL-105.L03",
+      "prompt": "Can a remedy depend on accepting an apology?",
+      "answer": "It should not be made conditional on unwanted relational access.",
+      "points": 1,
+      "feedback": "Separate practical duties from optional contact."
+    },
+    {
+      "id": "REL-105.L03.Q3",
+      "competency": "REL-105.L03",
+      "prompt": "What makes prevention evidence useful?",
+      "answer": "It checks a specific changed process or completed commitment.",
+      "points": 1,
+      "feedback": "Avoid absolute promises about future feelings."
+    },
+    {
+      "id": "REL-105.L03.Q4",
+      "competency": "REL-105.L03",
+      "prompt": "When do two tracks fail as an ordinary tool?",
+      "answer": "When fear, control or contested specialist matters make joint planning unsafe or outside competence.",
+      "points": 1,
+      "feedback": "Use suitable qualified/local processes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Build a fictional repair plan after an inaccessible notice excludes participants. The organiser can correct the notice but cannot guarantee another event or compensation. One participant requests no personal contact. Identify actions and limits.\n\nFeedback: correct the shared information, change the distribution/access process and check the next notice. Seek authority before promising additional services or payments. Respect no personal contact and use only necessary authorised task communication, if any. A personal apology cannot substitute for accessible information. Add evidence for prevention, such as checking the next notice in the required formats, and a route for concerns outside the organiser’s role.",
+    "transfer": "Produce a two-track repair plan for a new fictional breach involving a shared resource. Include an accepted boundary, an authorised practical correction, one unapproved promise rejected and a review criterion. Add a threat variation and explain why it requires a different support route rather than more joint practice.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

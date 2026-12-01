@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "UNICEF recommends clear realistic expectations and nonviolent positive-discipline approaches, with attention to caregiver stress.",
+      "source_ids": [
+        "rel-107-parenting"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-107-parenting",
+          "locator": "Why positive discipline?; 3. Set clear expectations; What you can do in stressful situations",
+          "limitations": "Expert public parenting guidance; no individual child assessment or universal behavioural guarantee."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "NZ child-protection guidance includes physical/emotional abuse, neglect of basic needs and exposure to family harm among concerns.",
+      "source_ids": [
+        "rel-107-safeguard"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-107-safeguard",
+          "locator": "What child abuse or neglect is",
+          "limitations": "Official NZ concern-reporting page checked 2026-12-01; literacy and referral only, not an investigation protocol."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

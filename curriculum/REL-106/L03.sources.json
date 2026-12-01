@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Ordinary negotiation includes preparation, exploration of goals/options and a settlement or arrangement.",
+      "source_ids": [
+        "rel-106-conflict"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-conflict",
+          "locator": "Negotiation Steps and Skills",
+          "limitations": "Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Invisible family load includes coordination, information processing and other non-visible responsibilities in addition to physical tasks.",
+      "source_ids": [
+        "rel-106-labour"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-labour",
+          "locator": "Labeling the Focal Construct; Study 1: Defining the Focal Construct Through Triangulation of Sources",
+          "limitations": "Research on invisible family load; measurement and populations limit generalisation; original household audit is not a validated scale."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

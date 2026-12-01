@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ guidance describes family violence as a single act or pattern of harm/control that can be non-physical.",
+      "source_ids": [
+        "rel-105-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-nzviolence",
+          "locator": "Overview; Family violence is a pattern of behaviour; Examples of controlling behaviour and emotional abuse",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Are You OK identifies restriction, fear, intimidation and controlling contacts as abuse/danger concerns requiring appropriate support.",
+      "source_ids": [
+        "rel-105-nzsafety"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-nzsafety",
+          "locator": "Signs of serious danger; Feeling scared or threatened",
+          "limitations": "NZ government-supported public safety guidance checked 2026-12-01; no personalised safety plan or confrontation exercise."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

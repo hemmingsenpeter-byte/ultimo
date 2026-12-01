@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L04",
+  "status": "draft",
+  "competency": "REL-104.L04",
+  "questions": [
+    {
+      "id": "REL-104.L04.Q1",
+      "competency": "REL-104.L04",
+      "prompt": "Does completion prove the aim was met?",
+      "answer": "No; completing an action and achieving its intended function are separate questions.",
+      "points": 1,
+      "feedback": "Check access and impact as well as attendance."
+    },
+    {
+      "id": "REL-104.L04.Q2",
+      "competency": "REL-104.L04",
+      "prompt": "What should trigger an early review?",
+      "answer": "A material change in consent, duties, resources, access or circumstances.",
+      "points": 1,
+      "feedback": "Do not wait to respect a current refusal."
+    },
+    {
+      "id": "REL-104.L04.Q3",
+      "competency": "REL-104.L04",
+      "prompt": "Is private surveillance valid review evidence?",
+      "answer": "Not merely because someone calls it accountability.",
+      "points": 1,
+      "feedback": "Use relevant proportionate facts and respect privacy."
+    },
+    {
+      "id": "REL-104.L04.Q4",
+      "competency": "REL-104.L04",
+      "prompt": "Can stopping be a successful review decision?",
+      "answer": "Yes; it may accurately reflect changed conditions or non-fit.",
+      "points": 1,
+      "feedback": "Assess the reasoning, not continuation at all costs."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Review a fictional agreement to call a relative weekly. Given facts: three calls occurred, one was cancelled by the relative, and the planning burden falls on one partner. Write one observation, one uncertainty and two revision options.\n\nFeedback: the cancellation does not by itself establish a breach. Clarify whether the relative still wants the arrangement and who can coordinate. Options may rotate agreed scheduling or use a different frequency/format accepted by all involved. Do not promise the relative’s time. State a review trigger such as a care change, and an observable check such as confirming the next agreed contact. If one person declines an optional call, do not use guilt to enforce it.",
+    "transfer": "Complete a fictional shared decision packet with values, priority ledger, options and a review after two changed conditions. Explain one correction to the original interpretation, a burden that became visible, a continued duty and a reason to pause or stop. Show how the new commitment remains bounded and reviewable.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Consent remains in the moment and can change, including within an ongoing relationship.",
+      "source_ids": [
+        "rel-103-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-103-nzconsent",
+          "locator": "Consent; It’s OK to say Stop",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Disclosure involves contextual choices about what, when, where and how to share, with potential risks.",
+      "source_ids": [
+        "rel-103-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-103-disclosure",
+          "locator": "The Process of Self-Disclosure",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

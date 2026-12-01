@@ -1,0 +1,50 @@
+{
+  "id": "REL-105",
+  "title": "Conflict repair",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "EMO-103",
+    "REL-103"
+  ],
+  "competencies": [
+    "REL-105.L01",
+    "REL-105.L02",
+    "REL-105.L03",
+    "REL-105.L04"
+  ],
+  "reading": [
+    "rel-ref-1",
+    "rel-ref-2",
+    "rel-105-conflict",
+    "rel-105-nzviolence",
+    "rel-105-apologies",
+    "rel-105-shame",
+    "rel-105-nzconsent",
+    "rel-105-nzsafety"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Escalation patterns",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Accountability and apology",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Repair and boundaries",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Coercion and safety",
+      "path": "L04.md"
+    }
+  ]
+}

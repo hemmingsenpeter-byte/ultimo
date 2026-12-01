@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Adult attachment research distinguishes orientations and measurement contexts from infant observation classifications.",
+      "source_ids": [
+        "rel-102-attachment"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-attachment",
+          "locator": "Individual Differences in Infant Attachment; Research on Attachment in Adulthood",
+          "limitations": "Noba research overview; attachment measurements differ by age and method; associations are not destiny."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "NZ guidance recognises harm and control as relevant irrespective of a speculative psychological cause.",
+      "source_ids": [
+        "rel-102-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-nzviolence",
+          "locator": "Overview; Examples of controlling behaviour and emotional abuse",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

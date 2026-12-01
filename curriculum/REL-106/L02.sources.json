@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Relationship communication and maintenance are discussed as processes affected by context and relationship arrangements.",
+      "source_ids": [
+        "rel-106-romantic"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-romantic",
+          "locator": "Relationship Formation and Maintenance",
+          "limitations": "Descriptive textbook research; broad categories and historical assumptions need inclusive subject review."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Positive relationships include freedom, being alone when wanted and changing one’s mind; previous consent does not establish future consent.",
+      "source_ids": [
+        "rel-106-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-nzconsent",
+          "locator": "A good adult relationship is built on; Consent",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

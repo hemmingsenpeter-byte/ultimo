@@ -1,0 +1,48 @@
+{
+  "id": "REL-107",
+  "title": "Parenting",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "REL-103"
+  ],
+  "competencies": [
+    "REL-107.L01",
+    "REL-107.L02",
+    "REL-107.L03",
+    "REL-107.L04"
+  ],
+  "reading": [
+    "rel-ref-5",
+    "bio-ref-8",
+    "rel-107-nzdevelopment",
+    "rel-107-development",
+    "rel-107-responsive",
+    "rel-107-parenting",
+    "rel-107-safeguard"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Child development",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Responsive care",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Nonviolent boundaries",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Safeguarding",
+      "path": "L04.md"
+    }
+  ]
+}

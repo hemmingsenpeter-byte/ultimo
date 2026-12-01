@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Structured group problem solving separates generating options from evaluating consequences and feasibility.",
+      "source_ids": [
+        "rel-104-decisions"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-decisions",
+          "locator": "Step 3: Generate Possible Solutions; Step 4: Evaluate Solutions",
+          "limitations": "Textbook decision processes; local authority, rights and feasibility constrain possible choices."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Current relationship consent guidance preserves voluntary agreement and the right to change one’s mind.",
+      "source_ids": [
+        "rel-104-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-nzconsent",
+          "locator": "Consent; It’s OK to say Stop",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

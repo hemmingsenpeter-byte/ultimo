@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L02",
+  "status": "draft",
+  "competency": "REL-108.L02",
+  "questions": [
+    {
+      "id": "REL-108.L02.Q1",
+      "competency": "REL-108.L02",
+      "prompt": "Why make an offer specific?",
+      "answer": "It reduces ambiguity and lets the recipient judge whether the help fits their needs.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It reduces ambiguity and lets the recipient judge whether the help fits their needs. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L02.Q2",
+      "competency": "REL-108.L02",
+      "prompt": "Does specificity remove the right to decline?",
+      "answer": "No. Consent and modification remain essential.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Consent and modification remain essential. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L02.Q3",
+      "competency": "REL-108.L02",
+      "prompt": "What makes a handover reliable?",
+      "answer": "Clear ownership, timing, necessary information and confirmation, with an agreed response to non-completion.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Clear ownership, timing, necessary information and confirmation, with an agreed response to non-completion. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L02.Q4",
+      "competency": "REL-108.L02",
+      "prompt": "Why separate skilled from everyday help?",
+      "answer": "Willingness does not establish competence, authority or safety for clinical or legal tasks.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Willingness does not establish competence, authority or safety for clinical or legal tasks. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Rewrite “I’ll sort everything” into a specific fictional offer for an appointment lift. Include refusal, timing, a limit and a backup question. Observable feedback: “Would a lift Tuesday at 9 help? I can return by noon; declining is fine. If the appointment runs later, shall we ask the service about transport options?” This states capacity without promising clinical help or leaving an unsafe unsupported assumption.",
+    "transfer": "Create a fictional three-task support roster with consent, owners, time windows, boundaries and handovers. Include one task that requires a professional service instead of an informal volunteer and explain why.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

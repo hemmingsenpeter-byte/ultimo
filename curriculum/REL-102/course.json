@@ -1,0 +1,50 @@
+{
+  "id": "REL-102",
+  "title": "Attachment and compatibility",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "EMO-105"
+  ],
+  "competencies": [
+    "REL-102.L01",
+    "REL-102.L02",
+    "REL-102.L03",
+    "REL-102.L04"
+  ],
+  "reading": [
+    "emo-ref-5",
+    "rel-ref-2",
+    "rel-102-attachment",
+    "rel-102-nzviolence",
+    "rel-102-romantic",
+    "rel-102-disclosure",
+    "rel-102-nzconsent",
+    "rel-102-conflict",
+    "rel-102-nzsafety"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Attachment patterns",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Compatibility dimensions",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Needs",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Boundaries",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L01",
+  "status": "draft",
+  "competency": "REL-102.L01",
+  "questions": [
+    {
+      "id": "REL-102.L01.Q1",
+      "competency": "REL-102.L01",
+      "prompt": "What does an adult attachment dimension represent?",
+      "answer": "A measured relationship-related construct under a specified method and context.",
+      "points": 1,
+      "feedback": "Do not turn a construct into an immutable identity."
+    },
+    {
+      "id": "REL-102.L01.Q2",
+      "competency": "REL-102.L01",
+      "prompt": "Does repeated behaviour prove its cause?",
+      "answer": "No; different mechanisms and circumstances can produce a similar pattern.",
+      "points": 1,
+      "feedback": "Give two alternatives to the preferred label."
+    },
+    {
+      "id": "REL-102.L01.Q3",
+      "competency": "REL-102.L01",
+      "prompt": "Does an attachment explanation erase a breach?",
+      "answer": "No; agreements, impact and responsibility still need examination.",
+      "points": 1,
+      "feedback": "Evaluate conduct without diagnosing the actor."
+    },
+    {
+      "id": "REL-102.L01.Q4",
+      "competency": "REL-102.L01",
+      "prompt": "What can replace a label in an ordinary conversation?",
+      "answer": "An observable description and a relevant question about a feasible arrangement.",
+      "points": 1,
+      "feedback": "Keep private developmental history optional."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Audit three fictional claims: A, “They asked for space, therefore they cannot commit”; B, “The study measured anxiety using a stated questionnaire”; C, “They broke the agreement because of attachment, so no correction is needed”. Rewrite unsupported conclusions.\n\nFeedback: A skips alternative explanations and treats a preference as destiny. B is appropriately bounded if the measure and use are supported; it still cannot decide an individual relationship. C confuses explanation with accountability. Replace C with the observed missed commitment, impact and a question about a feasible arrangement. Identify what independent evidence would be needed before making a stronger research claim.",
+    "transfer": "Create a fictional three-week interaction record containing one dependable routine, one changed circumstance and one missed commitment. Analyse patterns, rival explanations, a proportionate question and a practical review criterion. Explain why neither repeated behaviour nor an online label establishes a diagnosis or compatibility.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L02",
+  "status": "draft",
+  "competency": "REL-106.L02",
+  "questions": [
+    {
+      "id": "REL-106.L02.Q1",
+      "competency": "REL-106.L02",
+      "prompt": "Is more frequent contact always better?",
+      "answer": "No; fit, burden, choice and purpose vary.",
+      "points": 1,
+      "feedback": "Avoid a universal minute target."
+    },
+    {
+      "id": "REL-106.L02.Q2",
+      "competency": "REL-106.L02",
+      "prompt": "Why separate logistics from companionship?",
+      "answer": "They may serve different functions and require different arrangements.",
+      "points": 1,
+      "feedback": "One useful meeting need not meet every aim."
+    },
+    {
+      "id": "REL-106.L02.Q3",
+      "competency": "REL-106.L02",
+      "prompt": "Does a routine establish standing intimacy consent?",
+      "answer": "No; current specific agreement still applies.",
+      "points": 1,
+      "feedback": "Habit does not replace choice."
+    },
+    {
+      "id": "REL-106.L02.Q4",
+      "competency": "REL-106.L02",
+      "prompt": "What should a missed routine prompt?",
+      "answer": "A proportionate check of relevant circumstances or a revision if wanted.",
+      "points": 1,
+      "feedback": "Do not infer rejection or demand private proof."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Compare fictional routines A, a costly weekly outing planned by one adult; B, a short accessible activity both choose and organise; C, a compulsory daily call that conflicts with shifts. Give one benefit, one burden and a possible revision for each.\n\nFeedback: A may be wanted but the preparation and cost must be explicit. B has a stronger current fit, yet needs continued choice. C treats timing and availability as a demand; revise the function and offer alternatives rather than enforce attendance. A different answer can be sound if it uses actual fictional preferences and constraints. Do not award points because a couple spends more time together.",
+    "transfer": "Design a comparison memo for fictional adults with different sensory needs and caring schedules. Include two voluntary contact formats, separate logistics/companionship functions, hidden preparation work, an opt-out and a review trigger. Explain why no routine establishes ongoing consent or a relationship outcome.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

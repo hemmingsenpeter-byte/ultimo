@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "KidsHealth explains variation in milestone timing, recognises concerns and outlines NZ health/education support routes.",
+      "source_ids": [
+        "rel-107-nzdevelopment"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-107-nzdevelopment",
+          "locator": "Developmental milestones; Reaching developmental milestones; When you’re concerned about your child’s development",
+          "limitations": "NZ public developmental concern and support guidance; developmental assessment requires a qualified professional."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Vygotsky’s theory emphasises social, cultural, historical and environmental context in development.",
+      "source_ids": [
+        "rel-107-development"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-107-development",
+          "locator": "SOCIOCULTURAL THEORY OF DEVELOPMENT",
+          "limitations": "Introductory comparison of developmental theories; stages are models, not a child diagnostic checklist."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

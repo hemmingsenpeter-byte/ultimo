@@ -4,7 +4,7 @@
   "title": "Shared values",
   "faculty": "REL",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "rel-ref-1",
-    "rel-ref-2"
+    "rel-ref-2",
+    "rel-104-romantic",
+    "rel-104-decisions",
+    "rel-104-listen",
+    "rel-104-nzconsent"
   ],
   "competencies": [
     "REL-104.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-104-romantic",
+        "rel-104-decisions"
       ],
       "teaching_focus": "Values versus preferences",
       "worked_example_brief": "Use a realistic fictional case involving values versus preferences; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to shared decision exercise.",
       "knowledge_check": "Explain values versus preferences from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of values versus preferences; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-104-listen",
+        "rel-104-decisions"
       ],
       "teaching_focus": "Joint priorities",
       "worked_example_brief": "Use a realistic fictional case involving joint priorities; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to shared decision exercise.",
       "knowledge_check": "Explain joint priorities from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of joint priorities; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-104-decisions",
+        "rel-104-nzconsent"
       ],
       "teaching_focus": "Mutually acceptable options",
       "worked_example_brief": "Use a realistic fictional case involving mutually acceptable options; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to shared decision exercise.",
       "knowledge_check": "Explain mutually acceptable options from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of mutually acceptable options; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "rel-ref-1",
-        "rel-ref-2"
+        "rel-ref-2",
+        "rel-104-decisions",
+        "rel-104-listen"
       ],
       "teaching_focus": "Reviews",
       "worked_example_brief": "Use a realistic fictional case involving reviews; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to shared decision exercise.",
       "knowledge_check": "Explain reviews from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reviews; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

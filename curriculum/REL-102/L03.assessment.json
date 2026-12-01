@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L03",
+  "status": "draft",
+  "competency": "REL-102.L03",
+  "questions": [
+    {
+      "id": "REL-102.L03.Q1",
+      "competency": "REL-102.L03",
+      "prompt": "How does a strategy differ from a need?",
+      "answer": "It is one proposed means, while several means may serve the underlying function.",
+      "points": 1,
+      "feedback": "Generate a second option rather than arguing only over the first."
+    },
+    {
+      "id": "REL-102.L03.Q2",
+      "competency": "REL-102.L03",
+      "prompt": "When does timing involve an actual duty?",
+      "answer": "When a specific legitimate shared responsibility or agreement requires action.",
+      "points": 1,
+      "feedback": "Distinguish a dependent person’s care from optional chat."
+    },
+    {
+      "id": "REL-102.L03.Q3",
+      "competency": "REL-102.L03",
+      "prompt": "Does insecurity authorise password access?",
+      "answer": "No; it does not remove privacy or consent.",
+      "points": 1,
+      "feedback": "Concern and entitlement require separate analysis."
+    },
+    {
+      "id": "REL-102.L03.Q4",
+      "competency": "REL-102.L03",
+      "prompt": "What makes an agreement dependable?",
+      "answer": "A specific feasible commitment, known limits and an appropriate backup.",
+      "points": 1,
+      "feedback": "Unlimited promises are less useful than realistic arrangements."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "For three fictional concerns, propose alternatives: A, clarity about shared plans; B, access to household documents in a usable format; C, company after a demanding day. Identify an obligation and a voluntary request.\n\nFeedback: A may use an agreed calendar and response window. B may require an actual accessible format and an authorised route, not merely encouragement to ask more clearly. C may invite a time-limited conversation or another wanted activity, with refusal respected. Do not prescribe another person’s emotional reaction. Add a backup for A and explain who can authorise it. If a case includes threats, replace the negotiation task with recognition and referral literacy.",
+    "transfer": "Write a fictional needs-options memo after one household member begins a new shift pattern. Include three options, responsibility for any dependent person, an access requirement, a privacy boundary, a fallback and a review condition. Explain why a partner’s refusal of one strategy does not by itself establish indifference.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

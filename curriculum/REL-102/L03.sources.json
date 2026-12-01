@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Positive relationships include freedom and changing one’s mind, while snooping/monitoring and possessiveness are identified as controlling.",
+      "source_ids": [
+        "rel-102-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-nzconsent",
+          "locator": "A good adult relationship is built on; An unhealthy or controlling relationship includes",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Negotiation can explore needs and goals before selecting a particular solution.",
+      "source_ids": [
+        "rel-102-conflict"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-conflict",
+          "locator": "Negotiation Steps and Skills",
+          "limitations": "Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

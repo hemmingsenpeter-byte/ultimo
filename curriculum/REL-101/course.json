@@ -1,0 +1,47 @@
+{
+  "id": "REL-101",
+  "title": "Attraction and dating",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "SOC-101"
+  ],
+  "competencies": [
+    "REL-101.L01",
+    "REL-101.L02",
+    "REL-101.L03",
+    "REL-101.L04"
+  ],
+  "reading": [
+    "bio-ref-8",
+    "rel-ref-6",
+    "rel-101-romantic",
+    "rel-101-nzconsent",
+    "rel-101-nzviolence",
+    "rel-101-disclosure"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Attraction and autonomy",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Interest and entitlement",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Compatibility",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Respectful invitations",
+      "path": "L04.md"
+    }
+  ]
+}

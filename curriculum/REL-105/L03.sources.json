@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Negotiation can explore needs, options and a settlement in ordinary relational conflict.",
+      "source_ids": [
+        "rel-105-conflict"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-conflict",
+          "locator": "Negotiation Steps and Skills",
+          "limitations": "Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Relationship consent guidance recognises current choice and the right to change one’s mind.",
+      "source_ids": [
+        "rel-105-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-nzconsent",
+          "locator": "Consent; It’s OK to say Stop",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

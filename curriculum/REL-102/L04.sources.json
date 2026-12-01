@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ family-violence guidance identifies controlling contacts, finances, time and reputation as forms of harmful conduct.",
+      "source_ids": [
+        "rel-102-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-nzviolence",
+          "locator": "Examples of controlling behaviour and emotional abuse",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Are You OK identifies fear, restriction, intimidation and controlling who someone sees as signs of abuse and potential danger.",
+      "source_ids": [
+        "rel-102-nzsafety"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-nzsafety",
+          "locator": "Feeling scared or threatened; Other signs that your life could be at risk",
+          "limitations": "NZ government-supported public safety guidance checked 2026-12-01; no personalised safety plan or confrontation exercise."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-101.L02",
+  "status": "draft",
+  "competency": "REL-101.L02",
+  "questions": [
+    {
+      "id": "REL-101.L02.Q1",
+      "competency": "REL-101.L02",
+      "prompt": "What makes a request meaningfully optional?",
+      "answer": "Declining can occur without coercive penalties or repeated pressure.",
+      "points": 1,
+      "feedback": "Evaluate effects and power, not the question mark."
+    },
+    {
+      "id": "REL-101.L02.Q2",
+      "competency": "REL-101.L02",
+      "prompt": "Can a gift purchase another date?",
+      "answer": "No; a gift does not establish that agreement.",
+      "points": 1,
+      "feedback": "Separate a genuinely agreed cost share from intimacy."
+    },
+    {
+      "id": "REL-101.L02.Q3",
+      "competency": "REL-101.L02",
+      "prompt": "Does silence mean try until a yes?",
+      "answer": "No; it provides no agreement and does not authorise pursuit.",
+      "points": 1,
+      "feedback": "Respect a refusal and avoid compliance targets."
+    },
+    {
+      "id": "REL-101.L02.Q4",
+      "competency": "REL-101.L02",
+      "prompt": "Must someone maintain friendship after refusal?",
+      "answer": "No; each may take space while avoiding retaliation or harassment.",
+      "points": 1,
+      "feedback": "Neither intimacy nor ongoing friendship is owed."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Classify three fictional replies to a declined invitation: A, “Thanks for telling me”; B, “After all I did, you owe me”; C, “I will keep asking because persistence shows care”. Write a justified next action for each.\n\nFeedback: A accepts the decision; no further explanation is required. B invents a debt unless a specific practical agreement is identified, and even that cannot require affection. C disregards the refusal and risks unwanted pursuit. Replace B or C with a brief acceptance and a self-directed plan such as returning attention to an existing activity. Do not require the recipient to comfort the requester. If intimidation is present, identify support rather than drafting a confrontation.",
+    "transfer": "Analyse a novel fictional case involving an expensive gift, an unclear response and a later refusal. Produce an obligation audit with a genuine practical agreement, an invented relational debt, a stop rule and a safe alternative activity. Explain how the analysis changes when the requester controls work shifts.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

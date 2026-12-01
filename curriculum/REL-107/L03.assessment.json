@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L03",
+  "status": "draft",
+  "competency": "REL-107.L03",
+  "questions": [
+    {
+      "id": "REL-107.L03.Q1",
+      "competency": "REL-107.L03",
+      "prompt": "What makes an expectation useful?",
+      "answer": "It is specific, realistic, understandable and supported in context.",
+      "points": 1,
+      "feedback": "Replace “be good” with an observable appropriate action."
+    },
+    {
+      "id": "REL-107.L03.Q2",
+      "competency": "REL-107.L03",
+      "prompt": "Must a child feel happy for a boundary to be valid?",
+      "answer": "No; feelings can be acknowledged while a safe limit remains.",
+      "points": 1,
+      "feedback": "Do not grade emotional suppression."
+    },
+    {
+      "id": "REL-107.L03.Q3",
+      "competency": "REL-107.L03",
+      "prompt": "Can essential care or communication be withheld?",
+      "answer": "They should not be used as a punishment in this exercise.",
+      "points": 1,
+      "feedback": "Protect dignity, access and adult care responsibilities."
+    },
+    {
+      "id": "REL-107.L03.Q4",
+      "competency": "REL-107.L03",
+      "prompt": "What if the adult cannot respond safely?",
+      "answer": "Arrange appropriate support and safe care coverage.",
+      "points": 1,
+      "feedback": "Stress is a support need, not a justification for harm."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Revise three fictional limits: A, “Be good all day”; B, “You may choose either of these safe play areas”; C, “Stop crying or I will not care for you”. Identify the instruction, feasibility and care boundary.\n\nFeedback: A is vague and unrealistic; specify one appropriate action and support. B gives a real bounded choice if both options are genuinely available and suitable. C threatens essential care and demands an emotional outcome; replace it with acknowledgement of the feeling and a safe practical limit. Add a caregiver-support step if the adult cannot respond safely. Do not leave a dependent child without suitable care while “taking a break”.",
+    "transfer": "Create a fictional nonviolent-boundary plan for a transition between activities. Include a clear accessible expectation, developmental/context uncertainties, two safe options, maintained care, a proportional response and a qualified-support trigger. Explain what would make a proposed consequence inappropriate.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

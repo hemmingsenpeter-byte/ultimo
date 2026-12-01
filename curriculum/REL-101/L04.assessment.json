@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-101.L04",
+  "status": "draft",
+  "competency": "REL-101.L04",
+  "questions": [
+    {
+      "id": "REL-101.L04.Q1",
+      "competency": "REL-101.L04",
+      "prompt": "Can an invitation be respectful if declined?",
+      "answer": "Yes; the criterion is informed voluntary choice, not acceptance.",
+      "points": 1,
+      "feedback": "Do not grade outcomes controlled by the recipient."
+    },
+    {
+      "id": "REL-101.L04.Q2",
+      "competency": "REL-101.L04",
+      "prompt": "What does “no pressure” fail to resolve?",
+      "answer": "A context where dependency or authority makes refusal costly.",
+      "points": 1,
+      "feedback": "Check roles before polishing the wording."
+    },
+    {
+      "id": "REL-101.L04.Q3",
+      "competency": "REL-101.L04",
+      "prompt": "Does a prior booking make attendance owed?",
+      "answer": "No, unless a specific relevant arrangement was freely agreed, and it still cannot require intimacy.",
+      "points": 1,
+      "feedback": "Separate a financial matter from relational choice."
+    },
+    {
+      "id": "REL-101.L04.Q4",
+      "competency": "REL-101.L04",
+      "prompt": "What follows a changed mind?",
+      "answer": "Respect the current decision and stop the activity/request concerned.",
+      "points": 1,
+      "feedback": "Past acceptance does not override a present boundary."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Rewrite this fictional invitation: “I booked dinner for us, so come at seven. You can explain why if you refuse.” Then show responses to yes, no and uncertainty.\n\nWorked feedback: first remove the assumed booking and demand for reasons. For suitable adult peers, ask whether a particular date/activity is wanted and state the real purpose and cost arrangement. A yes confirms only that plan. A no closes the optional request. “I'm unsure” supplies no agreement; allow time or close the proposal rather than persuade. If the booking cannot be cancelled, its cost remains the booker's choice unless another arrangement was already freely agreed. Finally, explain why the same rewrite is still unsuitable where a serious authority conflict exists.",
+    "transfer": "Produce a dating scenario analysis for a new fictional invitation delivered by text. Include purpose, practical/access details, a power check and four response branches: acceptance, refusal, changed mind and no response. Compare with a peer service interaction where making no invitation is the justified choice.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "REL-104",
+  "title": "Shared values",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "REL-103"
+  ],
+  "competencies": [
+    "REL-104.L01",
+    "REL-104.L02",
+    "REL-104.L03",
+    "REL-104.L04"
+  ],
+  "reading": [
+    "rel-ref-1",
+    "rel-ref-2",
+    "rel-104-romantic",
+    "rel-104-decisions",
+    "rel-104-listen",
+    "rel-104-nzconsent"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Values versus preferences",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Joint priorities",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Mutually acceptable options",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Reviews",
+      "path": "L04.md"
+    }
+  ]
+}

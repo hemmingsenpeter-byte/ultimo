@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-101.L03",
+  "status": "draft",
+  "competency": "REL-101.L03",
+  "questions": [
+    {
+      "id": "REL-101.L03.Q1",
+      "competency": "REL-101.L03",
+      "prompt": "Is compatibility identical to similarity?",
+      "answer": "No; differences may be workable while a shared hobby may coexist with a decisive conflict.",
+      "points": 1,
+      "feedback": "Explain the practical implication of each difference."
+    },
+    {
+      "id": "REL-101.L03.Q2",
+      "competency": "REL-101.L03",
+      "prompt": "Who decides whether a condition is negotiable?",
+      "answer": "The person whose condition it is, without pressure.",
+      "points": 1,
+      "feedback": "Do not rename a boundary a preference to bargain it away."
+    },
+    {
+      "id": "REL-101.L03.Q3",
+      "competency": "REL-101.L03",
+      "prompt": "Why ask for a practical example of a value?",
+      "answer": "The same broad word can describe different desired arrangements.",
+      "points": 1,
+      "feedback": "Clarify meaning without demanding private history."
+    },
+    {
+      "id": "REL-101.L03.Q4",
+      "competency": "REL-101.L03",
+      "prompt": "Can a table predict relationship success?",
+      "answer": "No; it organises current information and uncertainties.",
+      "points": 1,
+      "feedback": "Avoid scores or guarantees from an original worksheet."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Use the fictional facts: Pat wants weekly social gatherings; Ren prefers quiet evenings but is open to one gathering monthly; both want private time; neither has agreed to host. Create two options and one question.\n\nWorked feedback: one option is separate weekly activities plus a monthly mutually chosen event; another is occasional shared daytime contact with no hosting. Ask what “weekly socialising” is intended to provide and whether separate activities meet that goal. Do not appoint Ren as host or call quietness an attachment problem. If Pat requires a partner to attend every gathering and Ren freely rejects that arrangement, record the mismatch rather than inventing compromise. Explain which new fact would change the analysis.",
+    "transfer": "Build a compatibility table for different fictional adults considering a relationship while working different shifts. Include three relevant domains, two unknowns, one workable difference and one potentially decisive conflict. Write a non-intrusive question and explain why no numerical total can establish consent or suitability.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

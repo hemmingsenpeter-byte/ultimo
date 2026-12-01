@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-101.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Consent guidance distinguishes current agreement from prior consent and recognises the right to change one’s mind or stop.",
+      "source_ids": [
+        "rel-101-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-101-nzconsent",
+          "locator": "Consent; It’s OK to say Stop",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Disclosure decisions depend on purpose, context and risks, supporting proportionate questions rather than demands for private reasons.",
+      "source_ids": [
+        "rel-101-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-101-disclosure",
+          "locator": "The Process of Self-Disclosure",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

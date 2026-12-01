@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L01",
+  "status": "draft",
+  "competency": "REL-103.L01",
+  "questions": [
+    {
+      "id": "REL-103.L01.Q1",
+      "competency": "REL-103.L01",
+      "prompt": "Does consent to one activity cover everything later?",
+      "answer": "No; consent is specific and current.",
+      "points": 1,
+      "feedback": "Identify the proposed change rather than assuming a package deal."
+    },
+    {
+      "id": "REL-103.L01.Q2",
+      "competency": "REL-103.L01",
+      "prompt": "What follows a request to stop?",
+      "answer": "Stop the activity concerned and respect the present decision.",
+      "points": 1,
+      "feedback": "No explanation or replacement activity is owed."
+    },
+    {
+      "id": "REL-103.L01.Q3",
+      "competency": "REL-103.L01",
+      "prompt": "Can silence establish agreement?",
+      "answer": "No; uncertain communication must not be treated as permission.",
+      "points": 1,
+      "feedback": "Pause rather than infer from lack of resistance."
+    },
+    {
+      "id": "REL-103.L01.Q4",
+      "competency": "REL-103.L01",
+      "prompt": "Is this checklist a legal capacity assessment?",
+      "answer": "No; it recognises concerns and limits, with qualified advice needed for legal or clinical questions.",
+      "points": 1,
+      "feedback": "Do not invent an intoxication threshold."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "For fictional adults classify: A, clear agreement to one activity; B, a prior yes followed by stop; C, silence with uncertain meaning; D, a person too impaired to agree. State the next action and why.\n\nFeedback: A concerns that specific activity only, with freedom and capacity still relevant. B requires stopping now. C supplies no clear agreement; pause, communicate if appropriate and do not proceed without agreement. D means do not proceed; seek appropriate help for health or safety concerns. Do not answer with a judgement about attractiveness or a demand that the other person explain. Revise A when the proposed activity changes: the previous agreement does not cover the change.",
+    "transfer": "Write a fictional consent decision tree with changed activity, changed mind, uncertain communication and an impairment concern. Provide an accessible communication option and explain one power condition that makes ordinary checking insufficient. Use no real account or physical demonstration.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

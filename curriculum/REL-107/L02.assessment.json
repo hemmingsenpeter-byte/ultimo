@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L02",
+  "status": "draft",
+  "competency": "REL-107.L02",
+  "questions": [
+    {
+      "id": "REL-107.L02.Q1",
+      "competency": "REL-107.L02",
+      "prompt": "Is responsiveness the same as granting every request?",
+      "answer": "No; appropriate response includes safety, development and essential care responsibilities.",
+      "points": 1,
+      "feedback": "Respect communication without abandoning care."
+    },
+    {
+      "id": "REL-107.L02.Q2",
+      "competency": "REL-107.L02",
+      "prompt": "What is serve and return?",
+      "answer": "A back-and-forth interaction responding to a young child’s signals and interests.",
+      "points": 1,
+      "feedback": "It is not a compulsory speech or eye-contact drill."
+    },
+    {
+      "id": "REL-107.L02.Q3",
+      "competency": "REL-107.L02",
+      "prompt": "What can turning away establish?",
+      "answer": "It is a cue to consider pausing/adjusting, not a diagnosis or certain motive.",
+      "points": 1,
+      "feedback": "Leave interpretation tentative."
+    },
+    {
+      "id": "REL-107.L02.Q4",
+      "competency": "REL-107.L02",
+      "prompt": "Can one exchange prove secure attachment?",
+      "answer": "No; the vignette cannot establish that research classification or an outcome.",
+      "points": 1,
+      "feedback": "Assess the adult reasoning, not a child label."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Compare fictional responses to a child pointing at a book: A, follow the interest with a brief label and wait; B, demand ten correct words before continuing; C, ignore every signal because independence is important. State what each assumes and how to revise it.\n\nFeedback: A can be responsive if the format suits the child and the adult remains open to other meanings. B imposes an arbitrary performance target; C mistakes absence of support for independence. Revise by noticing the communicated interest, offering accessible participation and accepting a pause. Add a version where the child uses AAC: the principle remains responding to communication, not demanding speech. Do not promise a developmental result.",
+    "transfer": "Write a fictional responsive-care comparison across two routines, with different communication formats. Annotate cues, alternative meanings, adult responses, processing time and one revision. Include an essential-care concern requiring qualified advice and explain why the child’s compliance is not the assessment criterion.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

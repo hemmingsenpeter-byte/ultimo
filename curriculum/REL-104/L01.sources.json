@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Values and communication are among influences discussed in relationship formation and maintenance.",
+      "source_ids": [
+        "rel-104-romantic"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-romantic",
+          "locator": "Relationship Formation and Maintenance",
+          "limitations": "Descriptive textbook research; broad categories and historical assumptions need inclusive subject review."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Group problem definition can separate the current difficulty, desired outcome and obstacles before selecting solutions.",
+      "source_ids": [
+        "rel-104-decisions"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-decisions",
+          "locator": "Group Problem-Solving Process — Step 1: Define the Problem",
+          "limitations": "Textbook decision processes; local authority, rights and feasibility constrain possible choices."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}
