@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-106.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ Police attack guidance prioritises escape to safety and calling Police.",
+      "source_ids": [
+        "phy-106-police"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-106-police",
+          "locator": "Walking alone at night; If you think someone is following you; What to do if you are attacked",
+          "limitations": "Actual NZ Police page read via search_service after direct HTTP403. General guidance cannot guarantee safety or replace individual professional assistance."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/police.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "In active armed attacks, Police advises safe escape, hiding if needed and calling 111 when safe, without approaching danger.",
+      "source_ids": [
+        "phy-106-escape"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-106-escape",
+          "locator": "Remember these three words: ESCAPE, HIDE, TELL",
+          "limitations": "NZ Police active armed-offender guidance; this specialised context must not be generalised to every disagreement."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/escape.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

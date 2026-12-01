@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-107.L02",
+  "status": "draft",
+  "competency": "PHY-107.L02",
+  "questions": [
+    {
+      "id": "PHY-107.L02.Q1",
+      "competency": "PHY-107.L02",
+      "prompt": "What is a phase?",
+      "answer": "A planned period with an emphasis and purpose in the larger programme.",
+      "points": 1,
+      "feedback": "A planned period with an emphasis and purpose in the larger programme. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L02.Q2",
+      "competency": "PHY-107.L02",
+      "prompt": "Does a phase label show readiness?",
+      "answer": "No. Readiness requires relevant observations and appropriate judgement.",
+      "points": 1,
+      "feedback": "No. Readiness requires relevant observations and appropriate judgement. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L02.Q3",
+      "competency": "PHY-107.L02",
+      "prompt": "Why include contingencies?",
+      "answer": "Health, access and life demands can change; a fixed calendar should not override new information.",
+      "points": 1,
+      "feedback": "Health, access and life demands can change; a fixed calendar should not override new information. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L02.Q4",
+      "competency": "PHY-107.L02",
+      "prompt": "Must all activity use competition peaking?",
+      "answer": "No. Planning should serve the person’s actual goal and context.",
+      "points": 1,
+      "feedback": "No. Planning should serve the person’s actual goal and context. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of training phases; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a fictional three-phase outline for a non-contact event goal using descriptions rather than exercise prescriptions. Give each phase a purpose, an evidence gate and a plan for an interruption. Explain why the outline does not prove the best periodisation model.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

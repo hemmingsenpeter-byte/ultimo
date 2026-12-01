@@ -1,0 +1,47 @@
+{
+  "id": "PHY-107",
+  "title": "Athletic programming",
+  "faculty": "PHY",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHY-102",
+    "PHY-103"
+  ],
+  "competencies": [
+    "PHY-107.L01",
+    "PHY-107.L02",
+    "PHY-107.L03",
+    "PHY-107.L04"
+  ],
+  "reading": [
+    "phy-ref-7",
+    "phy-ref-2",
+    "phy-107-acsm",
+    "phy-107-muscle",
+    "phy-107-load"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Specificity",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Training phases",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Monitoring trends",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Programme revision",
+      "path": "L04.md"
+    }
+  ]
+}

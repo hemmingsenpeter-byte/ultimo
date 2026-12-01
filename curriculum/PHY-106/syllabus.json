@@ -4,7 +4,7 @@
   "title": "Self-defence and de-escalation",
   "faculty": "PHY",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -13,7 +13,10 @@
     "COM-103"
   ],
   "reading": [
-    "phy-ref-6"
+    "phy-ref-6",
+    "phy-106-police",
+    "phy-106-law",
+    "phy-106-escape"
   ],
   "competencies": [
     "PHY-106.L01",
@@ -37,14 +40,17 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "phy-ref-6"
+        "phy-ref-6",
+        "phy-106-police",
+        "phy-106-law",
+        "phy-106-escape"
       ],
       "teaching_focus": "Environmental awareness",
       "worked_example_brief": "Use a realistic fictional case involving environmental awareness; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to non-contact scenario plan.",
       "knowledge_check": "Explain environmental awareness from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of environmental awareness; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -57,14 +63,17 @@
         "L01"
       ],
       "reading": [
-        "phy-ref-6"
+        "phy-ref-6",
+        "phy-106-police",
+        "phy-106-law",
+        "phy-106-escape"
       ],
       "teaching_focus": "Verbal de-escalation",
       "worked_example_brief": "Use a realistic fictional case involving verbal de-escalation; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to non-contact scenario plan.",
       "knowledge_check": "Explain verbal de-escalation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of verbal de-escalation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -77,14 +86,17 @@
         "L02"
       ],
       "reading": [
-        "phy-ref-6"
+        "phy-ref-6",
+        "phy-106-police",
+        "phy-106-law",
+        "phy-106-escape"
       ],
       "teaching_focus": "Escape and assistance",
       "worked_example_brief": "Use a realistic fictional case involving escape and assistance; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to non-contact scenario plan.",
       "knowledge_check": "Explain escape and assistance from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of escape and assistance; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -97,14 +109,17 @@
         "L03"
       ],
       "reading": [
-        "phy-ref-6"
+        "phy-ref-6",
+        "phy-106-police",
+        "phy-106-law",
+        "phy-106-escape"
       ],
       "teaching_focus": "Legal boundaries",
       "worked_example_brief": "Use a realistic fictional case involving legal boundaries; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to non-contact scenario plan.",
       "knowledge_check": "Explain legal boundaries from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of legal boundaries; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

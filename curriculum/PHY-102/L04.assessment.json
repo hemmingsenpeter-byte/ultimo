@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-102.L04",
+  "status": "draft",
+  "competency": "PHY-102.L04",
+  "questions": [
+    {
+      "id": "PHY-102.L04.Q1",
+      "competency": "PHY-102.L04",
+      "prompt": "Does progression always mean more weight?",
+      "answer": "No. It is a purposeful change in demand relative to a goal; multiple programme variables can change.",
+      "points": 1,
+      "feedback": "No. It is a purposeful change in demand relative to a goal; multiple programme variables can change. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L04.Q2",
+      "competency": "PHY-102.L04",
+      "prompt": "Why change one variable in a comparison?",
+      "answer": "It reduces ambiguity about what changed. It improves interpretation but does not create a controlled experiment.",
+      "points": 1,
+      "feedback": "It reduces ambiguity about what changed. It improves interpretation but does not create a controlled experiment. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L04.Q3",
+      "competency": "PHY-102.L04",
+      "prompt": "Can elapsed weeks establish readiness?",
+      "answer": "No. A calendar does not show performance consistency, context or safety.",
+      "points": 1,
+      "feedback": "No. A calendar does not show performance consistency, context or safety. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L04.Q4",
+      "competency": "PHY-102.L04",
+      "prompt": "What makes a progression rule reviewable?",
+      "answer": "It states the evidence, proposed change, hold conditions and reassessment point so a reviewer can challenge the reasoning.",
+      "points": 1,
+      "feedback": "It states the evidence, proposed change, hold conditions and reassessment point so a reviewer can challenge the reasoning. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of progression; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional four-row decision table for a coach: evidence supporting discussion of progression, evidence supporting maintenance, a recording problem and a safety concern. Include a reversal condition for each proposed decision.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

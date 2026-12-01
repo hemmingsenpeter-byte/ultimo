@@ -57,3 +57,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** coach/safety reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Strength and size](L01.md) — Explain strength and size in the context of strength and hypertrophy.
+- [L02: Load and volume](L02.md) — Compare and distinguish load and volume in the context of strength and hypertrophy.
+- [L03: Recovery](L03.md) — Apply recovery in the context of strength and hypertrophy.
+- [L04: Progression](L04.md) — Evaluate and justify decisions about progression in the context of strength and hypertrophy.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

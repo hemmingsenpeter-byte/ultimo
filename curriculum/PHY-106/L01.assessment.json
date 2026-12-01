@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-106.L01",
+  "status": "draft",
+  "competency": "PHY-106.L01",
+  "questions": [
+    {
+      "id": "PHY-106.L01.Q1",
+      "competency": "PHY-106.L01",
+      "prompt": "What makes an observation useful?",
+      "answer": "It describes relevant behaviour or conditions that can be checked, rather than assigning a dangerous identity.",
+      "points": 1,
+      "feedback": "It describes relevant behaviour or conditions that can be checked, rather than assigning a dangerous identity. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-106.L01.Q2",
+      "competency": "PHY-106.L01",
+      "prompt": "Why plan more than one option?",
+      "answer": "Routes or services may become unavailable, so alternatives preserve flexibility.",
+      "points": 1,
+      "feedback": "Routes or services may become unavailable, so alternatives preserve flexibility. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-106.L01.Q3",
+      "competency": "PHY-106.L01",
+      "prompt": "Does awareness make a victim responsible for harm?",
+      "answer": "No. Planning cannot control another person and responsibility remains with the perpetrator.",
+      "points": 1,
+      "feedback": "No. Planning cannot control another person and responsibility remains with the perpetrator. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-106.L01.Q4",
+      "competency": "PHY-106.L01",
+      "prompt": "Why check accessibility?",
+      "answer": "An exit on a map may be unusable because of steps, distance, opening hours or other barriers.",
+      "points": 1,
+      "feedback": "An exit on a map may be unusable because of steps, distance, opening hours or other barriers. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of environmental awareness; correct application to a new case; clear rationale and limits.",
+    "transfer": "Draw a fictional public-space map in text. Identify two exit/assistance options, one access barrier, one changing condition and two inferences you deliberately avoid. Explain why the plan cannot guarantee safety.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

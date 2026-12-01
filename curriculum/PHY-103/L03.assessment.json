@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-103.L03",
+  "status": "draft",
+  "competency": "PHY-103.L03",
+  "questions": [
+    {
+      "id": "PHY-103.L03.Q1",
+      "competency": "PHY-103.L03",
+      "prompt": "Why can a public goal differ from a starting point?",
+      "answer": "Population recommendations describe broad health aims; starting needs depend on capacity, history and health context.",
+      "points": 1,
+      "feedback": "Population recommendations describe broad health aims; starting needs depend on capacity, history and health context. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L03.Q2",
+      "competency": "PHY-103.L03",
+      "prompt": "What does a universal weekly percentage omit?",
+      "answer": "It omits individual response, other demand changes, illness and differences between activities.",
+      "points": 1,
+      "feedback": "It omits individual response, other demand changes, illness and differences between activities. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L03.Q3",
+      "competency": "PHY-103.L03",
+      "prompt": "Why record mode separately?",
+      "answer": "Different activities have different task demands and accessibility; equal minutes do not make them interchangeable.",
+      "points": 1,
+      "feedback": "Different activities have different task demands and accessibility; equal minutes do not make them interchangeable. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L03.Q4",
+      "competency": "PHY-103.L03",
+      "prompt": "How should illness affect the paper plan?",
+      "answer": "It adds new context and prompts reassessment or professional advice; the original calendar should not automatically continue.",
+      "points": 1,
+      "feedback": "It adds new context and prompts reassessment or professional advice; the original calendar should not automatically continue. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of gradual conditioning; correct application to a new case; clear rationale and limits.",
+    "transfer": "Build a fictional four-week planning form rather than an exercise prescription. Include baseline observations, one-change proposals, review questions, accessible mode alternatives and a referral branch. Explain how an illness interruption changes the review.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

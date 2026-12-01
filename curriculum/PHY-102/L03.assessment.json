@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-102.L03",
+  "status": "draft",
+  "competency": "PHY-102.L03",
+  "questions": [
+    {
+      "id": "PHY-102.L03.Q1",
+      "competency": "PHY-102.L03",
+      "prompt": "How does recovery differ from adaptation?",
+      "answer": "Recovery concerns restoring readiness after demands; adaptation concerns longer-term change. They occur on different conceptual timescales.",
+      "points": 1,
+      "feedback": "Recovery concerns restoring readiness after demands; adaptation concerns longer-term change. They occur on different conceptual timescales. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L03.Q2",
+      "competency": "PHY-102.L03",
+      "prompt": "Does soreness prove growth?",
+      "answer": "No. Soreness is not a direct measure of tissue growth or programme quality.",
+      "points": 1,
+      "feedback": "No. Soreness is not a direct measure of tissue growth or programme quality. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L03.Q3",
+      "competency": "PHY-102.L03",
+      "prompt": "Why examine other demands?",
+      "answer": "Training occurs alongside work, illness and sleep context; these can affect observations and prevent a simple causal interpretation.",
+      "points": 1,
+      "feedback": "Training occurs alongside work, illness and sleep context; these can affect observations and prevent a simple causal interpretation. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L03.Q4",
+      "competency": "PHY-102.L03",
+      "prompt": "What should persistent pain change?",
+      "answer": "It shifts the case towards qualified assessment rather than continuing an automatic progression. A log cannot diagnose the cause.",
+      "points": 1,
+      "feedback": "It shifts the case towards qualified assessment rather than continuing an automatic progression. A log cannot diagnose the cause. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of recovery; correct application to a new case; clear rationale and limits.",
+    "transfer": "Prepare a fictional coach handover note with three observations, two competing explanations, a question for a qualified reviewer and a clear statement of what cannot be concluded. Use no real person’s sleep or health records.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

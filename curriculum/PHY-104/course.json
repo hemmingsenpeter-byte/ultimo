@@ -1,0 +1,46 @@
+{
+  "id": "PHY-104",
+  "title": "Mobility and injury prevention",
+  "faculty": "PHY",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHY-101"
+  ],
+  "competencies": [
+    "PHY-104.L01",
+    "PHY-104.L02",
+    "PHY-104.L03",
+    "PHY-104.L04"
+  ],
+  "reading": [
+    "phy-ref-1",
+    "phy-ref-4",
+    "phy-104-joints",
+    "phy-104-sprain",
+    "phy-104-activity"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Mobility and stability",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Load tolerance",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Movement modification",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Referral boundaries",
+      "path": "L04.md"
+    }
+  ]
+}

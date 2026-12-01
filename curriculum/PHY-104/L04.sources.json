@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ guidance advises healthcare review for a potentially severe injury or worsening pain, swelling or function.",
+      "source_ids": [
+        "phy-104-sprain"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-104-sprain",
+          "locator": "Key points; difference between strains and sprains; Referral; Rehabilitation",
+          "limitations": "NZ consumer guidance; used for recognition and referral, not its self-treatment protocols. Individual rehabilitation needs clinical assessment."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/sprain.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Rehabilitation and return to sport after an injury may require doctor or physiotherapist guidance.",
+      "source_ids": [
+        "phy-104-sprain"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-104-sprain",
+          "locator": "Key points; difference between strains and sprains; Referral; Rehabilitation",
+          "limitations": "NZ consumer guidance; used for recognition and referral, not its self-treatment protocols. Individual rehabilitation needs clinical assessment."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/sprain.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

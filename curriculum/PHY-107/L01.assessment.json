@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-107.L01",
+  "status": "draft",
+  "competency": "PHY-107.L01",
+  "questions": [
+    {
+      "id": "PHY-107.L01.Q1",
+      "competency": "PHY-107.L01",
+      "prompt": "What does specificity connect?",
+      "answer": "Repeated demands, intended adaptations and the task evidence used to evaluate the goal.",
+      "points": 1,
+      "feedback": "Repeated demands, intended adaptations and the task evidence used to evaluate the goal. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L01.Q2",
+      "competency": "PHY-107.L01",
+      "prompt": "Does specificity mean no transfer exists?",
+      "answer": "No. Transfer can occur, but its extent needs evidence rather than assumption.",
+      "points": 1,
+      "feedback": "No. Transfer can occur, but its extent needs evidence rather than assumption. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L01.Q3",
+      "competency": "PHY-107.L01",
+      "prompt": "Why avoid vague goals?",
+      "answer": "Without a task and conditions, programme fit and progress cannot be evaluated clearly.",
+      "points": 1,
+      "feedback": "Without a task and conditions, programme fit and progress cannot be evaluated clearly. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L01.Q4",
+      "competency": "PHY-107.L01",
+      "prompt": "Can adapted movement meet the goal?",
+      "answer": "Yes, if it addresses the agreed functional demand and evidence criterion without grading appearance.",
+      "points": 1,
+      "feedback": "Yes, if it addresses the agreed functional demand and evidence criterion without grading appearance. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of specificity; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a fictional programme promising that one exercise improves every sport equally. Produce a goal-demand-evidence map for two different non-contact goals and identify a shared capacity plus a task-specific gap.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

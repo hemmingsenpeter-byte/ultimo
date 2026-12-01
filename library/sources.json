@@ -2736,5 +2736,221 @@
     "review_status": "reference_located",
     "access_date": "2026-12-01",
     "notes": "Author check 2026-12-01: Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised.  Independent claim-level and subject review pending."
+  },
+  {
+    "id": "phy-102-acsm",
+    "title": "ACSM position stand: Progression models in resistance training for healthy adults",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2009 position-stand abstract: progression, loading and contextual interpretation. Indexed abstract read through Europe PMC; healthy-adult recommendations are historical population guidance, not individual prescriptions. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-102-activity",
+    "title": "HealthEd: Be active every day, HE2311",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/products/be-active-every-day-physical-activity-for-adults",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Getting started; Be active safely. NZ public guidance reviewed May 2025; general activity advice does not clear an individual for resistance training. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-102-muscle",
+    "title": "OpenStax Anatomy and Physiology 2e: 10.6 Exercise and Muscle Performance",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-6-exercise-and-muscle-performance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 10.6: Resistance Exercise; introductory definition of hypertrophy. Introductory anatomy text; use for fibre enlargement, not its broad supplement, ageing or universal loading claims. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-103-activity",
+    "title": "HealthEd: Be active every day, HE2311",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/products/be-active-every-day-physical-activity-for-adults",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Getting started; Moderate; Vigorous; Be active safely. Current NZ public activity literacy; individual planning needs qualified adaptation. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-103-fibres",
+    "title": "OpenStax Anatomy and Physiology 2e: 10.5 Types of Muscle Fibers",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 10.5: oxidative and glycolytic ATP production. Introductory fibre classification; not a method for diagnosing individual capacity or inferring exact energy-system percentages. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-103-intensity",
+    "title": "CDC: Measuring Physical Activity Intensity",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Measuring physical activity intensity: relative intensity, talk test and METs. US public guidance; relative and absolute categories are educational descriptions, not personal clinical thresholds. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-104-activity",
+    "title": "HealthEd: Be active every day, HE2311",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/products/be-active-every-day-physical-activity-for-adults",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Getting started; Be active safely. NZ public guidance; not a clinical clearance or injury-prevention guarantee. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-104-joints",
+    "title": "OpenStax Anatomy and Physiology 2e: 9.4 Synovial Joints",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 9.4: Structural Features of Synovial Joints; muscle/tendon support. Descriptive anatomy; does not validate a movement screen or a universal ideal posture. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-104-sprain",
+    "title": "Healthify: Sprains and strains",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthify.nz/health-a-z/s/strains-and-sprains",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Key points; difference between strains and sprains; Referral; Rehabilitation. NZ consumer guidance; used for recognition and referral, not its self-treatment protocols. Individual rehabilitation needs clinical assessment. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-105-buoyancy",
+    "title": "OpenStax College Physics 2e: 11.7 Archimedes Principle",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 11.7: Archimedes principle; Floating and Sinking. Idealised fluid mechanics supports force concepts, not survival predictions for a person. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-105-swim",
+    "title": "Swim England: Front crawl swimming technique",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.swimming.org/masters/improving-front-crawl-technique/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: In the water; Arm action; Kicking; Breathing. Swim England advanced technique description; used for conceptual coordination only, not beginner instruction or self-directed drills. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-105-water",
+    "title": "Water Safety New Zealand: Water Safety Code",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.watersafetynz.org/staying-safe/water-safety-code",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Five Ways to Survive: safest place; if in doubt stay out; care; get help. NZ water-safety guidance read in full. Dry-land analysis only; actual water learning needs qualified supervision and local conditions. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-106-escape",
+    "title": "New Zealand Police: Escape. Hide. Tell.",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.police.govt.nz/advice-services/protecting-crowded-places-attack/know-what-do-escape-hide-tell",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Remember these three words: ESCAPE, HIDE, TELL. NZ Police active armed-offender guidance; this specialised context must not be generalised to every disagreement. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-106-law",
+    "title": "New Zealand Legislation: Crimes Act 1961, section 48",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.legislation.govt.nz/act/public/1961/0043/latest/DLM329804.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Crimes Act 1961, section 48(1)–(2), current consolidated text. Current NZ statutory text read on 2026-12-01; no case-law analysis or personalised legal advice. Section 48 is context-dependent. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-106-police",
+    "title": "New Zealand Police: Keep safe when out and about",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.police.govt.nz/node/27787",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Walking alone at night; If you think someone is following you; What to do if you are attacked. Actual NZ Police page read via search_service after direct HTTP403. General guidance cannot guarantee safety or replace individual professional assistance. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-107-acsm",
+    "title": "ACSM position stand: Progression models in resistance training for healthy adults",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2009 position-stand abstract: goals, progression and periodised loading. Historical healthy-adult position-stand abstract only; not a personalised programme or proof of one superior periodisation model. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-107-load",
+    "title": "IOC consensus: How much is too much? Part 1, load and injury",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27535989/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2016 IOC consensus abstract: broad load and monitoring. Elite-sport consensus abstract only. No full-text appraisal; generalisation to ordinary adults and exact risk thresholds are unestablished here. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "phy-107-muscle",
+    "title": "OpenStax Anatomy and Physiology 2e: 10.6 Exercise and Muscle Performance",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-6-exercise-and-muscle-performance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 10.6: Endurance Exercise; Resistance Exercise. Use for contrasting general adaptations; introductory text simplifies overlapping adaptations and is not a dosing source. Independent claim, subject and safety review pending."
   }
 ]

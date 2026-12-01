@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-103.L02",
+  "status": "draft",
+  "competency": "PHY-103.L02",
+  "questions": [
+    {
+      "id": "PHY-103.L02.Q1",
+      "competency": "PHY-103.L02",
+      "prompt": "What is relative intensity?",
+      "answer": "How hard an activity is for the particular person, rather than only the activity label.",
+      "points": 1,
+      "feedback": "How hard an activity is for the particular person, rather than only the activity label. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L02.Q2",
+      "competency": "PHY-103.L02",
+      "prompt": "Why name the effort scale?",
+      "answer": "A six on one scale may not mean the same as six on another; anchors make the report interpretable.",
+      "points": 1,
+      "feedback": "A six on one scale may not mean the same as six on another; anchors make the report interpretable. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L02.Q3",
+      "competency": "PHY-103.L02",
+      "prompt": "Does a talk test diagnose fitness or illness?",
+      "answer": "No. It is a practical descriptive cue and cannot determine a clinical cause.",
+      "points": 1,
+      "feedback": "No. It is a practical descriptive cue and cannot determine a clinical cause. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L02.Q4",
+      "competency": "PHY-103.L02",
+      "prompt": "What should conflicting signals produce?",
+      "answer": "A documented mismatch and appropriate clarification, rather than an automatic conclusion that the device is correct.",
+      "points": 1,
+      "feedback": "A documented mismatch and appropriate clarification, rather than an automatic conclusion that the device is correct. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of intensity measures; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a fictional poster that assigns everyone the same speed and heart-rate target. Rewrite it to explain absolute versus relative intensity, provide two interpretation questions and state a qualified-review boundary.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

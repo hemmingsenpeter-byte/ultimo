@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L02",
+  "status": "draft",
+  "competency": "PHY-105.L02",
+  "questions": [
+    {
+      "id": "PHY-105.L02.Q1",
+      "competency": "PHY-105.L02",
+      "prompt": "What is coordination in a stroke?",
+      "answer": "The timing and organisation of component actions, including breathing and body position, rather than isolated limb speed.",
+      "points": 1,
+      "feedback": "The timing and organisation of component actions, including breathing and body position, rather than isolated limb speed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L02.Q2",
+      "competency": "PHY-105.L02",
+      "prompt": "Why does a still picture have limits?",
+      "answer": "It cannot show timing across a full cycle or establish safe breathing and water competence.",
+      "points": 1,
+      "feedback": "It cannot show timing across a full cycle or establish safe breathing and water competence. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L02.Q3",
+      "competency": "PHY-105.L02",
+      "prompt": "Must every learner use one breathing count?",
+      "answer": "No. The task and individual need instructor adaptation; a fixed count is not universal.",
+      "points": 1,
+      "feedback": "No. The task and individual need instructor adaptation; a fixed count is not universal. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L02.Q4",
+      "competency": "PHY-105.L02",
+      "prompt": "Does a different adapted stroke indicate failure?",
+      "answer": "No. Evaluate its agreed purpose and safety with an appropriate instructor, not conformity to a competitive image.",
+      "points": 1,
+      "feedback": "No. Evaluate its agreed purpose and safety with an appropriate instructor, not conformity to a competitive image. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of stroke coordination; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a dry-land sequence strip for a fictional supervised lesson discussion. Label at least three interactions and two things the diagram cannot assess. Include an adapted alternative and one question for a qualified swimming instructor.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

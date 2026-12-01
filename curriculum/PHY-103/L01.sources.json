@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-103.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Oxidative fibres use aerobic metabolism and have many mitochondria; glycolytic fibres primarily use glycolysis and fatigue more quickly.",
+      "source_ids": [
+        "phy-103-fibres"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-103-fibres",
+          "locator": "10.5: oxidative and glycolytic ATP production",
+          "limitations": "Introductory fibre classification; not a method for diagnosing individual capacity or inferring exact energy-system percentages."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/fibres.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Physical activity intensity can be described relative to the person or with absolute measures.",
+      "source_ids": [
+        "phy-103-intensity"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-103-intensity",
+          "locator": "Measuring physical activity intensity: relative intensity, talk test and METs",
+          "limitations": "US public guidance; relative and absolute categories are educational descriptions, not personal clinical thresholds."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/intensity.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

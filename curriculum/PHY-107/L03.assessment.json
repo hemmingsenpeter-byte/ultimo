@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-107.L03",
+  "status": "draft",
+  "competency": "PHY-107.L03",
+  "questions": [
+    {
+      "id": "PHY-107.L03.Q1",
+      "competency": "PHY-107.L03",
+      "prompt": "How do external load and response differ?",
+      "answer": "One describes performed demand; the other describes the person’s reaction. They are not interchangeable.",
+      "points": 1,
+      "feedback": "One describes performed demand; the other describes the person’s reaction. They are not interchangeable. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L03.Q2",
+      "competency": "PHY-107.L03",
+      "prompt": "Why keep missing entries visible?",
+      "answer": "Inventing zero or a typical value creates evidence that was not observed.",
+      "points": 1,
+      "feedback": "Inventing zero or a typical value creates evidence that was not observed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L03.Q3",
+      "competency": "PHY-107.L03",
+      "prompt": "Can a trend diagnose injury?",
+      "answer": "No. It can prompt review, but multiple explanations and clinical assessment may be needed.",
+      "points": 1,
+      "feedback": "No. It can prompt review, but multiple explanations and clinical assessment may be needed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L03.Q4",
+      "competency": "PHY-107.L03",
+      "prompt": "Why record changed task definitions?",
+      "answer": "Otherwise an apparent trend may reflect measurement changes rather than performance or response.",
+      "points": 1,
+      "feedback": "Otherwise an apparent trend may reflect measurement changes rather than performance or response. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of monitoring trends; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a fictional six-row monitoring table with external demand, response, context and missingness. Write a trend note, one alternative explanation and a decision boundary. Avoid exact risk thresholds unsupported by the sources.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

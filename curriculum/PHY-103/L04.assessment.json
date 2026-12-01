@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-103.L04",
+  "status": "draft",
+  "competency": "PHY-103.L04",
+  "questions": [
+    {
+      "id": "PHY-103.L04.Q1",
+      "competency": "PHY-103.L04",
+      "prompt": "Why distinguish a trend from one reading?",
+      "answer": "Repeated comparable observations provide a pattern; one reading may reflect noise or changed conditions.",
+      "points": 1,
+      "feedback": "Repeated comparable observations provide a pattern; one reading may reflect noise or changed conditions. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L04.Q2",
+      "competency": "PHY-103.L04",
+      "prompt": "Can a recovery score clear symptoms?",
+      "answer": "No. A device estimate does not replace appropriate assessment of concerning symptoms.",
+      "points": 1,
+      "feedback": "No. A device estimate does not replace appropriate assessment of concerning symptoms. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L04.Q3",
+      "competency": "PHY-103.L04",
+      "prompt": "Should a missing effort rating become zero?",
+      "answer": "No. That invents an observation and distorts the trend.",
+      "points": 1,
+      "feedback": "No. That invents an observation and distorts the trend. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L04.Q4",
+      "competency": "PHY-103.L04",
+      "prompt": "Does worsening performance establish overtraining?",
+      "answer": "No. There are multiple possible causes and a clinical diagnosis cannot be inferred from a simple log.",
+      "points": 1,
+      "feedback": "No. There are multiple possible causes and a clinical diagnosis cannot be inferred from a simple log. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of recovery monitoring; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional monitoring handover that contains a modest trend, a measurement mismatch and one referral trigger supplied by a qualified case reviewer. Explain which decision each supports and why no diagnosis follows from the log.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}
