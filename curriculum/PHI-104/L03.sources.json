@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The concept religion has a history and competing analytical approaches, requiring attention to category and scope.",
+      "source_ids": [
+        "phi-104-religion"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-104-religion",
+          "locator": "1. A History of the Concept; 2. Two Kinds of Analysis of the Concept",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Religious diversity raises questions about justified belief and the epistemic demands of disagreement.",
+      "source_ids": [
+        "phi-104-religious-diversity"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-104-religious-diversity",
+          "locator": "3. Religious Diversity and Epistemic Obligation; 4. Religious Diversity and Justified Belief",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-103.L03",
+  "status": "draft",
+  "competency": "PHI-103.L03",
+  "questions": [
+    {
+      "id": "PHI-103.L03.Q1",
+      "competency": "PHI-103.L03",
+      "prompt": "Does dukkha mean every event feels painful?",
+      "answer": "No. The concept includes broader unsatisfactoriness and conditioned instability in the account examined.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. The concept includes broader unsatisfactoriness and conditioned instability in the account examined. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L03.Q2",
+      "competency": "PHI-103.L03",
+      "prompt": "Why define self before arguing?",
+      "answer": "Different claims target permanent substance, practical identity or other concepts; ambiguity can create a false conclusion.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Different claims target permanent substance, practical identity or other concepts; ambiguity can create a false conclusion. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L03.Q3",
+      "competency": "PHI-103.L03",
+      "prompt": "What extra premise strengthens the non-self inference?",
+      "answer": "That the components considered exhaust what could constitute the relevant self, alongside the defended permanence condition.",
+      "points": 1,
+      "feedback": "Look for this reasoning: That the components considered exhaust what could constitute the relevant self, alongside the defended permanence condition. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L03.Q4",
+      "competency": "PHI-103.L03",
+      "prompt": "Does analysis require religious participation?",
+      "answer": "No. This task examines arguments and interpretations without requiring belief or practice.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. This task examines arguments and interpretations without requiring belief or practice. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of buddhist traditions; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Analyse an invented identity puzzle using impermanence and non-self. State two premises, a conclusion, an omitted assumption and a distinction between philosophical exposition and personal advice.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

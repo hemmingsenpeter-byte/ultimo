@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-101.L01",
+  "status": "draft",
+  "competency": "PHI-101.L01",
+  "questions": [
+    {
+      "id": "PHI-101.L01.Q1",
+      "competency": "PHI-101.L01",
+      "prompt": "What can an inconsistency establish?",
+      "answer": "At least one accepted claim needs reconsideration; it does not alone prove a full replacement theory.",
+      "points": 1,
+      "feedback": "Look for this reasoning: At least one accepted claim needs reconsideration; it does not alone prove a full replacement theory. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L01.Q2",
+      "competency": "PHI-101.L01",
+      "prompt": "Why distinguish Socrates from Plato’s character?",
+      "answer": "Different ancient sources portray him differently, and he left no writings of his own.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Different ancient sources portray him differently, and he left no writings of his own. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L01.Q3",
+      "competency": "PHI-101.L01",
+      "prompt": "Is a list of examples a definition?",
+      "answer": "Not necessarily. A definition proposes what the examples share and must survive counterexamples.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Not necessarily. A definition proposes what the examples share and must survive counterexamples. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L01.Q4",
+      "competency": "PHI-101.L01",
+      "prompt": "What makes the exchange inquiry?",
+      "answer": "Questions and commitments can genuinely alter the conclusion, rather than merely trap a participant.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Questions and commitments can genuinely alter the conclusion, rather than merely trap a participant. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of socratic inquiry; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Construct a short fictional dialogue testing “a good friend always agrees”. Include a definition, two accepted commitments, a counterexample and a provisional revision with an unresolved question.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

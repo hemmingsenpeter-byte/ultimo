@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-105.L01",
+  "status": "draft",
+  "competency": "PHI-105.L01",
+  "questions": [
+    {
+      "id": "PHI-105.L01.Q1",
+      "competency": "PHI-105.L01",
+      "prompt": "Are all consequentialists hedonists?",
+      "answer": "No. They disagree about value and the relevant consequences.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. They disagree about value and the relevant consequences. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L01.Q2",
+      "competency": "PHI-105.L01",
+      "prompt": "Does deontology ignore every consequence?",
+      "answer": "No. Its distinguishing feature is that rightness is not simply reducible to maximising outcomes.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Its distinguishing feature is that rightness is not simply reducible to maximising outcomes. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L01.Q3",
+      "competency": "PHI-105.L01",
+      "prompt": "Why does virtue need practical wisdom?",
+      "answer": "A trait label alone does not determine the appropriate response to particular circumstances.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A trait label alone does not determine the appropriate response to particular circumstances. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L01.Q4",
+      "competency": "PHI-105.L01",
+      "prompt": "Can theories agree on an action?",
+      "answer": "Yes. Their reasons may differ even when their immediate recommendation matches.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. Their reasons may differ even when their immediate recommendation matches. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of consequences duties virtues; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a three-lens memo on an invented allocation decision. Include two options, a hidden assumption for each lens and a recommendation that addresses its strongest objection.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

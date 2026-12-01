@@ -4,7 +4,7 @@
   "title": "Practical judgement",
   "faculty": "PHI",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 5,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,12 @@
   ],
   "reading": [
     "phi-ref-1",
-    "phi-ref-7"
+    "phi-ref-7",
+    "phi-108-practical-reason",
+    "phi-108-virtue",
+    "phi-108-moral-dilemmas",
+    "phi-108-deontology",
+    "phi-108-consequentialism"
   ],
   "competencies": [
     "PHI-108.L01",
@@ -39,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "phi-ref-1",
-        "phi-ref-7"
+        "phi-ref-7",
+        "phi-108-practical-reason",
+        "phi-108-virtue"
       ],
       "teaching_focus": "Rules and judgement",
       "worked_example_brief": "Use a realistic fictional case involving rules and judgement; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to judgement case portfolio.",
       "knowledge_check": "Explain rules and judgement from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of rules and judgement; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +67,15 @@
       ],
       "reading": [
         "phi-ref-1",
-        "phi-ref-7"
+        "phi-ref-7",
+        "phi-108-moral-dilemmas"
       ],
       "teaching_focus": "Conflicting duties",
       "worked_example_brief": "Use a realistic fictional case involving conflicting duties; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to judgement case portfolio.",
       "knowledge_check": "Explain conflicting duties from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of conflicting duties; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "phi-ref-1",
-        "phi-ref-7"
+        "phi-ref-7",
+        "phi-108-practical-reason",
+        "phi-108-deontology"
       ],
       "teaching_focus": "Proportionality",
       "worked_example_brief": "Use a realistic fictional case involving proportionality; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to judgement case portfolio.",
       "knowledge_check": "Explain proportionality from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of proportionality; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "phi-ref-1",
-        "phi-ref-7"
+        "phi-ref-7",
+        "phi-108-consequentialism",
+        "phi-108-practical-reason"
       ],
       "teaching_focus": "Consequences",
       "worked_example_brief": "Use a realistic fictional case involving consequences; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to judgement case portfolio.",
       "knowledge_check": "Explain consequences from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of consequences; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

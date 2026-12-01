@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-104.L01",
+  "status": "draft",
+  "competency": "PHI-104.L01",
+  "questions": [
+    {
+      "id": "PHI-104.L01.Q1",
+      "competency": "PHI-104.L01",
+      "prompt": "Does describing a belief endorse it?",
+      "answer": "No. Attribution reports who holds a view while leaving its truth question distinct.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Attribution reports who holds a view while leaving its truth question distinct. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L01.Q2",
+      "competency": "PHI-104.L01",
+      "prompt": "Is every descriptive claim true?",
+      "answer": "No. Description still needs evidence and appropriate scope.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Description still needs evidence and appropriate scope. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L01.Q3",
+      "competency": "PHI-104.L01",
+      "prompt": "Why state a definition of religion?",
+      "answer": "Different definitions include and exclude different phenomena; the category is contested.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Different definitions include and exclude different phenomena; the category is contested. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-104.L01.Q4",
+      "competency": "PHI-104.L01",
+      "prompt": "What changes a report into a recommendation?",
+      "answer": "A claim about what people should do adds a normative judgement needing reasons.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A claim about what people should do adds a normative judgement needing reasons. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of descriptive and normative claims; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write six statements for a fictional religion guide: two descriptions, two attributed beliefs and two evaluations. Label their evidence or reasoning needs and revise one overgeneralisation.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-103.L02",
+  "status": "draft",
+  "competency": "PHI-103.L02",
+  "questions": [
+    {
+      "id": "PHI-103.L02.Q1",
+      "competency": "PHI-103.L02",
+      "prompt": "Does wuwei simply mean inactivity?",
+      "answer": "No. Non-action/non-forcing has contested interpretations involving how action is guided.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Non-action/non-forcing has contested interpretations involving how action is guided. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L02.Q2",
+      "competency": "PHI-103.L02",
+      "prompt": "Why is a path metaphor useful?",
+      "answer": "It foregrounds situated ways of proceeding rather than assuming one fixed formula for every case.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It foregrounds situated ways of proceeding rather than assuming one fixed formula for every case. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L02.Q3",
+      "competency": "PHI-103.L02",
+      "prompt": "Does criticism of rigid norms reject every standard?",
+      "answer": "That conclusion does not follow; distinguish a particular critique from unrestricted relativism.",
+      "points": 1,
+      "feedback": "Look for this reasoning: That conclusion does not follow; distinguish a particular critique from unrestricted relativism. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L02.Q4",
+      "competency": "PHI-103.L02",
+      "prompt": "Why state the analogy’s limit?",
+      "answer": "A classroom example cannot establish a tradition’s full meaning or justify neglect in another context.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A classroom example cannot establish a tradition’s full meaning or justify neglect in another context. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of daoist thought; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a comparison of a rule-driven and a responsive approach to a fictional creative task. Explain dao and one interpretation of wuwei, then identify a case where the analogy fails.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

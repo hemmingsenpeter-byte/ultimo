@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-103.L01",
+  "status": "draft",
+  "competency": "PHI-103.L01",
+  "questions": [
+    {
+      "id": "PHI-103.L01.Q1",
+      "competency": "PHI-103.L01",
+      "prompt": "Why not treat Confucianism as a national personality?",
+      "answer": "A philosophical tradition contains texts, debates and historical changes; people are not reducible to it.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A philosophical tradition contains texts, debates and historical changes; people are not reducible to it. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L01.Q2",
+      "competency": "PHI-103.L01",
+      "prompt": "Is li only outward ceremony?",
+      "answer": "The account includes attitudes and cultivation through patterned conduct, not form alone.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The account includes attitudes and cultivation through patterned conduct, not form alone. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L01.Q3",
+      "competency": "PHI-103.L01",
+      "prompt": "What does ren contribute to the example?",
+      "answer": "It directs attention to humane concern and relationships, helping test whether courtesy has substance.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It directs attention to humane concern and relationships, helping test whether courtesy has substance. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-103.L01.Q4",
+      "competency": "PHI-103.L01",
+      "prompt": "Why label the meeting a modern analogy?",
+      "answer": "It extends concepts to a new institution without inventing a historical endorsement.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It extends concepts to a new institution without inventing a historical endorsement. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of confucian thought; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Explain two Confucian terms in an original fictional relationship case. Connect practice to character formation, consider a hierarchy objection and state a translation or historical limit.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

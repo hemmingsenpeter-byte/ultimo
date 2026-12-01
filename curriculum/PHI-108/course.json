@@ -1,0 +1,48 @@
+{
+  "id": "PHI-108",
+  "title": "Practical judgement",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-105"
+  ],
+  "competencies": [
+    "PHI-108.L01",
+    "PHI-108.L02",
+    "PHI-108.L03",
+    "PHI-108.L04"
+  ],
+  "reading": [
+    "phi-ref-1",
+    "phi-ref-7",
+    "phi-108-practical-reason",
+    "phi-108-virtue",
+    "phi-108-moral-dilemmas",
+    "phi-108-deontology",
+    "phi-108-consequentialism"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Rules and judgement",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Conflicting duties",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Proportionality",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Consequences",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-107.L03",
+  "status": "draft",
+  "competency": "PHI-107.L03",
+  "questions": [
+    {
+      "id": "PHI-107.L03.Q1",
+      "competency": "PHI-107.L03",
+      "prompt": "What question divides experiential and deprivation accounts?",
+      "answer": "Whether harm must be experienced or can consist in losing goods one otherwise would have had.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Whether harm must be experienced or can consist in losing goods one otherwise would have had. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L03.Q2",
+      "competency": "PHI-107.L03",
+      "prompt": "Why separate death from dying?",
+      "answer": "Claims about being dead do not settle suffering, care or choices during the process of dying.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Claims about being dead do not settle suffering, care or choices during the process of dying. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L03.Q3",
+      "competency": "PHI-107.L03",
+      "prompt": "Does philosophical argument invalidate grief?",
+      "answer": "No. Emotional experience and the argument’s narrow metaphysical conclusion are distinct.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Emotional experience and the argument’s narrow metaphysical conclusion are distinct. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-107.L03.Q4",
+      "competency": "PHI-107.L03",
+      "prompt": "Does incompletion prove meaninglessness?",
+      "answer": "No. A project can have value through achieved goods, relationships or contributions despite an unfinished aim.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. A project can have value through achieved goods, relationships or contributions despite an unfinished aim. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of mortality and value; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a neutral philosophical comparison of Epicurean and deprivation arguments using an invented historian and an unfinished archive. State premises, objections and what neither argument establishes about grief or care.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

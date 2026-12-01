@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-108.L01",
+  "status": "draft",
+  "competency": "PHI-108.L01",
+  "questions": [
+    {
+      "id": "PHI-108.L01.Q1",
+      "competency": "PHI-108.L01",
+      "prompt": "Why distinguish rule from purpose?",
+      "answer": "Literal wording and intended function can diverge in a borderline case.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Literal wording and intended function can diverge in a borderline case. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L01.Q2",
+      "competency": "PHI-108.L01",
+      "prompt": "Does an effective means justify an end?",
+      "answer": "No. Instrumental success leaves the value of the end open to scrutiny.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Instrumental success leaves the value of the end open to scrutiny. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L01.Q3",
+      "competency": "PHI-108.L01",
+      "prompt": "What makes an exception accountable?",
+      "answer": "Relevant reasons, transparent authority and consistency across comparable cases.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Relevant reasons, transparent authority and consistency across comparable cases. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L01.Q4",
+      "competency": "PHI-108.L01",
+      "prompt": "Can this aid override real safety rules?",
+      "answer": "No. It is ethical analysis, not legal or safety authorisation.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is ethical analysis, not legal or safety authorisation. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of rules and judgement; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a rule-application note for a fictional community display. Explain wording, purpose, a borderline case, a consistent exception process and a condition requiring authority review.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

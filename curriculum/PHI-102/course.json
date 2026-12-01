@@ -1,0 +1,45 @@
+{
+  "id": "PHI-102",
+  "title": "Stoicism and Epicureanism",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-101"
+  ],
+  "competencies": [
+    "PHI-102.L01",
+    "PHI-102.L02",
+    "PHI-102.L03",
+    "PHI-102.L04"
+  ],
+  "reading": [
+    "phi-ref-3",
+    "phi-ref-4",
+    "phi-102-stoicism",
+    "phi-102-epicurus"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Stoic aims",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Epicurean aims",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Control and influence",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Practical limits",
+      "path": "L04.md"
+    }
+  ]
+}

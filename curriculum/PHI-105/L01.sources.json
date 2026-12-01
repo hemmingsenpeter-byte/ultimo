@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-105.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Consequentialism contains different accounts of good outcomes, expectations and rules.",
+      "source_ids": [
+        "phi-105-consequentialism"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-105-consequentialism",
+          "locator": "2. What is Consequentialism?; 3. What is Good? Hedonistic vs. Pluralistic Consequentialisms; 4. Which Consequences? Actual vs. Expected Consequentialisms",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Deontological accounts judge choices through criteria not reducible to resulting states of affairs.",
+      "source_ids": [
+        "phi-105-deontology"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-105-deontology",
+          "locator": "2. Deontological Theories",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Virtue ethics requires practical wisdom as well as apparently good traits.",
+      "source_ids": [
+        "phi-105-virtue"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-105-virtue",
+          "locator": "1.2 Practical Wisdom",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

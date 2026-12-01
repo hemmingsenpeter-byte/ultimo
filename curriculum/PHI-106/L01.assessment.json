@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-106.L01",
+  "status": "draft",
+  "competency": "PHI-106.L01",
+  "questions": [
+    {
+      "id": "PHI-106.L01.Q1",
+      "competency": "PHI-106.L01",
+      "prompt": "What does existence preceding essence challenge?",
+      "answer": "A pre-given human identity that fully determines what a person must become, on the Sartrean account.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A pre-given human identity that fully determines what a person must become, on the Sartrean account. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L01.Q2",
+      "competency": "PHI-106.L01",
+      "prompt": "Does freedom imply unlimited options?",
+      "answer": "No. Situated agency includes given conditions and constraints.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Situated agency includes given conditions and constraints. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L01.Q3",
+      "competency": "PHI-106.L01",
+      "prompt": "Can non-choice have consequences?",
+      "answer": "Yes. Deferring can sustain an arrangement, though responsibility still depends on the situation.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. Deferring can sustain an arrangement, though responsibility still depends on the situation. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-106.L01.Q4",
+      "competency": "PHI-106.L01",
+      "prompt": "Why identify a particular thinker?",
+      "answer": "Existentialists differ, and a slogan should not stand for the entire movement.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Existentialists differ, and a slogan should not stand for the entire movement. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of freedom and responsibility; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write an existential analysis of an invented role decision. Identify facticity, two possibilities, a responsibility claim and an objection concerning coercion or material conditions.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

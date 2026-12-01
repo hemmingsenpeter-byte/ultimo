@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Hohfeldian analysis distinguishes privileges, claims, powers and immunities.",
+      "source_ids": [
+        "phi-105-rights"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-105-rights",
+          "locator": "2.1 The Form of Rights: The Hohfeldian Analytical System; 2.1.1 Privileges (or Liberties); 2.1.2 Claims",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Will and interest theories offer different accounts of the function of rights.",
+      "source_ids": [
+        "phi-105-rights"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-105-rights",
+          "locator": "2.2 The Function of Rights: The Will Theory and the Interest Theory",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

@@ -1,0 +1,44 @@
+{
+  "id": "PHI-104",
+  "title": "Comparative religion",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-102"
+  ],
+  "competencies": [
+    "PHI-104.L01",
+    "PHI-104.L02",
+    "PHI-104.L03",
+    "PHI-104.L04"
+  ],
+  "reading": [
+    "phi-ref-10",
+    "phi-104-religion",
+    "phi-104-religious-diversity"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Descriptive and normative claims",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Traditions and diversity",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Source evaluation",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Coexistence",
+      "path": "L04.md"
+    }
+  ]
+}

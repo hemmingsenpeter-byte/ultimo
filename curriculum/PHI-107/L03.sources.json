@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The Epicurean case and the harm thesis offer competing arguments about whether death can be bad for the person who dies.",
+      "source_ids": [
+        "phi-107-death"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-107-death",
+          "locator": "3. Epicurus and the Harm Thesis; 3.1 The Epicurean Case",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "The meaning of life is a distinct philosophical question with multiple accounts rather than a single agreed measure.",
+      "source_ids": [
+        "phi-107-meaning"
+      ],
+      "locators": [
+        {
+          "source_id": "phi-107-meaning",
+          "locator": "1. The Meaning of “Meaning” and of “Life”; 3. Naturalism",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

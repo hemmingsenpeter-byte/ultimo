@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-102.L01",
+  "status": "draft",
+  "competency": "PHI-102.L01",
+  "questions": [
+    {
+      "id": "PHI-102.L01.Q1",
+      "competency": "PHI-102.L01",
+      "prompt": "What is the strict Stoic good?",
+      "answer": "Virtue, within their ethical system; this is a philosophical thesis rather than a settled universal fact.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Virtue, within their ethical system; this is a philosophical thesis rather than a settled universal fact. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L01.Q2",
+      "competency": "PHI-102.L01",
+      "prompt": "Does indifferent mean unimportant in ordinary language?",
+      "answer": "No. A preferred indifferent can be reasonably pursued without being a constituent of virtue.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. A preferred indifferent can be reasonably pursued without being a constituent of virtue. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L01.Q3",
+      "competency": "PHI-102.L01",
+      "prompt": "Why separate impression from judgement?",
+      "answer": "An event does not entail every evaluative conclusion added to it.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An event does not entail every evaluative conclusion added to it. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-102.L01.Q4",
+      "competency": "PHI-102.L01",
+      "prompt": "Is Stoicism simply suppressing emotion?",
+      "answer": "No. Its technical account of passions and rational responses is more specific and disputed.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Its technical account of passions and rational responses is more specific and disputed. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of stoic aims; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a Stoic interpretation of an invented project setback. Include an impression/judgement distinction, a preferred external, an appropriate duty and an objection to virtue being sufficient for flourishing.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

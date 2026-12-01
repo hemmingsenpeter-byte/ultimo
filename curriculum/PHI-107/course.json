@@ -1,0 +1,47 @@
+{
+  "id": "PHI-107",
+  "title": "Mortality and consciousness",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-101"
+  ],
+  "competencies": [
+    "PHI-107.L01",
+    "PHI-107.L02",
+    "PHI-107.L03",
+    "PHI-107.L04"
+  ],
+  "reading": [
+    "phi-ref-9",
+    "phi-ref-10",
+    "phi-107-consciousness",
+    "phi-107-dualism",
+    "phi-107-death",
+    "phi-107-meaning"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Views of mind",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Empirical and metaphysical questions",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Mortality and value",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Uncertainty",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-105.L04",
+  "status": "draft",
+  "competency": "PHI-105.L04",
+  "questions": [
+    {
+      "id": "PHI-105.L04.Q1",
+      "competency": "PHI-105.L04",
+      "prompt": "How does revision differ from capitulation?",
+      "answer": "It identifies a relevant reason or evidence change rather than merely yielding to status or pressure.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It identifies a relevant reason or evidence change rather than merely yielding to status or pressure. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L04.Q2",
+      "competency": "PHI-105.L04",
+      "prompt": "Why seek a third option?",
+      "answer": "The original choices may omit a way to reduce the conflict.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The original choices may omit a way to reduce the conflict. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L04.Q3",
+      "competency": "PHI-105.L04",
+      "prompt": "Does regret prove a decision was wrong?",
+      "answer": "Not necessarily. Moral residue and its interpretation are contested; costs can remain after a justified choice.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Not necessarily. Moral residue and its interpretation are contested; costs can remain after a justified choice. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-105.L04.Q4",
+      "competency": "PHI-105.L04",
+      "prompt": "What makes a revision transparent?",
+      "answer": "A clear record of changed premises, retained reasons, remaining burdens and a review condition.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A clear record of changed premises, retained reasons, remaining burdens and a review condition. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of ethical revision; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Produce an ethical decision memo and a revised version after an invented factual and normative challenge. Mark which premises changed, what remained and how affected people can question the decision.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

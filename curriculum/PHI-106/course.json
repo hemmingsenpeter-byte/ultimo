@@ -1,0 +1,45 @@
+{
+  "id": "PHI-106",
+  "title": "Existentialism",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-105"
+  ],
+  "competencies": [
+    "PHI-106.L01",
+    "PHI-106.L02",
+    "PHI-106.L03",
+    "PHI-106.L04"
+  ],
+  "reading": [
+    "phi-ref-8",
+    "phi-ref-10",
+    "phi-106-existentialism",
+    "phi-106-beauvoir"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Freedom and responsibility",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Existentialist thinkers",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Authenticity and constraints",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Objections",
+      "path": "L04.md"
+    }
+  ]
+}

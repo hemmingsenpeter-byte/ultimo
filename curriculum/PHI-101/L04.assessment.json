@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-101.L04",
+  "status": "draft",
+  "competency": "PHI-101.L04",
+  "questions": [
+    {
+      "id": "PHI-101.L04.Q1",
+      "competency": "PHI-101.L04",
+      "prompt": "What separates reconstruction from evaluation?",
+      "answer": "Reconstruction states the argument fairly; evaluation assesses its structure and premises.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Reconstruction states the argument fairly; evaluation assesses its structure and premises. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L04.Q2",
+      "competency": "PHI-101.L04",
+      "prompt": "Is a dialogue a transcript?",
+      "answer": "Not automatically. It is a crafted primary text with dramatic and philosophical purposes.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Not automatically. It is a crafted primary text with dramatic and philosophical purposes. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L04.Q3",
+      "competency": "PHI-101.L04",
+      "prompt": "Why mark modern extensions?",
+      "answer": "It prevents attributing present institutions or examples to historical authors without evidence.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It prevents attributing present institutions or examples to historical authors without evidence. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-101.L04.Q4",
+      "competency": "PHI-101.L04",
+      "prompt": "Does fame supply a missing premise?",
+      "answer": "No. Authority may guide inquiry but cannot replace the argument linking evidence to a conclusion.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Authority may guide inquiry but cannot replace the argument linking evidence to a conclusion. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of historical argument; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a comparative mini-essay on an invented school or community decision using Socratic, Platonic and Aristotelian questions. Include one reconstructed argument, a source-context limit and an objection that changes your conclusion.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

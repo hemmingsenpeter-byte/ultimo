@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHI-108.L02",
+  "status": "draft",
+  "competency": "PHI-108.L02",
+  "questions": [
+    {
+      "id": "PHI-108.L02.Q1",
+      "competency": "PHI-108.L02",
+      "prompt": "What makes a strict moral dilemma?",
+      "answer": "Incompatible actions are each required and individually possible, but cannot all be fulfilled; its possibility is disputed.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Incompatible actions are each required and individually possible, but cannot all be fulfilled; its possibility is disputed. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L02.Q2",
+      "competency": "PHI-108.L02",
+      "prompt": "Why seek another option?",
+      "answer": "The initial description may falsely make the conflict unavoidable.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The initial description may falsely make the conflict unavoidable. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L02.Q3",
+      "competency": "PHI-108.L02",
+      "prompt": "Does choosing erase all remaining reasons?",
+      "answer": "Not necessarily. Explanation, repair or regret may remain relevant.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Not necessarily. Explanation, repair or regret may remain relevant. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "PHI-108.L02.Q4",
+      "competency": "PHI-108.L02",
+      "prompt": "Why identify a duty’s ground?",
+      "answer": "It distinguishes promises or justified obligations from mere preferences and assumptions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It distinguishes promises or justified obligations from mere preferences and assumptions. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of conflicting duties; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a conflicting-duties analysis for an invented civic club case. Distinguish apparent from strict conflict, test a third option and explain a justified priority plus a residual obligation.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

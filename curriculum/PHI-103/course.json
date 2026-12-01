@@ -1,0 +1,47 @@
+{
+  "id": "PHI-103",
+  "title": "Eastern philosophy",
+  "faculty": "PHI",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-102"
+  ],
+  "competencies": [
+    "PHI-103.L01",
+    "PHI-103.L02",
+    "PHI-103.L03",
+    "PHI-103.L04"
+  ],
+  "reading": [
+    "phi-ref-5",
+    "phi-ref-6",
+    "phi-ref-10",
+    "phi-103-confucius",
+    "phi-103-daoism",
+    "phi-103-buddha"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Confucian thought",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Daoist thought",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Buddhist traditions",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Comparative interpretation",
+      "path": "L04.md"
+    }
+  ]
+}
