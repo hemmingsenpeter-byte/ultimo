@@ -1,0 +1,45 @@
+{
+  "id": "COM-106",
+  "title": "Negotiation",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "COM-103"
+  ],
+  "competencies": [
+    "COM-106.L01",
+    "COM-106.L02",
+    "COM-106.L03",
+    "COM-106.L04"
+  ],
+  "reading": [
+    "com-ref-3",
+    "com-ref-2",
+    "com-106-negotiation",
+    "com-106-conflict"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Interests and positions",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Alternatives",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Objective criteria",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Agreement",
+      "path": "L04.md"
+    }
+  ]
+}

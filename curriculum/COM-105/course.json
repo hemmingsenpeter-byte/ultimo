@@ -1,0 +1,50 @@
+{
+  "id": "COM-105",
+  "title": "Rhetoric and public speaking",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-102",
+    "COM-101"
+  ],
+  "competencies": [
+    "COM-105.L01",
+    "COM-105.L02",
+    "COM-105.L03",
+    "COM-105.L04"
+  ],
+  "reading": [
+    "com-ref-4",
+    "com-ref-6",
+    "com-105-argument",
+    "com-105-ethics",
+    "com-105-speechstructure",
+    "com-105-storylimits",
+    "com-105-rebuttal",
+    "com-105-vocal"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Rhetorical appeals",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Speech structure",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Misleading persuasion",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Delivery",
+      "path": "L04.md"
+    }
+  ]
+}

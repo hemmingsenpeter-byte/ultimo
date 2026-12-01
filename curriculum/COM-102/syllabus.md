@@ -56,3 +56,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Audience and purpose](L01.md): Explain audience and purpose in the context of writing.
+- [L02 — Claims and evidence](L02.md): Compare and distinguish claims and evidence in the context of writing.
+- [L03 — Paragraph structure](L03.md): Apply paragraph structure in the context of writing.
+- [L04 — Revision](L04.md): Evaluate and justify decisions about revision in the context of writing.
+
+See [capstone and observable rubric](assessment.md).

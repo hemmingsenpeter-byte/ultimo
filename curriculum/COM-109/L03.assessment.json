@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-109.L03",
+  "status": "draft",
+  "competency": "COM-109.L03",
+  "questions": [
+    {
+      "id": "COM-109.L03.Q1",
+      "competency": "COM-109.L03",
+      "prompt": "Why is a correction not the same as learning?",
+      "answer": "The learner may repeat it immediately without retaining or using it later; a new attempt and delayed variation provide more evidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The learner may repeat it immediately without retaining or using it later; a new attempt and delayed variation provide more evidence."
+    },
+    {
+      "id": "COM-109.L03.Q2",
+      "competency": "COM-109.L03",
+      "prompt": "When should feedback be limited?",
+      "answer": "When correcting every feature would overwhelm the task; agree priorities appropriate to the goal.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When correcting every feature would overwhelm the task; agree priorities appropriate to the goal."
+    },
+    {
+      "id": "COM-109.L03.Q3",
+      "competency": "COM-109.L03",
+      "prompt": "Is accent difference automatically an error?",
+      "answer": "No. Judge the relevant communicative goal and verified language convention, not conformity to an identity ideal.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Judge the relevant communicative goal and verified language convention, not conformity to an identity ideal."
+    },
+    {
+      "id": "COM-109.L03.Q4",
+      "competency": "COM-109.L03",
+      "prompt": "How should uncertain AI feedback be handled?",
+      "answer": "Treat it as a hypothesis and check reliable language sources or a qualified teacher before teaching it as a rule.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Treat it as a hypothesis and check reliable language sources or a qualified teacher before teaching it as a rule."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Gives specific consented feedback tied to a checked model or meaning, distinguishes priority from preference and tests later use without shaming accent or identity.",
+    "transfer": "Design a consented feedback protocol for a different low-stakes language task. Include one communication priority, one deferred feature, a retry and a delayed variation, using verified language or labelled placeholders.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-108.L04",
+  "status": "draft",
+  "competency": "COM-108.L04",
+  "questions": [
+    {
+      "id": "COM-108.L04.Q1",
+      "competency": "COM-108.L04",
+      "prompt": "Must revision mean changing sides?",
+      "answer": "No. It may narrow a claim, add a condition or alter implementation while retaining the overall recommendation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It may narrow a claim, add a condition or alter implementation while retaining the overall recommendation."
+    },
+    {
+      "id": "COM-108.L04.Q2",
+      "competency": "COM-108.L04",
+      "prompt": "Why record an update condition?",
+      "answer": "It makes openness to evidence concrete and helps prevent moving the goalposts after new information arrives.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It makes openness to evidence concrete and helps prevent moving the goalposts after new information arrives."
+    },
+    {
+      "id": "COM-108.L04.Q3",
+      "competency": "COM-108.L04",
+      "prompt": "Does equal speaking time imply equal evidential weight?",
+      "answer": "No. Arguments should be weighted by support and reasoning, even when participants receive fair process.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Arguments should be weighted by support and reasoning, even when participants receive fair process."
+    },
+    {
+      "id": "COM-108.L04.Q4",
+      "competency": "COM-108.L04",
+      "prompt": "What makes a concession substantive?",
+      "answer": "The relevant claim, confidence or action changes, or a clear reason explains why the valid point does not alter the final judgement.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The relevant claim, confidence or action changes, or a clear reason explains why the valid point does not alter the final judgement."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Documents a justified change or retention of a claim, distinguishes factual from value disagreements and specifies remaining uncertainty and an update condition.",
+    "transfer": "Produce a debate revision memo on a new fictional issue, with original claim, two objections of different quality, your final judgement and an explicit future update condition. Explain why you weighted the objections differently.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -58,3 +58,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Rhetorical appeals](L01.md): Explain rhetorical appeals in the context of rhetoric and public speaking.
+- [L02 — Speech structure](L02.md): Compare and distinguish speech structure in the context of rhetoric and public speaking.
+- [L03 — Misleading persuasion](L03.md): Apply misleading persuasion in the context of rhetoric and public speaking.
+- [L04 — Delivery](L04.md): Evaluate and justify decisions about delivery in the context of rhetoric and public speaking.
+
+See [capstone and observable rubric](assessment.md).

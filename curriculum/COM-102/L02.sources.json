@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "An argument needs support and a warrant connecting support to its claim.",
+      "source_ids": [
+        "com-102-argument"
+      ],
+      "locators": [
+        {
+          "source_id": "com-102-argument",
+          "locator": "Claim and Support; Warrant",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Written support should be specific and relevant to the thesis.",
+      "source_ids": [
+        "com-102-writingdraft"
+      ],
+      "locators": [
+        {
+          "source_id": "com-102-writingdraft",
+          "locator": "Identify the Characteristics of Good Primary Support",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

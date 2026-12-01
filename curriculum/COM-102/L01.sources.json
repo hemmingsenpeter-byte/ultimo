@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A writer needs to consider the reader’s existing knowledge when selecting explanatory detail.",
+      "source_ids": [
+        "com-102-writingpurpose"
+      ],
+      "locators": [
+        {
+          "source_id": "com-102-writingpurpose",
+          "locator": "4.1 Expository Essays — Consider Your Audience: How Much Do They Know?",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Purpose and audience guide the selection and organisation of written content.",
+      "source_ids": [
+        "com-102-writingdraft"
+      ],
+      "locators": [
+        {
+          "source_id": "com-102-writingdraft",
+          "locator": "6.1 Writing Body Paragraphs — opening discussion of purpose and audience",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

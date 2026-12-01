@@ -4,7 +4,7 @@
   "title": "Debate",
   "faculty": "COM",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,12 @@
   ],
   "reading": [
     "com-ref-4",
-    "com-ref-6"
+    "com-ref-6",
+    "com-108-argument",
+    "com-108-rebuttal",
+    "com-108-storylimits",
+    "com-108-conflict",
+    "com-108-revision"
   ],
   "competencies": [
     "COM-108.L01",
@@ -39,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-108-argument",
+        "com-108-rebuttal"
       ],
       "teaching_focus": "Claims and rebuttals",
       "worked_example_brief": "Use a realistic fictional case involving claims and rebuttals; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to structured debate.",
       "knowledge_check": "Explain claims and rebuttals from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of claims and rebuttals; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +67,16 @@
       ],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-108-storylimits",
+        "com-108-rebuttal"
       ],
       "teaching_focus": "Evidence versus rhetoric",
       "worked_example_brief": "Use a realistic fictional case involving evidence versus rhetoric; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to structured debate.",
       "knowledge_check": "Explain evidence versus rhetoric from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of evidence versus rhetoric; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,16 @@
       ],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-108-rebuttal",
+        "com-108-conflict"
       ],
       "teaching_focus": "Respectful cross-examination",
       "worked_example_brief": "Use a realistic fictional case involving respectful cross-examination; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to structured debate.",
       "knowledge_check": "Explain respectful cross-examination from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of respectful cross-examination; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +113,16 @@
       ],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-108-rebuttal",
+        "com-108-revision"
       ],
       "teaching_focus": "Revision",
       "worked_example_brief": "Use a realistic fictional case involving revision; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to structured debate.",
       "knowledge_check": "Explain revision from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of revision; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

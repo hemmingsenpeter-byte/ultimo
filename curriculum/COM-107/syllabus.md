@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Purpose and facts](L01.md): Explain purpose and facts in the context of difficult conversations.
+- [L02 — Observation versus interpretation](L02.md): Compare and distinguish observation versus interpretation in the context of difficult conversations.
+- [L03 — Constructive requests](L03.md): Apply constructive requests in the context of difficult conversations.
+- [L04 — Repair](L04.md): Evaluate and justify decisions about repair in the context of difficult conversations.
+
+See [capstone and observable rubric](assessment.md).

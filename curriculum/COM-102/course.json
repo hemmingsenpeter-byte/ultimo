@@ -1,0 +1,46 @@
+{
+  "id": "COM-102",
+  "title": "Writing",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-101"
+  ],
+  "competencies": [
+    "COM-102.L01",
+    "COM-102.L02",
+    "COM-102.L03",
+    "COM-102.L04"
+  ],
+  "reading": [
+    "com-ref-1",
+    "com-102-writingpurpose",
+    "com-102-writingdraft",
+    "com-102-argument",
+    "com-102-revision"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Audience and purpose",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Claims and evidence",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Paragraph structure",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Revision",
+      "path": "L04.md"
+    }
+  ]
+}

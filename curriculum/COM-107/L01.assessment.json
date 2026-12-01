@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-107.L01",
+  "status": "draft",
+  "competency": "COM-107.L01",
+  "questions": [
+    {
+      "id": "COM-107.L01.Q1",
+      "competency": "COM-107.L01",
+      "prompt": "What makes a purpose achievable?",
+      "answer": "It concerns an observable change in understanding or coordination, rather than forcing another person’s feelings or identity.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It concerns an observable change in understanding or coordination, rather than forcing another person’s feelings or identity."
+    },
+    {
+      "id": "COM-107.L01.Q2",
+      "competency": "COM-107.L01",
+      "prompt": "Is a memory automatically a verified fact?",
+      "answer": "No. State confidence and check records where appropriate; memories and accounts can be incomplete.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. State confidence and check records where appropriate; memories and accounts can be incomplete."
+    },
+    {
+      "id": "COM-107.L01.Q3",
+      "competency": "COM-107.L01",
+      "prompt": "Why avoid a catalogue of past faults?",
+      "answer": "It can obscure the current issue and make a specific, answerable request harder to identify.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It can obscure the current issue and make a specific, answerable request harder to identify."
+    },
+    {
+      "id": "COM-107.L01.Q4",
+      "competency": "COM-107.L01",
+      "prompt": "When might direct discussion be unsuitable?",
+      "answer": "When threats, coercion or serious safety concerns make supported or authorised channels more appropriate.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When threats, coercion or serious safety concerns make supported or authorised channels more appropriate."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Names a constructive purpose, selects relevant factual observations, acknowledges uncertainty and chooses a safe, consensual setting or alternative channel.",
+    "transfer": "Prepare a fictional conversation brief about a changed meeting time. Include a one-sentence purpose, three observations with confidence labels, a practical impact and conditions under which you would pause or seek support.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

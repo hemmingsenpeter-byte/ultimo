@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Narrative purpose](L01.md): Explain narrative purpose in the context of storytelling.
+- [L02 — Sequence and stakes](L02.md): Compare and distinguish sequence and stakes in the context of storytelling.
+- [L03 — Concrete detail](L03.md): Apply concrete detail in the context of storytelling.
+- [L04 — Feedback](L04.md): Evaluate and justify decisions about feedback in the context of storytelling.
+
+See [capstone and observable rubric](assessment.md).

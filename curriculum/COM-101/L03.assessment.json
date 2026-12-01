@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-101.L03",
+  "status": "draft",
+  "competency": "COM-101.L03",
+  "questions": [
+    {
+      "id": "COM-101.L03.Q1",
+      "competency": "COM-101.L03",
+      "prompt": "Why is constant emphasis ineffective?",
+      "answer": "Emphasis relies on contrast; stressing everything gives the listener little guidance about relative importance.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Emphasis relies on contrast; stressing everything gives the listener little guidance about relative importance."
+    },
+    {
+      "id": "COM-101.L03.Q2",
+      "competency": "COM-101.L03",
+      "prompt": "What should determine pace for unfamiliar material?",
+      "answer": "The listener’s processing needs, the complexity of the passage and a comprehension check, rather than a fixed universal speed.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The listener’s processing needs, the complexity of the passage and a comprehension check, rather than a fixed universal speed."
+    },
+    {
+      "id": "COM-101.L03.Q3",
+      "competency": "COM-101.L03",
+      "prompt": "What is a useful check for an exception?",
+      "answer": "Ask the listener to apply or restate that exception, so misunderstanding is observable.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Ask the listener to apply or restate that exception, so misunderstanding is observable."
+    },
+    {
+      "id": "COM-101.L03.Q4",
+      "competency": "COM-101.L03",
+      "prompt": "If repetition is requested, should volume always rise?",
+      "answer": "No. The problem may be wording, pace, noise or unfamiliar terms. Identify the barrier before choosing an adjustment.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The problem may be wording, pace, noise or unfamiliar terms. Identify the barrier before choosing an adjustment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Identifies a priority and a possible misunderstanding, marks selective emphasis and processing space, and checks the actual changed detail with an application question.",
+    "transfer": "A fictional event has moved rooms while keeping the original time. Prepare a 45-second announcement or annotated text, and explain how your pacing and emphasis prevent confusion between the changed and unchanged details.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

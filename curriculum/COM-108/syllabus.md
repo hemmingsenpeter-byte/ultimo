@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Claims and rebuttals](L01.md): Explain claims and rebuttals in the context of debate.
+- [L02 — Evidence versus rhetoric](L02.md): Compare and distinguish evidence versus rhetoric in the context of debate.
+- [L03 — Respectful cross-examination](L03.md): Apply respectful cross-examination in the context of debate.
+- [L04 — Revision](L04.md): Evaluate and justify decisions about revision in the context of debate.
+
+See [capstone and observable rubric](assessment.md).

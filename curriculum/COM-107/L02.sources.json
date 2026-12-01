@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-107.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Escalation can involve how people interpret and react to one another’s actions.",
+      "source_ids": [
+        "com-107-escalation"
+      ],
+      "locators": [
+        {
+          "source_id": "com-107-escalation",
+          "locator": "17.4 What Exacerbates Conflict — discussion of assumptions and attribution",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Listening and attention to language can help parties understand concerns without adding unnecessary attack.",
+      "source_ids": [
+        "com-107-conflict"
+      ],
+      "locators": [
+        {
+          "source_id": "com-107-conflict",
+          "locator": "17.5 What Helps to Resolve Conflict — Listening; using constructive language",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

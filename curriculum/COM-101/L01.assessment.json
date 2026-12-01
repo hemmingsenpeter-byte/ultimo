@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-101.L01",
+  "status": "draft",
+  "competency": "COM-101.L01",
+  "questions": [
+    {
+      "id": "COM-101.L01.Q1",
+      "competency": "COM-101.L01",
+      "prompt": "What produces voiced sound?",
+      "answer": "Airflow drives vibration of the vocal folds; resonating spaces then modify the sound. The lungs alone do not articulate the message.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Airflow drives vibration of the vocal folds; resonating spaces then modify the sound. The lungs alone do not articulate the message."
+    },
+    {
+      "id": "COM-101.L01.Q2",
+      "competency": "COM-101.L01",
+      "prompt": "Is a low voice evidence of trustworthiness?",
+      "answer": "No. Pitch is a sound characteristic, not evidence that a claim or speaker is reliable.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Pitch is a sound characteristic, not evidence that a claim or speaker is reliable."
+    },
+    {
+      "id": "COM-101.L01.Q3",
+      "competency": "COM-101.L01",
+      "prompt": "Why check a room before increasing effort?",
+      "answer": "Noise, distance and amplification can explain poor audibility; adjusting these can improve access without straining the voice.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Noise, distance and amplification can explain poor audibility; adjusting these can improve access without straining the voice."
+    },
+    {
+      "id": "COM-101.L01.Q4",
+      "competency": "COM-101.L01",
+      "prompt": "What should happen if practice hurts?",
+      "answer": "Stop the practice, use an accessible alternative and seek qualified advice for a real persistent concern; this lesson cannot diagnose it.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Stop the practice, use an accessible alternative and seek qualified advice for a real persistent concern; this lesson cannot diagnose it."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Correctly labels airflow, vibration and resonance, separates pitch from loudness, and proposes an environmental or communication adaptation without forced vocal practice.",
+    "transfer": "A fictional visitor information desk must serve people across a glass partition. Produce an annotated plan with one environmental change, one equipment check and a text alternative. Explain which part of speech production each choice affects or leaves unaffected.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

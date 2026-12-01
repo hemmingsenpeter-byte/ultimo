@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-109.L02",
+  "status": "draft",
+  "competency": "COM-109.L02",
+  "questions": [
+    {
+      "id": "COM-109.L02.Q1",
+      "competency": "COM-109.L02",
+      "prompt": "How does retrieval differ from rereading?",
+      "answer": "Retrieval requires producing or identifying something from memory without merely looking at the answer.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Retrieval requires producing or identifying something from memory without merely looking at the answer."
+    },
+    {
+      "id": "COM-109.L02.Q2",
+      "competency": "COM-109.L02",
+      "prompt": "Does recognition guarantee production?",
+      "answer": "No. Understanding a phrase when seen and producing it during an exchange make different demands.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Understanding a phrase when seen and producing it during an exchange make different demands."
+    },
+    {
+      "id": "COM-109.L02.Q3",
+      "competency": "COM-109.L02",
+      "prompt": "What are Nation’s four strands?",
+      "answer": "Meaning-focused input, meaning-focused output, language-focused learning and fluency development; a planning framework, not a universal daily prescription.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Meaning-focused input, meaning-focused output, language-focused learning and fluency development; a planning framework, not a universal daily prescription."
+    },
+    {
+      "id": "COM-109.L02.Q4",
+      "competency": "COM-109.L02",
+      "prompt": "Why vary a practised exchange?",
+      "answer": "It tests whether the learner can use the pattern beyond one memorised sequence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It tests whether the learner can use the pattern beyond one memorised sequence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes input, retrieval and output, uses a reliable check and tests a changed context rather than counting exposure alone as mastery.",
+    "transfer": "Create four prompts for a new functional goal, including both form-to-meaning and meaning-to-form retrieval. Add a contextual output task and a plan to revisit errors after a delay.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

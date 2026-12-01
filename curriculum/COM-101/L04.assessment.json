@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-101.L04",
+  "status": "draft",
+  "competency": "COM-101.L04",
+  "questions": [
+    {
+      "id": "COM-101.L04.Q1",
+      "competency": "COM-101.L04",
+      "prompt": "What should stay invariant between audience versions?",
+      "answer": "The factual claim, conditions and limitations; the wording and examples may change.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The factual claim, conditions and limitations; the wording and examples may change."
+    },
+    {
+      "id": "COM-101.L04.Q2",
+      "competency": "COM-101.L04",
+      "prompt": "Why are demographic labels insufficient?",
+      "answer": "They do not establish an individual’s relevant prior knowledge, task or access requirements.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They do not establish an individual’s relevant prior knowledge, task or access requirements."
+    },
+    {
+      "id": "COM-101.L04.Q3",
+      "competency": "COM-101.L04",
+      "prompt": "How does simplification become misleading?",
+      "answer": "When it removes or changes a qualification needed to understand the promise or instruction.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When it removes or changes a qualification needed to understand the promise or instruction."
+    },
+    {
+      "id": "COM-101.L04.Q4",
+      "competency": "COM-101.L04",
+      "prompt": "What does a misunderstood instruction establish?",
+      "answer": "That the message needs checking in this context; it does not establish a defect in the listener.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: That the message needs checking in this context; it does not establish a defect in the listener."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses task and knowledge assumptions explicitly, preserves factual conditions across versions, offers an access alternative and tests an actual action or interpretation.",
+    "transfer": "Prepare two versions of a fictional public garden volunteering invitation: one for a returning group and one for first-time participants. Annotate at least three justified changes and a qualification retained in both.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

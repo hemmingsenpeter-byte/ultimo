@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-102.L02",
+  "status": "draft",
+  "competency": "COM-102.L02",
+  "questions": [
+    {
+      "id": "COM-102.L02.Q1",
+      "competency": "COM-102.L02",
+      "prompt": "What does a warrant do?",
+      "answer": "It connects evidence to the claim by explaining the assumption or reasoning that makes the support relevant.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It connects evidence to the claim by explaining the assumption or reasoning that makes the support relevant."
+    },
+    {
+      "id": "COM-102.L02.Q2",
+      "competency": "COM-102.L02",
+      "prompt": "Can a vivid invented example prove frequency?",
+      "answer": "No. It illustrates a possibility; it is not observed evidence about how often something happens.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It illustrates a possibility; it is not observed evidence about how often something happens."
+    },
+    {
+      "id": "COM-102.L02.Q3",
+      "competency": "COM-102.L02",
+      "prompt": "Why does the denominator matter?",
+      "answer": "It defines the group the proportion describes. Complaint messages and all customers are different populations.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It defines the group the proportion describes. Complaint messages and all customers are different populations."
+    },
+    {
+      "id": "COM-102.L02.Q4",
+      "competency": "COM-102.L02",
+      "prompt": "What can a writer do when evidence is limited?",
+      "answer": "Narrow the claim, acknowledge uncertainty and propose a proportionate next step rather than fabricate confidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Narrow the claim, acknowledge uncertainty and propose a proportionate next step rather than fabricate confidence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Separates assertion from support, uses the correct denominator, supplies a reasoning bridge and limits inference to the information available.",
+    "transfer": "Create a one-paragraph recommendation using invented attendance data from a community class. Label the claim, evidence, warrant and limitation. Include an alternative explanation that would change the recommended action.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

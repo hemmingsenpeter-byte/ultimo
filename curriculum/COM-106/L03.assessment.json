@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-106.L03",
+  "status": "draft",
+  "competency": "COM-106.L03",
+  "questions": [
+    {
+      "id": "COM-106.L03.Q1",
+      "competency": "COM-106.L03",
+      "prompt": "Does numerical allocation guarantee fairness?",
+      "answer": "No. The chosen denominator, needs and consequences can make a numerical rule unfair.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The chosen denominator, needs and consequences can make a numerical rule unfair."
+    },
+    {
+      "id": "COM-106.L03.Q2",
+      "competency": "COM-106.L03",
+      "prompt": "Why check comparable cases?",
+      "answer": "A quoted precedent or rate may involve different conditions that weaken its relevance.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A quoted precedent or rate may involve different conditions that weaken its relevance."
+    },
+    {
+      "id": "COM-106.L03.Q3",
+      "competency": "COM-106.L03",
+      "prompt": "What makes an exception defensible?",
+      "answer": "A relevant difference, transparent reasoning and appropriate authority rather than favouritism.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A relevant difference, transparent reasoning and appropriate authority rather than favouritism."
+    },
+    {
+      "id": "COM-106.L03.Q4",
+      "competency": "COM-106.L03",
+      "prompt": "Why agree criteria before choosing winners?",
+      "answer": "It makes selective use of standards easier to detect and supports a more inspectable decision.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It makes selective use of standards easier to detect and supports a more inspectable decision."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Names an explicit standard, tests comparability and consistent application, and explains a justified exception without presenting preferences as inevitable facts.",
+    "transfer": "Propose a fair allocation rule for a fictional shared studio with limited evening slots. Test it against two ordinary cases and one exception. Explain whose agreement or authority is needed and what would prompt review.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

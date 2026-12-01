@@ -1,0 +1,47 @@
+{
+  "id": "COM-104",
+  "title": "Storytelling",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "COM-102"
+  ],
+  "competencies": [
+    "COM-104.L01",
+    "COM-104.L02",
+    "COM-104.L03",
+    "COM-104.L04"
+  ],
+  "reading": [
+    "com-ref-5",
+    "com-ref-1",
+    "com-104-story",
+    "com-104-storylimits",
+    "com-104-writingpurpose",
+    "com-104-revision"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Narrative purpose",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Sequence and stakes",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Concrete detail",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Feedback",
+      "path": "L04.md"
+    }
+  ]
+}

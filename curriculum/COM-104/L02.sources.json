@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Story guides often connect character circumstances, disruption and subsequent changes.",
+      "source_ids": [
+        "com-104-story"
+      ],
+      "locators": [
+        {
+          "source_id": "com-104-story",
+          "locator": "11.5 How To Tell A Good Story — basic elements and The Pixar Formula",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Narrative organisation commonly uses time sequence and a plot shaped around conflict or development.",
+      "source_ids": [
+        "com-104-writingpurpose"
+      ],
+      "locators": [
+        {
+          "source_id": "com-104-writingpurpose",
+          "locator": "4.2 Narration — The Structure of a Narrative Essay",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

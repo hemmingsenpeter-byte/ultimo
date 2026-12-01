@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-105.L02",
+  "status": "draft",
+  "competency": "COM-105.L02",
+  "questions": [
+    {
+      "id": "COM-105.L02.Q1",
+      "competency": "COM-105.L02",
+      "prompt": "How does a theme differ from a topic?",
+      "answer": "A theme says something about the subject; a topic merely names the subject area.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A theme says something about the subject; a topic merely names the subject area."
+    },
+    {
+      "id": "COM-105.L02.Q2",
+      "competency": "COM-105.L02",
+      "prompt": "When is comparison a useful structure?",
+      "answer": "When the audience must judge alternatives under shared criteria.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When the audience must judge alternatives under shared criteria."
+    },
+    {
+      "id": "COM-105.L02.Q3",
+      "competency": "COM-105.L02",
+      "prompt": "What can signposting do?",
+      "answer": "Orient listeners to the argument’s sequence; it cannot supply missing evidence or logical links.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Orient listeners to the argument’s sequence; it cannot supply missing evidence or logical links."
+    },
+    {
+      "id": "COM-105.L02.Q4",
+      "competency": "COM-105.L02",
+      "prompt": "What belongs in a policy-speech conclusion?",
+      "answer": "A supported central judgement and a specific next action within the audience’s authority, with material conditions visible.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A supported central judgement and a specific next action within the audience’s authority, with material conditions visible."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "States a central claim, assigns meaningful roles to body sections, uses helpful signposts and reaches a conclusion supported by the preceding reasoning.",
+    "transfer": "Prepare two outlines for a fictional request to change a club booking process: chronological and problem–response. Choose one, explaining how the order helps listeners judge the actual proposal.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

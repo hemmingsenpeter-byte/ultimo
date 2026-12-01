@@ -56,3 +56,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Functional goals](L01.md): Explain functional goals in the context of language acquisition.
+- [L02 — Input and retrieval](L02.md): Compare and distinguish input and retrieval in the context of language acquisition.
+- [L03 — Corrective feedback](L03.md): Apply corrective feedback in the context of language acquisition.
+- [L04 — Contextual exchange](L04.md): Evaluate and justify decisions about contextual exchange in the context of language acquisition.
+
+See [capstone and observable rubric](assessment.md).

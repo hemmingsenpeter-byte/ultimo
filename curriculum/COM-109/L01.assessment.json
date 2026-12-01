@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-109.L01",
+  "status": "draft",
+  "competency": "COM-109.L01",
+  "questions": [
+    {
+      "id": "COM-109.L01.Q1",
+      "competency": "COM-109.L01",
+      "prompt": "What makes a goal functional?",
+      "answer": "It specifies an action a learner can perform in a meaningful context, not merely an amount of study.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It specifies an action a learner can perform in a meaningful context, not merely an amount of study."
+    },
+    {
+      "id": "COM-109.L01.Q2",
+      "competency": "COM-109.L01",
+      "prompt": "Can one script establish a CEFR level?",
+      "answer": "No. Broad proficiency needs much wider evidence across contexts and relevant skills.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Broad proficiency needs much wider evidence across contexts and relevant skills."
+    },
+    {
+      "id": "COM-109.L01.Q3",
+      "competency": "COM-109.L01",
+      "prompt": "Why record support allowed?",
+      "answer": "Performance with a phrase card and unsupported spontaneous performance are different evidence conditions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Performance with a phrase card and unsupported spontaneous performance are different evidence conditions."
+    },
+    {
+      "id": "COM-109.L01.Q4",
+      "competency": "COM-109.L01",
+      "prompt": "Can clarification be part of success?",
+      "answer": "Yes. Managing a misunderstanding is a legitimate communicative action, not automatically a failure.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Managing a misunderstanding is a legitimate communicative action, not automatically a failure."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "States an observable contextual goal, matches evidence to the actual skill mode and support, and avoids inferring broad proficiency from one task.",
+    "transfer": "Design a functional goal for a different low-stakes setting. Name the skill mode, support allowed, success evidence and one variation that would test transfer beyond the memorised script.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

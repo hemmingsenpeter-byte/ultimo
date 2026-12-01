@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-109.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Nation distinguishes four learning strands and explains that input and output create different learning conditions.",
+      "source_ids": [
+        "com-109-nation"
+      ],
+      "locators": [
+        {
+          "source_id": "com-109-nation",
+          "locator": "The Four Strands, pp. 1–6 — four strands and meaning-focused input/output",
+          "limitations": "Author-hosted proof of a pedagogical paper; not a universal dosage rule or individual efficacy guarantee."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Producing language and retrieving forms differ from recognising meaning in input.",
+      "source_ids": [
+        "com-109-nation"
+      ],
+      "locators": [
+        {
+          "source_id": "com-109-nation",
+          "locator": "Meaning-focused Output, pp. 3–5 — retrieval and generative use discussion",
+          "limitations": "Author-hosted paper discusses research and design principles; not a full independent appraisal of every cited study."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

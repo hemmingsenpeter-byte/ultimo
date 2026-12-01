@@ -1,0 +1,46 @@
+{
+  "id": "COM-107",
+  "title": "Difficult conversations",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "EMO-106",
+    "COM-103"
+  ],
+  "competencies": [
+    "COM-107.L01",
+    "COM-107.L02",
+    "COM-107.L03",
+    "COM-107.L04"
+  ],
+  "reading": [
+    "com-ref-2",
+    "com-107-conflict",
+    "com-107-escalation",
+    "com-107-negotiation"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Purpose and facts",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Observation versus interpretation",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Constructive requests",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Repair",
+      "path": "L04.md"
+    }
+  ]
+}

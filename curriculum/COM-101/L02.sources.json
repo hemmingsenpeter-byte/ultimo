@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-101.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Pauses can provide listeners time to process spoken information and can add emphasis.",
+      "source_ids": [
+        "com-101-vocal"
+      ],
+      "locators": [
+        {
+          "source_id": "com-101-vocal",
+          "locator": "14.5 Vocal Delivery — paragraphs on pauses and speed",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Language choices, including jargon and style, need to fit the audience rather than being universally effective.",
+      "source_ids": [
+        "com-101-audience"
+      ],
+      "locators": [
+        {
+          "source_id": "com-101-audience",
+          "locator": "10.5 Adapting To Your Audience — opening paragraphs on jargon and style",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-104.L04",
+  "status": "draft",
+  "competency": "COM-104.L04",
+  "questions": [
+    {
+      "id": "COM-104.L04.Q1",
+      "competency": "COM-104.L04",
+      "prompt": "What makes feedback actionable?",
+      "answer": "It identifies a specific reader response or location and connects it to a relevant question about the story.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It identifies a specific reader response or location and connects it to a relevant question about the story."
+    },
+    {
+      "id": "COM-104.L04.Q2",
+      "competency": "COM-104.L04",
+      "prompt": "Must a writer accept every suggestion?",
+      "answer": "No. The writer evaluates fit with purpose and tests alternatives while taking comprehension problems seriously.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The writer evaluates fit with purpose and tests alternatives while taking comprehension problems seriously."
+    },
+    {
+      "id": "COM-104.L04.Q3",
+      "competency": "COM-104.L04",
+      "prompt": "How can ambiguity be distinguished from confusion?",
+      "answer": "Intentional ambiguity makes the unresolved question intelligible; confusion may prevent the reader identifying the question at all.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Intentional ambiguity makes the unresolved question intelligible; confusion may prevent the reader identifying the question at all."
+    },
+    {
+      "id": "COM-104.L04.Q4",
+      "competency": "COM-104.L04",
+      "prompt": "What belongs in a revision rationale?",
+      "answer": "The observed problem, the chosen change or reasoned refusal, and the expected effect on the intended reader experience.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The observed problem, the chosen change or reasoned refusal, and the expected effect on the intended reader experience."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes observed reader difficulty from taste, requests focused feedback and documents a revision that preserves or deliberately changes narrative purpose.",
+    "transfer": "Write a short fictional scene and a three-question feedback brief. Use a willing reader or conduct a labelled solo reader simulation. Submit one accepted change, one adapted or declined suggestion and the reasons tied to purpose.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

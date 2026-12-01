@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-102.L03",
+  "status": "draft",
+  "competency": "COM-102.L03",
+  "questions": [
+    {
+      "id": "COM-102.L03.Q1",
+      "competency": "COM-102.L03",
+      "prompt": "What is paragraph unity?",
+      "answer": "Sentences contribute to one controlling idea rather than introducing unrelated topics.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Sentences contribute to one controlling idea rather than introducing unrelated topics."
+    },
+    {
+      "id": "COM-102.L03.Q2",
+      "competency": "COM-102.L03",
+      "prompt": "Does “therefore” prove a conclusion follows?",
+      "answer": "No. It labels an intended inference, which still needs a defensible reasoning connection.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It labels an intended inference, which still needs a defensible reasoning connection."
+    },
+    {
+      "id": "COM-102.L03.Q3",
+      "competency": "COM-102.L03",
+      "prompt": "Must a topic sentence always be first?",
+      "answer": "No. Position depends on genre and organisation, although an early main point often helps memo readers.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Position depends on genre and organisation, although an early main point often helps memo readers."
+    },
+    {
+      "id": "COM-102.L03.Q4",
+      "competency": "COM-102.L03",
+      "prompt": "When is a new paragraph useful?",
+      "answer": "When the text moves to a distinct main point, decision or step that deserves its own development.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When the text moves to a distinct main point, decision or step that deserves its own development."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Builds coherent paragraphs with distinct purposes, explicit support and explanation, appropriate transitions and no unrelated sentence left unexamined.",
+    "transfer": "Write two connected paragraphs for a fictional volunteer induction memo: one explaining a problem, the other proposing a trial. Label each sentence’s role and remove one sentence that does not serve either controlling idea.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

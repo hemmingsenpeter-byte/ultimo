@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-108.L02",
+  "status": "draft",
+  "competency": "COM-108.L02",
+  "questions": [
+    {
+      "id": "COM-108.L02.Q1",
+      "competency": "COM-108.L02",
+      "prompt": "Is rhetoric always deceptive?",
+      "answer": "No. It includes ordinary explanatory and persuasive choices; deception depends on how those choices affect warranted interpretation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It includes ordinary explanatory and persuasive choices; deception depends on how those choices affect warranted interpretation."
+    },
+    {
+      "id": "COM-108.L02.Q2",
+      "competency": "COM-108.L02",
+      "prompt": "What can a testimonial establish?",
+      "answer": "It can report a particular experience if credible; it cannot alone establish population frequency.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It can report a particular experience if credible; it cannot alone establish population frequency."
+    },
+    {
+      "id": "COM-108.L02.Q3",
+      "competency": "COM-108.L02",
+      "prompt": "Why inspect a numerical category?",
+      "answer": "A precise calculation can still describe the wrong population or combine unlike events.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A precise calculation can still describe the wrong population or combine unlike events."
+    },
+    {
+      "id": "COM-108.L02.Q4",
+      "competency": "COM-108.L02",
+      "prompt": "Can evidence settle every value disagreement?",
+      "answer": "No. It informs factual consequences, but people may still weigh legitimate values differently.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It informs factual consequences, but people may still weigh legitimate values differently."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Evaluates the information’s origin and scope separately from presentation, identifies a misleading inference and preserves a supported bounded claim.",
+    "transfer": "Create a fictional debate evidence card containing a datum, method note, claim and limitation. Write two presentations of it: one misleading and one fair. Explain the exact inference changed by the repair.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}
