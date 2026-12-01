@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The flow review identifies clear goals, feedback and challenge-skill fit as recurring proposed conditions.",
+      "source_ids": [
+        "hap-105-flow"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-105-flow",
+          "locator": "Introduction; challenge-skill models; Overarching Aspects for Future Research and Limitations",
+          "limitations": "2022 scoping review of 2000–2016 research. Definitions/measurement differ and many studies are correlational; no guaranteed induction method."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/flow.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The 2021 review abstract reports inconsistent approaches and largely correlational applied evidence, limiting guarantees from design features.",
+      "source_ids": [
+        "hap-105-flowconcept"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-105-flowconcept",
+          "locator": "2021 Norsworthy, Jackson, Dimmock review: institutional abstract",
+          "limitations": "Actual institutional abstract read, not full-text appraisal. Reports conceptual/measurement variation and largely correlational applied studies."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/flowconcept.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

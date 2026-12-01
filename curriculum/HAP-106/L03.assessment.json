@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-106.L03",
+  "status": "draft",
+  "competency": "HAP-106.L03",
+  "questions": [
+    {
+      "id": "HAP-106.L03.Q1",
+      "competency": "HAP-106.L03",
+      "prompt": "Why is a value label insufficient?",
+      "answer": "The action’s actual effects and treatment of affected people may conflict with the declared value.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The action’s actual effects and treatment of affected people may conflict with the declared value. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L03.Q2",
+      "competency": "HAP-106.L03",
+      "prompt": "Who should define a contribution’s usefulness?",
+      "answer": "Affected people need meaningful input; the organiser’s intention alone is insufficient.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Affected people need meaningful input; the organiser’s intention alone is insufficient. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L03.Q3",
+      "competency": "HAP-106.L03",
+      "prompt": "Does meaning create a duty to overwork?",
+      "answer": "No. Meaning, obligation and capacity are distinct considerations.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Meaning, obligation and capacity are distinct considerations. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L03.Q4",
+      "competency": "HAP-106.L03",
+      "prompt": "What makes an action observable?",
+      "answer": "A concrete output, scope and review condition, such as a four-week draft information sheet.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A concrete output, scope and review condition, such as a four-week draft information sheet. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of values and contribution; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a values-to-action proposal for an invented community setting. Compare two actions, specify evidence of need, an output, access choices, a workload boundary and a feedback route.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

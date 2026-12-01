@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The adaptation meta-analysis examines different trajectories across life events and affective/cognitive wellbeing.",
+      "source_ids": [
+        "hap-102-adaptation"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-102-adaptation",
+          "locator": "Abstract; definitions of adaptation; General Discussion",
+          "limitations": "2012 longitudinal meta-analysis: event- and component-specific adaptation, not universal return-to-baseline or prediction for individuals."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/adaptation.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Its longitudinal evidence does not support a simple universal rapid return-to-baseline account.",
+      "source_ids": [
+        "hap-102-adaptation"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-102-adaptation",
+          "locator": "Abstract; definitions of adaptation; General Discussion",
+          "limitations": "2012 longitudinal meta-analysis: event- and component-specific adaptation, not universal return-to-baseline or prediction for individuals."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/adaptation.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

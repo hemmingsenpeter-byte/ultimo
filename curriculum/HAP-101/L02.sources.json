@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "OECD states that question wording, ordering and response scales affect comparability of subjective wellbeing data.",
+      "source_ids": [
+        "hap-101-oecd"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-101-oecd",
+          "locator": "Measuring subjective well-being: definition/components; good measurement practice; wording/order/scales",
+          "limitations": "OECD 2025 survey guidance; population measures are not clinical diagnosis or a grade of personal worth."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/oecd.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Survey methods have self-report and sampling limitations, as described in OpenStax research approaches.",
+      "source_ids": [
+        "hap-101-causal"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-101-causal",
+          "locator": "2.2: surveys; longitudinal and cross-sectional approaches",
+          "limitations": "Descriptive research overview; sampling, self-report and design limitations remain relevant."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/causal.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

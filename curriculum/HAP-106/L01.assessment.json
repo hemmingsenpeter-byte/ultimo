@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-106.L01",
+  "status": "draft",
+  "competency": "HAP-106.L01",
+  "questions": [
+    {
+      "id": "HAP-106.L01.Q1",
+      "competency": "HAP-106.L01",
+      "prompt": "How can purpose differ from meaning?",
+      "answer": "Purpose supplies an aim; meaning concerns significance or worth under a stated account.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Purpose supplies an aim; meaning concerns significance or worth under a stated account. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L01.Q2",
+      "competency": "HAP-106.L01",
+      "prompt": "Does tedium prove a project meaningless?",
+      "answer": "No. A valued contribution can involve unpleasant or routine moments.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. A valued contribution can involve unpleasant or routine moments. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L01.Q3",
+      "competency": "HAP-106.L01",
+      "prompt": "What divides subjectivist and objectivist accounts here?",
+      "answer": "Whether a person’s caring is sufficient or whether value beyond that attitude is also required.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Whether a person’s caring is sufficient or whether value beyond that attitude is also required. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L01.Q4",
+      "competency": "HAP-106.L01",
+      "prompt": "What is assessed in this course?",
+      "answer": "The clarity and support of reasoning in a fictional case, not a learner’s feelings or human worth.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The clarity and support of reasoning in a fictional case, not a learner’s feelings or human worth. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of meaning and purpose; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write a conceptual comparison of two invented commitments. Distinguish purpose, pleasure, moral value and meaning, then explain how two philosophical accounts could evaluate them differently.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

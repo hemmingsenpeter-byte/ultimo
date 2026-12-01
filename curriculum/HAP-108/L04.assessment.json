@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-108.L04",
+  "status": "draft",
+  "competency": "HAP-108.L04",
+  "questions": [
+    {
+      "id": "HAP-108.L04.Q1",
+      "competency": "HAP-108.L04",
+      "prompt": "What is opportunity cost?",
+      "answer": "The next best alternative forgone when an option is chosen.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The next best alternative forgone when an option is chosen. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L04.Q2",
+      "competency": "HAP-108.L04",
+      "prompt": "Why screen constraints before scoring?",
+      "answer": "An essential unmet condition should not disappear inside a high aggregate score.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An essential unmet condition should not disappear inside a high aggregate score. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L04.Q3",
+      "competency": "HAP-108.L04",
+      "prompt": "Why identify who bears costs?",
+      "answer": "A plan can appear attractive by shifting unagreed work or burdens to someone else.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A plan can appear attractive by shifting unagreed work or burdens to someone else. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L04.Q4",
+      "competency": "HAP-108.L04",
+      "prompt": "What makes the recommendation conditional?",
+      "answer": "It states assumptions, uncertainties and a specific event or evidence that would prompt review.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It states assumptions, uncertainties and a specific event or evidence that would prompt review. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of trade-offs; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Submit three fictional life plans and a trade-off memo. Include domain effects, a shared stress test, two reversible simulations, an essential-condition screen and a conditional recommendation with a review trigger.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

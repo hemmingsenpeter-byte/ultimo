@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L01",
+  "status": "draft",
+  "competency": "HAP-101.L01",
+  "questions": [
+    {
+      "id": "HAP-101.L01.Q1",
+      "competency": "HAP-101.L01",
+      "prompt": "What does affect describe?",
+      "answer": "Feelings or emotional states, often over a defined short period, rather than a complete life evaluation.",
+      "points": 1,
+      "feedback": "Feelings or emotional states, often over a defined short period, rather than a complete life evaluation. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L01.Q2",
+      "competency": "HAP-101.L01",
+      "prompt": "Can meaning coexist with unpleasant feeling?",
+      "answer": "Yes. The constructs differ; a valued activity can include difficulty.",
+      "points": 1,
+      "feedback": "Yes. The constructs differ; a valued activity can include difficulty. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L01.Q3",
+      "competency": "HAP-101.L01",
+      "prompt": "Why state time frame?",
+      "answer": "Yesterday’s experience and a whole-life judgement answer different questions and may change differently.",
+      "points": 1,
+      "feedback": "Yesterday’s experience and a whole-life judgement answer different questions and may change differently. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L01.Q4",
+      "competency": "HAP-101.L01",
+      "prompt": "Should a learner be graded on happiness?",
+      "answer": "No. Assessment concerns reasoning and evidence, not a wellbeing outcome or personal worth.",
+      "points": 1,
+      "feedback": "No. Assessment concerns reasoning and evidence, not a wellbeing outcome or personal worth. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of affect satisfaction meaning; correct application to a new case; clear rationale and limits.",
+    "transfer": "Annotate a fictional wellbeing article that uses one mood question to claim a complete meaningful life. Identify the construct mismatch, add two more precise questions for a research critique and state a broader-context limit.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-108.L03",
+  "status": "draft",
+  "competency": "HAP-108.L03",
+  "questions": [
+    {
+      "id": "HAP-108.L03.Q1",
+      "competency": "HAP-108.L03",
+      "prompt": "Is small the same as reversible?",
+      "answer": "No. Even a small action can create persistent privacy, relationship or financial costs.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Even a small action can create persistent privacy, relationship or financial costs. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L03.Q2",
+      "competency": "HAP-108.L03",
+      "prompt": "What makes a question useful?",
+      "answer": "It targets an uncertainty that could distinguish options and change a decision.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It targets an uncertainty that could distinguish options and change a decision. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L03.Q3",
+      "competency": "HAP-108.L03",
+      "prompt": "Why define disconfirming evidence?",
+      "answer": "It prevents interpreting every result as support for the preferred plan.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It prevents interpreting every result as support for the preferred plan. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L03.Q4",
+      "competency": "HAP-108.L03",
+      "prompt": "What can a paper simulation not establish?",
+      "answer": "Actual demand, long-term fit or real-world outcomes beyond its assumptions and limited task.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Actual demand, long-term fit or real-world outcomes beyond its assumptions and limited task. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of reversible experiments; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare two simulated experiments for different fictional plans. Include a disconfirming result, resource and consent limits, an exit route and a decision about what to learn next.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

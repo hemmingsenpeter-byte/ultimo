@@ -1,0 +1,42 @@
+{
+  "id": "HAP-103",
+  "title": "Mindfulness",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "HAP-103.L01",
+    "HAP-103.L02",
+    "HAP-103.L03",
+    "HAP-103.L04"
+  ],
+  "reading": [
+    "men-ref-3",
+    "hap-103-mindful",
+    "hap-103-experiment"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Awareness",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Practice types and evidence",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Accessible exercises",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Discomfort and alternatives",
+      "path": "L04.md"
+    }
+  ]
+}

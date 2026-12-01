@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "WHO’s arts overview covers a broad range of arts participation/evidence designs rather than prescribing a particular activity.",
+      "source_ids": [
+        "hap-104-leisure"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-104-leisure",
+          "locator": "WHO 2019 report page: Overview, scope and included study designs",
+          "limitations": "Official report overview read, not full report appraisal. Arts evidence includes diverse designs and does not prove every leisure activity benefits everyone."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/leisure.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The detachment review concerns employee non-work experience and cannot establish an individual leisure preference or guarantee.",
+      "source_ids": [
+        "hap-104-recovery"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-104-recovery",
+          "locator": "Abstract; Discussion; Limitations: detachment from work",
+          "limitations": "2017 meta-analysis of employee studies, largely associations with heterogeneous effects. Not a prescription or general proof about all leisure."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/recovery.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-108.L02",
+  "status": "draft",
+  "competency": "HAP-108.L02",
+  "questions": [
+    {
+      "id": "HAP-108.L02.Q1",
+      "competency": "HAP-108.L02",
+      "prompt": "How does a scenario differ from a forecast?",
+      "answer": "A scenario explores a coherent possibility; a forecast estimates likelihood.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A scenario explores a coherent possibility; a forecast estimates likelihood. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L02.Q2",
+      "competency": "HAP-108.L02",
+      "prompt": "Why describe an ordinary day?",
+      "answer": "It exposes practical dependencies and burdens hidden by a broad aspiration.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It exposes practical dependencies and burdens hidden by a broad aspiration. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L02.Q3",
+      "competency": "HAP-108.L02",
+      "prompt": "What is a robust action?",
+      "answer": "An action useful across several plausible futures, under stated assumptions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An action useful across several plausible futures, under stated assumptions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L02.Q4",
+      "competency": "HAP-108.L02",
+      "prompt": "Why avoid invented probabilities?",
+      "answer": "They imply evidence and calibration that the scenario exercise has not established.",
+      "points": 1,
+      "feedback": "Look for this reasoning: They imply evidence and calibration that the scenario exercise has not established. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of alternative futures; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write three distinct fictional life plans with an ordinary-day narrative, assumptions, dependencies and a common stress test. Identify a robust next question shared by all three.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

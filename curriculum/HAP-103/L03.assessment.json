@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-103.L03",
+  "status": "draft",
+  "competency": "HAP-103.L03",
+  "questions": [
+    {
+      "id": "HAP-103.L03.Q1",
+      "competency": "HAP-103.L03",
+      "prompt": "Must awareness literacy require stillness?",
+      "answer": "No. The criterion is understanding; posture can be an unrelated barrier.",
+      "points": 1,
+      "feedback": "No. The criterion is understanding; posture can be an unrelated barrier. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L03.Q2",
+      "competency": "HAP-103.L03",
+      "prompt": "Why offer text as a default?",
+      "answer": "It allows demonstration without inward focus, sensory demands or personal experience.",
+      "points": 1,
+      "feedback": "It allows demonstration without inward focus, sensory demands or personal experience. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L03.Q3",
+      "competency": "HAP-103.L03",
+      "prompt": "Should an accommodation require a private explanation?",
+      "answer": "No. A person should not need to disclose trauma or health details to use an equivalent task.",
+      "points": 1,
+      "feedback": "No. A person should not need to disclose trauma or health details to use an equivalent task. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L03.Q4",
+      "competency": "HAP-103.L03",
+      "prompt": "What counts as evidence?",
+      "answer": "A clear distinction between observation and interpretation with limits, not calmness or completing a set duration.",
+      "points": 1,
+      "feedback": "A clear distinction between observation and interpretation with limits, not calmness or completing a set duration. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of accessible exercises; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write accessible fictional instructions for an awareness-literacy session. Include a default text task, a voluntary neutral-sensory option, a non-disclosure rule, stop language and the exact reasoning evidence assessed.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

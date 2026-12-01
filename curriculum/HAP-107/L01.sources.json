@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Nature research includes observational and experimental designs, with uncertainties about causal mechanisms, duration and individual variation.",
+      "source_ids": [
+        "hap-107-nature-evidence"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-107-nature-evidence",
+          "locator": "THE BODY OF EVIDENCE; CONSENSUS STATEMENT #1: EVIDENCE SUPPORTS AN ASSOCIATION BETWEEN COMMON TYPES OF NATURE EXPERIENCE AND INCREASED PSYCHOLOGICAL WELL-BEING; Step 4: Effects",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    },
+    {
+      "claim": "Outdoor access opportunities face significant barriers for disabled people and require attention to inclusive design.",
+      "source_ids": [
+        "hap-107-nature-access"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-107-nature-access",
+          "locator": "Outdoor Accessibility Design Guidelines",
+          "limitations": "Scholarly or educational exposition of a particular approach; does not establish universal agreement, validate this lesson, or verify its fictional applications."
+        }
+      ],
+      "verification": "Fetched and read relevant accessible section text on 2026-12-01; mapped assertion checked against that exposition. Independent source and subject review remains pending."
+    }
+  ],
+  "original_material": "All case people, creative fragments, scores, scenarios, organising aids, exercises, model answers and capstone benchmarks are original fictional teaching material; they are not quoted source text, field observations, validated interventions or approved assessments.",
+  "review_required": true
+}

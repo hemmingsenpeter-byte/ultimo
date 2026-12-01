@@ -1,0 +1,45 @@
+{
+  "id": "HAP-107",
+  "title": "Nature and exploration",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "HAP-107.L01",
+    "HAP-107.L02",
+    "HAP-107.L03",
+    "HAP-107.L04"
+  ],
+  "reading": [
+    "hap-ref-4",
+    "hap-ref-2",
+    "hap-107-nature-evidence",
+    "hap-107-nature-access",
+    "hap-107-nature-safety",
+    "hap-107-nature-impact"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Nature and evidence",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Safety and access",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Environmental impact",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Enjoyment",
+      "path": "L04.md"
+    }
+  ]
+}

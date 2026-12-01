@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-102.L02",
+  "status": "draft",
+  "competency": "HAP-102.L02",
+  "questions": [
+    {
+      "id": "HAP-102.L02.Q1",
+      "competency": "HAP-102.L02",
+      "prompt": "What is adaptation here?",
+      "answer": "Change in response over time after an event, not proof the event lost every practical consequence.",
+      "points": 1,
+      "feedback": "Change in response over time after an event, not proof the event lost every practical consequence. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-102.L02.Q2",
+      "competency": "HAP-102.L02",
+      "prompt": "Is return to baseline universal?",
+      "answer": "No. Patterns differ across events, components and people.",
+      "points": 1,
+      "feedback": "No. Patterns differ across events, components and people. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-102.L02.Q3",
+      "competency": "HAP-102.L02",
+      "prompt": "Why name the wellbeing component?",
+      "answer": "Affect and life evaluation can follow different trajectories, so a single label can hide differences.",
+      "points": 1,
+      "feedback": "Affect and life evaluation can follow different trajectories, so a single label can hide differences. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-102.L02.Q4",
+      "competency": "HAP-102.L02",
+      "prompt": "Does reduced novelty imply ingratitude?",
+      "answer": "No. It is an interpretation of changing experience, not a moral diagnosis.",
+      "points": 1,
+      "feedback": "No. It is an interpretation of changing experience, not a moral diagnosis. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of adaptation; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create two fictional adaptation timelines for different wellbeing components. Describe partial/absent return, identify missing baseline or follow-up information and write a sentence rejecting universal predictions about people.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

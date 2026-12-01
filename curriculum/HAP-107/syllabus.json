@@ -4,7 +4,7 @@
   "title": "Nature and exploration",
   "faculty": "HAP",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -12,7 +12,11 @@
   "prerequisites": [],
   "reading": [
     "hap-ref-4",
-    "hap-ref-2"
+    "hap-ref-2",
+    "hap-107-nature-evidence",
+    "hap-107-nature-access",
+    "hap-107-nature-safety",
+    "hap-107-nature-impact"
   ],
   "competencies": [
     "HAP-107.L01",
@@ -37,14 +41,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "hap-ref-4",
-        "hap-ref-2"
+        "hap-ref-2",
+        "hap-107-nature-evidence",
+        "hap-107-nature-access"
       ],
       "teaching_focus": "Nature and evidence",
       "worked_example_brief": "Use a realistic fictional case involving nature and evidence; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to accessible nature plan.",
       "knowledge_check": "Explain nature and evidence from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of nature and evidence; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -58,14 +64,16 @@
       ],
       "reading": [
         "hap-ref-4",
-        "hap-ref-2"
+        "hap-ref-2",
+        "hap-107-nature-safety",
+        "hap-107-nature-access"
       ],
       "teaching_focus": "Safety and access",
       "worked_example_brief": "Use a realistic fictional case involving safety and access; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to accessible nature plan.",
       "knowledge_check": "Explain safety and access from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of safety and access; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -79,14 +87,16 @@
       ],
       "reading": [
         "hap-ref-4",
-        "hap-ref-2"
+        "hap-ref-2",
+        "hap-107-nature-impact",
+        "hap-107-nature-safety"
       ],
       "teaching_focus": "Environmental impact",
       "worked_example_brief": "Use a realistic fictional case involving environmental impact; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to accessible nature plan.",
       "knowledge_check": "Explain environmental impact from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of environmental impact; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -100,14 +110,16 @@
       ],
       "reading": [
         "hap-ref-4",
-        "hap-ref-2"
+        "hap-ref-2",
+        "hap-107-nature-evidence",
+        "hap-107-nature-access"
       ],
       "teaching_focus": "Enjoyment",
       "worked_example_brief": "Use a realistic fictional case involving enjoyment; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to accessible nature plan.",
       "knowledge_check": "Explain enjoyment from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of enjoyment; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-107.L01",
+  "status": "draft",
+  "competency": "HAP-107.L01",
+  "questions": [
+    {
+      "id": "HAP-107.L01.Q1",
+      "competency": "HAP-107.L01",
+      "prompt": "Why distinguish proximity from experience?",
+      "answer": "Living near a green space does not establish using it or having a particular sensory/social experience.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Living near a green space does not establish using it or having a particular sensory/social experience. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L01.Q2",
+      "competency": "HAP-107.L01",
+      "prompt": "What is a confounder?",
+      "answer": "A factor related to both exposure and outcome that can complicate a causal interpretation.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A factor related to both exposure and outcome that can complicate a causal interpretation. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L01.Q3",
+      "competency": "HAP-107.L01",
+      "prompt": "Does an average benefit guarantee an individual result?",
+      "answer": "No. Effects and preferences can vary, and the study’s scope matters.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Effects and preferences can vary, and the study’s scope matters. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L01.Q4",
+      "competency": "HAP-107.L01",
+      "prompt": "Why avoid a prescribed dose here?",
+      "answer": "The evidence and this course do not establish a universally suitable duration or treatment.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The evidence and this course do not establish a universally suitable duration or treatment. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of nature and evidence; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write an evidence note for a fictional accessible nature opportunity. Separate exposure, experience and outcome, identify a confounder and explain why the proposal is an option rather than a treatment.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

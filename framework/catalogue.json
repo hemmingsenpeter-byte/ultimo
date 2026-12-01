@@ -822,7 +822,7 @@
     "id": "HAP-101",
     "faculty": "HAP",
     "title": "Science of wellbeing",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-101/syllabus.json",
     "year": 2
@@ -831,7 +831,7 @@
     "id": "HAP-102",
     "faculty": "HAP",
     "title": "Gratitude and contentment",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-102/syllabus.json",
     "year": 2
@@ -840,7 +840,7 @@
     "id": "HAP-103",
     "faculty": "HAP",
     "title": "Mindfulness",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-103/syllabus.json",
     "year": 1
@@ -849,7 +849,7 @@
     "id": "HAP-104",
     "faculty": "HAP",
     "title": "Play and leisure",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-104/syllabus.json",
     "year": 1
@@ -858,7 +858,7 @@
     "id": "HAP-105",
     "faculty": "HAP",
     "title": "Flow",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-105/syllabus.json",
     "year": 3
@@ -867,7 +867,7 @@
     "id": "HAP-106",
     "faculty": "HAP",
     "title": "Meaning and purpose",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-106/syllabus.json",
     "year": 3
@@ -876,7 +876,7 @@
     "id": "HAP-107",
     "faculty": "HAP",
     "title": "Nature and exploration",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-107/syllabus.json",
     "year": 2
@@ -885,7 +885,7 @@
     "id": "HAP-108",
     "faculty": "HAP",
     "title": "Life design",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/HAP-108/syllabus.json",
     "year": 5

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-106.L02",
+  "status": "draft",
+  "competency": "HAP-106.L02",
+  "questions": [
+    {
+      "id": "HAP-106.L02.Q1",
+      "competency": "HAP-106.L02",
+      "prompt": "Why avoid population labels from one account?",
+      "answer": "One person or text does not establish the motives of an entire culture.",
+      "points": 1,
+      "feedback": "Look for this reasoning: One person or text does not establish the motives of an entire culture. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L02.Q2",
+      "competency": "HAP-106.L02",
+      "prompt": "Can relational and chosen meaning overlap?",
+      "answer": "Yes. A chosen project can sustain relationships, and inherited work can be actively endorsed or revised.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. A chosen project can sustain relationships, and inherited work can be actively endorsed or revised. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L02.Q3",
+      "competency": "HAP-106.L02",
+      "prompt": "Does respect require agreement?",
+      "answer": "No. It requires fair description and reasoned engagement without coercion or stereotype.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It requires fair description and reasoned engagement without coercion or stereotype. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L02.Q4",
+      "competency": "HAP-106.L02",
+      "prompt": "What does a philosophical text establish directly?",
+      "answer": "A particular argument or exposition in context, not how every associated person lives.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A particular argument or exposition in context, not how every associated person lives. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of cultural variation; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a comparison of two attributed or explicitly invented accounts of contribution. Include internal variation, a translation/category limit and a question that could change your interpretation.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

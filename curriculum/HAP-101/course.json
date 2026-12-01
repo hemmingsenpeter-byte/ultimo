@@ -1,0 +1,46 @@
+{
+  "id": "HAP-101",
+  "title": "Science of wellbeing",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-104"
+  ],
+  "competencies": [
+    "HAP-101.L01",
+    "HAP-101.L02",
+    "HAP-101.L03",
+    "HAP-101.L04"
+  ],
+  "reading": [
+    "hap-ref-1",
+    "rel-ref-6",
+    "hap-101-oecd",
+    "hap-101-experiment",
+    "hap-101-causal"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Affect satisfaction meaning",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Research measures",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Causal limits",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Wellbeing reflection",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,60 +1,77 @@
-# HAP-108 — Life design
+# HAP-108: Life design
 
-Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework: defined; content: draft. Year 5 is indicative. Target Level 2; extension Level 3; 6 indicative hours.
 
-## Prerequisites
-- [HAP-106 — Meaning and purpose](../HAP-106/syllabus.md)
-- [FIN-101 — Budget and balance sheet](../FIN-101/syllabus.md)
+Prerequisites: HAP-106, FIN-101.
 
-## Lesson blueprints
+## Learning outcomes
 
-### L01 — Life domains
+- Explain life domains in the context of life design.
+- Compare and distinguish alternative futures in the context of life design.
+- Apply reversible experiments in the context of life design.
+- Evaluate and justify decisions about trade-offs in the context of life design.
 
-- **Outcome:** Explain life domains in the context of life design.
-- **Example brief:** Use a realistic fictional case involving life domains; show reasoning, a contrasting case and limitations.
-- **Practice:** Create an annotated explanation with a concrete example and a counterexample. Connect the result to three life plans.
-- **Knowledge check:** Explain life domains from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of life domains; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `HAP-108.L01`
+## Authored draft lessons
 
-### L02 — Alternative futures
+- [L01: Life domains](L01.md): Explain life domains in the context of life design.
+- [L02: Alternative futures](L02.md): Compare and distinguish alternative futures in the context of life design.
+- [L03: Reversible experiments](L03.md): Apply reversible experiments in the context of life design.
+- [L04: Trade-offs](L04.md): Evaluate and justify decisions about trade-offs in the context of life design.
 
-- **Outcome:** Compare and distinguish alternative futures in the context of life design.
-- **Example brief:** Use a realistic fictional case involving alternative futures; show reasoning, a contrasting case and limitations.
-- **Practice:** Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to three life plans.
-- **Knowledge check:** Explain alternative futures from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of alternative futures; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `HAP-108.L02`
+### L01 brief
 
-### L03 — Reversible experiments
+Life domains. Use a realistic fictional case involving life domains; show reasoning, a contrasting case and limitations.
 
-- **Outcome:** Apply reversible experiments in the context of life design.
-- **Example brief:** Use a realistic fictional case involving reversible experiments; show reasoning, a contrasting case and limitations.
-- **Practice:** Work through a new case or simulation; document assumptions and steps. Connect the result to three life plans.
-- **Knowledge check:** Explain reversible experiments from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of reversible experiments; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `HAP-108.L03`
+Practice: Create an annotated explanation with a concrete example and a counterexample. Connect the result to three life plans.
 
-### L04 — Trade-offs
+Knowledge check: Explain life domains from memory and apply it to a different example; state one limitation.
 
-- **Outcome:** Evaluate and justify decisions about trade-offs in the context of life design.
-- **Example brief:** Use a realistic fictional case involving trade-offs; show reasoning, a contrasting case and limitations.
-- **Practice:** Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to three life plans.
-- **Knowledge check:** Explain trade-offs from memory and apply it to a different example; state one limitation.
-- **Evidence:** Accurate explanation of trade-offs; correct application to a new case; clear rationale and limits.
-- **Competency ID:** `HAP-108.L04`
+Evidence: Accurate explanation of life domains; correct application to a new case; clear rationale and limits.
 
-## Reading candidates
-- Designing Your Life — Bill Burnett and Dave Evans
-- Four Thousand Weeks — Oliver Burkeman
+Reading: bus-ref-6, hap-ref-4, hap-108-life-domains, hap-108-wellbeing. Status: draft.
 
-Sources are reading candidates pending claim and chapter review; books are not substitutes for original lessons.
+### L02 brief
 
-## Assessment
-**Artifact:** Three life plans.
+Alternative futures. Use a realistic fictional case involving alternative futures; show reasoning, a contrasting case and limitations.
 
-All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review. Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required.
+Practice: Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to three life plans.
 
-**Review:** wellbeing researcher. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
+Knowledge check: Explain alternative futures from memory and apply it to a different example; state one limitation.
 
-[Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+Evidence: Accurate explanation of alternative futures; correct application to a new case; clear rationale and limits.
+
+Reading: bus-ref-6, hap-ref-4, hap-108-life-scenarios, hap-108-life-domains. Status: draft.
+
+### L03 brief
+
+Reversible experiments. Use a realistic fictional case involving reversible experiments; show reasoning, a contrasting case and limitations.
+
+Practice: Work through a new case or simulation; document assumptions and steps. Connect the result to three life plans.
+
+Knowledge check: Explain reversible experiments from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of reversible experiments; correct application to a new case; clear rationale and limits.
+
+Reading: bus-ref-6, hap-ref-4, hap-108-design-process, hap-108-life-scenarios. Status: draft.
+
+### L04 brief
+
+Trade-offs. Use a realistic fictional case involving trade-offs; show reasoning, a contrasting case and limitations.
+
+Practice: Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to three life plans.
+
+Knowledge check: Explain trade-offs from memory and apply it to a different example; state one limitation.
+
+Evidence: Accurate explanation of trade-offs; correct application to a new case; clear rationale and limits.
+
+Reading: bus-ref-6, hap-ref-4, hap-108-life-domains, hap-108-wellbeing. Status: draft.
+
+## Capstone and review
+
+[Three life plans](assessment.md). Mode: fictional case or supervised evidence. All mapped criteria at level 2; no averaging away missing criteria. Level 3 requires independent novel application, delayed reassessment and appropriate review.
+
+Equivalent accessible written, oral, visual, simulated or supervised evidence; no personal disclosure required. Reviewer: wellbeing researcher.
+
+Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication. All new teaching remains draft; independent review pending.
+
+Reading: bus-ref-6, hap-ref-4, hap-108-life-domains, hap-108-wellbeing, hap-108-life-scenarios, hap-108-design-process.

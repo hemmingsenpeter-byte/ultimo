@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-105.L03",
+  "status": "draft",
+  "competency": "HAP-105.L03",
+  "questions": [
+    {
+      "id": "HAP-105.L03.Q1",
+      "competency": "HAP-105.L03",
+      "prompt": "What can the designer directly arrange?",
+      "answer": "Task goals, feedback, materials, support, access and boundaries; the person’s experience cannot be guaranteed.",
+      "points": 1,
+      "feedback": "Task goals, feedback, materials, support, access and boundaries; the person’s experience cannot be guaranteed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L03.Q2",
+      "competency": "HAP-105.L03",
+      "prompt": "Why include feedback?",
+      "answer": "It helps the participant understand the task/result, though it does not itself prove flow.",
+      "points": 1,
+      "feedback": "It helps the participant understand the task/result, though it does not itself prove flow. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L03.Q3",
+      "competency": "HAP-105.L03",
+      "prompt": "Does longer use establish benefit?",
+      "answer": "No. Duration, experience and health/value outcomes are separate.",
+      "points": 1,
+      "feedback": "No. Duration, experience and health/value outcomes are separate. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L03.Q4",
+      "competency": "HAP-105.L03",
+      "prompt": "What should the review assess?",
+      "answer": "Whether the design fits the stated goal and constraints, not whether the person achieved a compulsory psychological state.",
+      "points": 1,
+      "feedback": "Whether the design fits the stated goal and constraints, not whether the person achieved a compulsory psychological state. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of activity design; correct application to a new case; clear rationale and limits.",
+    "transfer": "Prepare a fictional absorbing-activity plan for a safe creative or paper task. Include the six fields, two alternatives, a clear exit and a sentence distinguishing proposed conditions from measured experience or health effects.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

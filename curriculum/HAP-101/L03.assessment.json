@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L03",
+  "status": "draft",
+  "competency": "HAP-101.L03",
+  "questions": [
+    {
+      "id": "HAP-101.L03.Q1",
+      "competency": "HAP-101.L03",
+      "prompt": "What is reverse causation?",
+      "answer": "The supposed outcome may influence the exposure, such as feeling connected making club attendance more likely.",
+      "points": 1,
+      "feedback": "The supposed outcome may influence the exposure, such as feeling connected making club attendance more likely. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L03.Q2",
+      "competency": "HAP-101.L03",
+      "prompt": "What is a common cause?",
+      "answer": "A third factor influences both measured variables and can create or alter their association.",
+      "points": 1,
+      "feedback": "A third factor influences both measured variables and can create or alter their association. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L03.Q3",
+      "competency": "HAP-101.L03",
+      "prompt": "Does random sampling equal random assignment?",
+      "answer": "No. Sampling concerns recruitment; assignment concerns allocation to conditions.",
+      "points": 1,
+      "feedback": "No. Sampling concerns recruitment; assignment concerns allocation to conditions. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L03.Q4",
+      "competency": "HAP-101.L03",
+      "prompt": "Does significance prove a universal benefit?",
+      "answer": "No. Effect size, uncertainty, design and generalisability still matter.",
+      "points": 1,
+      "feedback": "No. Effect size, uncertainty, design and generalisability still matter. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of causal limits; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a fictional wellbeing intervention claim. Draw a three-node common-cause diagram in words, identify reverse causation and propose a better comparison without recruiting participants. State an ethical/privacy boundary.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

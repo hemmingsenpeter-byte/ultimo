@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-107.L02",
+  "status": "draft",
+  "competency": "HAP-107.L02",
+  "questions": [
+    {
+      "id": "HAP-107.L02.Q1",
+      "competency": "HAP-107.L02",
+      "prompt": "Does “easy” guarantee suitability?",
+      "answer": "No. It is a broad label that does not establish individual access or current conditions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. It is a broad label that does not establish individual access or current conditions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L02.Q2",
+      "competency": "HAP-107.L02",
+      "prompt": "Why record unknowns separately?",
+      "answer": "Missing information should trigger checks, not be treated as evidence of safety.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Missing information should trigger checks, not be treated as evidence of safety. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L02.Q3",
+      "competency": "HAP-107.L02",
+      "prompt": "What does the Land Safety Code provide?",
+      "answer": "A preparation framework, not a qualification or guarantee for a particular trip.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A preparation framework, not a qualification or guarantee for a particular trip. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L02.Q4",
+      "competency": "HAP-107.L02",
+      "prompt": "What is a meaningful alternative?",
+      "answer": "One that preserves the learning purpose and choice, such as an accessible text observation, without requiring private disclosure.",
+      "points": 1,
+      "feedback": "Look for this reasoning: One that preserves the learning purpose and choice, such as an accessible text observation, without requiring private disclosure. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of safety and access; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Prepare a desk-based comparison of two invented nature settings. Include access preferences, current-information checks, a Land Safety Code mapping, an unresolved-item decision and a meaningful indoor alternative.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

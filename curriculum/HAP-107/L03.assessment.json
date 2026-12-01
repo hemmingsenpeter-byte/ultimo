@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-107.L03",
+  "status": "draft",
+  "competency": "HAP-107.L03",
+  "questions": [
+    {
+      "id": "HAP-107.L03.Q1",
+      "competency": "HAP-107.L03",
+      "prompt": "Why identify an impact pathway?",
+      "answer": "It explains how the action could affect a place or organism rather than relying only on good intentions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It explains how the action could affect a place or organism rather than relying only on good intentions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L03.Q2",
+      "competency": "HAP-107.L03",
+      "prompt": "Why consider cumulative use?",
+      "answer": "Many small repeated actions can create a larger effect.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Many small repeated actions can create a larger effect. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L03.Q3",
+      "competency": "HAP-107.L03",
+      "prompt": "Does appreciation establish permission?",
+      "answer": "No. Collection, access and activities may have site-specific or cultural restrictions.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Collection, access and activities may have site-specific or cultural restrictions. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L03.Q4",
+      "competency": "HAP-107.L03",
+      "prompt": "Why avoid an invented wildlife distance?",
+      "answer": "Appropriate requirements depend on species, place and current guidance; this course has not established a universal number.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Appropriate requirements depend on species, place and current guidance; this course has not established a universal number. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of environmental impact; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Write an environmental-impact table for a fictional garden/reserve visit. Include wildlife, surfaces, waste and cultural/place responsibilities, with lower-impact alternatives and official information gaps.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

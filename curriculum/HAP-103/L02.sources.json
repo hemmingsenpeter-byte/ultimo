@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-103.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NCCIH distinguishes meditation practices from multicomponent programmes such as mindfulness-based stress reduction and cognitive therapy.",
+      "source_ids": [
+        "hap-103-mindful"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-103-mindful",
+          "locator": "What are meditation and mindfulness?; Are practices safe?; Tips To Consider",
+          "limitations": "NCCIH evidence/safety overview. Practices and clinical programmes differ; harms are incompletely studied. No treatment protocol or guaranteed benefit."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/mindful.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NCCIH reports limited safety research and documented negative experiences; certainty about safety is incomplete.",
+      "source_ids": [
+        "hap-103-mindful"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-103-mindful",
+          "locator": "What are meditation and mindfulness?; Are practices safe?; Tips To Consider",
+          "limitations": "NCCIH evidence/safety overview. Practices and clinical programmes differ; harms are incompletely studied. No treatment protocol or guaranteed benefit."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/mindful.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Control groups and bias considerations affect causal interpretation of intervention studies.",
+      "source_ids": [
+        "hap-103-experiment"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-103-experiment",
+          "locator": "2.3: Correlational Research; experiments, controls and bias",
+          "limitations": "Research-method distinctions only; does not validate this lesson’s original attention-description task."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/experiment.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}
