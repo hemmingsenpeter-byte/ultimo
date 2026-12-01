@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Swim England describes front crawl through interacting body position, rotation, arm action, kicking and breathing components.",
+      "source_ids": [
+        "phy-105-swim"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-105-swim",
+          "locator": "In the water; Arm action; Kicking; Breathing",
+          "limitations": "Swim England advanced technique description; used for conceptual coordination only, not beginner instruction or self-directed drills."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/swim.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NZ guidance recommends choosing safe places and recognising uncertainty in skills and conditions.",
+      "source_ids": [
+        "phy-105-water"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-105-water",
+          "locator": "Five Ways to Survive: safest place; if in doubt stay out; care; get help",
+          "limitations": "NZ water-safety guidance read in full. Dry-land analysis only; actual water learning needs qualified supervision and local conditions."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/water.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

@@ -1,6 +1,6 @@
 # PHY-105 — Swimming and coordination
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 None; prior learning may be demonstrated.
@@ -56,3 +56,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** coach/safety reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Buoyancy](L01.md) — Explain buoyancy in the context of swimming and coordination.
+- [L02: Stroke coordination](L02.md) — Compare and distinguish stroke coordination in the context of swimming and coordination.
+- [L03: Water hazards](L03.md) — Apply water hazards in the context of swimming and coordination.
+- [L04: Supervised practice](L04.md) — Evaluate and justify decisions about supervised practice in the context of swimming and coordination.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

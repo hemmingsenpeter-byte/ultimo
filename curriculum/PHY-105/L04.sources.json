@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The NZ Code stresses safe places, care for companions and knowing how to obtain help.",
+      "source_ids": [
+        "phy-105-water"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-105-water",
+          "locator": "Five Ways to Survive: safest place; if in doubt stay out; care; get help",
+          "limitations": "NZ water-safety guidance read in full. Dry-land analysis only; actual water learning needs qualified supervision and local conditions."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/water.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Swim England technique guidance describes coordinated actions but is not an observation of an individual learner’s practical competence.",
+      "source_ids": [
+        "phy-105-swim"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-105-swim",
+          "locator": "In the water; Arm action; Kicking; Breathing",
+          "limitations": "Swim England advanced technique description; used for conceptual coordination only, not beginner instruction or self-directed drills."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/swim.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

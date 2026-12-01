@@ -12,7 +12,7 @@
     "id": "PHY-102",
     "faculty": "PHY",
     "title": "Strength and hypertrophy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHY-102/syllabus.json",
     "year": 1
@@ -21,7 +21,7 @@
     "id": "PHY-103",
     "faculty": "PHY",
     "title": "Cardiovascular conditioning",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHY-103/syllabus.json",
     "year": 1
@@ -30,7 +30,7 @@
     "id": "PHY-104",
     "faculty": "PHY",
     "title": "Mobility and injury prevention",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHY-104/syllabus.json",
     "year": 1
@@ -39,7 +39,7 @@
     "id": "PHY-105",
     "faculty": "PHY",
     "title": "Swimming and coordination",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHY-105/syllabus.json",
     "year": 2
@@ -48,7 +48,7 @@
     "id": "PHY-106",
     "faculty": "PHY",
     "title": "Self-defence and de-escalation",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHY-106/syllabus.json",
     "year": 2
@@ -57,7 +57,7 @@
     "id": "PHY-107",
     "faculty": "PHY",
     "title": "Athletic programming",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/PHY-107/syllabus.json",
     "year": 3

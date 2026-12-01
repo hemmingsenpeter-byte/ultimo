@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L03",
+  "status": "draft",
+  "competency": "PHY-105.L03",
+  "questions": [
+    {
+      "id": "PHY-105.L03.Q1",
+      "competency": "PHY-105.L03",
+      "prompt": "How does a hazard differ from risk?",
+      "answer": "A hazard can cause harm; risk depends on exposure and context, so its presence alone does not quantify probability.",
+      "points": 1,
+      "feedback": "A hazard can cause harm; risk depends on exposure and context, so its presence alone does not quantify probability. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L03.Q2",
+      "competency": "PHY-105.L03",
+      "prompt": "Does pool competence transfer automatically to rivers?",
+      "answer": "No. Currents, exits, temperature and other conditions create different demands.",
+      "points": 1,
+      "feedback": "No. Currents, exits, temperature and other conditions create different demands. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L03.Q3",
+      "competency": "PHY-105.L03",
+      "prompt": "What should essential uncertainty do?",
+      "answer": "It can justify staying out and obtaining qualified local information, rather than experimenting.",
+      "points": 1,
+      "feedback": "It can justify staying out and obtaining qualified local information, rather than experimenting. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L03.Q4",
+      "competency": "PHY-105.L03",
+      "prompt": "What does the NZ Code say for someone needing help?",
+      "answer": "Call 111 and ask for Police. Do not create another casualty through an improvised entry rescue.",
+      "points": 1,
+      "feedback": "Call 111 and ask for Police. Do not create another casualty through an improvised entry rescue. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of water hazards; correct application to a new case; clear rationale and limits.",
+    "transfer": "Produce a dry-land comparison of a lake, river and supervised pool using place/people/conditions/exit/help. Include an unknown that stops each proposed activity and an accessible supervised alternative.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

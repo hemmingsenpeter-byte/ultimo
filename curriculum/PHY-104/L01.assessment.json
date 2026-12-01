@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-104.L01",
+  "status": "draft",
+  "competency": "PHY-104.L01",
+  "questions": [
+    {
+      "id": "PHY-104.L01.Q1",
+      "competency": "PHY-104.L01",
+      "prompt": "Can mobility and stability both matter in one task?",
+      "answer": "Yes. Reaching a position and controlling forces there can both be required.",
+      "points": 1,
+      "feedback": "Yes. Reaching a position and controlling forces there can both be required. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L01.Q2",
+      "competency": "PHY-104.L01",
+      "prompt": "What connects muscle to bone?",
+      "answer": "A tendon; ligaments generally connect bone to bone. This distinction matters when explaining support.",
+      "points": 1,
+      "feedback": "A tendon; ligaments generally connect bone to bone. This distinction matters when explaining support. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L01.Q3",
+      "competency": "PHY-104.L01",
+      "prompt": "Does a movement video diagnose injury?",
+      "answer": "No. It provides limited observations under particular conditions, not a clinical diagnosis.",
+      "points": 1,
+      "feedback": "No. It provides limited observations under particular conditions, not a clinical diagnosis. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L01.Q4",
+      "competency": "PHY-104.L01",
+      "prompt": "Why evaluate the task goal?",
+      "answer": "An accommodated movement can achieve the goal without matching a standard appearance or range.",
+      "points": 1,
+      "feedback": "An accommodated movement can achieve the goal without matching a standard appearance or range. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of mobility and stability; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a text diagram of a fictional reaching task. Label required movement, support/control demands, two observation limits and one accessible task adaptation to discuss with a qualified reviewer. Do not physically test another person.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

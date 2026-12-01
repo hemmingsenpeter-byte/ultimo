@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-104.L04",
+  "status": "draft",
+  "competency": "PHY-104.L04",
+  "questions": [
+    {
+      "id": "PHY-104.L04.Q1",
+      "competency": "PHY-104.L04",
+      "prompt": "What does a referral note need?",
+      "answer": "Relevant observed facts, timing, functional change and the question for the qualified professional, rather than an invented diagnosis.",
+      "points": 1,
+      "feedback": "Relevant observed facts, timing, functional change and the question for the qualified professional, rather than an invented diagnosis. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L04.Q2",
+      "competency": "PHY-104.L04",
+      "prompt": "Can a hopping test rule out fracture?",
+      "answer": "No. An unqualified functional trial cannot exclude serious injury and may create further risk.",
+      "points": 1,
+      "feedback": "No. An unqualified functional trial cannot exclude serious injury and may create further risk. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L04.Q3",
+      "competency": "PHY-104.L04",
+      "prompt": "Why avoid fixed return dates?",
+      "answer": "Recovery and appropriate loading depend on assessment and context; a generic date is not clearance.",
+      "points": 1,
+      "feedback": "Recovery and appropriate loading depend on assessment and context; a generic date is not clearance. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L04.Q4",
+      "competency": "PHY-104.L04",
+      "prompt": "Does every movement difference need a diagnosis?",
+      "answer": "No. Differences can reflect task, preference or access; referral should respond to actual concerns and uncertainty.",
+      "points": 1,
+      "feedback": "No. Differences can reflect task, preference or access; referral should respond to actual concerns and uncertainty. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of referral boundaries; correct application to a new case; clear rationale and limits.",
+    "transfer": "Produce a one-page fictional referral boundary card for a movement tutor. Include a routine adaptation example, an injury-assessment example and an urgent-help example, with factual handover sentences and a privacy rule.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

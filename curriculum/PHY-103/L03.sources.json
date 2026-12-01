@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-103.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ public guidance recommends starting slowly after prolonged inactivity and building from smaller periods.",
+      "source_ids": [
+        "phy-103-activity"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-103-activity",
+          "locator": "Getting started; Moderate; Vigorous; Be active safely",
+          "limitations": "Current NZ public activity literacy; individual planning needs qualified adaptation."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/activity.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Relative effort depends on the individual, so a common absolute task does not imply identical intensity for everyone.",
+      "source_ids": [
+        "phy-103-intensity"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-103-intensity",
+          "locator": "Measuring physical activity intensity: relative intensity, talk test and METs",
+          "limitations": "US public guidance; relative and absolute categories are educational descriptions, not personal clinical thresholds."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/intensity.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

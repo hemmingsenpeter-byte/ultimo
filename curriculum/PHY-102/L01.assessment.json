@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-102.L01",
+  "status": "draft",
+  "competency": "PHY-102.L01",
+  "questions": [
+    {
+      "id": "PHY-102.L01.Q1",
+      "competency": "PHY-102.L01",
+      "prompt": "Define strength and hypertrophy without equating them.",
+      "answer": "Strength describes force-related performance in a task; hypertrophy describes enlargement of muscle fibres. One can be measured without directly measuring the other.",
+      "points": 1,
+      "feedback": "Strength describes force-related performance in a task; hypertrophy describes enlargement of muscle fibres. One can be measured without directly measuring the other. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L01.Q2",
+      "competency": "PHY-102.L01",
+      "prompt": "Does a 10% increase in recorded load prove 10% more muscle?",
+      "answer": "No. The percentage describes that performance measure; coordination, technique and measurement conditions also matter.",
+      "points": 1,
+      "feedback": "No. The percentage describes that performance measure; coordination, technique and measurement conditions also matter. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L01.Q3",
+      "competency": "PHY-102.L01",
+      "prompt": "Why keep the same range of motion in a comparison?",
+      "answer": "A changed range changes the task and mechanical demand, so the load numbers no longer isolate change over time.",
+      "points": 1,
+      "feedback": "A changed range changes the task and mechanical demand, so the load numbers no longer isolate change over time. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L01.Q4",
+      "competency": "PHY-102.L01",
+      "prompt": "Can appearance establish safe lifting capacity?",
+      "answer": "No. Appearance is an indirect observation and does not assess task skill, health or safe technique.",
+      "points": 1,
+      "feedback": "No. Appearance is an indirect observation and does not assess task skill, health or safe technique. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of strength and size; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a gym advertisement that equates a larger-looking arm with guaranteed stronger everyday carrying. Produce a two-column task/tissue explanation, identify two unmeasured influences and rewrite the promise as a bounded claim.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

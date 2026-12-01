@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L01",
+  "status": "draft",
+  "competency": "PHY-105.L01",
+  "questions": [
+    {
+      "id": "PHY-105.L01.Q1",
+      "competency": "PHY-105.L01",
+      "prompt": "What determines buoyant force?",
+      "answer": "The weight of fluid displaced, under Archimedes principle, rather than the object weight alone.",
+      "points": 1,
+      "feedback": "The weight of fluid displaced, under Archimedes principle, rather than the object weight alone. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L01.Q2",
+      "competency": "PHY-105.L01",
+      "prompt": "Does a floating object have no weight?",
+      "answer": "No. Its downward weight is balanced by the upward force at equilibrium.",
+      "points": 1,
+      "feedback": "No. Its downward weight is balanced by the upward force at equilibrium. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L01.Q3",
+      "competency": "PHY-105.L01",
+      "prompt": "Why can a hollow vessel differ from a solid lump?",
+      "answer": "Its enclosed volume can allow more water displacement relative to total mass, if the vessel remains appropriately sealed.",
+      "points": 1,
+      "feedback": "Its enclosed volume can allow more water displacement relative to total mass, if the vessel remains appropriately sealed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L01.Q4",
+      "competency": "PHY-105.L01",
+      "prompt": "Can a force calculation certify a safe float?",
+      "answer": "No. Human airway position, conditions and skills are outside the simplified model.",
+      "points": 1,
+      "feedback": "No. Human airway position, conditions and skills are outside the simplified model. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of buoyancy; correct application to a new case; clear rationale and limits.",
+    "transfer": "Explain a fictional sealed box and a flooded box using displaced volume, average density and force balance. Include a text force diagram and a paragraph explaining why the comparison cannot establish personal water safety.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

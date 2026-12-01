@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-104.L02",
+  "status": "draft",
+  "competency": "PHY-104.L02",
+  "questions": [
+    {
+      "id": "PHY-104.L02.Q1",
+      "competency": "PHY-104.L02",
+      "prompt": "Why is weight alone incomplete?",
+      "answer": "Repetition, duration, speed, position and setting also influence the demand.",
+      "points": 1,
+      "feedback": "Repetition, duration, speed, position and setting also influence the demand. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L02.Q2",
+      "competency": "PHY-104.L02",
+      "prompt": "Does four times the repetitions mean four times injury risk?",
+      "answer": "No. The exposure count changes by that factor, but risk depends on multiple factors and cannot be derived from the count.",
+      "points": 1,
+      "feedback": "No. The exposure count changes by that factor, but risk depends on multiple factors and cannot be derived from the count. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L02.Q3",
+      "competency": "PHY-104.L02",
+      "prompt": "Can pain locate or grade tissue damage by itself?",
+      "answer": "No. It is a reason to take context seriously and obtain suitable assessment, not a direct tissue measurement.",
+      "points": 1,
+      "feedback": "No. It is a reason to take context seriously and obtain suitable assessment, not a direct tissue measurement. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L02.Q4",
+      "competency": "PHY-104.L02",
+      "prompt": "What changes after a prior injury?",
+      "answer": "More context and appropriate professional guidance are needed; a generic return schedule cannot be assumed.",
+      "points": 1,
+      "feedback": "More context and appropriate professional guidance are needed; a generic return schedule cannot be assumed. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of load tolerance; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional load-tolerance briefing for an adapted workplace task. Separate external exposures, observed response and missing information. Include two alternatives for discussion and explain why neither is a personal rehabilitation prescription.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

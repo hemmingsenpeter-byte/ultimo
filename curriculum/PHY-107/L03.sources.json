@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The IOC consensus abstract includes training, competition, psychological load and travel within its broad load context.",
+      "source_ids": [
+        "phy-107-load"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-107-load",
+          "locator": "2016 IOC consensus abstract: broad load and monitoring",
+          "limitations": "Elite-sport consensus abstract only. No full-text appraisal; generalisation to ordinary adults and exact risk thresholds are unestablished here."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/load.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The same consensus discusses monitoring load, wellbeing and injury but its abstract does not establish individual safe numerical thresholds.",
+      "source_ids": [
+        "phy-107-load"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-107-load",
+          "locator": "2016 IOC consensus abstract: broad load and monitoring",
+          "limitations": "Elite-sport consensus abstract only. No full-text appraisal; generalisation to ordinary adults and exact risk thresholds are unestablished here."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/load.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

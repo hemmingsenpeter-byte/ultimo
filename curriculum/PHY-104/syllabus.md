@@ -1,6 +1,6 @@
 # PHY-104 — Mobility and injury prevention
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [PHY-101 — Anatomy and biomechanics](../PHY-101/syllabus.md)
@@ -57,3 +57,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** coach/safety reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Mobility and stability](L01.md) — Explain mobility and stability in the context of mobility and injury prevention.
+- [L02: Load tolerance](L02.md) — Compare and distinguish load tolerance in the context of mobility and injury prevention.
+- [L03: Movement modification](L03.md) — Apply movement modification in the context of mobility and injury prevention.
+- [L04: Referral boundaries](L04.md) — Evaluate and justify decisions about referral boundaries in the context of mobility and injury prevention.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

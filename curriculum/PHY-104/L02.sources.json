@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Muscles, tendons and ligaments contribute to joint support under force.",
+      "source_ids": [
+        "phy-104-joints"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-104-joints",
+          "locator": "9.4: Structural Features of Synovial Joints; muscle/tendon support",
+          "limitations": "Descriptive anatomy; does not validate a movement screen or a universal ideal posture."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/joints.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NZ guidance advises healthcare assessment for a potentially severe injury or worsening pain, swelling or function.",
+      "source_ids": [
+        "phy-104-sprain"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-104-sprain",
+          "locator": "Key points; difference between strains and sprains; Referral; Rehabilitation",
+          "limitations": "NZ consumer guidance; used for recognition and referral, not its self-treatment protocols. Individual rehabilitation needs clinical assessment."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/sprain.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

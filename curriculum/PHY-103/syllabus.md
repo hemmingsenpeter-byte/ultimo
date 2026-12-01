@@ -1,6 +1,6 @@
 # PHY-103 — Cardiovascular conditioning
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BIO-101 — Human biology](../BIO-101/syllabus.md)
@@ -57,3 +57,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** coach/safety reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Energy systems](L01.md) — Explain energy systems in the context of cardiovascular conditioning.
+- [L02: Intensity measures](L02.md) — Compare and distinguish intensity measures in the context of cardiovascular conditioning.
+- [L03: Gradual conditioning](L03.md) — Apply gradual conditioning in the context of cardiovascular conditioning.
+- [L04: Recovery monitoring](L04.md) — Evaluate and justify decisions about recovery monitoring in the context of cardiovascular conditioning.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

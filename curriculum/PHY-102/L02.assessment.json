@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-102.L02",
+  "status": "draft",
+  "competency": "PHY-102.L02",
+  "questions": [
+    {
+      "id": "PHY-102.L02.Q1",
+      "competency": "PHY-102.L02",
+      "prompt": "What distinguishes load from volume?",
+      "answer": "Load is the resistance; volume is an explicitly defined amount accumulated, such as sets or repetitions. The two can change independently.",
+      "points": 1,
+      "feedback": "Load is the resistance; volume is an explicitly defined amount accumulated, such as sets or repetitions. The two can change independently. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L02.Q2",
+      "competency": "PHY-102.L02",
+      "prompt": "Calculate 2 × 6 × 25.",
+      "answer": "The volume-load index is 300 kg-repetitions. This omits distance and is not mechanical work in joules.",
+      "points": 1,
+      "feedback": "The volume-load index is 300 kg-repetitions. This omits distance and is not mechanical work in joules. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L02.Q3",
+      "competency": "PHY-102.L02",
+      "prompt": "Do equal products imply equal training effects?",
+      "answer": "No. Exercise, set structure, effort, rest and individual context can differ.",
+      "points": 1,
+      "feedback": "No. Exercise, set structure, effort, rest and individual context can differ. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-102.L02.Q4",
+      "competency": "PHY-102.L02",
+      "prompt": "Why name the meaning of intensity?",
+      "answer": "Relative external load and perceived effort describe different things. A reader needs the operational definition to interpret the log.",
+      "points": 1,
+      "feedback": "Relative external load and perceived effort describe different things. A reader needs the operational definition to interpret the log. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of load and volume; correct application to a new case; clear rationale and limits.",
+    "transfer": "Design a blank fictional training-log header that prevents confusion between load, set count, perceived effort and volume-load index. Enter two invented rows with different products; explain which comparison is valid and which additional information a qualified coach would need.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

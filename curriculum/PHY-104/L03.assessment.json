@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-104.L03",
+  "status": "draft",
+  "competency": "PHY-104.L03",
+  "questions": [
+    {
+      "id": "PHY-104.L03.Q1",
+      "competency": "PHY-104.L03",
+      "prompt": "What is the first step in modification?",
+      "answer": "Define the goal so alternatives can be judged by function rather than appearance.",
+      "points": 1,
+      "feedback": "Define the goal so alternatives can be judged by function rather than appearance. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L03.Q2",
+      "competency": "PHY-104.L03",
+      "prompt": "Does an easier task prove an injury is healed?",
+      "answer": "No. Changed demand and clinical recovery are different questions.",
+      "points": 1,
+      "feedback": "No. Changed demand and clinical recovery are different questions. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L03.Q3",
+      "competency": "PHY-104.L03",
+      "prompt": "Why offer more than one option?",
+      "answer": "Different options may create different barriers, preferences or risks; comparison makes the trade-off visible.",
+      "points": 1,
+      "feedback": "Different options may create different barriers, preferences or risks; comparison makes the trade-off visible. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-104.L03.Q4",
+      "competency": "PHY-104.L03",
+      "prompt": "Can a text analysis demonstrate movement literacy?",
+      "answer": "Yes, where the criterion concerns explanation and reasoning rather than certified practical performance.",
+      "points": 1,
+      "feedback": "Yes, where the criterion concerns explanation and reasoning rather than certified practical performance. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of movement modification; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a decision tree for a fictional library setup with high shelves, heavy doors and narrow routes. Propose three environmental/task alternatives, explain their intended effect and mark which require facilities or clinical advice. No physical trials are required.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

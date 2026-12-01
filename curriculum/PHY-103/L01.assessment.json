@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-103.L01",
+  "status": "draft",
+  "competency": "PHY-103.L01",
+  "questions": [
+    {
+      "id": "PHY-103.L01.Q1",
+      "competency": "PHY-103.L01",
+      "prompt": "What is ATP doing in this explanation?",
+      "answer": "It supplies immediate chemical energy for contraction and must be replenished as activity continues.",
+      "points": 1,
+      "feedback": "It supplies immediate chemical energy for contraction and must be replenished as activity continues. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L01.Q2",
+      "competency": "PHY-103.L01",
+      "prompt": "Does aerobic mean no glycolytic contribution?",
+      "answer": "No. The label describes emphasis; energy pathways overlap.",
+      "points": 1,
+      "feedback": "No. The label describes emphasis; energy pathways overlap. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L01.Q3",
+      "competency": "PHY-103.L01",
+      "prompt": "Can pace identify muscle fibre percentages?",
+      "answer": "No. Whole-task pace depends on many influences and does not measure tissue composition.",
+      "points": 1,
+      "feedback": "No. Whole-task pace depends on many influences and does not measure tissue composition. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-103.L01.Q4",
+      "competency": "PHY-103.L01",
+      "prompt": "Why distinguish rate from total duration?",
+      "answer": "A rapid demand and a sustained demand challenge energy supply differently; equal time or distance can conceal different patterns.",
+      "points": 1,
+      "feedback": "A rapid demand and a sustained demand challenge energy supply differently; equal time or distance can conceal different patterns. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of energy systems; correct application to a new case; clear rationale and limits.",
+    "transfer": "Annotate a fictional day containing steady walking, a brief hurried movement and seated recovery. Use a three-part rate/duration/recovery diagram and identify two physiological quantities that the story does not measure.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

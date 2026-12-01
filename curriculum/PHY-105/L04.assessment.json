@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L04",
+  "status": "draft",
+  "competency": "PHY-105.L04",
+  "questions": [
+    {
+      "id": "PHY-105.L04.Q1",
+      "competency": "PHY-105.L04",
+      "prompt": "Is a friend automatically suitable supervision?",
+      "answer": "No. Companionship does not establish the competence, responsibility or arrangements needed for the setting.",
+      "points": 1,
+      "feedback": "No. Companionship does not establish the competence, responsibility or arrangements needed for the setting. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L04.Q2",
+      "competency": "PHY-105.L04",
+      "prompt": "Can a quiz certify floating ability?",
+      "answer": "No. It assesses knowledge; practical performance needs appropriate observed evidence.",
+      "points": 1,
+      "feedback": "No. It assesses knowledge; practical performance needs appropriate observed evidence. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L04.Q3",
+      "competency": "PHY-105.L04",
+      "prompt": "Why include a stop signal?",
+      "answer": "Participants and staff need a clear way to communicate uncertainty or withdraw before continuing.",
+      "points": 1,
+      "feedback": "Participants and staff need a clear way to communicate uncertainty or withdraw before continuing. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-105.L04.Q4",
+      "competency": "PHY-105.L04",
+      "prompt": "What should unresolved access needs produce?",
+      "answer": "Further discussion and suitable adaptation or an alternative, rather than pressure to enter water.",
+      "points": 1,
+      "feedback": "Further discussion and suitable adaptation or an alternative, rather than pressure to enter water. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of supervised practice; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional accessible enquiry to a swimming provider asking about instructor qualifications, setting, individual adaptations, communication, stop conditions and practical evidence. Add a paragraph explaining what your course quiz cannot establish.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

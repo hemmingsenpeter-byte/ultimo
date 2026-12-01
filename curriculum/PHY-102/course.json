@@ -1,0 +1,46 @@
+{
+  "id": "PHY-102",
+  "title": "Strength and hypertrophy",
+  "faculty": "PHY",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHY-101"
+  ],
+  "competencies": [
+    "PHY-102.L01",
+    "PHY-102.L02",
+    "PHY-102.L03",
+    "PHY-102.L04"
+  ],
+  "reading": [
+    "phy-ref-3",
+    "phy-ref-7",
+    "phy-102-muscle",
+    "phy-102-acsm",
+    "phy-102-activity"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Strength and size",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Load and volume",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Recovery",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Progression",
+      "path": "L04.md"
+    }
+  ]
+}

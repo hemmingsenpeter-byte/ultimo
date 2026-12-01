@@ -1,0 +1,45 @@
+{
+  "id": "PHY-106",
+  "title": "Self-defence and de-escalation",
+  "faculty": "PHY",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "COM-103"
+  ],
+  "competencies": [
+    "PHY-106.L01",
+    "PHY-106.L02",
+    "PHY-106.L03",
+    "PHY-106.L04"
+  ],
+  "reading": [
+    "phy-ref-6",
+    "phy-106-police",
+    "phy-106-law",
+    "phy-106-escape"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Environmental awareness",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Verbal de-escalation",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Escape and assistance",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Legal boundaries",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Resistance-training guidance is contingent on target goals, physical capacity and training status.",
+      "source_ids": [
+        "phy-107-acsm"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-107-acsm",
+          "locator": "2009 position-stand abstract: goals, progression and periodised loading",
+          "limitations": "Historical healthy-adult position-stand abstract only; not a personalised programme or proof of one superior periodisation model."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/acsm.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Endurance exercise and resistance exercise can emphasise different skeletal-muscle adaptations.",
+      "source_ids": [
+        "phy-107-muscle"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-107-muscle",
+          "locator": "10.6: Endurance Exercise; Resistance Exercise",
+          "limitations": "Use for contrasting general adaptations; introductory text simplifies overlapping adaptations and is not a dosing source."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/muscle.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

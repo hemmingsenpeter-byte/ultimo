@@ -4,7 +4,7 @@
   "title": "Mobility and injury prevention",
   "faculty": "PHY",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 1,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,10 @@
   ],
   "reading": [
     "phy-ref-1",
-    "phy-ref-4"
+    "phy-ref-4",
+    "phy-104-joints",
+    "phy-104-sprain",
+    "phy-104-activity"
   ],
   "competencies": [
     "PHY-104.L01",
@@ -39,14 +42,17 @@
       "prerequisite_lessons": [],
       "reading": [
         "phy-ref-1",
-        "phy-ref-4"
+        "phy-ref-4",
+        "phy-104-joints",
+        "phy-104-sprain",
+        "phy-104-activity"
       ],
       "teaching_focus": "Mobility and stability",
       "worked_example_brief": "Use a realistic fictional case involving mobility and stability; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to movement decision tree.",
       "knowledge_check": "Explain mobility and stability from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of mobility and stability; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,17 @@
       ],
       "reading": [
         "phy-ref-1",
-        "phy-ref-4"
+        "phy-ref-4",
+        "phy-104-joints",
+        "phy-104-sprain",
+        "phy-104-activity"
       ],
       "teaching_focus": "Load tolerance",
       "worked_example_brief": "Use a realistic fictional case involving load tolerance; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to movement decision tree.",
       "knowledge_check": "Explain load tolerance from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of load tolerance; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,17 @@
       ],
       "reading": [
         "phy-ref-1",
-        "phy-ref-4"
+        "phy-ref-4",
+        "phy-104-joints",
+        "phy-104-sprain",
+        "phy-104-activity"
       ],
       "teaching_focus": "Movement modification",
       "worked_example_brief": "Use a realistic fictional case involving movement modification; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to movement decision tree.",
       "knowledge_check": "Explain movement modification from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of movement modification; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +114,17 @@
       ],
       "reading": [
         "phy-ref-1",
-        "phy-ref-4"
+        "phy-ref-4",
+        "phy-104-joints",
+        "phy-104-sprain",
+        "phy-104-activity"
       ],
       "teaching_focus": "Referral boundaries",
       "worked_example_brief": "Use a realistic fictional case involving referral boundaries; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to movement decision tree.",
       "knowledge_check": "Explain referral boundaries from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of referral boundaries; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

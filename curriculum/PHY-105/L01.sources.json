@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-105.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Buoyant force equals the weight of displaced fluid, and vertical force comparison explains idealised floating and sinking.",
+      "source_ids": [
+        "phy-105-buoyancy"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-105-buoyancy",
+          "locator": "11.7: Archimedes principle; Floating and Sinking",
+          "limitations": "Idealised fluid mechanics supports force concepts, not survival predictions for a person."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/buoyancy.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The NZ Water Safety Code emphasises floating knowledge, choosing safe locations and staying out when unsure.",
+      "source_ids": [
+        "phy-105-water"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-105-water",
+          "locator": "Five Ways to Survive: safest place; if in doubt stay out; care; get help",
+          "limitations": "NZ water-safety guidance read in full. Dry-land analysis only; actual water learning needs qualified supervision and local conditions."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/water.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-106.L03",
+  "status": "draft",
+  "competency": "PHY-106.L03",
+  "questions": [
+    {
+      "id": "PHY-106.L03.Q1",
+      "competency": "PHY-106.L03",
+      "prompt": "Why leave belongings?",
+      "answer": "Retrieval can expose a person to danger; property does not justify re-entry in the official active-attack guidance.",
+      "points": 1,
+      "feedback": "Retrieval can expose a person to danger; property does not justify re-entry in the official active-attack guidance. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-106.L03.Q2",
+      "competency": "PHY-106.L03",
+      "prompt": "What makes a report useful?",
+      "answer": "Clear location and observations, uncertainty where appropriate and responses to the operator’s questions.",
+      "points": 1,
+      "feedback": "Clear location and observations, uncertainty where appropriate and responses to the operator’s questions. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-106.L03.Q3",
+      "competency": "PHY-106.L03",
+      "prompt": "Should you approach to improve detail?",
+      "answer": "No. Better information is not worth creating additional danger.",
+      "points": 1,
+      "feedback": "No. Better information is not worth creating additional danger. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-106.L03.Q4",
+      "competency": "PHY-106.L03",
+      "prompt": "Is “always use the nearest exit” sufficient?",
+      "answer": "No. The route and context matter; an exit can lead towards a hazard.",
+      "points": 1,
+      "feedback": "No. The route and context matter; an exit can lead towards a hazard. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of escape and assistance; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a non-contact fictional scenario plan with two possible routes, a reason one becomes unsuitable and a brief assistance report. Include an accessible communication option to be checked with local services and a rule against re-entering for property.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

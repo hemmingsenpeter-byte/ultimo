@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-107.L04",
+  "status": "draft",
+  "competency": "PHY-107.L04",
+  "questions": [
+    {
+      "id": "PHY-107.L04.Q1",
+      "competency": "PHY-107.L04",
+      "prompt": "What should revision begin with?",
+      "answer": "The current goal and quality of the new evidence, including changed assumptions and comparability.",
+      "points": 1,
+      "feedback": "The current goal and quality of the new evidence, including changed assumptions and comparability. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L04.Q2",
+      "competency": "PHY-107.L04",
+      "prompt": "Why preserve the original version?",
+      "answer": "It makes the reason for change visible and prevents later confusion about what was planned.",
+      "points": 1,
+      "feedback": "It makes the reason for change visible and prevents later confusion about what was planned. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L04.Q3",
+      "competency": "PHY-107.L04",
+      "prompt": "Can missed sessions always be compensated by more intensity?",
+      "answer": "No. That changes demand without establishing readiness or solving the underlying constraint.",
+      "points": 1,
+      "feedback": "No. That changes demand without establishing readiness or solving the underlying constraint. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "PHY-107.L04.Q4",
+      "competency": "PHY-107.L04",
+      "prompt": "What is the limit of a programme memo?",
+      "answer": "It supports planning literacy; it cannot diagnose, clear injury or certify real event readiness.",
+      "points": 1,
+      "feedback": "It supports planning literacy; it cannot diagnose, clear injury or certify real event readiness. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of programme revision; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a versioned fictional programme-revision memo for an interrupted event preparation. Include a task-specific goal, a changed assumption, a monitoring limit, an accessible option and a qualified-review boundary. Add a follow-up question that could reverse the decision.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

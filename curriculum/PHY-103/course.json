@@ -1,0 +1,46 @@
+{
+  "id": "PHY-103",
+  "title": "Cardiovascular conditioning",
+  "faculty": "PHY",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BIO-101"
+  ],
+  "competencies": [
+    "PHY-103.L01",
+    "PHY-103.L02",
+    "PHY-103.L03",
+    "PHY-103.L04"
+  ],
+  "reading": [
+    "phy-ref-2",
+    "phy-ref-7",
+    "phy-103-fibres",
+    "phy-103-intensity",
+    "phy-103-activity"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Energy systems",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Intensity measures",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Gradual conditioning",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Recovery monitoring",
+      "path": "L04.md"
+    }
+  ]
+}

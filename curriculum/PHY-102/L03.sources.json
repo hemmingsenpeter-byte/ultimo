@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Excessive resistance-training load or insufficient time between workouts can contribute to injury.",
+      "source_ids": [
+        "phy-102-muscle"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-102-muscle",
+          "locator": "10.6: Resistance Exercise; introductory definition of hypertrophy",
+          "limitations": "Introductory anatomy text; use for fibre enlargement, not its broad supplement, ageing or universal loading claims."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/muscle.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NZ activity guidance advises starting slowly after prolonged inactivity and discussing health problems with a doctor or nurse.",
+      "source_ids": [
+        "phy-102-activity"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-102-activity",
+          "locator": "Getting started; Be active safely",
+          "limitations": "NZ public guidance reviewed May 2025; general activity advice does not clear an individual for resistance training."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/activity.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

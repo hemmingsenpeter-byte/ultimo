@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PHY-106.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Crimes Act 1961 section 48(1) frames self-defence in terms of force reasonable in the circumstances as the person believes them to be.",
+      "source_ids": [
+        "phy-106-law"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-106-law",
+          "locator": "Crimes Act 1961, section 48(1)–(2), current consolidated text",
+          "limitations": "Current NZ statutory text read on 2026-12-01; no case-law analysis or personalised legal advice. Section 48 is context-dependent."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/law.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NZ Police public guidance distinguishes defence from revenge and advises against unnecessary risks or taking the law into one’s own hands.",
+      "source_ids": [
+        "phy-106-police"
+      ],
+      "locators": [
+        {
+          "source_id": "phy-106-police",
+          "locator": "Walking alone at night; If you think someone is following you; What to do if you are attacked",
+          "limitations": "Actual NZ Police page read via search_service after direct HTTP 403. General guidance cannot guarantee safety or replace individual professional assistance."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/police.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

@@ -1,0 +1,43 @@
+{
+  "id": "PHY-105",
+  "title": "Swimming and coordination",
+  "faculty": "PHY",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PHY-105.L01",
+    "PHY-105.L02",
+    "PHY-105.L03",
+    "PHY-105.L04"
+  ],
+  "reading": [
+    "phy-ref-5",
+    "phy-105-buoyancy",
+    "phy-105-water",
+    "phy-105-swim"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Buoyancy",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Stroke coordination",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Water hazards",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Supervised practice",
+      "path": "L04.md"
+    }
+  ]
+}
