@@ -4,7 +4,7 @@ Draft integrative assessment. Work with the fictional case below, using the four
 
 ## Case and required output
 
-A fictional repair technician needs $1,200 for a replacement tool. Offer A advances $1,200, charges 1% per month on the reducing balance and a separate $40 upfront fee; payments are $150 at month end. Offer B advances $1,200, charges no interest but has a separate $100 fee and twelve $100 monthly payments. Treat all terms as invented. Baseline monthly headroom is $180; an unexpected three-month income interruption reduces it to $80.
+A fictional household needs $1,200 for a replacement washing machine for personal household use. The borrowing in this case is personal-use consumer credit. Offer A advances $1,200, charges 1% per month on the reducing balance and a separate $40 upfront fee; payments are $150 at month end. Offer B advances $1,200, charges no interest but has a separate $100 fee and twelve $100 monthly payments. Treat all terms as invented. Baseline monthly headroom is $180; an unexpected three-month income interruption reduces it to $80.
 
 Produce a brief, labelled table or spreadsheet plus an explanation of its assumptions. Retain the initial version, a revised version responding to feedback, and a short record of what changed. Use invented figures only; do not upload private financial, family or legal records.
 
@@ -14,12 +14,12 @@ Produce a brief, labelled table or spreadsheet plus an explanation of its assump
 |---|---|---|
 | `FIN-102.L01` | Accurate explanation of interest; correct application to a new case; clear rationale and limits. | Build the first two interest-ledger rows for A and distinguish principal from interest. |
 | `FIN-102.L02` | Accurate explanation of fees and repayment; correct application to a new case; clear rationale and limits. | Compare B’s full scheduled outflow with A’s known opening rows; identify that A’s complete term and final balance must be modelled before comparing total costs. |
-| `FIN-102.L03` | Accurate explanation of borrowing trade-offs; correct application to a new case; clear rationale and limits. | Compare borrowing with a $300 temporary tool hire over three months; show baseline and interrupted-income feasibility and a limitation of the hire alternative. |
+| `FIN-102.L03` | Accurate explanation of borrowing trade-offs; correct application to a new case; clear rationale and limits. | Compare borrowing with using a laundrette for $300 over three months; show baseline and interrupted-income feasibility and a limitation of the laundrette alternative, such as travel time or accessibility. |
 | `FIN-102.L04` | Accurate explanation of hardship options; correct application to a new case; clear rationale and limits. | Prepare a hardship/negotiation question brief covering dates, cash shortfall, revised schedule, costs and qualified support, without promising eligibility. |
 
 ## Worked benchmark and feedback
 
-A closes at $1,062 after month one and $922.62 after month two, with $22.62 interest paid in those rows. B has total scheduled outflow $1,300 including the upfront fee. A cannot be called cheaper from two rows alone. Both regular payments exceed the interrupted $80 headroom: A by $70 and B by $20. Temporary hire costs $100 a month in this case, so it also has a $20 gap during interruption unless its timing or another feasible alternative changes. A good brief exposes these gaps and asks about consequences rather than assuming a holiday erases interest.
+A closes at $1,062 after month one and $922.62 after month two, with $22.62 interest paid in those rows. B has total scheduled outflow $1,300 including the upfront fee. A cannot be called cheaper from two rows alone. Both regular payments exceed the interrupted $80 headroom: A by $70 and B by $20. The laundrette costs an invented $100 a month in this case, so it also has a $20 gap during interruption unless its timing or another feasible alternative changes; travel costs and time are not included. A good brief exposes these gaps and asks about consequences rather than assuming a holiday erases interest. Personal-use purpose alone does not establish formal hardship eligibility; applicable conditions and the household's facts still need qualified checking.
 
 A defensible alternative may differ from this benchmark when its assumptions, evidence and value choices are explicit. A reviewer should correct unsupported facts or arithmetic before debating preferences. Ask which new information could change the recommendation and whether it was gathered from a suitable source.
 

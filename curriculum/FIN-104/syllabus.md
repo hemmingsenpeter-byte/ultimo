@@ -65,3 +65,7 @@ Four original lessons, formative companion records and the [integrative capstone
 - [fin104-econ — 2.1 How Individuals Make Choices Based on Their Budget Constraint - Principles of Economics 3e | OpenStax](https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint)
 
 Independent source, subject, safety/cultural and learner review remain pending.
+
+- [Targeted peer-review addition: fin104-present-bias — Present Bias (2021) — article abstract and bibliographic record](https://ideas.repec.org/a/wly/emetrp/v89y2021i4p1921-1961.html). Scope: Abstract; Suggested Citation: Econometrica 89(4), 1921–1961, DOI 10.3982/ECTA16467. Read the scholarly article abstract as reproduced by RePEc, not the full article/proofs. Supports the formal smaller-now/larger-later reversal definition; does not establish prevalence, diagnose a person, or validate this lesson’s reminder/checklist.
+
+- [Targeted peer-review addition: fin104-social-norms — Social Norms for Behavior Change: A Synopsis (AEC745/WC406)](https://ask.ifas.ufl.edu/publication/WC406). Scope: Injunctive and Descriptive Norms; Perceived versus Actual Norms. University extension synthesis; the definitions are used for message analysis only. It does not establish an individual’s motives, a universal effect size or that perceived norms describe actual group behaviour.
