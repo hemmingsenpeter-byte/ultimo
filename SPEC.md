@@ -1,5 +1,5 @@
 # Ultimo — Master specification v0.5
-Status: framework defined for 134 courses; twenty-six authored draft courses; owner and subject review still required.
+Status: all 134 canonical courses have authored drafts: 536 lessons, 2,076 formative questions and 134 capstones. Owner, independent source/subject and learner review remain required.
 
 ## Mission and constitution
 Develop a well-rounded adult who can live independently, think critically, care for others, create, contribute and enjoy life. The initial audience is adult men, but the curriculum is inclusive and does not prescribe a single life path, personality, relationship arrangement, body type or worldview. Character and agency matter more than status. Achievement is not human worth. Protect autonomy, rest, safety, privacy, consent and intellectual humility.
@@ -113,3 +113,7 @@ The local Progress & evidence view derives authored/planned criterion coverage, 
 ## Offline CASE adapter
 
 The public curriculum can be exported as a CASE 1.1 package with stable UUID identities, explicit publisher URLs/snapshot dates, hierarchy, prerequisite associations and draft rubrics. Official schema and internal semantic validation do not establish a live/certified CASE service or validated assessment. Learner records are excluded; publisher URI resolution and a target consumer import remain untested. See [the adapter guide](docs/CASE_EXPORT.md). SCORM remains deferred until a concrete LMS requirement exists.
+
+## Full canonical draft curriculum — December 2026
+
+The remaining 108 courses now have 432 original lesson drafts, 1,728 formative questions, claim-source companions and course capstones. All 134 courses and 536 lessons are authored drafts; the existing 26 courses were preserved. Canonical IDs, outcomes, prerequisites, assessment/privacy policy, licence and seven-level competency records are unchanged. Author source checks and AI editorial repairs do not establish independent qualified review, validated assessments or completion of the v1/v2 approval gates. See [coverage and evidence limits](docs/FULL_DRAFT_CURRICULUM.md).

@@ -1,6 +1,6 @@
 # LEA-101 — Personal responsibility
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [PHI-105 — Ethics](../PHI-105/syllabus.md)

@@ -1,6 +1,6 @@
 # BUS-108 — AI and automation
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [BUS-104 — Digital literacy](../BUS-104/syllabus.md)

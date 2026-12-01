@@ -1,6 +1,6 @@
 # LEA-105 — Organisational psychology
 
-Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [LEA-102 — Team dynamics](../LEA-102/syllabus.md)

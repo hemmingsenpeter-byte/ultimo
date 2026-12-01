@@ -1,6 +1,6 @@
 # FIN-102 — Debt and credit
 
-Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [FIN-101 — Budget and balance sheet](../FIN-101/syllabus.md)

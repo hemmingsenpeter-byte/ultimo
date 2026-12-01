@@ -1,6 +1,6 @@
 # CIV-105 — Governance
 
-Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [CIV-103 — Law and rights](../CIV-103/syllabus.md)

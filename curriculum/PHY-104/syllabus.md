@@ -1,6 +1,6 @@
 # PHY-104 — Mobility and injury prevention
 
-Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [PHY-101 — Anatomy and biomechanics](../PHY-101/syllabus.md)

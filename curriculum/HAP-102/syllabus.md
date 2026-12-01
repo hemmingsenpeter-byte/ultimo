@@ -1,6 +1,6 @@
 # HAP-102 — Gratitude and contentment
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [HAP-101 — Science of wellbeing](../HAP-101/syllabus.md)

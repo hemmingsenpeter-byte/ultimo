@@ -1,6 +1,6 @@
 # CIV-107 — Scientific revolutions
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [INT-104 — Scientific reasoning](../INT-104/syllabus.md)

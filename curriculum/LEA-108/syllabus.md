@@ -1,6 +1,6 @@
 # LEA-108 — Crisis leadership
 
-Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [LEA-107 — Strategy and execution](../LEA-107/syllabus.md)

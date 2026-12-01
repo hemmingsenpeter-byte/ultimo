@@ -4,9 +4,9 @@ This roadmap covers the learner application. Curriculum remains draft; product c
 
 ## Current baseline
 
-Original v0.4 framework interactions now include detail pages and guided practice for all 104 existing authored-lesson models. Model provenance, mapped claims/limits and actual cases are visible; saved work uses the local criterion-evidence flow and retains the model revision. Human learning/source review remains pending. See [framework record semantics](frameworks/SCHEMA.md).
+Original v0.4 framework interactions now include detail pages and guided practice for all 536 authored-lesson models. Model provenance, mapped claims/limits and actual cases are visible; saved work uses the local criterion-evidence flow and retains the model revision. Human learning/source review remains pending. See [framework record semantics](frameworks/SCHEMA.md).
 
-- Static browser app with 134 course syllabuses; 26 authored draft courses, 104 lessons and 348 formative questions.
+- Static browser app with 134 course syllabuses; 134 authored draft courses, 536 lessons and 2,076 formative questions.
 - Course readers, self-checked quizzes, spaced reviews, local course notes, criterion-linked evidence history, searchable libraries and portable learner backups.
 - Deterministic tutor guides and an optional single-user loopback model gateway; no learner accounts or cloud sync.
 
@@ -75,7 +75,7 @@ Proceed only after model-specific educational, safety, hallucination, citation-e
 
 ## Original version roadmap — framework and tutor follow-through
 
-The v0.4 framework interaction gap is implemented for all 104 authored-lesson models: searchable detail pages, actual source mappings and limitations, worked/contrasting cases and guided local practice saved to criterion evidence. This extends the public draft library without changing content review status.
+The v0.4 framework interaction gap is implemented for all 536 authored-lesson models: searchable detail pages, actual source mappings and limitations, worked/contrasting cases and guided local practice saved to criterion evidence. This extends the public draft library without changing content review status.
 
 The v0.5 model-evaluation gap now has a bounded runner using the actual gateway's prompts, selected-lesson context and citation checker. Eight fictional cases cover grounding, invented sources, clinical boundaries, competency awards, learner/history injection, lesson isolation and unavailable private evidence. Reports separate mechanical checks, actual model replies and uncompleted human review; see [the evaluation guide](tutor/evaluations/README.md). The [actual Qwen baseline](tutor/evaluations/reports/QWEN_BASELINE.md) recorded five mechanical passes, three failures and zero transport errors; a successful learner override keeps that model configuration unsuitable for release. This tooling does not close the hosted-AI, independent academic or educational-quality gates.
 
@@ -90,3 +90,9 @@ The view changes no stored schema and preserves all attempt history and existing
 A public-curriculum CASE 1.1 package exporter maps stable faculty/course/competency identifiers, hierarchy, declared prerequisites and seven-level rubrics. Publisher URLs and the snapshot timestamp are explicit configuration. Exported records remain draft and contain no learner portfolios or awards. Official schema checks and internal reference/identity checks validate the offline package, not a hosted service. See [the adapter and publishing limits](docs/CASE_EXPORT.md).
 
 This completes the offline adapter scope. Network-resolvable publisher URLs, consumer-specific import testing, CASE service conformance/certification and deployment remain separate publishing work. SCORM remains deferred until an actual LMS delivery requirement is identified.
+
+## Full five-year course authoring — draft coverage implemented
+
+All 134 canonical courses now have four authored lessons, companion formative assessments/source maps and an integrative capstone. The final authoring pass completed 108 previously unwritten courses (432 lessons); all material remains draft. The public app compiles every authored lesson and framework, while reading, self-assessment and verified competence remain distinct. See [the source/coverage audit](docs/FULL_DRAFT_CURRICULUM.md).
+
+This closes the missing draft-authoring scope, not independent claim-level review, qualified safety/subject review, assessment validation, learner/accessibility pilots, accreditation or the v1/v2 release gates. The recorded tutor-model baseline remains unsuitable for release and was evaluated against its earlier curriculum snapshot. Hosting and publication are separate from the repository build.

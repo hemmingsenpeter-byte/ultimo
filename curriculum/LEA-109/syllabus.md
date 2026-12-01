@@ -1,6 +1,6 @@
 # LEA-109 — Governance
 
-Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [LEA-106 — Power and institutions](../LEA-106/syllabus.md)

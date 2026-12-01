@@ -1,6 +1,6 @@
 # REL-106 — Long-term partnership
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [REL-104 — Shared values](../REL-104/syllabus.md)

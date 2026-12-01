@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — Complete canonical draft curriculum
+
+- Author the remaining 108 courses: 432 lessons, 1,728 formative questions, source-map companions and 108 integrative capstones. All 134 courses now have four authored draft lessons (536 total), 2,076 questions and 134 capstones.
+- Preserve existing authored courses, stable IDs, outcomes, prerequisites, assessment/privacy boundaries, competency rubrics and MIT licensing.
+- Check actual source sections at the stated scope; repair targeted citation, arithmetic-assumption and accessibility/readability issues through preliminary AI editorial review. Independent qualified review and learner pilots remain pending.
+- Exercise all authored lesson readers and expanded controls by faculty; keep planned-course integrity tests meaningful when none remain planned.
+
 ## Unreleased — Offline CASE 1.1 export
 
 - Export the public faculty/course/competency hierarchy, declared prerequisite relationships and draft seven-level rubrics with stable UUID identities and explicit publisher URLs/snapshot dates.
