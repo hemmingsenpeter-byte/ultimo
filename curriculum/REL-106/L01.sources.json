@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Invisible family load is conceptualised separately from visible physical tasks and includes managerial, cognitive and emotional components.",
+      "source_ids": [
+        "rel-106-labour"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-labour",
+          "locator": "Abstract; Labeling the Focal Construct",
+          "limitations": "Research on invisible family load; measurement and populations limit generalisation; original household audit is not a validated scale."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "The paper notes reliance on WEIRD samples and the need for broader cultural/demographic research.",
+      "source_ids": [
+        "rel-106-labour"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-labour",
+          "locator": "Limitations and Implications",
+          "limitations": "Research on invisible family load; measurement and populations limit generalisation; original household audit is not a validated scale."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

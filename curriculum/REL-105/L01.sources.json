@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The conflict textbook discusses criticism, demands, cumulative annoyance, perceived rejection and recurring argument patterns.",
+      "source_ids": [
+        "rel-105-conflict"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-conflict",
+          "locator": "Identifying Conflict Patterns",
+          "limitations": "Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "NZ guidance recognises physical and non-physical harm/control and does not require physical violence for a concern.",
+      "source_ids": [
+        "rel-105-nzviolence"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-nzviolence",
+          "locator": "Overview; Family violence is a pattern of behaviour",
+          "limitations": "Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

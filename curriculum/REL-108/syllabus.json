@@ -4,7 +4,7 @@
   "title": "Relationships through adversity",
   "faculty": "REL",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,10 @@
   ],
   "reading": [
     "rel-ref-2",
-    "rel-ref-6"
+    "rel-ref-6",
+    "rel108-carers",
+    "rel108-care",
+    "rel108-rights"
   ],
   "competencies": [
     "REL-108.L01",
@@ -39,14 +42,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "rel-ref-2",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel108-carers",
+        "rel108-care"
       ],
       "teaching_focus": "Stress and caregiving",
       "worked_example_brief": "Use a realistic fictional case involving stress and caregiving; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to family transition plan.",
       "knowledge_check": "Explain stress and caregiving from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of stress and caregiving; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +65,16 @@
       ],
       "reading": [
         "rel-ref-2",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel108-carers",
+        "rel108-care"
       ],
       "teaching_focus": "Practical support",
       "worked_example_brief": "Use a realistic fictional case involving practical support; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to family transition plan.",
       "knowledge_check": "Explain practical support from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of practical support; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +88,16 @@
       ],
       "reading": [
         "rel-ref-2",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel108-rights",
+        "rel108-care"
       ],
       "teaching_focus": "Autonomy",
       "worked_example_brief": "Use a realistic fictional case involving autonomy; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to family transition plan.",
       "knowledge_check": "Explain autonomy from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of autonomy; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +111,16 @@
       ],
       "reading": [
         "rel-ref-2",
-        "rel-ref-6"
+        "rel-ref-6",
+        "rel108-carers",
+        "rel108-rights"
       ],
       "teaching_focus": "Specialist assistance",
       "worked_example_brief": "Use a realistic fictional case involving specialist assistance; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to family transition plan.",
       "knowledge_check": "Explain specialist assistance from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of specialist assistance; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

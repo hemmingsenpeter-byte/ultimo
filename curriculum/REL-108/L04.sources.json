@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MSD provides information routes across practical, financial, home-help, assessment and carer-support domains.",
+      "source_ids": [
+        "rel108-carers"
+      ],
+      "locators": [
+        {
+          "source_id": "rel108-carers",
+          "locator": "Information for Carers: A Guide for Carers — He Aratohu mā ngā Kaitiaki, listed support topics",
+          "limitations": "Directory/guide description read; no benefit eligibility, amounts or clinical care instructions inferred."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "HDC Code Rights 5–8 and 10 cover communication, information, consent, support persons and complaints within health/disability services.",
+      "source_ids": [
+        "rel108-rights"
+      ],
+      "locators": [
+        {
+          "source_id": "rel108-rights",
+          "locator": "Code of Health and Disability Services Consumers’ Rights: Rights 1–7, 8 and 10",
+          "limitations": "NZ health/disability service rights; not a statement that every informal family interaction is governed by the Code."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

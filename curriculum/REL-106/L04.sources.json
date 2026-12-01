@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Invisible family load is distinct from observable physical tasks and includes several non-visible dimensions; sample limits constrain generalisation.",
+      "source_ids": [
+        "rel-106-labour"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-labour",
+          "locator": "Abstract; Limitations and Implications",
+          "limitations": "Research on invisible family load; measurement and populations limit generalisation; original household audit is not a validated scale."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Listening can use paraphrasing and questions to check meaning and incorporate correction.",
+      "source_ids": [
+        "rel-106-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-106-listen",
+          "locator": "Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

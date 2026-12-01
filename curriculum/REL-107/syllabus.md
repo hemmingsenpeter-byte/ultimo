@@ -1,6 +1,6 @@
 # REL-107 — Parenting
 
-Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [REL-103 — Intimacy and consent](../REL-103/syllabus.md)
@@ -57,3 +57,20 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** relationship/safeguarding reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+- [L01 — Child development](L01.md): Explain child development in the context of parenting.
+- [L02 — Responsive care](L02.md): Compare and distinguish responsive care in the context of parenting.
+- [L03 — Nonviolent boundaries](L03.md): Apply nonviolent boundaries in the context of parenting.
+- [L04 — Safeguarding](L04.md): Evaluate and justify decisions about safeguarding in the context of parenting.
+
+[Course capstone](assessment.md). Added public sources were read by the author on 2026-12-01; draft maps and independent review remain pending. Candidate readings above are retained as candidates.
+
+## Added public references checked by the author
+
+- `rel-107-nzdevelopment` — [Concerned About Your Child’s Development?](https://www.kidshealth.org.nz/child-development-concerns/concerned-about-your-childs-development). Author read relevant named sections on 2026-12-01. NZ public developmental concern and support guidance; developmental assessment requires a qualified professional. Independent review pending; original lessons do not reproduce the source text.
+- `rel-107-development` — [9.2 Lifespan Theories — Psychology 2e](https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories). Author read relevant named sections on 2026-12-01. Introductory comparison of developmental theories; stages are models, not a child diagnostic checklist. Independent review pending; original lessons do not reproduce the source text.
+- `rel-107-responsive` — [Playtime, anytime!](https://www.unicef.org/parenting/child-care/playtime-anytime). Author read relevant named sections on 2026-12-01. Public educational guidance on responsive back-and-forth interaction; examples need developmental and disability adaptation. Independent review pending; original lessons do not reproduce the source text.
+- `rel-107-parenting` — [How to discipline your child the smart and healthy way](https://www.unicef.org/parenting/child-care/how-discipline-your-child-smart-and-healthy-way). Author read relevant named sections on 2026-12-01. Expert public parenting guidance; no individual child assessment or universal behavioural guarantee. Independent review pending; original lessons do not reproduce the source text.
+- `rel-107-safeguard` — [Worried about a child? Tell us](https://www.orangatamariki.govt.nz/worried-about-a-child-tell-us/). Author read relevant named sections on 2026-12-01. Official NZ concern-reporting page checked 2026-12-01; literacy and referral only, not an investigation protocol. Independent review pending; original lessons do not reproduce the source text.

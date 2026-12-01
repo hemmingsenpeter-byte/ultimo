@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L01",
+  "status": "draft",
+  "competency": "REL-108.L01",
+  "questions": [
+    {
+      "id": "REL-108.L01.Q1",
+      "competency": "REL-108.L01",
+      "prompt": "Does caring imply unlimited capacity?",
+      "answer": "No. Time, resources, consent and skills remain real constraints.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Time, resources, consent and skills remain real constraints. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L01.Q2",
+      "competency": "REL-108.L01",
+      "prompt": "Why avoid diagnosing from a task list?",
+      "answer": "The list shows observable demands, not a clinical assessment of a person.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The list shows observable demands, not a clinical assessment of a person. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L01.Q3",
+      "competency": "REL-108.L01",
+      "prompt": "What does humane practical support respect?",
+      "answer": "Dignity, culture, abilities and the person’s preferences rather than a helper’s assumptions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Dignity, culture, abilities and the person’s preferences rather than a helper’s assumptions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L01.Q4",
+      "competency": "REL-108.L01",
+      "prompt": "Why count travel and coordination?",
+      "answer": "They consume capacity even when they are not the visible appointment or care task.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They consume capacity even when they are not the visible appointment or care task. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional care plan has two hours of appointments, three hours of travel and two hours of errands. The helper has five available hours. Identify the gap and a consent-preserving next step. Observable feedback: Demand is seven hours, leaving a two-hour gap before other work. Ask which assistance is wanted, explore an appropriate shared/community/professional option and keep clinical tasks outside the informal plan. Do not solve the gap by declaring the helper endlessly available.",
+    "transfer": "Create a fictional demands/resources map for a short family transition, with a visible time gap, the recipient's preferences, a helper boundary and a qualified-support question. No personal history or medical detail is needed.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

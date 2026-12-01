@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L04",
+  "status": "draft",
+  "competency": "REL-108.L04",
+  "questions": [
+    {
+      "id": "REL-108.L04.Q1",
+      "competency": "REL-108.L04",
+      "prompt": "Does referral establish diagnosis or eligibility?",
+      "answer": "No. It seeks appropriate assessment or information; the service determines its own scope and criteria.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It seeks appropriate assessment or information; the service determines its own scope and criteria. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L04.Q2",
+      "competency": "REL-108.L04",
+      "prompt": "Why match expertise to the question?",
+      "answer": "Legal, practical and clinical uncertainties require different qualifications and authority.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Legal, practical and clinical uncertainties require different qualifications and authority. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L04.Q3",
+      "competency": "REL-108.L04",
+      "prompt": "What should a handover include?",
+      "answer": "The specific need, relevant known facts, consented minimum information and a clear follow-up.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The specific need, relevant known facts, consented minimum information and a clear follow-up. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L04.Q4",
+      "competency": "REL-108.L04",
+      "prompt": "Should a routine roster handle immediate danger?",
+      "answer": "No. Seek appropriate local emergency or qualified specialist assistance rather than delaying or confronting.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Seek appropriate local emergency or qualified specialist assistance rather than delaying or confronting. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional family needs transport, advice on legal authority and an explanation of treatment. Match each question to appropriate expertise and identify a sharing boundary. Observable feedback: Transport questions go to relevant support/assessment services; legal authority to a qualified NZ legal professional; treatment to the treating qualified clinician. Share only agreed necessary facts through appropriate channels; one helpful volunteer should not guess across all three domains.",
+    "transfer": "Write a fictional specialist-referral question brief for a family transition. Include three needs, expertise matches, two verified official information routes, consent limits and a follow-up condition. Do not contact services or create a real safety plan.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

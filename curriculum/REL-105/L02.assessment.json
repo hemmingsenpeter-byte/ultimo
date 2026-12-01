@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L02",
+  "status": "draft",
+  "competency": "REL-105.L02",
+  "questions": [
+    {
+      "id": "REL-105.L02.Q1",
+      "competency": "REL-105.L02",
+      "prompt": "How does accountability differ from apology?",
+      "answer": "It includes justified responsibility, correction and follow-through beyond the statement itself.",
+      "points": 1,
+      "feedback": "Name observable evidence of the remedy."
+    },
+    {
+      "id": "REL-105.L02.Q2",
+      "competency": "REL-105.L02",
+      "prompt": "Does good intent erase impact?",
+      "answer": "No; intention and impact need separate evaluation.",
+      "points": 1,
+      "feedback": "Do not infer malicious intent solely from impact either."
+    },
+    {
+      "id": "REL-105.L02.Q3",
+      "competency": "REL-105.L02",
+      "prompt": "Should disputed facts be admitted for harmony?",
+      "answer": "No; acknowledge known effects and verify uncertainty fairly.",
+      "points": 1,
+      "feedback": "Avoid fabricated confessions."
+    },
+    {
+      "id": "REL-105.L02.Q4",
+      "competency": "REL-105.L02",
+      "prompt": "Does an apology require forgiveness?",
+      "answer": "No; the recipient retains choice about engagement and trust.",
+      "points": 1,
+      "feedback": "A remedy must not be conditional on reassurance."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Compare fictional responses A, “I am a terrible person”; B, “I omitted the confirmed access detail; I will correct it and verify the next notice”; C, “I apologised, so you must stop complaining”. Identify what accountability evidence is present or missing.\n\nFeedback: A is a global self-evaluation and does not identify a remedy. B names a specific omission and testable action, subject to checking actual responsibility and authority. C turns an apology into a demand and ignores continuing impact. Improve B by adding the known effect and correction deadline, without promising the recipient’s response. For disputed facts, label them and identify a fair verification route.",
+    "transfer": "Write two fictional accountability notes for the same missed commitment: one with clear responsibility and one after new evidence changes who had the duty. Include impact, a feasible remedy, prevention evidence and an accepted refusal of further contact. Explain why neither shame nor apology alone establishes repair.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L01",
+  "status": "draft",
+  "competency": "REL-104.L01",
+  "questions": [
+    {
+      "id": "REL-104.L01.Q1",
+      "competency": "REL-104.L01",
+      "prompt": "Can the same value word have different meanings?",
+      "answer": "Yes; practical examples reveal its intended implications.",
+      "points": 1,
+      "feedback": "Avoid assuming agreement from a label."
+    },
+    {
+      "id": "REL-104.L01.Q2",
+      "competency": "REL-104.L01",
+      "prompt": "Does calling a preference a value bind another adult?",
+      "answer": "No; agreement and actual duties must be examined separately.",
+      "points": 1,
+      "feedback": "Importance is not authority over another person."
+    },
+    {
+      "id": "REL-104.L01.Q3",
+      "competency": "REL-104.L01",
+      "prompt": "Why generate several strategies?",
+      "answer": "One method may not be the only way to serve an important aim.",
+      "points": 1,
+      "feedback": "State which elements are actually flexible."
+    },
+    {
+      "id": "REL-104.L01.Q4",
+      "competency": "REL-104.L01",
+      "prompt": "Can all values conflicts be solved?",
+      "answer": "No; some conditions remain incompatible or outside legitimate compromise.",
+      "points": 1,
+      "feedback": "Acknowledge non-fit without a character verdict."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "For fictional statements A, “I value reliability”; B, “I prefer Saturday mornings”; C, “You must prove care by doing it my way”, identify an aim, a method and an unsupported obligation. Draft a clarifying question.\n\nFeedback: A needs a practical example such as confirming an agreed task on time. B is a contextual preference unless additional duties make the timing essential. C turns one person’s interpretation into another person’s debt. Ask which practical outcome matters and what flexibility is genuinely available; do not require a private moral defence. Add one example where a stated safety/access requirement is essential rather than something to compromise away.",
+    "transfer": "Create a fictional values-and-preferences map for a shared holiday or community commitment. Include two value words, different practical meanings, two possible strategies and an unresolved limit. Explain what evidence supports the interpretation and what remains the person’s own choice.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

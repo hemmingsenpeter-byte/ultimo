@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L02",
+  "status": "draft",
+  "competency": "REL-102.L02",
+  "questions": [
+    {
+      "id": "REL-102.L02.Q1",
+      "competency": "REL-102.L02",
+      "prompt": "Why compare domains separately?",
+      "answer": "A decisive conflict cannot be averaged away by unrelated similarities.",
+      "points": 1,
+      "feedback": "Explain the real implication rather than tally matches."
+    },
+    {
+      "id": "REL-102.L02.Q2",
+      "competency": "REL-102.L02",
+      "prompt": "Is a daily call always a need?",
+      "answer": "It may be one strategy for a function; ask rather than presume.",
+      "points": 1,
+      "feedback": "The owner identifies what flexibility is available."
+    },
+    {
+      "id": "REL-102.L02.Q3",
+      "competency": "REL-102.L02",
+      "prompt": "Does “undecided” mean agreement?",
+      "answer": "No; keep it as an unknown that affects planning.",
+      "points": 1,
+      "feedback": "Do not fill a gap with hoped-for consent."
+    },
+    {
+      "id": "REL-102.L02.Q4",
+      "competency": "REL-102.L02",
+      "prompt": "Can respectful discussion reveal incompatibility?",
+      "answer": "Yes; communication can clarify a conflict that has no mutually wanted solution.",
+      "points": 1,
+      "feedback": "A non-fit is not a verdict on personal worth."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Compare two fictional proposals. A: separate hobbies plus one shared activity both want. B: one person abandons a major life intention to prevent the other leaving. Identify information needed and the difference between choice and pressure.\n\nFeedback: A may be feasible when the time and expectations are agreed. B needs careful scrutiny of free choice and consequences; no outsider can declare that a sacrifice proves love. If a condition is essential to one person and unacceptable to the other, record a non-fit. Draft one question that explores a practical implication without demanding a personal justification. For example, ask what a proposed living arrangement requires in ordinary weekly terms.",
+    "transfer": "Construct a dimension comparison for fictional adults with different work locations, care responsibilities and preferred contact formats. Include a workable difference, an unresolved question and a decisive condition if present. Defend two possible decisions and state what information would make either inappropriate.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

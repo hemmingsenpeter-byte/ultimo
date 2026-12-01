@@ -1,0 +1,46 @@
+{
+  "id": "REL-108",
+  "title": "Relationships through adversity",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "REL-105"
+  ],
+  "competencies": [
+    "REL-108.L01",
+    "REL-108.L02",
+    "REL-108.L03",
+    "REL-108.L04"
+  ],
+  "reading": [
+    "rel-ref-2",
+    "rel-ref-6",
+    "rel108-carers",
+    "rel108-care",
+    "rel108-rights"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Stress and caregiving",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Practical support",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Autonomy",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Specialist assistance",
+      "path": "L04.md"
+    }
+  ]
+}

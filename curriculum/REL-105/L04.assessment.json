@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L04",
+  "status": "draft",
+  "competency": "REL-105.L04",
+  "questions": [
+    {
+      "id": "REL-105.L04.Q1",
+      "competency": "REL-105.L04",
+      "prompt": "Must family violence include physical harm?",
+      "answer": "No; current NZ guidance includes emotional, psychological, financial, sexual and controlling harm.",
+      "points": 1,
+      "feedback": "Name conduct rather than wait for injury."
+    },
+    {
+      "id": "REL-105.L04.Q2",
+      "competency": "REL-105.L04",
+      "prompt": "Why can joint repair be unsuitable?",
+      "answer": "Fear or control can prevent free safe participation.",
+      "points": 1,
+      "feedback": "Do not make the affected person responsible for negotiating safety."
+    },
+    {
+      "id": "REL-105.L04.Q3",
+      "competency": "REL-105.L04",
+      "prompt": "Can this worksheet determine risk or legal guilt?",
+      "answer": "No; it recognises concerns and routes to appropriate expertise.",
+      "points": 1,
+      "feedback": "No diagnosis, investigation or individual safety plan."
+    },
+    {
+      "id": "REL-105.L04.Q4",
+      "competency": "REL-105.L04",
+      "prompt": "What is the priority in immediate danger?",
+      "answer": "Emergency assistance; current NZ guidance identifies 111.",
+      "points": 1,
+      "feedback": "Do not delay for an ordinary conversation or review."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Compare fictional recommendations: A, “Both must attend a private apology meeting”; B, “Identify the controlling acts and offer an appropriate independent support route”; C, “Diagnose the actor’s personality so the other knows what to do”. Explain which fits the concerning case and why.\n\nFeedback: B stays within recognition and referral. A assumes free participation and may create further pressure; C exceeds competence and does not establish safety. Add the immediate-danger branch and a clear confidentiality limit. A good response does not require a narrative, label or promise to report before giving information. Use only the fictional facts and mark unknowns honestly.",
+    "transfer": "Complete a fictional conflict simulation with an ordinary disagreement and a coercive-control variation. For each justify the suitable scope, a practical next step, the role boundary and an urgency-based route. Explain why symmetrical blame, compulsory reconciliation and personalised safety advice are inappropriate.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Two apology studies found variation in perceived effectiveness by components and competence/integrity trust violations.",
+      "source_ids": [
+        "rel-105-apologies"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-apologies",
+          "locator": "2016 publisher-deposited Abstract — study design and results",
+          "limitations": "Two trust-violation scenario studies; publisher-deposited abstract read via Crossref API, publisher full text blocked403. Findings concern perceived effectiveness, not guaranteed reconciliation; independent full-text appraisal pending."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "The moral-emotions review distinguishes self-focused shame and behaviour-focused guilt and discusses guilt-associated reparative tendencies.",
+      "source_ids": [
+        "rel-105-shame"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-105-shame",
+          "locator": "What’s the difference between shame and guilt?; Hiding versus amending",
+          "limitations": "2007 narrative review; relevant full-text sections read, not a systematic review or a diagnostic instrument."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

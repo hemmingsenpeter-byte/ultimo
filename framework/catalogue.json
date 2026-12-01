@@ -426,7 +426,7 @@
     "id": "REL-101",
     "faculty": "REL",
     "title": "Attraction and dating",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-101/syllabus.json",
     "year": 2
@@ -435,7 +435,7 @@
     "id": "REL-102",
     "faculty": "REL",
     "title": "Attachment and compatibility",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-102/syllabus.json",
     "year": 2
@@ -444,7 +444,7 @@
     "id": "REL-103",
     "faculty": "REL",
     "title": "Intimacy and consent",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-103/syllabus.json",
     "year": 1
@@ -453,7 +453,7 @@
     "id": "REL-104",
     "faculty": "REL",
     "title": "Shared values",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-104/syllabus.json",
     "year": 2
@@ -462,7 +462,7 @@
     "id": "REL-105",
     "faculty": "REL",
     "title": "Conflict repair",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-105/syllabus.json",
     "year": 2
@@ -471,7 +471,7 @@
     "id": "REL-106",
     "faculty": "REL",
     "title": "Long-term partnership",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-106/syllabus.json",
     "year": 3
@@ -480,7 +480,7 @@
     "id": "REL-107",
     "faculty": "REL",
     "title": "Parenting",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-107/syllabus.json",
     "year": 4
@@ -489,7 +489,7 @@
     "id": "REL-108",
     "faculty": "REL",
     "title": "Relationships through adversity",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/REL-108/syllabus.json",
     "year": 4

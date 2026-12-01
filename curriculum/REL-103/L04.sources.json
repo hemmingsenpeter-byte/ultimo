@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Safe to talk describes trained specialist contact, referral, medical/forensic information and privacy terms including an immediate-safety exception.",
+      "source_ids": [
+        "rel-103-safetotalk"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-103-safetotalk",
+          "locator": "Safe to talk can help with; Trained specialists 24/7; Free, Confidential, Non-judgemental",
+          "limitations": "Current NZ specialist sexual-harm service homepage read 2026-12-01. Public contact/referral and confidentiality information, not a guarantee of service availability, legal advice or individual safety planning."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Oranga Tamariki says anyone worried about a child can contact it or Police, including when unsure; immediate danger requires111.",
+      "source_ids": [
+        "rel-103-safeguard"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-103-safeguard",
+          "locator": "Worried about a child? Tell us; Not sure? Call us; POLICE ON 111",
+          "limitations": "Official NZ concern-reporting page checked 2026-12-01; literacy and referral only, not an investigation protocol."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

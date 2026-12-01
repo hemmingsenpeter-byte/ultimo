@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L02",
+  "status": "draft",
+  "competency": "REL-103.L02",
+  "questions": [
+    {
+      "id": "REL-103.L02.Q1",
+      "competency": "REL-103.L02",
+      "prompt": "How does ambiguity differ from pressure?",
+      "answer": "Ambiguity concerns uncertain meaning; pressure constrains choice.",
+      "points": 1,
+      "feedback": "Both can occur, and neither justifies assuming consent."
+    },
+    {
+      "id": "REL-103.L02.Q2",
+      "competency": "REL-103.L02",
+      "prompt": "Can “only if you want” neutralise a threat?",
+      "answer": "No; consequences and dependency still matter.",
+      "points": 1,
+      "feedback": "Analyse the roster or housing condition itself."
+    },
+    {
+      "id": "REL-103.L02.Q3",
+      "competency": "REL-103.L02",
+      "prompt": "Is repeated questioning after no clarification?",
+      "answer": "It can become pressure; a clear refusal already closes the optional request.",
+      "points": 1,
+      "feedback": "Do not design a persistence sequence."
+    },
+    {
+      "id": "REL-103.L02.Q4",
+      "competency": "REL-103.L02",
+      "prompt": "Who must prove a particular emotional reaction?",
+      "answer": "No learner or affected person must perform a reaction to access information or respect.",
+      "points": 1,
+      "feedback": "Avoid blaming someone for freezing or not resisting."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Analyse three fictional messages: A, “Maybe another time”; B, “If you cared, you would”; C, “You can keep your room only if you agree”. Identify ambiguity, emotional pressure or material coercion and select a response.\n\nFeedback: A provides no present agreement; allow it to remain unaccepted. B uses a care test to pressure, and C links an essential resource to compliance. B and C cannot be repaired merely by adding a question mark. The affected person need not argue or justify refusal; identify an appropriate support route rather than a required confrontation. If the case includes immediate danger, emergency assistance replaces a routine review. State the scope limit: this analysis recognises concerns without deciding a legal charge.",
+    "transfer": "Create a fictional comparison table for an ambiguous adult-peer exchange and an authority-dependent exchange. Include facts, uncertainties, freedom/capacity concerns, the appropriate non-proceeding action and a support boundary. Explain why smiling, silence or a reluctant yes cannot settle the analysis.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

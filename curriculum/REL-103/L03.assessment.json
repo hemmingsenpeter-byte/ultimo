@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L03",
+  "status": "draft",
+  "competency": "REL-103.L03",
+  "questions": [
+    {
+      "id": "REL-103.L03.Q1",
+      "competency": "REL-103.L03",
+      "prompt": "Is a stated preference standing consent?",
+      "answer": "No; current specific agreement remains necessary.",
+      "points": 1,
+      "feedback": "Information about liking something is not permission today."
+    },
+    {
+      "id": "REL-103.L03.Q2",
+      "competency": "REL-103.L03",
+      "prompt": "Must trust involve intimate disclosure?",
+      "answer": "No; privacy and freely chosen scope are compatible with honesty.",
+      "points": 1,
+      "feedback": "Ask only relevant questions without demanding a history."
+    },
+    {
+      "id": "REL-103.L03.Q3",
+      "competency": "REL-103.L03",
+      "prompt": "What should an unknown medical answer prompt?",
+      "answer": "Acknowledgement of uncertainty and an appropriate qualified information/care route.",
+      "points": 1,
+      "feedback": "Do not improvise a prescription."
+    },
+    {
+      "id": "REL-103.L03.Q4",
+      "competency": "REL-103.L03",
+      "prompt": "Can a bodily boundary be averaged into compromise?",
+      "answer": "No; refusal can mean that activity does not occur.",
+      "points": 1,
+      "feedback": "Compatibility planning must preserve autonomy."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Draft a short fictional discussion from these facts: one adult prefers written communication, neither wants a public relationship announcement yet, and one has a health question outside the other’s knowledge. Include a checking question, a limit and an appropriate next step.\n\nFeedback: ask whether a written exchange is wanted, clarify which information would count as an announcement and agree not to share without checking. Say the health question is unknown and identify qualified care/information rather than guess. Include “we can leave this undecided” as a legitimate outcome. Do not ask for reasons for a private limit or make the conversation a test of honesty. Revise after one person changes their mind about the announcement.",
+    "transfer": "Write a fictional preference discussion with one correction, an undecided topic, an accepted limit and a qualified-health-information question. Annotate which statements are preferences, questions or current agreements. Add a later scenario showing how a changed mind overrides an earlier general preference.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

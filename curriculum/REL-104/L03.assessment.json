@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L03",
+  "status": "draft",
+  "competency": "REL-104.L03",
+  "questions": [
+    {
+      "id": "REL-104.L03.Q1",
+      "competency": "REL-104.L03",
+      "prompt": "What distinguishes an option from an agreement?",
+      "answer": "An option is proposed; an agreement has actually been freely accepted within a stated scope.",
+      "points": 1,
+      "feedback": "Record tentative plans honestly."
+    },
+    {
+      "id": "REL-104.L03.Q2",
+      "competency": "REL-104.L03",
+      "prompt": "Why include postponement or separate participation?",
+      "answer": "The available joint plans may not meet essential conditions.",
+      "points": 1,
+      "feedback": "No agreement is better than invented consent."
+    },
+    {
+      "id": "REL-104.L03.Q3",
+      "competency": "REL-104.L03",
+      "prompt": "Can safety be traded for several benefits?",
+      "answer": "No; a violating option should be screened out.",
+      "points": 1,
+      "feedback": "Do not average away a critical constraint."
+    },
+    {
+      "id": "REL-104.L03.Q4",
+      "competency": "REL-104.L03",
+      "prompt": "Does “trial” guarantee reversibility?",
+      "answer": "No; examine actual consequences and resources.",
+      "points": 1,
+      "feedback": "A temporary label does not undo an irreversible act."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Evaluate three fictional options for a shared visit: A meets timing but uses unverified access; B meets access but assumes a relative will provide transport; C is a later visit with confirmed transport and both adults’ acceptance. What must happen before deciding?\n\nFeedback: A needs actual verification, not optimism. B needs the relative’s free agreement and realistic capacity. C is currently better supported if no essential timing duty is missed. It remains revisable; a confirmed booking does not override a changed consent boundary. Add a fourth option and identify one reason it could be preferable. Explain why simply choosing the cheapest or most popular option would omit relevant criteria.",
+    "transfer": "Produce a fictional options matrix for a shared cultural/community event. Include three distinct options, essential constraints, third-party permissions, access verification and explicit acceptance or non-agreement. State what is reversible and when specialist/local guidance is necessary.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

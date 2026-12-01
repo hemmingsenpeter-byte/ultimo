@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Paraphrasing and clarification can check a speaker’s intended meaning and incorporate corrections.",
+      "source_ids": [
+        "rel-104-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-listen",
+          "locator": "Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Problem analysis and option evaluation consider obstacles, negative effects, resources and implementation.",
+      "source_ids": [
+        "rel-104-decisions"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-104-decisions",
+          "locator": "Step 2: Analyze the Problem; Step 4: Evaluate Solutions",
+          "limitations": "Textbook decision processes; local authority, rights and feasibility constrain possible choices."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

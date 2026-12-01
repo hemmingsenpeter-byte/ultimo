@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L04",
+  "status": "draft",
+  "competency": "REL-102.L04",
+  "questions": [
+    {
+      "id": "REL-102.L04.Q1",
+      "competency": "REL-102.L04",
+      "prompt": "Does calling a demand a boundary make it legitimate?",
+      "answer": "No; evaluate scope, authority, consequences and effect on choice.",
+      "points": 1,
+      "feedback": "Labels do not override autonomy."
+    },
+    {
+      "id": "REL-102.L04.Q2",
+      "competency": "REL-102.L04",
+      "prompt": "Does a boundary erase a care duty?",
+      "answer": "No; a legitimate responsibility needs an appropriate handover or support route.",
+      "points": 1,
+      "feedback": "Confirm coverage rather than merely announcing a limit."
+    },
+    {
+      "id": "REL-102.L04.Q3",
+      "competency": "REL-102.L04",
+      "prompt": "What is a coercive consequence?",
+      "answer": "One that uses threats, isolation or harmful control to undermine choice.",
+      "points": 1,
+      "feedback": "A self-directed sentence can still be coercive."
+    },
+    {
+      "id": "REL-102.L04.Q4",
+      "competency": "REL-102.L04",
+      "prompt": "When is joint negotiation unsuitable?",
+      "answer": "When fear, threats or control make free participation unsafe.",
+      "points": 1,
+      "feedback": "Recognition and specialist support replace the classroom dialogue."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Classify and revise three fictional statements: A, “I can talk tomorrow, not during this shift”; B, “Prove loyalty by sharing every password”; C, “I cannot complete the agreed care handover, so I will arrange authorised cover”. Assess limit, duty and effect.\n\nFeedback: A can be a feasible availability boundary if urgent duties have another route. B demands intrusive control; the loyalty claim does not justify it. C recognises that a limit does not erase a responsibility and needs a real, confirmed handover. Do not treat proposing cover as completing it. For each identify an unknown that could change the decision, such as who actually has authority or whether anyone fears retaliation.",
+    "transfer": "Complete a fictional compatibility conversation ending with one agreed limit and one unresolved condition. Include a contrasting coercive statement, an essential-duty exception and a choice to stop the conversation. Explain what needs qualified/local review and why a boundary cannot guarantee another person’s behaviour.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

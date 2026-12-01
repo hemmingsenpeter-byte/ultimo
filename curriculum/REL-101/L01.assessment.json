@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-101.L01",
+  "status": "draft",
+  "competency": "REL-101.L01",
+  "questions": [
+    {
+      "id": "REL-101.L01.Q1",
+      "competency": "REL-101.L01",
+      "prompt": "Does attraction establish reciprocal interest?",
+      "answer": "No; it establishes only the reporting person's experience.",
+      "points": 1,
+      "feedback": "Name the independent evidence and choice still missing."
+    },
+    {
+      "id": "REL-101.L01.Q2",
+      "competency": "REL-101.L01",
+      "prompt": "Does agreeing to one date settle later participation?",
+      "answer": "No; an agreement is specific and can change.",
+      "points": 1,
+      "feedback": "Past agreement does not transfer control over later choices."
+    },
+    {
+      "id": "REL-101.L01.Q3",
+      "competency": "REL-101.L01",
+      "prompt": "Why consider a service role?",
+      "answer": "Role obligations may explain friendliness and make refusal difficult.",
+      "points": 1,
+      "feedback": "Assess the context rather than decoding a smile."
+    },
+    {
+      "id": "REL-101.L01.Q4",
+      "competency": "REL-101.L01",
+      "prompt": "What counts as success in this task?",
+      "answer": "Evidence-based reasoning that respects independent choice and context.",
+      "points": 1,
+      "feedback": "A date, reply or relationship is not an assessment criterion."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "For a fictional case, label each statement: A, “I would like to know them better”; B, “They remembered the group topic”; C, “Therefore they must date me”; D, “We agreed to coffee on Saturday”. Identify whose choice is involved and an uncertainty. Attempt before reading the feedback.\n\nWorked feedback: A reports the speaker's interest. B is an observation compatible with several motives. C makes an unjustified entitlement claim. D supports that specific planned meeting, not future romance or intimacy. If Saturday is cancelled, acknowledge the changed arrangement; do not treat a previous yes as a debt. A sound answer preserves the difference even when the characters feel disappointed.",
+    "transfer": "Create a two-column analysis of two new fictional adult interactions: one between ordinary peers and one involving authority or dependency. For each give two possible explanations for a cue, the choices available and a justified action or non-action. Show why the same invitation wording can have different effects in the two contexts.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

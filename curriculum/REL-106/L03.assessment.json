@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L03",
+  "status": "draft",
+  "competency": "REL-106.L03",
+  "questions": [
+    {
+      "id": "REL-106.L03.Q1",
+      "competency": "REL-106.L03",
+      "prompt": "Is renegotiation a unilateral announcement?",
+      "answer": "No; a shared change needs explicit understanding and actual acceptance, with duties handled appropriately.",
+      "points": 1,
+      "feedback": "Do not assume the other person absorbs the gap."
+    },
+    {
+      "id": "REL-106.L03.Q2",
+      "competency": "REL-106.L03",
+      "prompt": "What makes a handover complete?",
+      "answer": "Confirmed appropriate ownership, information, authority and backup where needed.",
+      "points": 1,
+      "feedback": "A proposal is not confirmed care coverage."
+    },
+    {
+      "id": "REL-106.L03.Q3",
+      "competency": "REL-106.L03",
+      "prompt": "Why include invisible steps?",
+      "answer": "Otherwise management can remain with the previous owner despite a nominal transfer.",
+      "points": 1,
+      "feedback": "Map noticing and checking as well as doing."
+    },
+    {
+      "id": "REL-106.L03.Q4",
+      "competency": "REL-106.L03",
+      "prompt": "What changes if there is fear?",
+      "answer": "Ordinary joint negotiation may be unsafe and needs an appropriate independent support route.",
+      "points": 1,
+      "feedback": "Better wording cannot guarantee free choice."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Renegotiate a fictional meal task after one adult’s hours change. The original “cook Tuesdays” also relied on another person planning and shopping. Identify the full task, two options and necessary information.\n\nFeedback: map noticing, planning, obtaining ingredients, preparing and checking. Options may shift the day or transfer the whole agreed task with access to the shared process; do not automatically appoint the other adult as manager. Confirm relevant dietary/access information at a proportionate level and a feasible backup. Do not prescribe actual diet or medical care. State what remains unagreed and when it will be checked. Add a different essential-care case to explain why some duties cannot simply pause.",
+    "transfer": "Produce a fictional renegotiation memo after two changes, such as a new shift and a transport barrier. Include an old commitment, continuing duty, three alternatives, an accepted whole-task handover, an unresolved point and a review trigger. Explain how the process changes if one person fears retaliation.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

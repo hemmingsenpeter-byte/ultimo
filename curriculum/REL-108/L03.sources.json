@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "HDC Code Rights 3, 5, 6 and 7 concern independence, communication, information and informed choice/consent, including a presumption of competence.",
+      "source_ids": [
+        "rel108-rights"
+      ],
+      "locators": [
+        {
+          "source_id": "rel108-rights",
+          "locator": "Code of Health and Disability Services Consumers’ Rights: Rights 1–7, 8 and 10",
+          "limitations": "NZ health/disability service rights; not a statement that every informal family interaction is governed by the Code."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "WHO’s overview frames support around respect for dignity, culture and abilities rather than taking over by default.",
+      "source_ids": [
+        "rel108-care"
+      ],
+      "locators": [
+        {
+          "source_id": "rel108-care",
+          "locator": "Psychological first aid: Guide for field workers, publication page Overview",
+          "limitations": "Only publication overview read, not full 62-page manual or training; used for humane practical support and dignity/culture/abilities principles only."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

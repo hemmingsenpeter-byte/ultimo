@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L04",
+  "status": "draft",
+  "competency": "REL-106.L04",
+  "questions": [
+    {
+      "id": "REL-106.L04.Q1",
+      "competency": "REL-106.L04",
+      "prompt": "Why are completed-task counts insufficient?",
+      "answer": "They can omit planning, reminding, adapting and different constraints.",
+      "points": 1,
+      "feedback": "Ask about the whole responsibility."
+    },
+    {
+      "id": "REL-106.L04.Q2",
+      "competency": "REL-106.L04",
+      "prompt": "Does an external cancellation prove a breach?",
+      "answer": "No; verify duties and what each actor controlled.",
+      "points": 1,
+      "feedback": "Separate outcome from responsibility."
+    },
+    {
+      "id": "REL-106.L04.Q3",
+      "competency": "REL-106.L04",
+      "prompt": "Must a changed consent wait for review day?",
+      "answer": "No; current choice applies immediately.",
+      "points": 1,
+      "feedback": "The calendar is not standing permission."
+    },
+    {
+      "id": "REL-106.L04.Q4",
+      "competency": "REL-106.L04",
+      "prompt": "What is outside this assessment?",
+      "answer": "Relationship worth, affection, health, intimacy outcomes and private surveillance.",
+      "points": 1,
+      "feedback": "Use fictional task evidence and appropriate qualified routes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Review a fictional fortnight: both adults completed agreed cleaning; one handled all reminders; a shared outing was cancelled by the venue; and a new access need arose. Separate completion, hidden burden, external change and new condition. Propose a bounded revision.\n\nFeedback: acknowledge completed work, clarify whether reminders were part of anyone’s agreed role and avoid blaming a partner for the venue cancellation. Verify the new access requirement and alter the relevant plan. A revision could assign a whole task and simplify an optional activity, with a check after a suitable interval. Do not infer love or motives from the log. State what information is unnecessary and what needs qualified advice.",
+    "transfer": "Complete a fictional household partnership plan with a whole-task map, two connection options, a renegotiation and a later shared review. Include one factual correction, changed capacity, an essential-duty backup, a current refusal and an observable next check. Explain why no score or task log awards relationship competence.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

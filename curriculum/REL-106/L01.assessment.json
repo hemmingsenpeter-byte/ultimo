@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-106.L01",
+  "status": "draft",
+  "competency": "REL-106.L01",
+  "questions": [
+    {
+      "id": "REL-106.L01.Q1",
+      "competency": "REL-106.L01",
+      "prompt": "How does task ownership differ from execution?",
+      "answer": "Ownership includes noticing, planning and following through, while execution may cover one step.",
+      "points": 1,
+      "feedback": "Identify where coordination actually sits."
+    },
+    {
+      "id": "REL-106.L01.Q2",
+      "competency": "REL-106.L01",
+      "prompt": "Does fairness always mean equal counts?",
+      "answer": "No; duties, burden, capacity, access and free agreement matter.",
+      "points": 1,
+      "feedback": "Do not use disability or paid income as a worth score."
+    },
+    {
+      "id": "REL-106.L01.Q3",
+      "competency": "REL-106.L01",
+      "prompt": "Can gender determine who should coordinate?",
+      "answer": "No; group findings cannot authorise a role assignment to an individual.",
+      "points": 1,
+      "feedback": "Use actual agreement and capacity."
+    },
+    {
+      "id": "REL-106.L01.Q4",
+      "competency": "REL-106.L01",
+      "prompt": "What should a useful map avoid?",
+      "answer": "Surveillance, hidden delegation and a score of the relationship.",
+      "points": 1,
+      "feedback": "Keep evidence fictional and task-specific."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Map the fictional task “arrange a household repair”: one person notices the issue, another makes the authorised booking, someone waits for the worker and another checks completion. Identify missing information and one unagreed assumption.\n\nFeedback: clarify who has authority over the property, who communicates availability, how access is arranged and who checks the outcome. Do not assume the person at home is available or can authorise a repair. A named owner may coordinate the whole task while others freely accept defined steps. Add a backup for an essential service and a review if the time burden changes. No learner should carry out a repair as part of this exercise.",
+    "transfer": "Create a fictional whole-task map for two household responsibilities with different timing demands. Show visible and invisible steps, decision authority, a capacity/access constraint, agreed backup and an explicit rest consideration. Explain why counting completed chores alone is insufficient and why a research measure is not being administered.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

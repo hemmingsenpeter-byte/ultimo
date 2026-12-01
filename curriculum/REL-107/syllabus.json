@@ -4,7 +4,7 @@
   "title": "Parenting",
   "faculty": "REL",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,12 @@
   ],
   "reading": [
     "rel-ref-5",
-    "bio-ref-8"
+    "bio-ref-8",
+    "rel-107-nzdevelopment",
+    "rel-107-development",
+    "rel-107-responsive",
+    "rel-107-parenting",
+    "rel-107-safeguard"
   ],
   "competencies": [
     "REL-107.L01",
@@ -39,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "rel-ref-5",
-        "bio-ref-8"
+        "bio-ref-8",
+        "rel-107-nzdevelopment",
+        "rel-107-development"
       ],
       "teaching_focus": "Child development",
       "worked_example_brief": "Use a realistic fictional case involving child development; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to fictional caregiving plan.",
       "knowledge_check": "Explain child development from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of child development; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +67,16 @@
       ],
       "reading": [
         "rel-ref-5",
-        "bio-ref-8"
+        "bio-ref-8",
+        "rel-107-responsive",
+        "rel-107-nzdevelopment"
       ],
       "teaching_focus": "Responsive care",
       "worked_example_brief": "Use a realistic fictional case involving responsive care; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to fictional caregiving plan.",
       "knowledge_check": "Explain responsive care from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of responsive care; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,16 @@
       ],
       "reading": [
         "rel-ref-5",
-        "bio-ref-8"
+        "bio-ref-8",
+        "rel-107-parenting",
+        "rel-107-safeguard"
       ],
       "teaching_focus": "Nonviolent boundaries",
       "worked_example_brief": "Use a realistic fictional case involving nonviolent boundaries; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to fictional caregiving plan.",
       "knowledge_check": "Explain nonviolent boundaries from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of nonviolent boundaries; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +113,16 @@
       ],
       "reading": [
         "rel-ref-5",
-        "bio-ref-8"
+        "bio-ref-8",
+        "rel-107-safeguard",
+        "rel-107-nzdevelopment"
       ],
       "teaching_focus": "Safeguarding",
       "worked_example_brief": "Use a realistic fictional case involving safeguarding; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to fictional caregiving plan.",
       "knowledge_check": "Explain safeguarding from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of safeguarding; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

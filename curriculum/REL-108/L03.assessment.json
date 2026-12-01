@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-108.L03",
+  "status": "draft",
+  "competency": "REL-108.L03",
+  "questions": [
+    {
+      "id": "REL-108.L03.Q1",
+      "competency": "REL-108.L03",
+      "prompt": "Does needing assistance remove autonomy?",
+      "answer": "No. Support can enable choice, and task dependence does not establish general incapacity.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Support can enable choice, and task dependence does not establish general incapacity. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L03.Q2",
+      "competency": "REL-108.L03",
+      "prompt": "What does the HDC Code require about communication?",
+      "answer": "Health/disability services should communicate effectively in a form, language and manner the consumer can understand, with its stated qualifications.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Health/disability services should communicate effectively in a form, language and manner the consumer can understand, with its stated qualifications. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L03.Q3",
+      "competency": "REL-108.L03",
+      "prompt": "Can disagreement prove incapacity?",
+      "answer": "No. A different choice is not itself a competence assessment.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. A different choice is not itself a competence assessment. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "REL-108.L03.Q4",
+      "competency": "REL-108.L03",
+      "prompt": "Who resolves genuine capacity/authority questions?",
+      "answer": "Appropriately qualified professionals using applicable law and the person’s circumstances.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Appropriately qualified professionals using applicable law and the person’s circumstances. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional relative says “they use a wheelchair, so I should consent for them”. Identify the faulty inference and an appropriate next step. Observable feedback: Mobility support needs do not establish inability to make informed choices. Ask the person's communication and support preferences; health-service consent or capacity questions belong with qualified providers and applicable law, not an assumption based on disability.",
+    "transfer": "Write a fictional supported-choice conversation with two options, accessible information, explicit sharing permission and a refusal respected. Add a separate note identifying a legal/clinical question that the conversation cannot resolve.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

@@ -6112,5 +6112,473 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant text read on 2026-12-01. Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "rel-101-disclosure",
+    "title": "6.4 Self-Disclosure and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.04%3A_Self-Disclosure_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-101-nzconsent",
+    "title": "Positive relationships and consent",
+    "authors": [
+      "University of Auckland"
+    ],
+    "type": "resource",
+    "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/equity-diversity-inclusion/safe-inclusive-equitable-university/family-relationship-violence-abuse/positive-relationships.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-101-nzviolence",
+    "title": "Understand family violence",
+    "authors": [
+      "New Zealand Ministry of Justice"
+    ],
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-101-romantic",
+    "title": "7.4 Romantic Relationships",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/07%3A_Communication_in_Relationships/7.04%3A_Romantic_Relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Descriptive textbook research; broad categories and historical assumptions need inclusive subject review. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-attachment",
+    "title": "Attachment Through the Life Course",
+    "authors": [
+      "R. Chris Fraley"
+    ],
+    "type": "resource",
+    "url": "https://nobaproject.com/modules/attachment-through-the-life-course",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Noba research overview; attachment measurements differ by age and method; associations are not destiny. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-conflict",
+    "title": "6.2 Conflict and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.02%3A_Conflict_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-disclosure",
+    "title": "6.4 Self-Disclosure and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.04%3A_Self-Disclosure_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-nzconsent",
+    "title": "Positive relationships and consent",
+    "authors": [
+      "University of Auckland"
+    ],
+    "type": "resource",
+    "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/equity-diversity-inclusion/safe-inclusive-equitable-university/family-relationship-violence-abuse/positive-relationships.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-nzsafety",
+    "title": "Is your partner making you feel unsafe?",
+    "authors": [
+      "Are You OK"
+    ],
+    "type": "resource",
+    "url": "https://www.areyouok.org.nz/understanding-unsafe-relationships/is-your-partner-making-you-feel-unsafe/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ government-supported public safety guidance checked 2026-12-01; no personalised safety plan or confrontation exercise. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-nzviolence",
+    "title": "Understand family violence",
+    "authors": [
+      "New Zealand Ministry of Justice"
+    ],
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-102-romantic",
+    "title": "7.4 Romantic Relationships",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/07%3A_Communication_in_Relationships/7.04%3A_Romantic_Relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Descriptive textbook research; broad categories and historical assumptions need inclusive subject review. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-103-disclosure",
+    "title": "6.4 Self-Disclosure and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.04%3A_Self-Disclosure_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-103-nzconsent",
+    "title": "Positive relationships and consent",
+    "authors": [
+      "University of Auckland"
+    ],
+    "type": "resource",
+    "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/equity-diversity-inclusion/safe-inclusive-equitable-university/family-relationship-violence-abuse/positive-relationships.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-103-nzviolence",
+    "title": "Understand family violence",
+    "authors": [
+      "New Zealand Ministry of Justice"
+    ],
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-103-safeguard",
+    "title": "Worried about a child? Tell us",
+    "authors": [
+      "Oranga Tamariki — Ministry for Children"
+    ],
+    "type": "resource",
+    "url": "https://www.orangatamariki.govt.nz/worried-about-a-child-tell-us/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Official NZ concern-reporting page checked 2026-12-01; literacy and referral only, not an investigation protocol. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-103-safetotalk",
+    "title": "Sexual Harm. Do you want to talk?",
+    "authors": [
+      "Safe to talk — Kōrero mai, ka ora"
+    ],
+    "type": "resource",
+    "url": "https://safetotalk.nz/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Current NZ specialist sexual-harm service homepage read 2026-12-01. Public contact/referral and confidentiality information, not a guarantee of service availability, legal advice or individual safety planning. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-104-decisions",
+    "title": "14.3 Problem Solving and Decision Making in Groups",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/14%3A_Leadership_Roles_and_Problem_Solving_in_Groups/14.03%3A_Problem_Solving_and_Decision_Making_in_Groups",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Textbook decision processes; local authority, rights and feasibility constrain possible choices. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-104-listen",
+    "title": "5.3 Improving Listening Competence",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-104-nzconsent",
+    "title": "Positive relationships and consent",
+    "authors": [
+      "University of Auckland"
+    ],
+    "type": "resource",
+    "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/equity-diversity-inclusion/safe-inclusive-equitable-university/family-relationship-violence-abuse/positive-relationships.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-104-romantic",
+    "title": "7.4 Romantic Relationships",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/07%3A_Communication_in_Relationships/7.04%3A_Romantic_Relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Descriptive textbook research; broad categories and historical assumptions need inclusive subject review. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-105-apologies",
+    "title": "An Exploration of the Structure of Effective Apologies",
+    "authors": "Lewicki, Polin and Lount",
+    "type": "resource",
+    "url": "https://doi.org/10.1111/ncmr.12073",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Two trust-violation scenario studies; publisher-deposited abstract read via Crossref API, publisher full text blocked403. Findings concern perceived effectiveness, not guaranteed reconciliation; independent full-text appraisal pending. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-105-conflict",
+    "title": "6.2 Conflict and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.02%3A_Conflict_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-105-nzconsent",
+    "title": "Positive relationships and consent",
+    "authors": [
+      "University of Auckland"
+    ],
+    "type": "resource",
+    "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/equity-diversity-inclusion/safe-inclusive-equitable-university/family-relationship-violence-abuse/positive-relationships.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-105-nzsafety",
+    "title": "Is your partner making you feel unsafe?",
+    "authors": [
+      "Are You OK"
+    ],
+    "type": "resource",
+    "url": "https://www.areyouok.org.nz/understanding-unsafe-relationships/is-your-partner-making-you-feel-unsafe/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ government-supported public safety guidance checked 2026-12-01; no personalised safety plan or confrontation exercise. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-105-nzviolence",
+    "title": "Understand family violence",
+    "authors": [
+      "New Zealand Ministry of Justice"
+    ],
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Current official NZ public guidance checked 2026-12-01; educational recognition and referral, not individual legal advice. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-105-shame",
+    "title": "Moral Emotions and Moral Behavior",
+    "authors": [
+      "June Price Tangney",
+      "Jeff Stuewig",
+      "Debra J. Mashek"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. 2007 narrative review; relevant full-text sections read, not a systematic review or a diagnostic instrument. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-106-conflict",
+    "title": "6.2 Conflict and Interpersonal Communication",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.02%3A_Conflict_and_Interpersonal_Communication",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Ordinary conflict concepts; mutual negotiation is inappropriate where coercion or fear prevents free participation. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-106-labour",
+    "title": "Who’s Remembering to Buy the Eggs? The Meaning, Measurement, and Implications of Invisible Family Load",
+    "authors": [
+      "Julie Holliday Wayne",
+      "Maura J. Mills",
+      "Yi-Ren Wang",
+      "Russell A. Matthews",
+      "Marilyn V. Whitman"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10228438/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Research on invisible family load; measurement and populations limit generalisation; original household audit is not a validated scale. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-106-listen",
+    "title": "5.3 Improving Listening Competence",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-106-nzconsent",
+    "title": "Positive relationships and consent",
+    "authors": [
+      "University of Auckland"
+    ],
+    "type": "resource",
+    "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/equity-diversity-inclusion/safe-inclusive-equitable-university/family-relationship-violence-abuse/positive-relationships.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-106-romantic",
+    "title": "7.4 Romantic Relationships",
+    "authors": [
+      "Communication in the Real World / LibreTexts"
+    ],
+    "type": "resource",
+    "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/07%3A_Communication_in_Relationships/7.04%3A_Romantic_Relationships",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Descriptive textbook research; broad categories and historical assumptions need inclusive subject review. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-107-development",
+    "title": "9.2 Lifespan Theories — Psychology 2e",
+    "authors": [
+      "Rose M. Spielman",
+      "William J. Jenkins",
+      "Marilyn D. Lovett"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Introductory comparison of developmental theories; stages are models, not a child diagnostic checklist. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-107-nzdevelopment",
+    "title": "Concerned About Your Child’s Development?",
+    "authors": [
+      "KidsHealth New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.kidshealth.org.nz/child-development-concerns/concerned-about-your-childs-development",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. NZ public developmental concern and support guidance; developmental assessment requires a qualified professional. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-107-parenting",
+    "title": "How to discipline your child the smart and healthy way",
+    "authors": [
+      "UNICEF Parenting"
+    ],
+    "type": "resource",
+    "url": "https://www.unicef.org/parenting/child-care/how-discipline-your-child-smart-and-healthy-way",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Expert public parenting guidance; no individual child assessment or universal behavioural guarantee. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-107-responsive",
+    "title": "Playtime, anytime!",
+    "authors": [
+      "UNICEF Parenting"
+    ],
+    "type": "resource",
+    "url": "https://www.unicef.org/parenting/child-care/playtime-anytime",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Public educational guidance on responsive back-and-forth interaction; examples need developmental and disability adaptation. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel-107-safeguard",
+    "title": "Worried about a child? Tell us",
+    "authors": [
+      "Oranga Tamariki — Ministry for Children"
+    ],
+    "type": "resource",
+    "url": "https://www.orangatamariki.govt.nz/worried-about-a-child-tell-us/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Author read relevant named sections on 2026-12-01. Official NZ concern-reporting page checked 2026-12-01; literacy and referral only, not an investigation protocol. Independent review pending; original lessons do not reproduce the source text."
+  },
+  {
+    "id": "rel108-care",
+    "title": "Psychological first aid: Guide for field workers",
+    "authors": "World Health Organization; War Trauma Foundation; World Vision International",
+    "type": "resource",
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Psychological first aid: Guide for field workers, publication page Overview. Only publication overview read, not full 62-page manual or training; used for humane practical support and dignity/culture/abilities principles only. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "rel108-carers",
+    "title": "Information for Carers - Ministry of Social Development",
+    "authors": "Ministry of Social Development New Zealand",
+    "type": "resource",
+    "url": "https://www.msd.govt.nz/what-we-can-do/community/carers/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Information for Carers: A Guide for Carers — He Aratohu mā ngā Kaitiaki, listed support topics. Directory/guide description read; no benefit eligibility, amounts or clinical care instructions inferred. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "rel108-rights",
+    "title": "Code of Health and Disability Services Consumers' Rights — Health & Disability Commissioner",
+    "authors": "Health and Disability Commissioner New Zealand",
+    "type": "resource",
+    "url": "https://www.hdc.org.nz/your-rights/about-the-code/code-of-health-and-disability-services-consumers-rights/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Code of Health and Disability Services Consumers’ Rights: Rights 1–7, 8 and 10. NZ health/disability service rights; not a statement that every informal family interaction is governed by the Code. Independent claim-level, subject and learner review pending."
   }
 ]

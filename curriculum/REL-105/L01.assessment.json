@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-105.L01",
+  "status": "draft",
+  "competency": "REL-105.L01",
+  "questions": [
+    {
+      "id": "REL-105.L01.Q1",
+      "competency": "REL-105.L01",
+      "prompt": "What does an escalation trace establish?",
+      "answer": "The described sequence and possible decision points, not hidden motives or equal blame.",
+      "points": 1,
+      "feedback": "Attach responsibility to actions and actual evidence."
+    },
+    {
+      "id": "REL-105.L01.Q2",
+      "competency": "REL-105.L01",
+      "prompt": "How does a substantive issue differ from process?",
+      "answer": "One concerns the practical problem; the other concerns how the interaction is conducted.",
+      "points": 1,
+      "feedback": "Calm wording alone does not complete an overdue duty."
+    },
+    {
+      "id": "REL-105.L01.Q3",
+      "competency": "REL-105.L01",
+      "prompt": "Is a pause always avoidance?",
+      "answer": "No; it may be a useful agreed option, but duties and follow-through still matter.",
+      "points": 1,
+      "feedback": "Do not require continued unsafe contact."
+    },
+    {
+      "id": "REL-105.L01.Q4",
+      "competency": "REL-105.L01",
+      "prompt": "When should mutual dialogue stop?",
+      "answer": "When fear, threats or coercion make free safe participation unavailable.",
+      "points": 1,
+      "feedback": "Use an appropriate support route instead of a better script."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Annotate the fictional sequence: “You missed the pickup”; “I had no confirmed time”; “You are always selfish”; “Then I will never help again”. Identify the original practical issue, unsupported generalisation and two safer ordinary-context alternatives.\n\nFeedback: first verify the pickup duty and timing rather than assume either account is complete. The character verdict and indefinite retaliation broaden the conflict. In a safe case, check the actual arrangement and confirm immediate cover if a dependent person is affected. Later discuss a feasible communication process. If a threat appears, stop the mutual-dialogue exercise. A strong answer preserves accountability for a confirmed breach while avoiding global blame.",
+    "transfer": "Create a fictional six-turn interaction trace about an ordinary shared task, with two decision points, a factual correction and an agreed pause or alternative. Add a contrasting threat variation and explain why the appropriate route changes. Do not use actual messages or personal conflict.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

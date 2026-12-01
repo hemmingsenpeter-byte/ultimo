@@ -1,0 +1,46 @@
+{
+  "id": "REL-103",
+  "title": "Intimacy and consent",
+  "faculty": "REL",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "REL-103.L01",
+    "REL-103.L02",
+    "REL-103.L03",
+    "REL-103.L04"
+  ],
+  "reading": [
+    "bio-ref-8",
+    "rel-ref-4",
+    "rel-103-nzconsent",
+    "rel-103-safetotalk",
+    "rel-103-nzviolence",
+    "rel-103-disclosure",
+    "rel-103-safeguard"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Voluntary ongoing consent",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Pressure and ambiguity",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Preference discussion",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Safeguarding resources",
+      "path": "L04.md"
+    }
+  ]
+}

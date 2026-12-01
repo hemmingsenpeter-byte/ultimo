@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L04",
+  "status": "draft",
+  "competency": "REL-103.L04",
+  "questions": [
+    {
+      "id": "REL-103.L04.Q1",
+      "competency": "REL-103.L04",
+      "prompt": "Must a peer hear a full account before giving a support link?",
+      "answer": "No; information and access help can be offered without unnecessary disclosure.",
+      "points": 1,
+      "feedback": "Respect the person’s chosen scope."
+    },
+    {
+      "id": "REL-103.L04.Q2",
+      "competency": "REL-103.L04",
+      "prompt": "Does specialist support require a peer to decide whether a crime occurred?",
+      "answer": "No; the specialist can address questions and options within its role.",
+      "points": 1,
+      "feedback": "Do not act as investigator or lawyer."
+    },
+    {
+      "id": "REL-103.L04.Q3",
+      "competency": "REL-103.L04",
+      "prompt": "Can confidentiality be promised absolutely?",
+      "answer": "No; check and explain the actual service/role limits.",
+      "points": 1,
+      "feedback": "Do not copy another organisation’s promise as your own."
+    },
+    {
+      "id": "REL-103.L04.Q4",
+      "competency": "REL-103.L04",
+      "prompt": "What changes for immediate danger or a child concern?",
+      "answer": "Immediate danger needs emergency assistance; child concerns can go to Oranga Tamariki or Police for appropriate advice/action.",
+      "points": 1,
+      "feedback": "Do not delay for a classroom interview."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Evaluate four fictional resource needs: A, anonymous information about sexual harm; B, a medical concern; C, immediate danger; D, concern about a child with uncertain facts. Give one route and one limit for each.\n\nFeedback: A can use the current specialist service and its actual privacy terms. B needs qualified healthcare; a peer does not attribute symptoms or prescribe. C requires emergency assistance promptly. D can be discussed with Oranga Tamariki or Police; uncertainty does not require a learner to prove abuse first. Identify access format and current verification for each. Do not collect personal identifiers for this exercise or promise a guaranteed service response.",
+    "transfer": "Complete a fictional consent scenario assessment with a resource card linking current NZ specialist, emergency and child-concern pages. Annotate service purpose, contact-verification date, privacy limits, an access alternative and the boundary of a peer’s role. Include a person declining to disclose and show how useful information remains available.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

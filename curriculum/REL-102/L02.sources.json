@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Values and communication are among influences on romantic relationship selection and maintenance.",
+      "source_ids": [
+        "rel-102-romantic"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-romantic",
+          "locator": "Relationship Formation and Maintenance",
+          "limitations": "Descriptive textbook research; broad categories and historical assumptions need inclusive subject review."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Information sharing involves contextual decisions and risks rather than compulsory complete disclosure.",
+      "source_ids": [
+        "rel-102-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-102-disclosure",
+          "locator": "The Process of Self-Disclosure",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

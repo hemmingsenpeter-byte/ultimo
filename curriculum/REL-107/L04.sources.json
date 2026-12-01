@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-107.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Oranga Tamariki accepts concerns/advice requests when people are unsure and directs immediate danger to Police 111.",
+      "source_ids": [
+        "rel-107-safeguard"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-107-safeguard",
+          "locator": "Worried about a child? Tell us; Not sure? Call us; POLICE ON 111",
+          "limitations": "Official NZ concern-reporting page checked 2026-12-01; literacy and referral only, not an investigation protocol."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "KidsHealth outlines qualified health/education support for developmental concerns and notes regional variation.",
+      "source_ids": [
+        "rel-107-nzdevelopment"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-107-nzdevelopment",
+          "locator": "When you’re concerned about your child’s development; When your child needs support; Child development services",
+          "limitations": "NZ public developmental concern and support guidance; developmental assessment requires a qualified professional."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}

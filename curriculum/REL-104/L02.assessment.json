@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-104.L02",
+  "status": "draft",
+  "competency": "REL-104.L02",
+  "questions": [
+    {
+      "id": "REL-104.L02.Q1",
+      "competency": "REL-104.L02",
+      "prompt": "Is a joint priority the loudest preference?",
+      "answer": "No; it requires an actual informed agreement and attention to duties and burdens.",
+      "points": 1,
+      "feedback": "Record who accepted what."
+    },
+    {
+      "id": "REL-104.L02.Q2",
+      "competency": "REL-104.L02",
+      "prompt": "How do urgency and importance differ?",
+      "answer": "Urgency concerns timing; importance concerns significance.",
+      "points": 1,
+      "feedback": "An expiring offer can still be declined."
+    },
+    {
+      "id": "REL-104.L02.Q3",
+      "competency": "REL-104.L02",
+      "prompt": "Why record planning work?",
+      "answer": "A feasible decision includes responsibility for noticing, arranging and adapting, not just attendance.",
+      "points": 1,
+      "feedback": "Do not silently assign coordination to one person."
+    },
+    {
+      "id": "REL-104.L02.Q4",
+      "competency": "REL-104.L02",
+      "prompt": "What if no arrangement is acceptable to both?",
+      "answer": "Leave it unagreed, postpone or consider separate options where duties permit.",
+      "points": 1,
+      "feedback": "Do not manufacture consensus."
+    }
+  ],
+  "scoring": {
+    "knowledge": "1 point per accurate answer; formative self-check only. Explain the rationale, use question-specific feedback and attempt a delayed new example.",
+    "practice": "Rank the next actions in a fictional case: a confirmed care pickup tomorrow; optional tickets expiring tonight; and an unresolved access requirement for a later trip. Explain urgency without assuming every urgent offer should be accepted.\n\nFeedback: confirm how the essential pickup will be fulfilled; do not let a sales deadline override it. Let optional tickets lapse if a freely agreed feasible plan is missing. Assign an owner/date to verify access before committing to the later trip. There may be several defensible sequences, but each must preserve duties and informed choice. State one constraint that would change the order. No answer requires personal budget or caregiving disclosure.",
+    "transfer": "Prepare a fictional priority ledger for a shared week with limited time, one care duty, an access need and two optional aims. Compare two arrangements, identify who bears the planning burden and explain the agreed or unresolved priority. Include a corrected misunderstanding from a listening check.",
+    "pass": "All mapped criteria require Level 2 evidence and appropriate human review; no averaging away missing or safety-critical criteria. No automatic competency awards."
+  }
+}

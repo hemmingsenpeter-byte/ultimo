@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "REL-103.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Consent is free agreement made in the moment; previous consent or marriage does not establish current consent, and a person may stop.",
+      "source_ids": [
+        "rel-103-nzconsent"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-103-nzconsent",
+          "locator": "Consent; It’s OK to say Stop",
+          "limitations": "NZ university public consent and respect guidance checked 2026-12-01; not a complete legal test or capacity assessment."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    },
+    {
+      "claim": "Safe to talk provides specialist information and referral about sexual harm, including questions about medical and behavioural issues.",
+      "source_ids": [
+        "rel-103-safetotalk"
+      ],
+      "locators": [
+        {
+          "source_id": "rel-103-safetotalk",
+          "locator": "Safe to talk can help with",
+          "limitations": "Current NZ specialist sexual-harm service homepage read 2026-12-01. Public contact/referral and confidentiality information, not a guarantee of service availability, legal advice or individual safety planning."
+        }
+      ],
+      "verification": "Author fetched and read the named public section on 2026-12-01; this is author checking, with independent claim-level and subject review still pending."
+    }
+  ],
+  "original_material": "All reasoning aids, fictional cases, dialogues, exercises, questions and feedback are original educational material; no validated test, therapy or copyrighted exercise is reproduced.",
+  "review_required": true
+}
