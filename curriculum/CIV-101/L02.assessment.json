@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-101.L02",
+  "status": "draft",
+  "competency": "CIV-101.L02",
+  "questions": [
+    {
+      "id": "CIV-101.L02.Q1",
+      "competency": "CIV-101.L02",
+      "prompt": "Does primary mean unbiased?",
+      "answer": "No. Direct connection does not eliminate purpose, selection or error.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Direct connection does not eliminate purpose, selection or error. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L02.Q2",
+      "competency": "CIV-101.L02",
+      "prompt": "Can classification change with the question?",
+      "answer": "Yes. A later account can be primary evidence of later memory or teaching.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. A later account can be primary evidence of later memory or teaching. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L02.Q3",
+      "competency": "CIV-101.L02",
+      "prompt": "Why trace repeated reports?",
+      "answer": "They may depend on one original source and supply no independent corroboration.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They may depend on one original source and supply no independent corroboration. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L02.Q4",
+      "competency": "CIV-101.L02",
+      "prompt": "What does an absent voice imply?",
+      "answer": "A limitation in the surviving record; it does not justify inventing what that person would have said.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A limitation in the surviving record; it does not justify inventing what that person would have said. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional photograph shows a crowded port but no date or caption. Write two observations, one uncertain inference and two provenance questions. Observable feedback: Visible people and ships are observations. “This proves migration increased in 1890” is unsupported without date, place, selection and comparison. Ask who made the image and when/where; then seek independent context.",
+    "transfer": "Compare one primary item and one secondary interpretation from a checked reading. Produce source cards, identify a shared evidence dependency and state which question each can and cannot answer.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

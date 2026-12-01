@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-107.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "OpenStax links automobile adoption to changes in settlement, roads, businesses, traffic and demand for materials.",
+      "source_ids": [
+        "civ107-adoption"
+      ],
+      "locators": [
+        {
+          "source_id": "civ107-adoption",
+          "locator": "9.1 The Second Industrial Revolution: The Expansion and Transformation of Technology; Obstacles to Industrialization",
+          "limitations": "Historical synthesis; regional and labour experiences differ; invention does not imply inevitable diffusion."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Scientific work is embedded in community interaction and produces revisable knowledge rather than operating apart from social conditions.",
+      "source_ids": [
+        "civ107-science"
+      ],
+      "locators": [
+        {
+          "source_id": "civ107-science",
+          "locator": "Understanding Science 101: How science works, correction of linear-method misconception and discussion of testing, community and revision",
+          "limitations": "Educational process account; not a complete philosophy/history of science or appraisal of individual studies."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

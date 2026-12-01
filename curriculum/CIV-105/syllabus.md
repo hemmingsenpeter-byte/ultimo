@@ -1,13 +1,13 @@
 # CIV-105 — Governance
 
-Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [CIV-103 — Law and rights](../CIV-103/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Institutional arrangements
+### L01 — [Institutional arrangements](L01.md)
 
 - **Outcome:** Explain institutional arrangements in the context of governance.
 - **Example brief:** Use a realistic fictional case involving institutional arrangements; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice,
 - **Evidence:** Accurate explanation of institutional arrangements; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-105.L01`
 
-### L02 — Public authority
+### L02 — [Public authority](L02.md)
 
 - **Outcome:** Compare and distinguish public authority in the context of governance.
 - **Example brief:** Use a realistic fictional case involving public authority; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice,
 - **Evidence:** Accurate explanation of public authority; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-105.L02`
 
-### L03 — Policy implementation
+### L03 — [Policy implementation](L03.md)
 
 - **Outcome:** Apply policy implementation in the context of governance.
 - **Example brief:** Use a realistic fictional case involving policy implementation; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice,
 - **Evidence:** Accurate explanation of policy implementation; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-105.L03`
 
-### L04 — Civic participation
+### L04 — [Civic participation](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about civic participation in the context of governance.
 - **Example brief:** Use a realistic fictional case involving civic participation; show reasoning, a contrasting case and limitations.
@@ -57,3 +57,15 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Historian, economist, legal or policy specialist as appropriate.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [civ105-parliament — Role of Parliament - New Zealand Parliament](https://www3.parliament.nz/en/visit-and-learn/how-parliament-works/role-of-parliament/)
+- [civ105-courts — Structure of the court system — Courts of New Zealand](https://www.courtsofnz.govt.nz/about-the-judiciary/structure-of-the-court-system)
+- [civ105-law — New Zealand Bill of Rights Act 1990
+  | New Zealand Legislation](https://www.legislation.govt.nz/act/public/1990/109/en/latest/)
+- [civ105-policy — Policy Quality Framework | Department of the Prime Minister and Cabinet (DPMC)](https://www.dpmc.govt.nz/publications/policy-quality-framework)
+
+Independent source, subject, safety/cultural and learner review remain pending.

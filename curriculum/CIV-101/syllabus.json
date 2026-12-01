@@ -4,7 +4,7 @@
   "title": "World history",
   "faculty": "CIV",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "civ-ref-1",
-    "civ-ref-4"
+    "civ-ref-4",
+    "civ101-geography",
+    "civ101-history",
+    "civ101-worldtrade",
+    "civ101-oral-history"
   ],
   "competencies": [
     "CIV-101.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "civ-ref-1",
-        "civ-ref-4"
+        "civ-ref-4",
+        "civ101-geography",
+        "civ101-history"
       ],
       "teaching_focus": "Historical chronology",
       "worked_example_brief": "Use a realistic fictional case involving historical chronology; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to comparative timeline.",
       "knowledge_check": "Explain historical chronology from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of historical chronology; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,17 @@
       ],
       "reading": [
         "civ-ref-1",
-        "civ-ref-4"
+        "civ-ref-4",
+        "civ101-history",
+        "civ101-geography",
+        "civ101-oral-history"
       ],
       "teaching_focus": "Primary and secondary sources",
       "worked_example_brief": "Use a realistic fictional case involving primary and secondary sources; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to comparative timeline.",
       "knowledge_check": "Explain primary and secondary sources from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of primary and secondary sources; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,16 @@
       ],
       "reading": [
         "civ-ref-1",
-        "civ-ref-4"
+        "civ-ref-4",
+        "civ101-worldtrade",
+        "civ101-history"
       ],
       "teaching_focus": "Trade and migration",
       "worked_example_brief": "Use a realistic fictional case involving trade and migration; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to comparative timeline.",
       "knowledge_check": "Explain trade and migration from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of trade and migration; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +113,16 @@
       ],
       "reading": [
         "civ-ref-1",
-        "civ-ref-4"
+        "civ-ref-4",
+        "civ101-history",
+        "civ101-worldtrade"
       ],
       "teaching_focus": "Competing interpretations",
       "worked_example_brief": "Use a realistic fictional case involving competing interpretations; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to comparative timeline.",
       "knowledge_check": "Explain competing interpretations from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of competing interpretations; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-106.L02",
+  "status": "draft",
+  "competency": "CIV-106.L02",
+  "questions": [
+    {
+      "id": "CIV-106.L02.Q1",
+      "competency": "CIV-106.L02",
+      "prompt": "What is a bottleneck?",
+      "answer": "A limiting part that constrains service despite capacity elsewhere.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A limiting part that constrains service despite capacity elsewhere. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L02.Q2",
+      "competency": "CIV-106.L02",
+      "prompt": "Why is total capacity insufficient information?",
+      "answer": "Location, links, timing and control determine whether capacity can reach demand.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Location, links, timing and control determine whether capacity can reach demand. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L02.Q3",
+      "competency": "CIV-106.L02",
+      "prompt": "Does redundancy always mean independence?",
+      "answer": "No. Alternatives may share the same hazard or dependency.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Alternatives may share the same hazard or dependency. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L02.Q4",
+      "competency": "CIV-106.L02",
+      "prompt": "Why map interdependencies?",
+      "answer": "Failure can spread between services, so isolated diagrams may understate consequences.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Failure can spread between services, so isolated diagrams may understate consequences. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional source supplies 9 units through links rated 7 and then 5 to a demand of 6. Identify the bottleneck and maximum delivered amount. Observable feedback: At most 5 units reach the user in this serial model, leaving 1 unmet. Expanding the 7-unit link alone does not remove the 5-unit bottleneck. Actual networks need much richer technical analysis.",
+    "transfer": "Create a fictional six-node infrastructure dependency map, remove one node and explain the service consequences. Propose a conceptual alternative and identify a shared failure that could defeat it; do not investigate real critical sites.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

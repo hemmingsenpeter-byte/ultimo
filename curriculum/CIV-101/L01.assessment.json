@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-101.L01",
+  "status": "draft",
+  "competency": "CIV-101.L01",
+  "questions": [
+    {
+      "id": "CIV-101.L01.Q1",
+      "competency": "CIV-101.L01",
+      "prompt": "Does earlier timing prove causation?",
+      "answer": "No. A causal claim also needs a mechanism and evidence beyond sequence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. A causal claim also needs a mechanism and evidence beyond sequence. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L01.Q2",
+      "competency": "CIV-101.L01",
+      "prompt": "Why distinguish source date from event date?",
+      "answer": "A later account can describe earlier events while carrying hindsight and memory limitations.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A later account can describe earlier events while carrying hindsight and memory limitations. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L01.Q3",
+      "competency": "CIV-101.L01",
+      "prompt": "Are period labels globally neutral?",
+      "answer": "No. Their regional origins and purposes can make them fit some histories better than others.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Their regional origins and purposes can make them fit some histories better than others. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L01.Q4",
+      "competency": "CIV-101.L01",
+      "prompt": "How should an approximate date be presented?",
+      "answer": "As an approximation or range, preserving the source’s uncertainty rather than inventing precision.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: As an approximation or range, preserving the source’s uncertainty rather than inventing precision. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Order fictional records: an event in 80 BCE, another in 20 BCE, a later event in 10 CE, and a source written in 200 CE about the first event. Label event/source dates. Observable feedback: Event order is 80 BCE, 20 BCE, 10 CE. The 200 CE source is later testimony about the first event, not another event at 80 BCE. Avoid subtracting across the BCE/CE boundary as though there were a year zero.",
+    "transfer": "Create a two-region comparative timeline with six entries drawn from the checked readings. Label dates/ranges and source sections, separate source dates from event dates and explain one apparent connection that needs more evidence.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

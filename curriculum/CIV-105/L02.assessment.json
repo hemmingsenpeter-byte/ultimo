@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-105.L02",
+  "status": "draft",
+  "competency": "CIV-105.L02",
+  "questions": [
+    {
+      "id": "CIV-105.L02.Q1",
+      "competency": "CIV-105.L02",
+      "prompt": "Is capability the same as authority?",
+      "answer": "No. Being able to act technically does not establish permission or lawful power.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Being able to act technically does not establish permission or lawful power. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L02.Q2",
+      "competency": "CIV-105.L02",
+      "prompt": "Does popularity establish legality?",
+      "answer": "No. Public support and lawful authority are separate considerations.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Public support and lawful authority are separate considerations. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L02.Q3",
+      "competency": "CIV-105.L02",
+      "prompt": "Why identify the precise decision?",
+      "answer": "A broad organisational mandate may not authorise every specific action or condition.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A broad organisational mandate may not authorise every specific action or condition. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L02.Q4",
+      "competency": "CIV-105.L02",
+      "prompt": "What does accountability require beyond a name?",
+      "answer": "Reviewable reasons, appropriate scrutiny and a practical correction process within applicable law.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Reviewable reasons, appropriate scrutiny and a practical correction process within applicable law. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify “the database permits it”, “the public likes it” and “the statute authorises it within conditions”. Explain the remaining check. Observable feedback: These describe capability, popularity and a claimed legal mandate respectively. Only the third points toward authority, but its current wording, conditions and application still require checking; rights and procedure remain relevant.",
+    "transfer": "Write a fictional public-authority issue note with an actor, decision, mandate question, rights concern and review route to verify. Exclude private data and avoid deciding actual legality.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

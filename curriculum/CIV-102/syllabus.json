@@ -4,7 +4,7 @@
   "title": "Economics",
   "faculty": "CIV",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,14 @@
   ],
   "reading": [
     "civ-ref-2",
-    "civ-ref-9"
+    "civ-ref-9",
+    "civ102-econ",
+    "civ102-coordination",
+    "civ102-gdp",
+    "civ102-inflation",
+    "civ102-unemployment",
+    "civ102-distribution",
+    "civ102-real-gdp"
   ],
   "competencies": [
     "CIV-102.L01",
@@ -39,14 +46,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "civ-ref-2",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ102-econ",
+        "civ102-coordination"
       ],
       "teaching_focus": "Scarcity and incentives",
       "worked_example_brief": "Use a realistic fictional case involving scarcity and incentives; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to economic policy brief.",
       "knowledge_check": "Explain scarcity and incentives from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of scarcity and incentives; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +69,16 @@
       ],
       "reading": [
         "civ-ref-2",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ102-coordination",
+        "civ102-econ"
       ],
       "teaching_focus": "Market and nonmarket coordination",
       "worked_example_brief": "Use a realistic fictional case involving market and nonmarket coordination; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to economic policy brief.",
       "knowledge_check": "Explain market and nonmarket coordination from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of market and nonmarket coordination; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +92,18 @@
       ],
       "reading": [
         "civ-ref-2",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ102-gdp",
+        "civ102-inflation",
+        "civ102-unemployment",
+        "civ102-real-gdp"
       ],
       "teaching_focus": "Macroeconomic indicators",
       "worked_example_brief": "Use a realistic fictional case involving macroeconomic indicators; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to economic policy brief.",
       "knowledge_check": "Explain macroeconomic indicators from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of macroeconomic indicators; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +117,16 @@
       ],
       "reading": [
         "civ-ref-2",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ102-distribution",
+        "civ102-econ"
       ],
       "teaching_focus": "Distribution",
       "worked_example_brief": "Use a realistic fictional case involving distribution; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to economic policy brief.",
       "knowledge_check": "Explain distribution from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of distribution; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,13 +1,13 @@
 # CIV-106 — Energy and infrastructure
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [INT-106 — Systems thinking](../INT-106/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Energy forms
+### L01 — [Energy forms](L01.md)
 
 - **Outcome:** Explain energy forms in the context of energy and infrastructure.
 - **Example brief:** Use a realistic fictional case involving energy forms; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of energy forms; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-106.L01`
 
-### L02 — Infrastructure networks
+### L02 — [Infrastructure networks](L02.md)
 
 - **Outcome:** Compare and distinguish infrastructure networks in the context of energy and infrastructure.
 - **Example brief:** Use a realistic fictional case involving infrastructure networks; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of infrastructure networks; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-106.L02`
 
-### L03 — Cost reliability environment
+### L03 — [Cost reliability environment](L03.md)
 
 - **Outcome:** Apply cost reliability environment in the context of energy and infrastructure.
 - **Example brief:** Use a realistic fictional case involving cost reliability environment; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of cost reliability environment; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-106.L03`
 
-### L04 — Resilience
+### L04 — [Resilience](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about resilience in the context of energy and infrastructure.
 - **Example brief:** Use a realistic fictional case involving resilience; show reasoning, a contrasting case and limitations.
@@ -57,3 +57,15 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Historian, economist, legal or policy specialist as appropriate.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [civ106-energy — Forms of energy - U.S. Energy Information Administration (EIA)](https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php)
+- [civ106-units — Measuring electricity - U.S. Energy Information Administration (EIA)](https://www.eia.gov/energyexplained/electricity/measuring-electricity.php)
+- [civ106-grid — Delivery to consumers - U.S. Energy Information Administration (EIA)](https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php)
+- [civ106-undrr — Definition: Resilience | UNDRR](https://www.undrr.org/terminology/resilience)
+- [civ106-ipcc — Summary for Policymakers](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/)
+
+Independent source, subject, safety/cultural and learner review remain pending.

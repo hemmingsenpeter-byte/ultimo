@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-107.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Kuhn distinguishes normal research, anomalies and paradigm change, while scholarly criticism disputes the universality and boundaries of this account.",
+      "source_ids": [
+        "civ107-kuhn"
+      ],
+      "locators": [
+        {
+          "source_id": "civ107-kuhn",
+          "locator": "Thomas Kuhn: 3. The Concept of a Paradigm; 6. History of Science; 7.1 Scientific Change",
+          "limitations": "Scholarly account of influential but contested philosophy of science; no claim that Kuhn’s sequence is universal or that all theories are equally supported."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Scientific conclusions remain revisable through evidence, testing and interaction within the scientific community.",
+      "source_ids": [
+        "civ107-science"
+      ],
+      "locators": [
+        {
+          "source_id": "civ107-science",
+          "locator": "Understanding Science 101: How science works, correction of linear-method misconception and discussion of testing, community and revision",
+          "limitations": "Educational process account; not a complete philosophy/history of science or appraisal of individual studies."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-108.L01",
+  "status": "draft",
+  "competency": "CIV-108.L01",
+  "questions": [
+    {
+      "id": "CIV-108.L01.Q1",
+      "competency": "CIV-108.L01",
+      "prompt": "Does an accurate quote verify its content?",
+      "answer": "No. It verifies the attributed statement; the underlying assertion needs its own evidence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It verifies the attributed statement; the underlying assertion needs its own evidence. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L01.Q2",
+      "competency": "CIV-108.L01",
+      "prompt": "Can commentary contain checkable facts?",
+      "answer": "Yes. Those facts remain subject to accuracy and context.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. Those facts remain subject to accuracy and context. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L01.Q3",
+      "competency": "CIV-108.L01",
+      "prompt": "What is an inference?",
+      "answer": "A conclusion drawn from observations that goes beyond what is directly recorded.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A conclusion drawn from observations that goes beyond what is directly recorded. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L01.Q4",
+      "competency": "CIV-108.L01",
+      "prompt": "Why inspect individual sentences?",
+      "answer": "Genres can mix reporting, interpretation and judgement within one item.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Genres can mix reporting, interpretation and judgement within one item. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify “costs rose 8%”, “a spokesperson blamed fuel prices” and “the increase is unacceptable”. State a verification question for each. Observable feedback: The first needs a period, base and source; the second needs accurate attribution and separate checking of the causal claim; the third needs an ethical or practical standard. They cannot all be checked in the same way.",
+    "transfer": "Create a fictional 150-word mixed news/commentary item and annotate every consequential statement. Rewrite it into a short attributed report plus a clearly labelled opinion paragraph, preserving factual uncertainty.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

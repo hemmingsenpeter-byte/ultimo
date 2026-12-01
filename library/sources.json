@@ -5352,5 +5352,345 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "civ101-geography",
+    "title": "1.1 Developing a Global Perspective - World History Volume 1, to 1500 | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/1-1-developing-a-global-perspective",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 1.1 Developing a Global Perspective: World History and Global Citizenship; introductory geography discussion. Global-history framing; maps and spatial reasoning in lessons are original analytical exercises. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ101-history",
+    "title": "1.2 Primary Sources - World History Volume 1, to 1500 | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/1-2-primary-sources",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 1.2 Primary Sources: Learning to Evaluate Documents and Images; Documentary Sources: Competing Narratives; Hidden in History. Introductory historical method; source survival and translation affect interpretation; no ranking of cultures. Independent claim-level, subject and learner review pending. The blanket written-word superiority assertion in this textbook is not adopted; see the independently located Manatū Taonga oral-history guide."
+  },
+  {
+    "id": "civ101-oral-history",
+    "title": "A guide to recording oral history",
+    "authors": "Manatū Taonga — Ministry for Culture and Heritage",
+    "type": "resource",
+    "url": "https://nzhistory.govt.nz/hands/a-guide-to-recording-oral-history",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read What is oral history?, Eyewitness accounts, Interviews and Ethics; page updated 2 December 2024. Oral accounts can add perspectives and omitted voices; contextual evaluation and ethical permissions remain necessary. Independent claim-level and cultural/subject review pending."
+  },
+  {
+    "id": "civ101-worldtrade",
+    "title": "12.1 The Indian Ocean World in the Early Middle Ages - World History Volume 1, to 1500 | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/12-1-the-indian-ocean-world-in-the-early-middle-ages",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 12.1 The Indian Ocean World in the Early Middle Ages: A Multicultural South Asia; Sui and Tang China. Regional historical synthesis; broad examples do not support universal migration explanations. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ102-coordination",
+    "title": "1.4 How To Organize Economies: An Overview of Economic Systems - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/1-4-how-to-organize-economies-an-overview-of-economic-systems",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 1.4 How To Organize Economies: An Overview of Economic Systems; Regulations: The Rules of the Game. Introductory institutional categories simplify mixed real economies; no particular policy outcome is guaranteed. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ102-distribution",
+    "title": "15.1 Drawing the Poverty Line - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/15-1-drawing-the-poverty-line",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 15.1 Drawing the Poverty Line, opening distinction between poverty and inequality. US poverty thresholds and historical group data are not used as NZ rules; measures are value- and definition-dependent. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ102-econ",
+    "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs. Introductory model; values and constraints differ across people and institutions. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ102-gdp",
+    "title": "19.1 Measuring the Size of the Economy: Gross Domestic Product - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 19.1 Measuring the Size of the Economy: Gross Domestic Product; The Problem of Double Counting. Introductory production measure; GDP is not a complete welfare, distribution or environmental measure. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ102-inflation",
+    "title": "22.1 Tracking Inflation - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 22.1 Tracking Inflation: The Price of a Basket of Goods; Index Numbers. US-oriented textbook methods; course baskets are invented and not official NZ price statistics. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ102-real-gdp",
+    "title": "19.2 Adjusting Nominal Values to Real Values — Principles of Economics 3e",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/19-2-adjusting-nominal-values-to-real-values",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Read section introduction and Converting Nominal to Real GDP: current-price versus inflation-adjusted measures and the GDP deflator. US historical examples are not current NZ statistics. Independent claim-level and subject review pending."
+  },
+  {
+    "id": "civ102-unemployment",
+    "title": "21.1 How Economists Define and Compute Unemployment Rate - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/21-1-how-economists-define-and-compute-unemployment-rate",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 21.1 How Economists Define and Compute Unemployment Rate: Calculating the Unemployment Rate; Hidden Unemployment; Labor Force Participation Rate. US survey definitions illustrate measurement; do not assume identical NZ operational criteria or use historical rates as current facts. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ103-courts",
+    "title": "Structure of the court system — Courts of New Zealand",
+    "authors": "Courts of New Zealand",
+    "type": "resource",
+    "url": "https://www.courtsofnz.govt.nz/about-the-judiciary/structure-of-the-court-system",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Structure of the court system: District Court; High Court; Court of Appeal and Supreme Court; Specialist courts. Public system overview; routes, permissions, powers and case-specific procedure vary. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ103-law",
+    "title": "New Zealand Bill of Rights Act 1990\n  | New Zealand Legislation",
+    "authors": "Parliamentary Counsel Office — New Zealand Legislation",
+    "type": "resource",
+    "url": "https://www.legislation.govt.nz/act/public/1990/109/en/latest/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at New Zealand Bill of Rights Act 1990, sections 3–6, 13–17, 25 and 27. Statute read as displayed in latest consolidated version, as at 30 August 2022; interpretation and application need NZ legal review. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ103-parliament",
+    "title": "Role of Parliament - New Zealand Parliament",
+    "authors": "New Zealand Parliament",
+    "type": "resource",
+    "url": "https://www3.parliament.nz/en/visit-and-learn/how-parliament-works/role-of-parliament/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Role of Parliament: The House of Representatives’ role; Examine and approve Government taxes and spending; Hold the Government to account; Petitions. NZ central-government overview; local and other institutions have different mandates. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ104-geography",
+    "title": "1.1 Developing a Global Perspective - World History Volume 1, to 1500 | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/1-1-developing-a-global-perspective",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 1.1 Developing a Global Perspective: World History and Global Citizenship; introductory geography discussion. Global-history framing; maps and spatial reasoning in lessons are original analytical exercises. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ104-un",
+    "title": "Charter of the United Nations | INTERNATIONAL COURT OF JUSTICE",
+    "authors": "United Nations — International Court of Justice",
+    "type": "resource",
+    "url": "https://www.icj-cij.org/charter-of-the-united-nations",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Charter of the United Nations, Articles 2(3), 2(4) and 33. Treaty text establishes principles and peaceful options, not proof of compliance or predicted outcomes. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ104-worldtrade",
+    "title": "12.1 The Indian Ocean World in the Early Middle Ages - World History Volume 1, to 1500 | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/12-1-the-indian-ocean-world-in-the-early-middle-ages",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 12.1 The Indian Ocean World in the Early Middle Ages: A Multicultural South Asia; Sui and Tang China. Regional historical synthesis; broad examples do not support universal migration explanations. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ105-courts",
+    "title": "Structure of the court system — Courts of New Zealand",
+    "authors": "Courts of New Zealand",
+    "type": "resource",
+    "url": "https://www.courtsofnz.govt.nz/about-the-judiciary/structure-of-the-court-system",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Structure of the court system: District Court; High Court; Court of Appeal and Supreme Court; Specialist courts. Public system overview; routes, permissions, powers and case-specific procedure vary. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ105-law",
+    "title": "New Zealand Bill of Rights Act 1990\n  | New Zealand Legislation",
+    "authors": "Parliamentary Counsel Office — New Zealand Legislation",
+    "type": "resource",
+    "url": "https://www.legislation.govt.nz/act/public/1990/109/en/latest/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at New Zealand Bill of Rights Act 1990, sections 3–6, 13–17, 25 and 27. Statute read as displayed in latest consolidated version, as at 30 August 2022; interpretation and application need NZ legal review. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ105-parliament",
+    "title": "Role of Parliament - New Zealand Parliament",
+    "authors": "New Zealand Parliament",
+    "type": "resource",
+    "url": "https://www3.parliament.nz/en/visit-and-learn/how-parliament-works/role-of-parliament/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Role of Parliament: The House of Representatives’ role; Examine and approve Government taxes and spending; Hold the Government to account; Petitions. NZ central-government overview; local and other institutions have different mandates. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ105-policy",
+    "title": "Policy Quality Framework | Department of the Prime Minister and Cabinet (DPMC)",
+    "authors": "Department of the Prime Minister and Cabinet New Zealand",
+    "type": "resource",
+    "url": "https://www.dpmc.govt.nz/publications/policy-quality-framework",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Policy Quality Framework: Context; Analysis; Advice; Action — Enables effective implementation and delivery; Explains how the outcomes will be monitored and evaluated. Official policy-advice standard, not evidence that every implementation succeeds; local mandate and affected-community engagement need separate assessment. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ106-energy",
+    "title": "Forms of energy - U.S. Energy Information Administration (EIA)",
+    "authors": "US Energy Information Administration",
+    "type": "resource",
+    "url": "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Forms of energy: Potential energy; Kinetic energy. General physical concepts; US context and examples are not NZ infrastructure specifications. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ106-grid",
+    "title": "Delivery to consumers - U.S. Energy Information Administration (EIA)",
+    "authors": "US Energy Information Administration",
+    "type": "resource",
+    "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at How electricity is delivered to consumers: The electric power grid; Delivering electricity; Balancing authorities; Challenges facing the power grid. US explanatory system example; NZ technical/regulatory arrangements differ; no engineering design certification. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ106-ipcc",
+    "title": "Summary for Policymakers",
+    "authors": "Intergovernmental Panel on Climate Change",
+    "type": "resource",
+    "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at AR6 Synthesis Report, Summary for Policymakers: B.1–B.4, C.3.2 and C.5. Assessment synthesis with calibrated confidence and scenarios; no precise local projection or engineering recommendation. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ106-undrr",
+    "title": "Definition: Resilience | UNDRR",
+    "authors": "United Nations Office for Disaster Risk Reduction",
+    "type": "resource",
+    "url": "https://www.undrr.org/terminology/resilience",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Sendai Framework Terminology on Disaster Risk Reduction: Resilience, definition (2017). Definition, not a validated quantitative resilience metric or emergency plan. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ106-units",
+    "title": "Measuring electricity - U.S. Energy Information Administration (EIA)",
+    "authors": "US Energy Information Administration",
+    "type": "resource",
+    "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Measuring electricity: Electricity is measured in Watts and kilowatts; Electricity use over time is measured in Watthours. Physical units and arithmetic only; no electrical installation, equipment rating or NZ compliance guidance. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ107-adoption",
+    "title": "9.1 The Second Industrial Revolution - World History Volume 2, from 1400 | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/world-history-volume-2/pages/9-1-the-second-industrial-revolution",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 9.1 The Second Industrial Revolution: The Expansion and Transformation of Technology; Obstacles to Industrialization. Historical synthesis; regional and labour experiences differ; invention does not imply inevitable diffusion. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ107-kuhn",
+    "title": "Thomas Kuhn (Stanford Encyclopedia of Philosophy)",
+    "authors": "Stanford Encyclopedia of Philosophy",
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Thomas Kuhn: 3. The Concept of a Paradigm; 6. History of Science; 7.1 Scientific Change. Scholarly account of influential but contested philosophy of science; no claim that Kuhn’s sequence is universal or that all theories are equally supported. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ107-science",
+    "title": "How science works",
+    "authors": "University of California Museum of Paleontology, Berkeley",
+    "type": "resource",
+    "url": "https://undsci.berkeley.edu/understanding-science-101/how-science-works/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Understanding Science 101: How science works, correction of linear-method misconception and discussion of testing, community and revision. Educational process account; not a complete philosophy/history of science or appraisal of individual studies. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ108-check",
+    "title": "SIFT (The Four Moves) – Hapgood",
+    "authors": "Mike Caulfield",
+    "type": "resource",
+    "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at SIFT (The Four Moves), 19 June 2019: Stop; Investigate the source; Find better coverage; Trace claims, quotes, and media back to the original context. Author’s practical verification heuristic; not a guarantee of truth or a substitute for specialist review. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ108-media",
+    "title": "Media and Information Literacy | UNESCO",
+    "authors": "UNESCO",
+    "type": "resource",
+    "url": "https://www.unesco.org/en/media-information-literacy",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Media and Information Literacy, introductory overview and Developing resources to empower citizens. Programme overview, not an empirical validation of every teaching technique. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ108-reuters",
+    "title": "Reuters Journalistic Standards",
+    "authors": "Reuters",
+    "type": "resource",
+    "url": "https://reutersagency.com/about/standards-values/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Reuters Journalistic Standards: The 10 Hallmarks of Reuters Journalism; Accuracy — Corrections, Sourcing; Freedom from bias. Newsroom standards and judgement, not proof that every Reuters item is correct or a legally binding code for all publishers. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ109-futures",
+    "title": "Strategic Foresight | OECD",
+    "authors": "Organisation for Economic Co-operation and Development",
+    "type": "resource",
+    "url": "https://www.oecd.org/en/about/programmes/strategic-foresight.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Strategic Foresight: About Strategic Foresight; Examples of Strategic Foresight Methods. Policy-method overview; scenarios are plausible explorations, not probabilities or forecasts. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "civ109-ipcc",
+    "title": "Summary for Policymakers",
+    "authors": "Intergovernmental Panel on Climate Change",
+    "type": "resource",
+    "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at AR6 Synthesis Report, Summary for Policymakers: B.1–B.4, C.3.2 and C.5. Assessment synthesis with calibrated confidence and scenarios; no precise local projection or engineering recommendation. Independent claim-level, subject and learner review pending."
   }
 ]

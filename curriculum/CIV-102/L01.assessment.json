@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-102.L01",
+  "status": "draft",
+  "competency": "CIV-102.L01",
+  "questions": [
+    {
+      "id": "CIV-102.L01.Q1",
+      "competency": "CIV-102.L01",
+      "prompt": "Is scarcity the same as having low income?",
+      "answer": "No. It concerns competing uses of limited resources in any setting.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It concerns competing uses of limited resources in any setting. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L01.Q2",
+      "competency": "CIV-102.L01",
+      "prompt": "What does an incentive change?",
+      "answer": "The perceived costs or benefits of an action, conditional on available choices.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The perceived costs or benefits of an action, conditional on available choices. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L01.Q3",
+      "competency": "CIV-102.L01",
+      "prompt": "Why identify alternatives?",
+      "answer": "A predicted response may be impossible for people without feasible substitutes.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A predicted response may be impossible for people without feasible substitutes. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L01.Q4",
+      "competency": "CIV-102.L01",
+      "prompt": "Does efficiency establish fairness?",
+      "answer": "No. Resource use and distributional/ethical judgements require distinct consideration.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Resource use and distributional/ethical judgements require distinct consideration. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "With a fictional $600 budget, workshops cost $150 and book packs $30. Compare two workshops plus ten packs with three workshops plus five packs. Observable feedback: Both cost $600: $300 + $300 and $450 + $150. The second gains one workshop while giving up five packs. Whether it is preferable depends on goals and who benefits.",
+    "transfer": "Write a fictional policy mechanism map for a parking, library or water-use incentive. Include a resource constraint, two possible responses, one unintended effect and evidence that could falsify your prediction.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-106.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "EIA distinguishes stored and kinetic energy forms and describes transformations between them.",
+      "source_ids": [
+        "civ106-energy"
+      ],
+      "locators": [
+        {
+          "source_id": "civ106-energy",
+          "locator": "Forms of energy: Potential energy; Kinetic energy",
+          "limitations": "General physical concepts; US context and examples are not NZ infrastructure specifications."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "EIA distinguishes watts/kilowatts as power from watt-hours/kilowatt-hours as energy over time.",
+      "source_ids": [
+        "civ106-units"
+      ],
+      "locators": [
+        {
+          "source_id": "civ106-units",
+          "locator": "Measuring electricity: Electricity is measured in Watts and kilowatts; Electricity use over time is measured in Watthours",
+          "limitations": "Physical units and arithmetic only; no electrical installation, equipment rating or NZ compliance guidance."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

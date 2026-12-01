@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-105.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZBORA sections 3 and 27 address specified public functions and natural-justice/review protections.",
+      "source_ids": [
+        "civ105-law"
+      ],
+      "locators": [
+        {
+          "source_id": "civ105-law",
+          "locator": "New Zealand Bill of Rights Act 1990, sections 3–6, 13–17, 25 and 27",
+          "limitations": "Statute read as displayed in latest consolidated version, as at 30 August 2022; interpretation and application need NZ legal review."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Parliament authorises government taxes and spending and scrutinises executive action.",
+      "source_ids": [
+        "civ105-parliament"
+      ],
+      "locators": [
+        {
+          "source_id": "civ105-parliament",
+          "locator": "Role of Parliament: The House of Representatives’ role; Examine and approve Government taxes and spending; Hold the Government to account; Petitions",
+          "limitations": "NZ central-government overview; local and other institutions have different mandates."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

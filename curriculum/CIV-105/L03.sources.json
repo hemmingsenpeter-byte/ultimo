@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "DPMC’s framework requires implementation responsibilities/timeframes and plans for monitoring, indicators and evaluation.",
+      "source_ids": [
+        "civ105-policy"
+      ],
+      "locators": [
+        {
+          "source_id": "civ105-policy",
+          "locator": "Policy Quality Framework: Context; Analysis; Advice; Action — Enables effective implementation and delivery; Explains how the outcomes will be monitored and evaluated",
+          "limitations": "Official policy-advice standard, not evidence that every implementation succeeds; local mandate and affected-community engagement need separate assessment."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Government performance and spending are subject to parliamentary scrutiny, making implementation evidence relevant to accountability.",
+      "source_ids": [
+        "civ105-parliament"
+      ],
+      "locators": [
+        {
+          "source_id": "civ105-parliament",
+          "locator": "Role of Parliament: The House of Representatives’ role; Examine and approve Government taxes and spending; Hold the Government to account; Petitions",
+          "limitations": "NZ central-government overview; local and other institutions have different mandates."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "EIA describes generation-to-user grid components, interconnection and coordination to balance electricity supply and demand.",
+      "source_ids": [
+        "civ106-grid"
+      ],
+      "locators": [
+        {
+          "source_id": "civ106-grid",
+          "locator": "How electricity is delivered to consumers: The electric power grid; Delivering electricity; Balancing authorities; Challenges facing the power grid",
+          "limitations": "US explanatory system example; NZ technical/regulatory arrangements differ; no engineering design certification."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "UNDRR’s resilience definition includes preserving and restoring essential structures and functions through risk management.",
+      "source_ids": [
+        "civ106-undrr"
+      ],
+      "locators": [
+        {
+          "source_id": "civ106-undrr",
+          "locator": "Sendai Framework Terminology on Disaster Risk Reduction: Resilience, definition (2017)",
+          "limitations": "Definition, not a validated quantitative resilience metric or emergency plan."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

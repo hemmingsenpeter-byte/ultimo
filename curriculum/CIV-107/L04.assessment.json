@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-107.L04",
+  "status": "draft",
+  "competency": "CIV-107.L04",
+  "questions": [
+    {
+      "id": "CIV-107.L04.Q1",
+      "competency": "CIV-107.L04",
+      "prompt": "Does technical capability determine every social result?",
+      "answer": "No. Institutions, access and choices mediate outcomes.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Institutions, access and choices mediate outcomes. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L04.Q2",
+      "competency": "CIV-107.L04",
+      "prompt": "Why distinguish intended from unintended effects?",
+      "answer": "Design purposes do not capture every consequence that later needs evaluation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Design purposes do not capture every consequence that later needs evaluation. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L04.Q3",
+      "competency": "CIV-107.L04",
+      "prompt": "Can one group’s benefit prove universal improvement?",
+      "answer": "No. Distribution and excluded groups need separate evidence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Distribution and excluded groups need separate evidence. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L04.Q4",
+      "competency": "CIV-107.L04",
+      "prompt": "What should ethical evaluation disclose?",
+      "answer": "Its standard, such as wellbeing, rights or fairness, alongside the factual evidence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Its standard, such as wellbeing, rights or fairness, alongside the factual evidence. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "List one direct and one institution-mediated effect of a fictional labour-saving machine, then identify two groups with potentially different outcomes. Observable feedback: Faster task completion is a direct technical effect under assumptions; wages or hours depend on bargaining, ownership and policy. Owners, workers and users may share or experience benefits differently. Actual historical outcomes need evidence, not inference from the machine alone.",
+    "transfer": "Write a source-based short historical essay on one industrial technology, including scientific/technical change, adoption conditions and social consequences. Include a fair counterargument, a distributional question and an uncertainty statement.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

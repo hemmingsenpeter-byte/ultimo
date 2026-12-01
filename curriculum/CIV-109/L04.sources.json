@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-109.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "OECD describes using foresight to prepare for multiple futures and assess whether present plans are future-ready.",
+      "source_ids": [
+        "civ109-futures"
+      ],
+      "locators": [
+        {
+          "source_id": "civ109-futures",
+          "locator": "Strategic Foresight: About Strategic Foresight; Examples of Strategic Foresight Methods",
+          "limitations": "Policy-method overview; scenarios are plausible explorations, not probabilities or forecasts."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "IPCC assesses adaptation options and limits, so strategy depends on conditions, feasibility and vulnerability rather than universal guarantees.",
+      "source_ids": [
+        "civ109-ipcc"
+      ],
+      "locators": [
+        {
+          "source_id": "civ109-ipcc",
+          "locator": "AR6 Synthesis Report, Summary for Policymakers: B.1–B.4, C.3.2 and C.5",
+          "limitations": "Assessment synthesis with calibrated confidence and scenarios; no precise local projection or engineering recommendation."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

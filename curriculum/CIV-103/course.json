@@ -1,0 +1,43 @@
+{
+  "id": "CIV-103",
+  "title": "Law and rights",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "CIV-103.L01",
+    "CIV-103.L02",
+    "CIV-103.L03",
+    "CIV-103.L04"
+  ],
+  "reading": [
+    "civ-ref-3",
+    "civ103-law",
+    "civ103-courts",
+    "civ103-parliament"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Law ethics rights",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Jurisdictions and institutions",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Source hierarchy",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Due process",
+      "path": "L04.md"
+    }
+  ]
+}

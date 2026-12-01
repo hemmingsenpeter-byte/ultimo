@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-101.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Primary and secondary sources serve different historical functions and require creator, audience, intent and context evaluation.",
+      "source_ids": [
+        "civ101-history"
+      ],
+      "locators": [
+        {
+          "source_id": "civ101-history",
+          "locator": "1.2 Primary Sources: Learning to Evaluate Documents and Images; Documentary Sources: Competing Narratives; Hidden in History",
+          "limitations": "Supports creator, context and corroboration checks. The textbook’s blanket assertion of written-word superiority is not adopted; compare the Manatū Taonga oral-history guide."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "A global perspective requires recognising different geographical and cultural viewpoints rather than treating one account as universal.",
+      "source_ids": [
+        "civ101-geography"
+      ],
+      "locators": [
+        {
+          "source_id": "civ101-geography",
+          "locator": "1.1 Developing a Global Perspective: World History and Global Citizenship; introductory geography discussion",
+          "limitations": "Global-history framing; maps and spatial reasoning in lessons are original analytical exercises."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Oral history can contribute eyewitness perspectives and voices omitted from other historical records; its collection and use require contextual and ethical attention.",
+      "source_ids": [
+        "civ101-oral-history"
+      ],
+      "locators": [
+        {
+          "source_id": "civ101-oral-history",
+          "locator": "What is oral history?; Eyewitness accounts; Ethics",
+          "limitations": "A NZ methodological guide, not a claim that every oral account is accurate or that all media provide equally useful evidence for every question."
+        }
+      ],
+      "verification": "Root editorial source check: actual named page sections read on 2026-12-01; relevant text cached under the authoring audit. Independent claim-level and qualified review remain pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

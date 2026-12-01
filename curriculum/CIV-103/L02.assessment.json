@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-103.L02",
+  "status": "draft",
+  "competency": "CIV-103.L02",
+  "questions": [
+    {
+      "id": "CIV-103.L02.Q1",
+      "competency": "CIV-103.L02",
+      "prompt": "What is jurisdiction?",
+      "answer": "The lawful scope of an institution’s authority over a matter, place or person.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The lawful scope of an institution’s authority over a matter, place or person. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L02.Q2",
+      "competency": "CIV-103.L02",
+      "prompt": "Is the highest court always the starting point?",
+      "answer": "No. Entry and appeal routes depend on law, subject and permissions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Entry and appeal routes depend on law, subject and permissions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L02.Q3",
+      "competency": "CIV-103.L02",
+      "prompt": "How does an appeal differ from a petition?",
+      "answer": "An appeal follows a legal route concerning a decision; a petition is a parliamentary participation mechanism.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: An appeal follows a legal route concerning a decision; a petition is a parliamentary participation mechanism. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L02.Q4",
+      "competency": "CIV-103.L02",
+      "prompt": "Why avoid filing advice here?",
+      "answer": "Current procedures, deadlines and individual facts require qualified local checking.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Current procedures, deadlines and individual facts require qualified local checking. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Match lawmaking, individual case adjudication and parliamentary scrutiny to the legislature, judiciary and parliamentary accountability processes. Explain one overlap without merging roles. Observable feedback: Parliament enacts laws; courts adjudicate within jurisdiction; Parliament scrutinises ministers and spending. Courts interpret enacted law, and government proposes much legislation, but those interactions do not make their responsibilities identical.",
+    "transfer": "Create a fictional institution map for a public-service complaint, a general civil dispute and a proposed law change. Use official sources, label routes as needing verification and include an appropriate legal-support question.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

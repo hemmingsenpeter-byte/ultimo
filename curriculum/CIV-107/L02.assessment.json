@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-107.L02",
+  "status": "draft",
+  "competency": "CIV-107.L02",
+  "questions": [
+    {
+      "id": "CIV-107.L02.Q1",
+      "competency": "CIV-107.L02",
+      "prompt": "What is an anomaly?",
+      "answer": "An observation or problem at odds with expected results, whose cause still needs investigation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: An observation or problem at odds with expected results, whose cause still needs investigation. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L02.Q2",
+      "competency": "CIV-107.L02",
+      "prompt": "Is Kuhn’s account universally accepted?",
+      "answer": "No. It is influential but criticised and should be presented as a historical/philosophical framework.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It is influential but criticised and should be presented as a historical/philosophical framework. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L02.Q3",
+      "competency": "CIV-107.L02",
+      "prompt": "Does consensus prove a claim?",
+      "answer": "No. Evidence and methods matter; consensus can summarise expert judgement but is not infallibility.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Evidence and methods matter; consensus can summarise expert judgement but is not infallibility. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L02.Q4",
+      "competency": "CIV-107.L02",
+      "prompt": "Why inspect auxiliary assumptions?",
+      "answer": "A failed prediction may reflect measurement or conditions as well as the central theory.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A failed prediction may reflect measurement or conditions as well as the central theory. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional model fits nine observations but fails one. List an instrument check, an assumption check and a discriminating follow-up. Observable feedback: Check calibration/provenance; check whether conditions match the model's domain; then repeat or vary a condition where rivals predict different outcomes. Nine fits do not erase the mismatch, and one mismatch does not choose the replacement by itself.",
+    "transfer": "Compare two fictional responses to an anomaly using a table of evidence, assumptions and proposed tests. Add a paragraph explaining both the usefulness and limitations of Kuhn's paradigm vocabulary.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "CIV-101",
+  "title": "World history",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-104"
+  ],
+  "competencies": [
+    "CIV-101.L01",
+    "CIV-101.L02",
+    "CIV-101.L03",
+    "CIV-101.L04"
+  ],
+  "reading": [
+    "civ-ref-1",
+    "civ-ref-4",
+    "civ101-geography",
+    "civ101-history",
+    "civ101-worldtrade",
+    "civ101-oral-history"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Historical chronology",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Primary and secondary sources",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Trade and migration",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Competing interpretations",
+      "path": "L04.md"
+    }
+  ]
+}

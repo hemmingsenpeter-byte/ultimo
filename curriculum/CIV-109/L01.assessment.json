@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-109.L01",
+  "status": "draft",
+  "competency": "CIV-109.L01",
+  "questions": [
+    {
+      "id": "CIV-109.L01.Q1",
+      "competency": "CIV-109.L01",
+      "prompt": "Is a driver a guaranteed outcome?",
+      "answer": "No. It influences possibilities through mechanisms and interactions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It influences possibilities through mechanisms and interactions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L01.Q2",
+      "competency": "CIV-109.L01",
+      "prompt": "How do stock and flow differ?",
+      "answer": "A stock is measured at a date; a flow over an interval.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A stock is measured at a date; a flow over an interval. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L01.Q3",
+      "competency": "CIV-109.L01",
+      "prompt": "Why distinguish projection from scenario?",
+      "answer": "They make different claims about assumptions and purpose; neither is automatically a precise forecast.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They make different claims about assumptions and purpose; neither is automatically a precise forecast. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L01.Q4",
+      "competency": "CIV-109.L01",
+      "prompt": "Why avoid global-to-local certainty?",
+      "answer": "Local exposure, institutions and conditions can differ from a global assessment’s scale.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Local exposure, institutions and conditions can differ from a global assessment’s scale. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify fictional population 50,000, annual net migration 500 and a 2040 population estimate as stock, flow or conditional projection. Identify a missing assumption. Observable feedback: Population is a dated stock; annual migration is a flow; the 2040 estimate is conditional on assumptions such as births, deaths and migration. Combining them without periods or assumptions produces a misleading story.",
+    "transfer": "Prepare a fictional three-driver map for a country or region, with one interaction loop, observable indicators and a clear distinction between present evidence and future assumptions. Avoid unsupported current statistics.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

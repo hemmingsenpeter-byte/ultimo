@@ -1128,7 +1128,7 @@
     "id": "CIV-101",
     "faculty": "CIV",
     "title": "World history",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-101/syllabus.json",
     "year": 3
@@ -1137,7 +1137,7 @@
     "id": "CIV-102",
     "faculty": "CIV",
     "title": "Economics",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-102/syllabus.json",
     "year": 3
@@ -1146,7 +1146,7 @@
     "id": "CIV-103",
     "faculty": "CIV",
     "title": "Law and rights",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-103/syllabus.json",
     "year": 1
@@ -1155,7 +1155,7 @@
     "id": "CIV-104",
     "faculty": "CIV",
     "title": "Geography and geopolitics",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-104/syllabus.json",
     "year": 4
@@ -1164,7 +1164,7 @@
     "id": "CIV-105",
     "faculty": "CIV",
     "title": "Governance",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-105/syllabus.json",
     "year": 4
@@ -1173,7 +1173,7 @@
     "id": "CIV-106",
     "faculty": "CIV",
     "title": "Energy and infrastructure",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-106/syllabus.json",
     "year": 3
@@ -1182,7 +1182,7 @@
     "id": "CIV-107",
     "faculty": "CIV",
     "title": "Scientific revolutions",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-107/syllabus.json",
     "year": 3
@@ -1191,7 +1191,7 @@
     "id": "CIV-108",
     "faculty": "CIV",
     "title": "Media literacy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-108/syllabus.json",
     "year": 2
@@ -1200,7 +1200,7 @@
     "id": "CIV-109",
     "faculty": "CIV",
     "title": "Civilisational futures",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/CIV-109/syllabus.json",
     "year": 5

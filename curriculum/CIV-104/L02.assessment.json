@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-104.L02",
+  "status": "draft",
+  "competency": "CIV-104.L02",
+  "questions": [
+    {
+      "id": "CIV-104.L02.Q1",
+      "competency": "CIV-104.L02",
+      "prompt": "Is a state a single decision maker with one interest?",
+      "answer": "No. Institutions and affected groups can hold conflicting priorities.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Institutions and affected groups can hold conflicting priorities. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L02.Q2",
+      "competency": "CIV-104.L02",
+      "prompt": "Does explaining an incentive justify an action?",
+      "answer": "No. Descriptive explanation and legal or ethical evaluation are separate.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Descriptive explanation and legal or ethical evaluation are separate. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L02.Q3",
+      "competency": "CIV-104.L02",
+      "prompt": "What does an official statement directly establish?",
+      "answer": "What was publicly stated; motives and implementation need further evidence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: What was publicly stated; motives and implementation need further evidence. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L02.Q4",
+      "competency": "CIV-104.L02",
+      "prompt": "Why distinguish interests from positions?",
+      "answer": "Different positions may serve the same underlying need, creating space to compare alternatives.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Different positions may serve the same underlying need, creating space to compare alternatives. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "For a fictional shared-river negotiation, list interests of upstream farmers, downstream cities and each government. Distinguish a position from an underlying interest. Observable feedback: “No release this month” is a position; maintaining crops or water security is an interest. Downstream supply and ecological needs may differ. Identifying interests can reveal negotiated options without assuming all interests can be fully satisfied.",
+    "transfer": "Write a fictional state-interest briefing with four actors, two evidence types and one rival motive hypothesis. Include a separate sentence on legal/ethical questions so explanation is not mistaken for justification.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

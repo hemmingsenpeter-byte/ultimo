@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-103.L03",
+  "status": "draft",
+  "competency": "CIV-103.L03",
+  "questions": [
+    {
+      "id": "CIV-103.L03.Q1",
+      "competency": "CIV-103.L03",
+      "prompt": "Does an official FAQ replace legislation?",
+      "answer": "No. It explains rather than necessarily stating every binding rule or exception.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It explains rather than necessarily stating every binding rule or exception. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L03.Q2",
+      "competency": "CIV-103.L03",
+      "prompt": "What is precedent?",
+      "answer": "Prior judicial decisions guide or bind later courts according to hierarchy and legal relevance.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Prior judicial decisions guide or bind later courts according to hierarchy and legal relevance. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L03.Q3",
+      "competency": "CIV-103.L03",
+      "prompt": "Why check commencement and amendments?",
+      "answer": "A genuine provision may not yet apply, or may have changed for the relevant date.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A genuine provision may not yet apply, or may have changed for the relevant date. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L03.Q4",
+      "competency": "CIV-103.L03",
+      "prompt": "Why is keyword similarity insufficient?",
+      "answer": "Different facts, legal issues or holdings can make a case inapplicable despite similar language.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Different facts, legal issues or holdings can make a case inapplicable despite similar language. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Rank a statute section, a court judgment, an agency FAQ and an anonymous post by source type. Explain why a simple rank still cannot answer applicability. Observable feedback: The first two are primary legal materials with different functions; the FAQ is official explanation; the post is commentary. Date, jurisdiction, hierarchy, delegated power and relevant facts still determine what proposition each can support.",
+    "transfer": "Prepare a fictional claim audit with one legal assertion, its primary source, current-version check, exact locator and two limits. Show how a misleading summary would be corrected without giving advice on an actual dispute.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

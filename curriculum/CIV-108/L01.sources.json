@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Reuters standards emphasise accuracy, attribution, transparent corrections and avoiding unattributed opinion in news.",
+      "source_ids": [
+        "civ108-reuters"
+      ],
+      "locators": [
+        {
+          "source_id": "civ108-reuters",
+          "locator": "Reuters Journalistic Standards: The 10 Hallmarks of Reuters Journalism; Accuracy — Corrections, Sourcing; Freedom from bias",
+          "limitations": "Newsroom standards and judgement, not proof that every Reuters item is correct or a legally binding code for all publishers."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "UNESCO describes media and information literacy as critical engagement with information and the online environment.",
+      "source_ids": [
+        "civ108-media"
+      ],
+      "locators": [
+        {
+          "source_id": "civ108-media",
+          "locator": "Media and Information Literacy, introductory overview and Developing resources to empower citizens",
+          "limitations": "Programme overview, not an empirical validation of every teaching technique."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

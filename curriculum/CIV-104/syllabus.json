@@ -4,7 +4,7 @@
   "title": "Geography and geopolitics",
   "faculty": "CIV",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,10 @@
   ],
   "reading": [
     "civ-ref-4",
-    "civ-ref-9"
+    "civ-ref-9",
+    "civ104-geography",
+    "civ104-worldtrade",
+    "civ104-un"
   ],
   "competencies": [
     "CIV-104.L01",
@@ -39,14 +42,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "civ-ref-4",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ104-geography",
+        "civ104-worldtrade"
       ],
       "teaching_focus": "Maps and resources",
       "worked_example_brief": "Use a realistic fictional case involving maps and resources; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to geopolitical briefing.",
       "knowledge_check": "Explain maps and resources from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of maps and resources; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +65,16 @@
       ],
       "reading": [
         "civ-ref-4",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ104-geography",
+        "civ104-un"
       ],
       "teaching_focus": "State interests",
       "worked_example_brief": "Use a realistic fictional case involving state interests; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to geopolitical briefing.",
       "knowledge_check": "Explain state interests from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of state interests; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +88,16 @@
       ],
       "reading": [
         "civ-ref-4",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ104-worldtrade",
+        "civ104-geography"
       ],
       "teaching_focus": "Geopolitical explanations",
       "worked_example_brief": "Use a realistic fictional case involving geopolitical explanations; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to geopolitical briefing.",
       "knowledge_check": "Explain geopolitical explanations from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of geopolitical explanations; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +111,16 @@
       ],
       "reading": [
         "civ-ref-4",
-        "civ-ref-9"
+        "civ-ref-9",
+        "civ104-un",
+        "civ104-geography"
       ],
       "teaching_focus": "Nonviolent policy options",
       "worked_example_brief": "Use a realistic fictional case involving nonviolent policy options; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to geopolitical briefing.",
       "knowledge_check": "Explain nonviolent policy options from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of nonviolent policy options; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

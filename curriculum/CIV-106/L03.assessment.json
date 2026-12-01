@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-106.L03",
+  "status": "draft",
+  "competency": "CIV-106.L03",
+  "questions": [
+    {
+      "id": "CIV-106.L03.Q1",
+      "competency": "CIV-106.L03",
+      "prompt": "Why use a common horizon?",
+      "answer": "Different periods can create artificial cost advantages.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Different periods can create artificial cost advantages. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L03.Q2",
+      "competency": "CIV-106.L03",
+      "prompt": "Does annual energy guarantee peak service?",
+      "answer": "No. Timing, capacity and availability matter.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Timing, capacity and availability matter. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L03.Q3",
+      "competency": "CIV-106.L03",
+      "prompt": "What does a lifecycle boundary do?",
+      "answer": "It states which upstream, operating and end-of-life effects are counted.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It states which upstream, operating and end-of-life effects are counted. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L03.Q4",
+      "competency": "CIV-106.L03",
+      "prompt": "Are invented scores evidence?",
+      "answer": "No. They are transparent assumptions or judgements requiring independent support and sensitivity testing.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. They are transparent assumptions or judgements requiring independent support and sensitivity testing. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Compare invented costs: C costs $80 plus $15 yearly for four years; D costs $110 plus $5 yearly. State the totals and two unpriced questions. Observable feedback: C totals $140 and D $130 before discounting and omitted costs. Reliability at the needed time and lifecycle environmental/community effects still require evidence. A $10 difference cannot settle unspecified constraints.",
+    "transfer": "Prepare a fictional infrastructure options matrix with a common service, horizon, cost arithmetic, stress performance, environmental boundaries and two affected groups. Mark value weights and unknown evidence explicitly.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

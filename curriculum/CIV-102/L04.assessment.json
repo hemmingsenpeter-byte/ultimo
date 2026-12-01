@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-102.L04",
+  "status": "draft",
+  "competency": "CIV-102.L04",
+  "questions": [
+    {
+      "id": "CIV-102.L04.Q1",
+      "competency": "CIV-102.L04",
+      "prompt": "How does wealth differ from income?",
+      "answer": "Wealth is a stock of net resources at a date; income is a flow over a period.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Wealth is a stock of net resources at a date; income is a flow over a period. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L04.Q2",
+      "competency": "CIV-102.L04",
+      "prompt": "Can poverty fall while inequality rises?",
+      "answer": "Yes. A threshold and a relative distribution measure answer different questions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. A threshold and a relative distribution measure answer different questions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L04.Q3",
+      "competency": "CIV-102.L04",
+      "prompt": "Why show a median beside a mean?",
+      "answer": "The mean can be shifted by extreme observations while the middle observation stays unchanged.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The mean can be shifted by extreme observations while the middle observation stays unchanged. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L04.Q4",
+      "competency": "CIV-102.L04",
+      "prompt": "Does statutory payment identify final incidence?",
+      "answer": "Not always. Behaviour and market conditions can shift burdens or benefits.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Not always. Behaviour and market conditions can shift burdens or benefits. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Compare fictional incomes 10, 20, 30 with 15, 20, 40. Calculate means and medians; state what cannot be concluded about needs. Observable feedback: Means are 20 and 25; medians both 20. The lowest income rises, but needs, household sizes, prices and noncash resources are unspecified. A larger mean does not establish equal gains.",
+    "transfer": "Write a fictional distributional policy brief with three affected groups, before/after figures, a stated fairness principle and one uncertainty about incidence. Offer a feasible mitigation and identify its cost.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

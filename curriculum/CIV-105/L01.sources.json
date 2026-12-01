@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-105.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ Parliament has distinct lawmaking, representative, spending-authorisation and executive-scrutiny functions.",
+      "source_ids": [
+        "civ105-parliament"
+      ],
+      "locators": [
+        {
+          "source_id": "civ105-parliament",
+          "locator": "Role of Parliament: The House of Representatives’ role; Examine and approve Government taxes and spending; Hold the Government to account; Petitions",
+          "limitations": "NZ central-government overview; local and other institutions have different mandates."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "NZ courts have defined adjudicative and appellate roles within an institutional hierarchy.",
+      "source_ids": [
+        "civ105-courts"
+      ],
+      "locators": [
+        {
+          "source_id": "civ105-courts",
+          "locator": "Structure of the court system: District Court; High Court; Court of Appeal and Supreme Court; Specialist courts",
+          "limitations": "Public system overview; routes, permissions, powers and case-specific procedure vary."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

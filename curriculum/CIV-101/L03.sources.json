@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-101.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Indian Ocean monsoon conditions shaped maritime contact, and trade routes carried religious traditions that were adapted locally.",
+      "source_ids": [
+        "civ101-worldtrade"
+      ],
+      "locators": [
+        {
+          "source_id": "civ101-worldtrade",
+          "locator": "12.1 The Indian Ocean World in the Early Middle Ages: A Multicultural South Asia; Sui and Tang China",
+          "limitations": "Regional historical synthesis; broad examples do not support universal migration explanations."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Historical explanations need contextual evaluation and corroboration of different evidence types.",
+      "source_ids": [
+        "civ101-history"
+      ],
+      "locators": [
+        {
+          "source_id": "civ101-history",
+          "locator": "1.2 Primary Sources: Learning to Evaluate Documents and Images; Documentary Sources: Competing Narratives; Hidden in History",
+          "limitations": "Introductory historical method; source survival and translation affect interpretation; no ranking of cultures."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "id": "CIV-104",
+  "title": "Geography and geopolitics",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "CIV-101"
+  ],
+  "competencies": [
+    "CIV-104.L01",
+    "CIV-104.L02",
+    "CIV-104.L03",
+    "CIV-104.L04"
+  ],
+  "reading": [
+    "civ-ref-4",
+    "civ-ref-9",
+    "civ104-geography",
+    "civ104-worldtrade",
+    "civ104-un"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Maps and resources",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "State interests",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Geopolitical explanations",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Nonviolent policy options",
+      "path": "L04.md"
+    }
+  ]
+}

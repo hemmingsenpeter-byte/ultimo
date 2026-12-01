@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "GDP measures final production and requires avoiding double counting.",
+      "source_ids": [
+        "civ102-gdp"
+      ],
+      "locators": [
+        {
+          "source_id": "civ102-gdp",
+          "locator": "19.1 Measuring the Size of the Economy: Gross Domestic Product; The Problem of Double Counting",
+          "limitations": "Introductory production measure; GDP is not a complete welfare, distribution or environmental measure."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Inflation can be calculated as the percentage change in a basket price or index.",
+      "source_ids": [
+        "civ102-inflation"
+      ],
+      "locators": [
+        {
+          "source_id": "civ102-inflation",
+          "locator": "22.1 Tracking Inflation: The Price of a Basket of Goods; Index Numbers",
+          "limitations": "US-oriented textbook methods; course baskets are invented and not official NZ price statistics."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Unemployment rates use a labour-force denominator and omit some non-employed people, so participation and hidden unemployment matter.",
+      "source_ids": [
+        "civ102-unemployment"
+      ],
+      "locators": [
+        {
+          "source_id": "civ102-unemployment",
+          "locator": "21.1 How Economists Define and Compute Unemployment Rate: Calculating the Unemployment Rate; Hidden Unemployment; Labor Force Participation Rate",
+          "limitations": "US survey definitions illustrate measurement; do not assume identical NZ operational criteria or use historical rates as current facts."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Nominal GDP measures output at current prices; real GDP adjusts for price changes, so nominal growth alone cannot establish growth in production.",
+      "source_ids": [
+        "civ102-real-gdp"
+      ],
+      "locators": [
+        {
+          "source_id": "civ102-real-gdp",
+          "locator": "19.2 section introduction; Converting Nominal to Real GDP",
+          "limitations": "Introductory constant-price/deflator method. Index construction and revisions matter; the source’s US historical figures are not current NZ statistics."
+        }
+      ],
+      "verification": "Root editorial source check: actual named page sections read on 2026-12-01; relevant text cached under the authoring audit. Independent claim-level and qualified review remain pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

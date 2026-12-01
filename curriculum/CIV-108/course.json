@@ -1,0 +1,45 @@
+{
+  "id": "CIV-108",
+  "title": "Media literacy",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-104"
+  ],
+  "competencies": [
+    "CIV-108.L01",
+    "CIV-108.L02",
+    "CIV-108.L03",
+    "CIV-108.L04"
+  ],
+  "reading": [
+    "civ-ref-8",
+    "civ108-reuters",
+    "civ108-media",
+    "civ108-check"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Reporting versus commentary",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Source verification",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Framing and manipulation",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Fact-checking",
+      "path": "L04.md"
+    }
+  ]
+}

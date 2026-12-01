@@ -1,0 +1,50 @@
+{
+  "id": "CIV-102",
+  "title": "Economics",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-103"
+  ],
+  "competencies": [
+    "CIV-102.L01",
+    "CIV-102.L02",
+    "CIV-102.L03",
+    "CIV-102.L04"
+  ],
+  "reading": [
+    "civ-ref-2",
+    "civ-ref-9",
+    "civ102-econ",
+    "civ102-coordination",
+    "civ102-gdp",
+    "civ102-inflation",
+    "civ102-unemployment",
+    "civ102-distribution",
+    "civ102-real-gdp"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Scarcity and incentives",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Market and nonmarket coordination",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Macroeconomic indicators",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Distribution",
+      "path": "L04.md"
+    }
+  ]
+}

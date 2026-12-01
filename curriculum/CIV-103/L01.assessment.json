@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-103.L01",
+  "status": "draft",
+  "competency": "CIV-103.L01",
+  "questions": [
+    {
+      "id": "CIV-103.L01.Q1",
+      "competency": "CIV-103.L01",
+      "prompt": "Does lawful necessarily mean ethical?",
+      "answer": "No. Legal permission and moral justification are distinct questions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Legal permission and moral justification are distinct questions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L01.Q2",
+      "competency": "CIV-103.L01",
+      "prompt": "Does NZBORA apply to every private disagreement?",
+      "answer": "No. Its application is defined by section 3 and needs context.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Its application is defined by section 3 and needs context. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L01.Q3",
+      "competency": "CIV-103.L01",
+      "prompt": "Can inconsistency alone invalidate an Act under NZBORA?",
+      "answer": "Section 4 limits that conclusion; the statutory framework must be read together.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Section 4 limits that conclusion; the statutory framework must be read together. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L01.Q4",
+      "competency": "CIV-103.L01",
+      "prompt": "Why distinguish a right from a remedy?",
+      "answer": "Identifying an engaged right does not by itself establish a specific court order or compensation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Identifying an engaged right does not by itself establish a specific court order or compensation. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify “this is unfair”, “section 3 applies to certain public acts” and “the court must award damages” by type and evidential need. Observable feedback: The first is an ethical judgement needing reasons; the second is a statutory proposition whose text/context can be checked; the third is a remedy claim requiring applicable law and facts. Do not derive the remedy from the first two alone.",
+    "transfer": "Write a fictional legal-literacy note distinguishing law, ethics and rights in a public-service decision. Cite the relevant statutory sections and list facts and professional questions needed before any conclusion on legality.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}
