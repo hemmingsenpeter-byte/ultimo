@@ -4,7 +4,7 @@
   "title": "Digital literacy",
   "faculty": "BUS",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 1,
   "target_level": 2,
   "extension_target_level": 3,
@@ -12,7 +12,13 @@
   "prerequisites": [],
   "reading": [
     "bus-ref-1",
-    "bus-ref-8"
+    "bus-ref-8",
+    "bus-104-networks",
+    "bus-104-toolselection",
+    "bus-104-privacy1",
+    "bus-104-privacy5",
+    "bus-104-privacy9",
+    "bus-104-filepaths"
   ],
   "competencies": [
     "BUS-104.L01",
@@ -37,14 +43,17 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-1",
-        "bus-ref-8"
+        "bus-ref-8",
+        "bus-104-networks",
+        "bus-104-toolselection",
+        "bus-104-filepaths"
       ],
       "teaching_focus": "Files networks and data",
       "worked_example_brief": "Use a realistic fictional case involving files networks and data; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to workflow documentation.",
       "knowledge_check": "Explain files networks and data from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of files networks and data; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -58,14 +67,15 @@
       ],
       "reading": [
         "bus-ref-1",
-        "bus-ref-8"
+        "bus-ref-8",
+        "bus-104-toolselection"
       ],
       "teaching_focus": "Digital tools",
       "worked_example_brief": "Use a realistic fictional case involving digital tools; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to workflow documentation.",
       "knowledge_check": "Explain digital tools from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of digital tools; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -79,14 +89,17 @@
       ],
       "reading": [
         "bus-ref-1",
-        "bus-ref-8"
+        "bus-ref-8",
+        "bus-104-privacy1",
+        "bus-104-privacy5",
+        "bus-104-privacy9"
       ],
       "teaching_focus": "Access and privacy",
       "worked_example_brief": "Use a realistic fictional case involving access and privacy; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to workflow documentation.",
       "knowledge_check": "Explain access and privacy from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of access and privacy; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -100,14 +113,16 @@
       ],
       "reading": [
         "bus-ref-1",
-        "bus-ref-8"
+        "bus-ref-8",
+        "bus-104-toolselection",
+        "bus-104-privacy5"
       ],
       "teaching_focus": "Reproducible workflow",
       "worked_example_brief": "Use a realistic fictional case involving reproducible workflow; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to workflow documentation.",
       "knowledge_check": "Explain reproducible workflow from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reproducible workflow; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

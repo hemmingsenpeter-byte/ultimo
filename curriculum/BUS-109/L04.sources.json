@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-109.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Cost-volume-profit analysis examines how price, cost and volume assumptions change a result.",
+      "source_ids": [
+        "bus-109-breakeven"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-109-breakeven",
+          "locator": "Basics of the Break-Even Point; examples of variable and fixed costs",
+          "limitations": "Simplified accounting model; excludes real individual financial advice."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Ethical principles remain relevant in strategic marketing decisions and customer treatment.",
+      "source_ids": [
+        "bus-109-marketingethics"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-109-marketingethics",
+          "locator": "The Importance of Ethical Marketing; Key Ethical Considerations in Strategic Planning",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

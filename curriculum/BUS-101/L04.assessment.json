@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-101.L04",
+  "status": "draft",
+  "competency": "BUS-101.L04",
+  "questions": [
+    {
+      "id": "BUS-101.L04.Q1",
+      "competency": "BUS-101.L04",
+      "prompt": "What should a development action address?",
+      "answer": "A relevant evidenced gap between current performance and the chosen task requirements.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A relevant evidenced gap between current performance and the chosen task requirements."
+    },
+    {
+      "id": "BUS-101.L04.Q2",
+      "competency": "BUS-101.L04",
+      "prompt": "Why are certificates insufficient by themselves?",
+      "answer": "They record participation or assessment under particular conditions; actual role performance may remain untested.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They record participation or assessment under particular conditions; actual role performance may remain untested."
+    },
+    {
+      "id": "BUS-101.L04.Q3",
+      "competency": "BUS-101.L04",
+      "prompt": "What makes a review useful?",
+      "answer": "A new task or evidence check that can change the next action, not merely a date to congratulate effort.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A new task or evidence check that can change the next action, not merely a date to congratulate effort."
+    },
+    {
+      "id": "BUS-101.L04.Q4",
+      "competency": "BUS-101.L04",
+      "prompt": "When should a plan change?",
+      "answer": "When role evidence, constraints, interests or experiment outcomes undermine its assumptions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When role evidence, constraints, interests or experiment outcomes undermine its assumptions."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Links actions to evidenced role gaps, respects constraints and uses observable task outputs and review conditions rather than credentials alone as proof of progress.",
+    "transfer": "Write a six-week development plan for another fictional role using evidence from a role matrix and experiment. Include two prioritised gaps, realistic time allocation, task evidence, a delayed variation and one condition for changing direction.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

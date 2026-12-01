@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-102.L03",
+  "status": "draft",
+  "competency": "BUS-102.L03",
+  "questions": [
+    {
+      "id": "BUS-102.L03.Q1",
+      "competency": "BUS-102.L03",
+      "prompt": "Is a function the same as a department?",
+      "answer": "No. A function is work that must be performed; a department is one possible way to organise people doing it.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. A function is work that must be performed; a department is one possible way to organise people doing it."
+    },
+    {
+      "id": "BUS-102.L03.Q2",
+      "competency": "BUS-102.L03",
+      "prompt": "Why map handoffs?",
+      "answer": "Failures often occur when information or responsibility passes between roles, even if each local task looks complete.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Failures often occur when information or responsibility passes between roles, even if each local task looks complete."
+    },
+    {
+      "id": "BUS-102.L03.Q3",
+      "competency": "BUS-102.L03",
+      "prompt": "What should accompany a handoff?",
+      "answer": "A responsible role, required information and an explicit condition for accepting the next step.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A responsible role, required information and an explicit condition for accepting the next step."
+    },
+    {
+      "id": "BUS-102.L03.Q4",
+      "competency": "BUS-102.L03",
+      "prompt": "Why include exceptions?",
+      "answer": "Cancellation, returns and failures are part of delivery; leaving them out can make the normal flow look falsely complete.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Cancellation, returns and failures are part of delivery; leaving them out can make the normal flow look falsely complete."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Identifies the necessary work, assigns handoff ownership and information and explains a coordination failure prevented by the map.",
+    "transfer": "Create a functional map for a fictional equipment-hire service including enquiry, availability, booking, dispatch, return and a damaged-item exception. Assign owners and the information each step needs.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

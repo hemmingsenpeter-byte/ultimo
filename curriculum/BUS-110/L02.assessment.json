@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-110.L02",
+  "status": "draft",
+  "competency": "BUS-110.L02",
+  "questions": [
+    {
+      "id": "BUS-110.L02.Q1",
+      "competency": "BUS-110.L02",
+      "prompt": "Is editing access the same as decision authority?",
+      "answer": "No. A tool permission may permit a change without granting legitimate organisational approval.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. A tool permission may permit a change without granting legitimate organisational approval."
+    },
+    {
+      "id": "BUS-110.L02.Q2",
+      "competency": "BUS-110.L02",
+      "prompt": "What must delegation include?",
+      "answer": "A clear task and authority boundary, relevant resources and an escalation route.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A clear task and authority boundary, relevant resources and an escalation route."
+    },
+    {
+      "id": "BUS-110.L02.Q3",
+      "competency": "BUS-110.L02",
+      "prompt": "Why distinguish advice from veto?",
+      "answer": "Consultation can inform a decision without making every contributor a final approver.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Consultation can inform a decision without making every contributor a final approver."
+    },
+    {
+      "id": "BUS-110.L02.Q4",
+      "competency": "BUS-110.L02",
+      "prompt": "Can a collective body be the decision owner?",
+      "answer": "Yes, if membership, process, timing and handling of disagreement are explicit.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes, if membership, process, timing and handling of disagreement are explicit."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes input, decision and execution, gives bounded authority and resources and handles exceptions and absence explicitly.",
+    "transfer": "Create decision cards for three recurring decisions in a new fictional service. Include consultation, final authority, implementation, a backup and an appeal or escalation route.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

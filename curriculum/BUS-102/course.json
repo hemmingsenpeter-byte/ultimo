@@ -1,0 +1,47 @@
+{
+  "id": "BUS-102",
+  "title": "Business fundamentals",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-101"
+  ],
+  "competencies": [
+    "BUS-102.L01",
+    "BUS-102.L02",
+    "BUS-102.L03",
+    "BUS-102.L04"
+  ],
+  "reading": [
+    "bus-ref-1",
+    "bus-ref-3",
+    "bus-102-value",
+    "bus-102-profit",
+    "bus-102-breakeven",
+    "bus-102-operations"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Customer value",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Revenue cost margin",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Business functions",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Unit economics",
+      "path": "L04.md"
+    }
+  ]
+}

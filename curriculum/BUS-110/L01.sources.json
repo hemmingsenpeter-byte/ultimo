@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-110.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Structure connects work activities, and different formal structures organise responsibilities in different ways.",
+      "source_ids": [
+        "bus-110-structure"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-110-structure",
+          "locator": "10.1 Organizational Structures and Design — definitions; Types of Formal Organizational Structures",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Reporting arrangements affect authority and can create ambiguity when more than one manager gives direction.",
+      "source_ids": [
+        "bus-110-authority"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-110-authority",
+          "locator": "Managerial Hierarchy — chain of command and matrix discussion",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

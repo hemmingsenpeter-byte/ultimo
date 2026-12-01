@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-105.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A research plan connects a defined problem, data collection and interpretation.",
+      "source_ids": [
+        "bus-105-research"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-105-research",
+          "locator": "Define the Problem; Develop the Research Plan; Analyze and Interpret the Data",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Ethical standards apply to marketing decisions and cannot be replaced by performance targets.",
+      "source_ids": [
+        "bus-105-marketingethics"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-105-marketingethics",
+          "locator": "The Importance of Ethical Marketing; Key Ethical Considerations in Strategic Planning",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

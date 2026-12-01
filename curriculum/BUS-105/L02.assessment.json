@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-105.L02",
+  "status": "draft",
+  "competency": "BUS-105.L02",
+  "questions": [
+    {
+      "id": "BUS-105.L02.Q1",
+      "competency": "BUS-105.L02",
+      "prompt": "Why is reach alone insufficient?",
+      "answer": "The audience may not need the offer, notice it or take a relevant next step.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The audience may not need the offer, notice it or take a relevant next step."
+    },
+    {
+      "id": "BUS-105.L02.Q2",
+      "competency": "BUS-105.L02",
+      "prompt": "What is attribution uncertainty?",
+      "answer": "A booking may follow several contacts, making it difficult to assign its cause to one channel.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A booking may follow several contacts, making it difficult to assign its cause to one channel."
+    },
+    {
+      "id": "BUS-105.L02.Q3",
+      "competency": "BUS-105.L02",
+      "prompt": "Why include response capacity?",
+      "answer": "Generating enquiries without the ability to answer them can damage the customer experience.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Generating enquiries without the ability to answer them can damage the customer experience."
+    },
+    {
+      "id": "BUS-105.L02.Q4",
+      "competency": "BUS-105.L02",
+      "prompt": "Can equal cost per booking settle every choice?",
+      "answer": "No. Quality, contribution, staff effort, access and uncertainty may differ.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Quality, contribution, staff effort, access and uncertainty may differ."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Compares audience fit and complete relevant costs, keeps unlike exposure measures distinct and describes an ethical measurement and response plan.",
+    "transfer": "Create a channel comparison for a fictional service using three routes. Define exposure and next-step metrics, include staff effort and permission, and explain one attribution uncertainty.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

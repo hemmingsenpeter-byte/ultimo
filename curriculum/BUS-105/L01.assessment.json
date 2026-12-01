@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-105.L01",
+  "status": "draft",
+  "competency": "BUS-105.L01",
+  "questions": [
+    {
+      "id": "BUS-105.L01.Q1",
+      "competency": "BUS-105.L01",
+      "prompt": "How does positioning differ from a slogan?",
+      "answer": "Positioning explains intended relevance and difference relative to alternatives; a slogan may only express a memorable phrase.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Positioning explains intended relevance and difference relative to alternatives; a slogan may only express a memorable phrase."
+    },
+    {
+      "id": "BUS-105.L01.Q2",
+      "competency": "BUS-105.L01",
+      "prompt": "Why define an occasion or task?",
+      "answer": "It clarifies when the need occurs and why the offer may matter.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It clarifies when the need occurs and why the offer may matter."
+    },
+    {
+      "id": "BUS-105.L01.Q3",
+      "competency": "BUS-105.L01",
+      "prompt": "Does targeting guarantee demand?",
+      "answer": "No. The assumed relevance and customer response need evidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The assumed relevance and customer response need evidence."
+    },
+    {
+      "id": "BUS-105.L01.Q4",
+      "competency": "BUS-105.L01",
+      "prompt": "Why include a no-fit audience?",
+      "answer": "It prevents overgeneralisation and makes the offer’s boundaries visible.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It prevents overgeneralisation and makes the offer’s boundaries visible."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Defines a need-based audience, compares an actual alternative and distinguishes a plausible position from unsupported superiority or stereotyped assumptions.",
+    "transfer": "Prepare two positioning options for a fictional service, each aimed at a different task context. Compare relevance, credible support and no-fit conditions, then choose one for a small test.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

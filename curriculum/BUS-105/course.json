@@ -1,0 +1,48 @@
+{
+  "id": "BUS-105",
+  "title": "Marketing",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-102"
+  ],
+  "competencies": [
+    "BUS-105.L01",
+    "BUS-105.L02",
+    "BUS-105.L03",
+    "BUS-105.L04"
+  ],
+  "reading": [
+    "bus-ref-7",
+    "bus-ref-1",
+    "bus-105-position",
+    "bus-105-metrics",
+    "bus-105-research",
+    "bus-105-profit",
+    "bus-105-marketingethics"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Audience and positioning",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Acquisition channels",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Funnel metrics",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Marketing experiments",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-103.L04",
+  "status": "draft",
+  "competency": "BUS-103.L04",
+  "questions": [
+    {
+      "id": "BUS-103.L04.Q1",
+      "competency": "BUS-103.L04",
+      "prompt": "Is every objection an invitation to persuade further?",
+      "answer": "No. Some are genuine refusals or essential no-fit conditions that should be respected.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Some are genuine refusals or essential no-fit conditions that should be respected."
+    },
+    {
+      "id": "BUS-103.L04.Q2",
+      "competency": "BUS-103.L04",
+      "prompt": "What should precede an answer?",
+      "answer": "Understanding the actual concern, with a clarifying question only if welcome.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Understanding the actual concern, with a clarifying question only if welcome."
+    },
+    {
+      "id": "BUS-103.L04.Q3",
+      "competency": "BUS-103.L04",
+      "prompt": "What if an essential requirement cannot be met?",
+      "answer": "State the limitation and stop or identify a suitable alternative without pretending the offer fits.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: State the limitation and stop or identify a suitable alternative without pretending the offer fits."
+    },
+    {
+      "id": "BUS-103.L04.Q4",
+      "competency": "BUS-103.L04",
+      "prompt": "What makes follow-up ethical?",
+      "answer": "A clear agreed purpose and contact preference, accurate information and respect for a decision to end contact.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A clear agreed purpose and contact preference, accurate information and respect for a decision to end contact."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Listens to the actual concern, answers within product evidence, recognises no-fit and refusal, and avoids coercive or repeated contact.",
+    "transfer": "Script a fictional sales exchange with one answerable uncertainty and one genuine refusal. Annotate the moment clarification is appropriate, the evidence needed and the point where the conversation should end.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

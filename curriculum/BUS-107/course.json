@@ -1,0 +1,46 @@
+{
+  "id": "BUS-107",
+  "title": "Product development",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-103"
+  ],
+  "competencies": [
+    "BUS-107.L01",
+    "BUS-107.L02",
+    "BUS-107.L03",
+    "BUS-107.L04"
+  ],
+  "reading": [
+    "bus-ref-5",
+    "bus-ref-2",
+    "bus-107-govalpha",
+    "bus-107-product",
+    "bus-107-govresearch"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Problem framing",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Prototypes",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "User testing",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Iteration",
+      "path": "L04.md"
+    }
+  ]
+}

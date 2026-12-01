@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-107.L04",
+  "status": "draft",
+  "competency": "BUS-107.L04",
+  "questions": [
+    {
+      "id": "BUS-107.L04.Q1",
+      "competency": "BUS-107.L04",
+      "prompt": "How does iteration differ from feature accumulation?",
+      "answer": "Each change addresses a learning question or observed issue and is checked against the goal.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Each change addresses a learning question or observed issue and is checked against the goal."
+    },
+    {
+      "id": "BUS-107.L04.Q2",
+      "competency": "BUS-107.L04",
+      "prompt": "What is a regression?",
+      "answer": "A change makes a previously working behaviour worse.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A change makes a previously working behaviour worse."
+    },
+    {
+      "id": "BUS-107.L04.Q3",
+      "competency": "BUS-107.L04",
+      "prompt": "When can stopping be appropriate?",
+      "answer": "When evidence undermines the problem, approach or feasibility, rather than merely calling for another cosmetic change.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When evidence undermines the problem, approach or feasibility, rather than merely calling for another cosmetic change."
+    },
+    {
+      "id": "BUS-107.L04.Q4",
+      "competency": "BUS-107.L04",
+      "prompt": "Does a successful prototype authorise launch?",
+      "answer": "No. Production readiness and appropriate reviews are separate gates.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Production readiness and appropriate reviews are separate gates."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Links changes to evidence, tests consequences beyond one success metric and distinguishes prototype learning from approval to deploy.",
+    "transfer": "Create a two-version iteration log for a different fictional service. Include evidence, predicted effect, retest tasks, a regression check and a reason to stop or reframe rather than continue adding features.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

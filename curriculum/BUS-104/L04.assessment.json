@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-104.L04",
+  "status": "draft",
+  "competency": "BUS-104.L04",
+  "questions": [
+    {
+      "id": "BUS-104.L04.Q1",
+      "competency": "BUS-104.L04",
+      "prompt": "What makes a workflow reproducible?",
+      "answer": "Another authorised person can identify the inputs, follow the rules and check the output under stated conditions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Another authorised person can identify the inputs, follow the rules and check the output under stated conditions."
+    },
+    {
+      "id": "BUS-104.L04.Q2",
+      "competency": "BUS-104.L04",
+      "prompt": "Why test changed input?",
+      "answer": "It exposes assumptions hidden by the original example, such as case-sensitive values or missing fields.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It exposes assumptions hidden by the original example, such as case-sensitive values or missing fields."
+    },
+    {
+      "id": "BUS-104.L04.Q3",
+      "competency": "BUS-104.L04",
+      "prompt": "Should an empty status be guessed?",
+      "answer": "No. Route it to a defined exception process rather than inventing an approval.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Route it to a defined exception process rather than inventing an approval."
+    },
+    {
+      "id": "BUS-104.L04.Q4",
+      "competency": "BUS-104.L04",
+      "prompt": "Does reproducibility require public data?",
+      "answer": "No. Public instructions can use synthetic examples while real records remain controlled.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Public instructions can use synthetic examples while real records remain controlled."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Documents repeatable transformation rules, reconciles results, handles uncertainty explicitly and preserves a recovery route without exposing real personal information.",
+    "transfer": "Create and test a workflow on a new fictional dataset. Submit inputs, rules, output counts, an exception log and a recovery instruction, then ask a willing reviewer or use a solo second-run check to identify an ambiguity.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

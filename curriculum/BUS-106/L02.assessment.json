@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-106.L02",
+  "status": "draft",
+  "competency": "BUS-106.L02",
+  "questions": [
+    {
+      "id": "BUS-106.L02.Q1",
+      "competency": "BUS-106.L02",
+      "prompt": "How do capacity and throughput differ?",
+      "answer": "Capacity is potential rate under conditions; throughput is actual completed output rate.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Capacity is potential rate under conditions; throughput is actual completed output rate."
+    },
+    {
+      "id": "BUS-106.L02.Q2",
+      "competency": "BUS-106.L02",
+      "prompt": "Can serial step rates be added?",
+      "answer": "No. Every unit must pass the required steps, so the limiting capacity constrains the system in the simplified model.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Every unit must pass the required steps, so the limiting capacity constrains the system in the simplified model."
+    },
+    {
+      "id": "BUS-106.L02.Q3",
+      "competency": "BUS-106.L02",
+      "prompt": "What happens if arrivals persist above throughput?",
+      "answer": "Unfinished work accumulates unless arrivals, completion or routing changes.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Unfinished work accumulates unless arrivals, completion or routing changes."
+    },
+    {
+      "id": "BUS-106.L02.Q4",
+      "competency": "BUS-106.L02",
+      "prompt": "Why state variability and rework limits?",
+      "answer": "Real service times and failures can change sustainable rates and queue behaviour beyond the simple calculation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Real service times and failures can change sustainable rates and queue behaviour beyond the simple calculation."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses consistent rates, identifies the system constraint and explains unfinished-work implications and model limits without equating local utilisation with throughput.",
+    "transfer": "Create a new three-step fictional capacity case. Calculate the base limit, a misleading local improvement and a change that shifts the constraint. Include units and a condition under which your simple model would fail.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

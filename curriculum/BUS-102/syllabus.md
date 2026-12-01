@@ -1,6 +1,6 @@
 # BUS-102 — Business fundamentals
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [FIN-101 — Budget and balance sheet](../FIN-101/syllabus.md)
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Customer value](L01.md): Explain customer value in the context of business fundamentals.
+- [L02 — Revenue cost margin](L02.md): Compare and distinguish revenue cost margin in the context of business fundamentals.
+- [L03 — Business functions](L03.md): Apply business functions in the context of business fundamentals.
+- [L04 — Unit economics](L04.md): Evaluate and justify decisions about unit economics in the context of business fundamentals.
+
+See [capstone and observable rubric](assessment.md).

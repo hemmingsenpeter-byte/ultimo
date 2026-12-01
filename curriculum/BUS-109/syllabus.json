@@ -4,7 +4,7 @@
   "title": "Entrepreneurship and strategy",
   "faculty": "BUS",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 4,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,12 @@
   ],
   "reading": [
     "bus-ref-4",
-    "bus-ref-5"
+    "bus-ref-5",
+    "bus-109-strategy",
+    "bus-109-strategyeval",
+    "bus-109-breakeven",
+    "bus-109-operations",
+    "bus-109-marketingethics"
   ],
   "competencies": [
     "BUS-109.L01",
@@ -40,14 +45,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-4",
-        "bus-ref-5"
+        "bus-ref-5",
+        "bus-109-strategy",
+        "bus-109-strategyeval"
       ],
       "teaching_focus": "Strategic diagnosis",
       "worked_example_brief": "Use a realistic fictional case involving strategic diagnosis; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to venture strategy memo.",
       "knowledge_check": "Explain strategic diagnosis from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of strategic diagnosis; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +68,16 @@
       ],
       "reading": [
         "bus-ref-4",
-        "bus-ref-5"
+        "bus-ref-5",
+        "bus-109-strategy",
+        "bus-109-breakeven"
       ],
       "teaching_focus": "Competitive options",
       "worked_example_brief": "Use a realistic fictional case involving competitive options; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to venture strategy memo.",
       "knowledge_check": "Explain competitive options from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of competitive options; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +91,16 @@
       ],
       "reading": [
         "bus-ref-4",
-        "bus-ref-5"
+        "bus-ref-5",
+        "bus-109-strategyeval",
+        "bus-109-operations"
       ],
       "teaching_focus": "Coherent actions",
       "worked_example_brief": "Use a realistic fictional case involving coherent actions; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to venture strategy memo.",
       "knowledge_check": "Explain coherent actions from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of coherent actions; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +114,16 @@
       ],
       "reading": [
         "bus-ref-4",
-        "bus-ref-5"
+        "bus-ref-5",
+        "bus-109-breakeven",
+        "bus-109-marketingethics"
       ],
       "teaching_focus": "Ethical and financial risks",
       "worked_example_brief": "Use a realistic fictional case involving ethical and financial risks; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to venture strategy memo.",
       "knowledge_check": "Explain ethical and financial risks from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of ethical and financial risks; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

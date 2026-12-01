@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Technology selection should consider total ownership cost, lock-in, adaptability and control of data.",
+      "source_ids": [
+        "bus-108-toolselection"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-toolselection",
+          "locator": "What to consider when choosing technology",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "NIST includes monitoring, override, decommissioning, incident response and recovery in AI risk management.",
+      "source_ids": [
+        "bus-108-airmfpdf"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-airmfpdf",
+          "locator": "Table 4, MANAGE 4.1–4.3, p. 32",
+          "limitations": "Voluntary framework; the fictional decision matrix is an original aid, not a deployment authorisation."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

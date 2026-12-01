@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Prototyping should test important assumptions in relation to the user’s problem and wider journey.",
+      "source_ids": [
+        "bus-107-govalpha"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-107-govalpha",
+          "locator": "Focus on testing your riskiest assumptions; Solving a whole problem for users",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Building an offering without investigating users and a workable model is an assumption, not evidence that demand exists.",
+      "source_ids": [
+        "bus-107-product"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-107-product",
+          "locator": "11.1 Avoiding the “Field of Dreams” Approach — opening and Business Model",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

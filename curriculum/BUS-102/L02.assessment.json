@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-102.L02",
+  "status": "draft",
+  "competency": "BUS-102.L02",
+  "questions": [
+    {
+      "id": "BUS-102.L02.Q1",
+      "competency": "BUS-102.L02",
+      "prompt": "How does revenue differ from profit?",
+      "answer": "Revenue comes from sales; profit remains after the specified costs are deducted.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Revenue comes from sales; profit remains after the specified costs are deducted."
+    },
+    {
+      "id": "BUS-102.L02.Q2",
+      "competency": "BUS-102.L02",
+      "prompt": "What does contribution exclude?",
+      "answer": "It deducts variable costs but does not by itself account for all fixed and other costs.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It deducts variable costs but does not by itself account for all fixed and other costs."
+    },
+    {
+      "id": "BUS-102.L02.Q3",
+      "competency": "BUS-102.L02",
+      "prompt": "Why state a margin denominator?",
+      "answer": "A percentage of revenue differs from a percentage of cost; an unlabeled percentage can mislead.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A percentage of revenue differs from a percentage of cost; an unlabeled percentage can mislead."
+    },
+    {
+      "id": "BUS-102.L02.Q4",
+      "competency": "BUS-102.L02",
+      "prompt": "Can profit and cash differ?",
+      "answer": "Yes. Sales and expenses can be recognised or incurred in periods different from cash receipt or payment.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Sales and expenses can be recognised or incurred in periods different from cash receipt or payment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Labels revenue, variable and fixed costs, uses consistent periods and denominators and distinguishes contribution, profit and cash timing.",
+    "transfer": "Create a labelled statement for a different fictional service with eight sales, two variable cost types and one fixed cost. Calculate contribution and simplified operating margin, then show one reason cash could differ.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

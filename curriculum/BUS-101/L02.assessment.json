@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-101.L02",
+  "status": "draft",
+  "competency": "BUS-101.L02",
+  "questions": [
+    {
+      "id": "BUS-101.L02.Q1",
+      "competency": "BUS-101.L02",
+      "prompt": "Why research beyond a role title?",
+      "answer": "The same title can refer to different tasks, authority and working conditions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The same title can refer to different tasks, authority and working conditions."
+    },
+    {
+      "id": "BUS-101.L02.Q2",
+      "competency": "BUS-101.L02",
+      "prompt": "How should an employer advert be treated?",
+      "answer": "As evidence about that advertised role, not automatically every role in the occupation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: As evidence about that advertised role, not automatically every role in the occupation."
+    },
+    {
+      "id": "BUS-101.L02.Q3",
+      "competency": "BUS-101.L02",
+      "prompt": "What makes an informational question appropriate?",
+      "answer": "It seeks general work insight with consent and avoids confidential information or an implied obligation to provide employment.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It seeks general work insight with consent and avoids confidential information or an implied obligation to provide employment."
+    },
+    {
+      "id": "BUS-101.L02.Q4",
+      "competency": "BUS-101.L02",
+      "prompt": "Which unknowns deserve priority?",
+      "answer": "Those that could make an option infeasible or materially change the next commitment.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Those that could make an option infeasible or materially change the next commitment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Compares task content and conditions consistently, distinguishes essential from desirable requirements and marks source limits and decision-relevant unknowns.",
+    "transfer": "Construct a two-role research matrix for a fictional learner, using labelled invented descriptions or current public descriptions with citations. Include five shared comparison questions, two uncertainties and a consent-respecting informational-interview request draft.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

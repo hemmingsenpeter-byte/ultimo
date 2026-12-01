@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-106.L04",
+  "status": "draft",
+  "competency": "BUS-106.L04",
+  "questions": [
+    {
+      "id": "BUS-106.L04.Q1",
+      "competency": "BUS-106.L04",
+      "prompt": "How does lead time differ from touch time?",
+      "answer": "Lead time includes all elapsed waiting and work within the boundary; touch time is active processing.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Lead time includes all elapsed waiting and work within the boundary; touch time is active processing."
+    },
+    {
+      "id": "BUS-106.L04.Q2",
+      "competency": "BUS-106.L04",
+      "prompt": "Why use guardrails?",
+      "answer": "They reveal whether the main metric improves at the expense of quality, access or workload.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: They reveal whether the main metric improves at the expense of quality, access or workload."
+    },
+    {
+      "id": "BUS-106.L04.Q3",
+      "competency": "BUS-106.L04",
+      "prompt": "Does before/after improvement prove causation?",
+      "answer": "No. Other differences may explain the result; design and context determine the inference supported.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Other differences may explain the result; design and context determine the inference supported."
+    },
+    {
+      "id": "BUS-106.L04.Q4",
+      "competency": "BUS-106.L04",
+      "prompt": "What makes a review rule useful?",
+      "answer": "It states what evidence would lead to continuing, revising or stopping the change.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It states what evidence would lead to continuing, revising or stopping the change."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Defines comparable measures and denominators, detects a trade-off and interprets before/after evidence with uncertainty and a practical review decision.",
+    "transfer": "Write a bounded improvement proposal for a new fictional service with a baseline table, one primary metric, two guardrails, a small test and an explicit continue/revise/stop rule.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

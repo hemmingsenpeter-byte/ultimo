@@ -1,6 +1,6 @@
 # BUS-105 — Marketing
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BUS-102 — Business fundamentals](../BUS-102/syllabus.md)
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Audience and positioning](L01.md): Explain audience and positioning in the context of marketing.
+- [L02 — Acquisition channels](L02.md): Compare and distinguish acquisition channels in the context of marketing.
+- [L03 — Funnel metrics](L03.md): Apply funnel metrics in the context of marketing.
+- [L04 — Marketing experiments](L04.md): Evaluate and justify decisions about marketing experiments in the context of marketing.
+
+See [capstone and observable rubric](assessment.md).

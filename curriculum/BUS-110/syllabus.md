@@ -1,6 +1,6 @@
 # BUS-110 — Organisational design
 
-Framework defined; lesson content: **planned**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BUS-106 — Operations](../BUS-106/syllabus.md)
@@ -58,3 +58,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Organisation structures](L01.md): Explain organisation structures in the context of organisational design.
+- [L02 — Decision rights](L02.md): Compare and distinguish decision rights in the context of organisational design.
+- [L03 — Coordination](L03.md): Apply coordination in the context of organisational design.
+- [L04 — Accountability](L04.md): Evaluate and justify decisions about accountability in the context of organisational design.
+
+See [capstone and observable rubric](assessment.md).

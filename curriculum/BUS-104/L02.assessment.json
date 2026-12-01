@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-104.L02",
+  "status": "draft",
+  "competency": "BUS-104.L02",
+  "questions": [
+    {
+      "id": "BUS-104.L02.Q1",
+      "competency": "BUS-104.L02",
+      "prompt": "Why is feature count insufficient?",
+      "answer": "Features may not serve the task and can add complexity, cost or privacy burdens.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Features may not serve the task and can add complexity, cost or privacy burdens."
+    },
+    {
+      "id": "BUS-104.L02.Q2",
+      "competency": "BUS-104.L02",
+      "prompt": "What belongs in total cost?",
+      "answer": "Training, maintenance, support and switching costs as well as purchase or subscription price.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Training, maintenance, support and switching costs as well as purchase or subscription price."
+    },
+    {
+      "id": "BUS-104.L02.Q3",
+      "competency": "BUS-104.L02",
+      "prompt": "Why test export?",
+      "answer": "It checks whether data can remain usable when leaving or replacing the tool.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It checks whether data can remain usable when leaving or replacing the tool."
+    },
+    {
+      "id": "BUS-104.L02.Q4",
+      "competency": "BUS-104.L02",
+      "prompt": "What should a trial use?",
+      "answer": "Synthetic or appropriately authorised non-sensitive data, with a clear task and acceptance conditions.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Synthetic or appropriately authorised non-sensitive data, with a clear task and acceptance conditions."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Compares tools under shared task criteria, distinguishes constraints from preferences and includes lifecycle cost, accessibility and a practical export/exit check.",
+    "transfer": "Write a tool-choice memo for a fictional booking task with four mandatory conditions, three preferences, a synthetic trial and an exit test. Explain one trade-off without presenting a vendor claim as verified fact.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

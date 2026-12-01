@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-105.L04",
+  "status": "draft",
+  "competency": "BUS-105.L04",
+  "questions": [
+    {
+      "id": "BUS-105.L04.Q1",
+      "competency": "BUS-105.L04",
+      "prompt": "Why set a decision rule early?",
+      "answer": "It reduces selective interpretation after seeing results and makes the intended learning inspectable.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It reduces selective interpretation after seeing results and makes the intended learning inspectable."
+    },
+    {
+      "id": "BUS-105.L04.Q2",
+      "competency": "BUS-105.L04",
+      "prompt": "What is a confound?",
+      "answer": "Another difference that could explain the outcome, such as changing audience or timing alongside the message.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Another difference that could explain the outcome, such as changing audience or timing alongside the message."
+    },
+    {
+      "id": "BUS-105.L04.Q3",
+      "competency": "BUS-105.L04",
+      "prompt": "Does a pilot always estimate a precise rate?",
+      "answer": "No. Small pilots may reveal problems and possibilities without reliable population estimates.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Small pilots may reveal problems and possibilities without reliable population estimates."
+    },
+    {
+      "id": "BUS-105.L04.Q4",
+      "competency": "BUS-105.L04",
+      "prompt": "What should happen to an unethical high-performing message?",
+      "answer": "It should be rejected or repaired; a metric gain does not justify misleading or coercive conduct.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It should be rejected or repaired; a metric gain does not justify misleading or coercive conduct."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Aligns a bounded test with a decision, states comparison and uncertainty and preserves truthfulness, privacy and access while interpreting results.",
+    "transfer": "Write a one-page ethical experiment brief for a new fictional campaign. Include hypothesis, comparison, measurement, privacy limits, spending/stop rules and a conditional interpretation of mixed results.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

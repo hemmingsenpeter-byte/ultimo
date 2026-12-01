@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-103.L03",
+  "status": "draft",
+  "competency": "BUS-103.L03",
+  "questions": [
+    {
+      "id": "BUS-103.L03.Q1",
+      "competency": "BUS-103.L03",
+      "prompt": "What makes a proposition testable?",
+      "answer": "It names a specific customer, benefit and mechanism or condition that evidence can examine.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It names a specific customer, benefit and mechanism or condition that evidence can examine."
+    },
+    {
+      "id": "BUS-103.L03.Q2",
+      "competency": "BUS-103.L03",
+      "prompt": "Is an attribute the same as a benefit?",
+      "answer": "No. A feature must help the customer’s task to become a relevant benefit.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. A feature must help the customer’s task to become a relevant benefit."
+    },
+    {
+      "id": "BUS-103.L03.Q3",
+      "competency": "BUS-103.L03",
+      "prompt": "Why include a no-fit condition?",
+      "answer": "It supports informed choice and prevents applying the offer where its promised mechanism will not work.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It supports informed choice and prevents applying the offer where its promised mechanism will not work."
+    },
+    {
+      "id": "BUS-103.L03.Q4",
+      "competency": "BUS-103.L03",
+      "prompt": "Can a seller promise exact savings without evidence?",
+      "answer": "No. Savings claims need evidence appropriate to the customer context and stated scope.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Savings claims need evidence appropriate to the customer context and stated scope."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Connects a defined customer task to a plausible benefit and mechanism, compares an alternative and states price or operational limitations without unsupported guarantees.",
+    "transfer": "Create two propositions for different fictional customer tasks using the same offering. Label the feature-to-benefit mechanism, evidence still needed and one no-fit condition for each.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

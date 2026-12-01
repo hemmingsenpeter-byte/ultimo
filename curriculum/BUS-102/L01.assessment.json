@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-102.L01",
+  "status": "draft",
+  "competency": "BUS-102.L01",
+  "questions": [
+    {
+      "id": "BUS-102.L01.Q1",
+      "competency": "BUS-102.L01",
+      "prompt": "Is a feature automatically a benefit?",
+      "answer": "No. It becomes a benefit when it helps the relevant customer or user accomplish something they value.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It becomes a benefit when it helps the relevant customer or user accomplish something they value."
+    },
+    {
+      "id": "BUS-102.L01.Q2",
+      "competency": "BUS-102.L01",
+      "prompt": "Why distinguish payer and user?",
+      "answer": "Their needs and burdens may differ, so pleasing the purchaser alone may overlook practical access or use problems.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Their needs and burdens may differ, so pleasing the purchaser alone may overlook practical access or use problems."
+    },
+    {
+      "id": "BUS-102.L01.Q3",
+      "competency": "BUS-102.L01",
+      "prompt": "What sacrifices belong beside price?",
+      "answer": "Time, effort, uncertainty, inconvenience and other relevant burdens.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Time, effort, uncertainty, inconvenience and other relevant burdens."
+    },
+    {
+      "id": "BUS-102.L01.Q4",
+      "competency": "BUS-102.L01",
+      "prompt": "Does a value hypothesis prove demand?",
+      "answer": "No. It identifies a claim to test with appropriate evidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It identifies a claim to test with appropriate evidence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Connects features to a specific customer task, compares an actual alternative and includes non-price sacrifices and unverified demand assumptions.",
+    "transfer": "Write a value hypothesis for a fictional community service, naming user and payer, current alternative, one expected benefit, two sacrifices and a consent-respecting way to test the assumption.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "BUS-108",
+  "title": "AI and automation",
+  "faculty": "BUS",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BUS-104",
+    "PRA-108"
+  ],
+  "competencies": [
+    "BUS-108.L01",
+    "BUS-108.L02",
+    "BUS-108.L03",
+    "BUS-108.L04"
+  ],
+  "reading": [
+    "bus-ref-8",
+    "bus-ref-3",
+    "bus-108-airmfpdf",
+    "bus-108-ai",
+    "bus-108-privacy1",
+    "bus-108-toolselection"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Automation versus AI",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Data boundaries",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Human review and evals",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Build buy fallback",
+      "path": "L04.md"
+    }
+  ]
+}

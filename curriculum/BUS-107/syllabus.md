@@ -1,6 +1,6 @@
 # BUS-107 — Product development
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BUS-103 — Sales](../BUS-103/syllabus.md)
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Problem framing](L01.md): Explain problem framing in the context of product development.
+- [L02 — Prototypes](L02.md): Compare and distinguish prototypes in the context of product development.
+- [L03 — User testing](L03.md): Apply user testing in the context of product development.
+- [L04 — Iteration](L04.md): Evaluate and justify decisions about iteration in the context of product development.
+
+See [capstone and observable rubric](assessment.md).

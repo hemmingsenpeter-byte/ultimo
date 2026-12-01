@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-110.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Delegation links authority and responsibility, while accountability concerns answerability for outcomes.",
+      "source_ids": [
+        "bus-110-authority"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-110-authority",
+          "locator": "Managerial Hierarchy — delegation and accountability paragraphs",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Evaluation compares results with standards and can lead to revised actions or plans.",
+      "source_ids": [
+        "bus-110-strategyeval"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-110-strategyeval",
+          "locator": "9.6 Measuring and Evaluating Strategic Performance — standards, results and feedback",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

@@ -1,6 +1,6 @@
 # BUS-106 — Operations
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BUS-102 — Business fundamentals](../BUS-102/syllabus.md)
@@ -58,3 +58,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Practitioner with relevant business, technology or privacy expertise.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Process mapping](L01.md): Explain process mapping in the context of operations.
+- [L02 — Capacity and throughput](L02.md): Compare and distinguish capacity and throughput in the context of operations.
+- [L03 — Controls](L03.md): Apply controls in the context of operations.
+- [L04 — Improvement metrics](L04.md): Evaluate and justify decisions about improvement metrics in the context of operations.
+
+See [capstone and observable rubric](assessment.md).

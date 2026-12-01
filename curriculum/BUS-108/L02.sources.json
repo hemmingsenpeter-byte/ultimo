@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BUS-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ OPC guidance calls for privacy assessment and cautions against entering personal or confidential information without appropriate assurance.",
+      "source_ids": [
+        "bus-108-ai"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-ai",
+          "locator": "Conduct a Privacy Impact Assessment; Ensure that personal or confidential information is not retained or disclosed by the generative AI tool",
+          "limitations": "Official guidance requires contextual application; the course authorises no real data transfer."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Necessary collection for a lawful purpose remains relevant when a workflow uses AI.",
+      "source_ids": [
+        "bus-108-privacy1"
+      ],
+      "locators": [
+        {
+          "source_id": "bus-108-privacy1",
+          "locator": "Principle 1 - Purpose for collection of personal information",
+          "limitations": "Public NZ guidance, not personalised legal advice."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}
