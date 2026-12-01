@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-102.L04",
+  "status": "draft",
+  "competency": "BIO-102.L04",
+  "questions": [
+    {
+      "id": "BIO-102.L04.Q1",
+      "competency": "BIO-102.L04",
+      "prompt": "Who sets the listed serving size?",
+      "answer": "The food business, so serving sizes can vary and require checking before comparison.",
+      "points": 1,
+      "feedback": "The food business, so serving sizes can vary and require checking before comparison. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L04.Q2",
+      "competency": "BIO-102.L04",
+      "prompt": "Should carbohydrate and sugars be added?",
+      "answer": "No. Sugars are included in carbohydrate in the NIP; adding them double-counts.",
+      "points": 1,
+      "feedback": "No. Sugars are included in carbohydrate in the NIP; adding them double-counts. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L04.Q3",
+      "competency": "BIO-102.L04",
+      "prompt": "Does “no added sugar” mean sugar-free?",
+      "answer": "No. Naturally occurring sugars can remain.",
+      "points": 1,
+      "feedback": "No. Naturally occurring sugars can remain. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-102.L04.Q4",
+      "competency": "BIO-102.L04",
+      "prompt": "Can a label establish disease treatment?",
+      "answer": "No. Composition data do not by themselves establish a clinical outcome or individual suitability.",
+      "points": 1,
+      "feedback": "No. Composition data do not by themselves establish a clinical outcome or individual suitability. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of food labels and evidence; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create and critique two fictional labels with different serving sizes. Show a common-basis comparison, one portion calculation, a marketing overclaim and an information gap concerning the wider dietary pattern.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

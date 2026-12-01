@@ -4082,5 +4082,341 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant text read on 2026-12-01. Read household-plan questions and preparation information; NZ preparedness, not live incident direction. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "bio-102-energy",
+    "title": "OpenStax Anatomy and Physiology 2e: 24.6 Energy and Heat Balance",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 24.6: Energy and Heat Balance; Metabolic Rate. Energy-accounting concepts; simplified textbook descriptions cannot predict an individual weight trajectory. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-102-food",
+    "title": "HealthEd: Eating for Healthy Adults, HE1518",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/products/healthy-eating-active-living",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Eat a variety from the four food groups; An eating pattern for lifelong health. NZ HealthEd HE1518 reviewed May2026. Population guidance, not medical nutrition therapy or a requirement to disclose food intake. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-102-labels",
+    "title": "Food Standards Australia New Zealand: Nutrition information panels",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.foodstandards.gov.au/consumer/labelling/panels",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: What is in a NIP; Serving size; Quantity per100g; Sugars. FSANZ page updated20October2025; averages and manufacturer serving sizes require contextual interpretation. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-102-nutrients",
+    "title": "OpenStax Anatomy and Physiology 2e: 24.1 Overview of Metabolic Reactions",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-1-overview-of-metabolic-reactions",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 24.1: Metabolic Reactions; Anabolic and Catabolic Reactions. Introductory biochemical overview; does not establish individual nutrient requirements. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-103-clock",
+    "title": "NHLBI: How Sleep Works, Your Sleep/Wake Cycle",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Your body’s need for sleep; Light-dark cycle; out-of-sync sleep/wake cycles. NHLBI mechanism overview; no light-therapy, supplement or shift-work treatment protocol. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-103-insomnia",
+    "title": "Healthify: Insomnia",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthify.nz/health-a-z/i/insomnia/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Key points; causes; when to seek help; sleep habits. NZ Healthify consumer information; individual persistent problems need healthcare assessment, not a self-diagnosis. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-103-sleep",
+    "title": "NHLBI: How Sleep Works, Sleep Phases and Stages",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Non-REM sleep; Rapid eye movement sleep; sleep studies. NHLBI educational overview updated24March2022; stage patterns are not personal quotas or wearable validation. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-104-hormones",
+    "title": "OpenStax Anatomy and Physiology 2e: 17.2 Hormones",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 17.2: target cells/receptors; Types of Hormones; Regulation of Hormone Secretion. Basic signalling and negative feedback only; not evidence for hormonal optimisation or a clinical diagnosis. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-104-labtest",
+    "title": "MedlinePlus: Testosterone Levels Test",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://medlineplus.gov/lab-tests/testosterone-levels-test/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: What is a testosterone levels test?; What happens?; What do the results mean?. MedlinePlus consumer test information; interpretation depends on test, timing, symptoms and clinician assessment, not a universal target. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-104-reproduction",
+    "title": "OpenStax Anatomy and Physiology 2e: 27.1 Anatomy and Physiology of the Male Reproductive System",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 27.1: Sertoli Cells; Leydig Cells; Regulation of Testosterone Production, Figure27.8. Basic testicular reproductive-axis model; do not use the textbook’s simplified ageing/treatment discussion as clinical guidance. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-105-genetest",
+    "title": "MedlinePlus Genetics: What are the limitations of genetic testing?",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://medlineplus.gov/genetics/understanding/testing/riskslimitations/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Risks and limitations of genetic testing. Consumer overview; jurisdiction-specific insurance/privacy law is not assessed here. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-105-inheritance",
+    "title": "MedlinePlus Genetics: What are the different ways a genetic condition can be inherited?",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Patterns of inheritance: autosomal dominant and autosomal recessive. Single-gene teaching models; penetrance, de novo variation and complex traits limit application. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-105-penetrance",
+    "title": "MedlinePlus Genetics: What are reduced penetrance and variable expressivity?",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Reduced penetrance; Variable expressivity. Clinical genetics overview; estimates depend on variant/population/time and do not predict a specific individual. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-105-variants",
+    "title": "MedlinePlus Genetics: What is a gene variant and how do variants occur?",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Inherited and non-inherited variants; de novo variants; most variants. MedlinePlus Genetics educational explanation; no individual variant classification or ancestry inference. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-106-results",
+    "title": "MedlinePlus: How to Understand Your Lab Results",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: What is a reference range?; positive/negative/inconclusive; context. MedlinePlus consumer overview; use the actual laboratory report and clinician interpretation for real results. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-106-rights",
+    "title": "Health and Disability Commissioner: Code of Health and Disability Services Consumers Rights",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.hdc.org.nz/your-rights/about-the-code/code-of-health-and-disability-services-consumers-rights/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: HDC Code: Rights5,6,7. Current NZ consumer-rights text checked2026-12-01; includes qualifications/exceptions and is not personalised legal advice. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-106-screen",
+    "title": "National Cancer Institute: Cancer Screening Overview, PDQ patient version",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: What Is Cancer Screening?; risks; Informed and Shared Decision-Making. NCI patient overview; cancer-screening principles only, not NZ eligibility rules or a recommendation for a particular test. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-106-sign",
+    "title": "NCI Dictionary of Cancer Terms: sign",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/sign",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: NCI dictionary: sign, definition paragraph. Vocabulary only; actual entry read via search_service after direct JavaScript shell. Observable findings still need clinical context. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-106-symptom",
+    "title": "NCI Dictionary of Cancer Terms: symptom",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/symptom",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: NCI dictionary: symptom, definition paragraph. Vocabulary only; actual entry read via search_service after direct JavaScript shell. Does not establish diagnosis or urgency. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-107-consent",
+    "title": "Sexual Wellbeing Aotearoa: Consent",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://sexualwellbeing.org.nz/adv/sex/safer-sex",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: The five Cs; Consent; Condoms and lube; Check for STIs. Sexual Wellbeing Aotearoa NZ guidance. Clinical prevention choices and real safeguarding situations need appropriate professional support. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-107-fertility",
+    "title": "NHS: Low sperm count",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.nhs.uk/conditions/low-sperm-count/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Tests for low sperm count; semen analysis. NHS overview used only for semen-analysis concepts, not UK access criteria, schedules, eligibility or treatment advice. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-107-ovarian",
+    "title": "OpenStax Anatomy and Physiology2e:27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 27.2: External Female Genitals; internal structures, ovaries, uterine tubes, uterus. Descriptive ovarian/uterine anatomy; structures do not determine gender identity or individual fertility. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-107-reproduction",
+    "title": "OpenStax Anatomy and Physiology 2e: 27.1 Anatomy and Physiology of the Male Reproductive System",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 27.1: testis, epididymis, ducts and accessory glands. Descriptive testicular anatomy only; no examination, fertility diagnosis or treatment. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-107-stitest",
+    "title": "Sexual Wellbeing Aotearoa: STI testing",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://sexualwellbeing.org.nz/adv/stis/sti-testing",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Reasons for testing; symptoms; appointment versus self-test; samples. Current Sexual Wellbeing Aotearoa service guidance read2026-12-01. Actual timing/sites/tests need clinician advice; no universal window-period clearance. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-108-age",
+    "title": "WHO: Ageing and health",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Ageing explained; Factors influencing healthy ageing; Challenges. WHO population-level overview; no individual prognosis. Chronological age does not determine function. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-108-ageNZ",
+    "title": "HealthEd: Ageing well, HE1148",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/products/ageing-well-how-to-be-the-best-you-can-be",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Staying active; senses; screening; medicines; safety/fall prevention. NZ HealthEd HE1148 reviewedSeptember2025; broad preventive-care topics, not individual screening eligibility or treatment instructions. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-108-rights",
+    "title": "Health and Disability Commissioner: Code of Health and Disability Services Consumers Rights",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.hdc.org.nz/your-rights/about-the-code/code-of-health-and-disability-services-consumers-rights/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: HDC Code Rights5–7: communication, information and informed choice. Current NZ text read2026-12-01; apply with its qualifications. No personalised legal advice. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-108-screen",
+    "title": "National Cancer Institute: Cancer Screening Overview, PDQ patient version",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Screening risks; Does Screening Help People Live Longer?; informed decisions. NCI cancer-screening principles; not current NZ programme eligibility or test recommendations. Independent claim, subject and safety review pending."
   }
 ]

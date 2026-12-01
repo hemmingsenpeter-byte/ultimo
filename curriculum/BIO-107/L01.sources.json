@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "OpenStax describes testes, epididymis, ducts and accessory glands as distinct contributors to sperm/semen pathways.",
+      "source_ids": [
+        "bio-107-reproduction"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-107-reproduction",
+          "locator": "27.1: testis, epididymis, ducts and accessory glands",
+          "limitations": "Descriptive testicular anatomy only; no examination, fertility diagnosis or treatment."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/reproduction.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "OpenStax distinguishes vulva, vagina, ovaries, uterine tubes and uterus as different structures/functions.",
+      "source_ids": [
+        "bio-107-ovarian"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-107-ovarian",
+          "locator": "27.2: External Female Genitals; internal structures, ovaries, uterine tubes, uterus",
+          "limitations": "Descriptive ovarian/uterine anatomy; structures do not determine gender identity or individual fertility."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/ovarian.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

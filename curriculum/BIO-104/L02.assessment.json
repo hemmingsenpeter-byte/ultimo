@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-104.L02",
+  "status": "draft",
+  "competency": "BIO-104.L02",
+  "questions": [
+    {
+      "id": "BIO-104.L02.Q1",
+      "competency": "BIO-104.L02",
+      "prompt": "Where does GnRH fit?",
+      "answer": "It is the hypothalamic signal stimulating anterior-pituitary gonadotropin release.",
+      "points": 1,
+      "feedback": "It is the hypothalamic signal stimulating anterior-pituitary gonadotropin release. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-104.L02.Q2",
+      "competency": "BIO-104.L02",
+      "prompt": "Which cells respond to LH in this model?",
+      "answer": "Leydig cells, which are involved in testosterone production.",
+      "points": 1,
+      "feedback": "Leydig cells, which are involved in testosterone production. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-104.L02.Q3",
+      "competency": "BIO-104.L02",
+      "prompt": "What is the FSH/Sertoli branch relevant to?",
+      "answer": "Support of sperm production and inhibin-related feedback; it is not identical to the LH branch.",
+      "points": 1,
+      "feedback": "Support of sperm production and inhibin-related feedback; it is not identical to the LH branch. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-104.L02.Q4",
+      "competency": "BIO-104.L02",
+      "prompt": "Does testosterone alone establish fertility?",
+      "answer": "No. It is one part of a system; sperm and other reproductive factors require separate assessment.",
+      "points": 1,
+      "feedback": "No. It is one part of a system; sperm and other reproductive factors require separate assessment. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of reproductive feedback; correct application to a new case; clear rationale and limits.",
+    "transfer": "Explain a fictional reproductive-axis diagram to a non-specialist in150–250words. Include both branches, feedback, the distinction between hormone and sperm measures and a clear clinical boundary.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

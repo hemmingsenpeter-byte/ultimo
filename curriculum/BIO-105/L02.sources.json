@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-105.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "MedlinePlus describes autosomal dominant and autosomal recessive inheritance as distinct single-gene patterns.",
+      "source_ids": [
+        "bio-105-inheritance"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-105-inheritance",
+          "locator": "Patterns of inheritance: autosomal dominant and autosomal recessive",
+          "limitations": "Single-gene teaching models; penetrance, de novo variation and complex traits limit application."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/inheritance.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Reduced penetrance means not everyone with a particular variant develops the condition’s features.",
+      "source_ids": [
+        "bio-105-penetrance"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-105-penetrance",
+          "locator": "Reduced penetrance; Variable expressivity",
+          "limitations": "Clinical genetics overview; estimates depend on variant/population/time and do not predict a specific individual."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/penetrance.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

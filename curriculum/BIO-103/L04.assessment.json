@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-103.L04",
+  "status": "draft",
+  "competency": "BIO-103.L04",
+  "questions": [
+    {
+      "id": "BIO-103.L04.Q1",
+      "competency": "BIO-103.L04",
+      "prompt": "Can a brief establish a sleep diagnosis?",
+      "answer": "No. It organises observations for clinical assessment; diagnosis needs an appropriate process.",
+      "points": 1,
+      "feedback": "No. It organises observations for clinical assessment; diagnosis needs an appropriate process. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-103.L04.Q2",
+      "competency": "BIO-103.L04",
+      "prompt": "Why include daytime functioning?",
+      "answer": "Consequences help a clinician understand the problem and any safety concerns, beyond a chart score.",
+      "points": 1,
+      "feedback": "Consequences help a clinician understand the problem and any safety concerns, beyond a chart score. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-103.L04.Q3",
+      "competency": "BIO-103.L04",
+      "prompt": "Should medication be changed from an online lesson?",
+      "answer": "No. Medication decisions require the appropriate prescriber or pharmacist/clinician context.",
+      "points": 1,
+      "feedback": "No. Medication decisions require the appropriate prescriber or pharmacist/clinician context. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-103.L04.Q4",
+      "competency": "BIO-103.L04",
+      "prompt": "How does one poor night differ from persistent difficulty?",
+      "answer": "Duration and impact differ; the evidence should not be stretched into a chronic diagnosis.",
+      "points": 1,
+      "feedback": "Duration and impact differ; the evidence should not be stretched into a chronic diagnosis. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of clinical referral; correct application to a new case; clear rationale and limits.",
+    "transfer": "Prepare a fictional consultation brief with four factual observations, three questions and one scope/safety limit. Include a version for someone who prefers an oral or supported communication format.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NCI explains that earlier diagnosis can make survival appear better without changing death timing.",
+      "source_ids": [
+        "bio-108-screen"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-screen",
+          "locator": "Screening risks; Does Screening Help People Live Longer?; informed decisions",
+          "limitations": "NCI cancer-screening principles; not current NZ programme eligibility or test recommendations."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/screen.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NCI lists false positives, false negatives, procedure harms, overdiagnosis and overtreatment as screening trade-offs.",
+      "source_ids": [
+        "bio-108-screen"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-108-screen",
+          "locator": "Screening risks; Does Screening Help People Live Longer?; informed decisions",
+          "limitations": "NCI cancer-screening principles; not current NZ programme eligibility or test recommendations."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/screen.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

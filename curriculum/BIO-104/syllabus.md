@@ -57,3 +57,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** clinical reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Hormone signalling](L01.md) — Explain hormone signalling in the context of endocrinology and male physiology.
+- [L02: Reproductive feedback](L02.md) — Compare and distinguish reproductive feedback in the context of endocrinology and male physiology.
+- [L03: Normal variability](L03.md) — Apply normal variability in the context of endocrinology and male physiology.
+- [L04: Clinical interpretation](L04.md) — Evaluate and justify decisions about clinical interpretation in the context of endocrinology and male physiology.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L04",
+  "status": "draft",
+  "competency": "BIO-106.L04",
+  "questions": [
+    {
+      "id": "BIO-106.L04.Q1",
+      "competency": "BIO-106.L04",
+      "prompt": "What is shared decision-making?",
+      "answer": "A discussion integrating relevant evidence/clinical expertise with informed preferences and priorities.",
+      "points": 1,
+      "feedback": "A discussion integrating relevant evidence/clinical expertise with informed preferences and priorities. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L04.Q2",
+      "competency": "BIO-106.L04",
+      "prompt": "Does consent equal a signature alone?",
+      "answer": "No. Understanding, information and the relevant legal context matter.",
+      "points": 1,
+      "feedback": "No. Understanding, information and the relevant legal context matter. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L04.Q3",
+      "competency": "BIO-106.L04",
+      "prompt": "Why compare outcomes over the same period?",
+      "answer": "Different denominators or timelines can distort benefits/harms and make options look misleadingly unequal.",
+      "points": 1,
+      "feedback": "Different denominators or timelines can distort benefits/harms and make options look misleadingly unequal. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "BIO-106.L04.Q4",
+      "competency": "BIO-106.L04",
+      "prompt": "Can preferences change the research result?",
+      "answer": "No. They affect how outcomes are valued and choices discussed, not the evidence itself.",
+      "points": 1,
+      "feedback": "No. They affect how outcomes are valued and choices discussed, not the evidence itself. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of shared decisions; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional consultation brief with the decision, three option questions, absolute-risk communication request, fictional preferences, a teach-back sentence and follow-up. Include a supported oral/interpretation alternative.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

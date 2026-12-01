@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The NHS describes semen analysis as examining sperm amount, movement and shape.",
+      "source_ids": [
+        "bio-107-fertility"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-107-fertility",
+          "locator": "Tests for low sperm count; semen analysis",
+          "limitations": "NHS overview used only for semen-analysis concepts, not UK access criteria, schedules, eligibility or treatment advice."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/fertility.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The testicular anatomy source distinguishes sperm production from accessory-fluid contributions to semen.",
+      "source_ids": [
+        "bio-107-reproduction"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-107-reproduction",
+          "locator": "27.1: testis, epididymis, ducts and accessory glands",
+          "limitations": "Descriptive testicular anatomy only; no examination, fertility diagnosis or treatment."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/reproduction.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-107.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Sexual Wellbeing Aotearoa states that consent is needed before/during sex, can change and must not be pressured.",
+      "source_ids": [
+        "bio-107-consent"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-107-consent",
+          "locator": "The five Cs; Consent; Condoms and lube; Check for STIs",
+          "limitations": "Sexual Wellbeing Aotearoa NZ guidance. Clinical prevention choices and real safeguarding situations need appropriate professional support."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/consent.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "The same NZ guidance states that sleeping or incapacitated people cannot give consent and recommends asking/checking rather than assuming.",
+      "source_ids": [
+        "bio-107-consent"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-107-consent",
+          "locator": "The five Cs; Consent; Condoms and lube; Check for STIs",
+          "limitations": "Sexual Wellbeing Aotearoa NZ guidance. Clinical prevention choices and real safeguarding situations need appropriate professional support."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/consent.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

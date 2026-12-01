@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-103.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NHLBI describes insomnia as difficulty falling or staying asleep and recognises other sleep/wake disorders.",
+      "source_ids": [
+        "bio-103-clock"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-103-clock",
+          "locator": "Your body’s need for sleep; Light-dark cycle; out-of-sync sleep/wake cycles",
+          "limitations": "NHLBI mechanism overview; no light-therapy, supplement or shift-work treatment protocol."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/clock.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NZ Healthify insomnia information discusses healthcare assessment for persistent sleep problems and their effects.",
+      "source_ids": [
+        "bio-103-insomnia"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-103-insomnia",
+          "locator": "Key points; causes; when to seek help; sleep habits",
+          "limitations": "NZ Healthify consumer information; individual persistent problems need healthcare assessment, not a self-diagnosis."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/insomnia.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

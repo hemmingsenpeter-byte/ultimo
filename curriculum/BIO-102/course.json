@@ -1,0 +1,47 @@
+{
+  "id": "BIO-102",
+  "title": "Nutrition and metabolism",
+  "faculty": "BIO",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BIO-101"
+  ],
+  "competencies": [
+    "BIO-102.L01",
+    "BIO-102.L02",
+    "BIO-102.L03",
+    "BIO-102.L04"
+  ],
+  "reading": [
+    "bio-ref-3",
+    "bio-ref-9",
+    "bio-102-nutrients",
+    "bio-102-energy",
+    "bio-102-food",
+    "bio-102-labels"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Nutrients",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Energy balance",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Dietary patterns",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Food labels and evidence",
+      "path": "L04.md"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "BIO-108",
+  "title": "Ageing and preventive care",
+  "faculty": "BIO",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BIO-106"
+  ],
+  "competencies": [
+    "BIO-108.L01",
+    "BIO-108.L02",
+    "BIO-108.L03",
+    "BIO-108.L04"
+  ],
+  "reading": [
+    "bio-ref-9",
+    "bio-ref-7",
+    "bio-108-age",
+    "bio-108-ageNZ",
+    "bio-108-screen",
+    "bio-108-rights"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Ageing and function",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Prevention",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Screening trade-offs",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Continuity of care",
+      "path": "L04.md"
+    }
+  ]
+}

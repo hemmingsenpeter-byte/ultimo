@@ -75,7 +75,7 @@
     "id": "BIO-102",
     "faculty": "BIO",
     "title": "Nutrition and metabolism",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-102/syllabus.json",
     "year": 1
@@ -84,7 +84,7 @@
     "id": "BIO-103",
     "faculty": "BIO",
     "title": "Sleep",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-103/syllabus.json",
     "year": 1
@@ -93,7 +93,7 @@
     "id": "BIO-104",
     "faculty": "BIO",
     "title": "Endocrinology and male physiology",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-104/syllabus.json",
     "year": 2
@@ -102,7 +102,7 @@
     "id": "BIO-105",
     "faculty": "BIO",
     "title": "Genetics and disease",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-105/syllabus.json",
     "year": 3
@@ -111,7 +111,7 @@
     "id": "BIO-106",
     "faculty": "BIO",
     "title": "Medical literacy",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-106/syllabus.json",
     "year": 2
@@ -120,7 +120,7 @@
     "id": "BIO-107",
     "faculty": "BIO",
     "title": "Sexual and reproductive health",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-107/syllabus.json",
     "year": 2
@@ -129,7 +129,7 @@
     "id": "BIO-108",
     "faculty": "BIO",
     "title": "Ageing and preventive care",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/BIO-108/syllabus.json",
     "year": 5

@@ -4,7 +4,7 @@
   "title": "Endocrinology and male physiology",
   "faculty": "BIO",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,10 @@
   ],
   "reading": [
     "bio-ref-5",
-    "bio-ref-1"
+    "bio-ref-1",
+    "bio-104-hormones",
+    "bio-104-reproduction",
+    "bio-104-labtest"
   ],
   "competencies": [
     "BIO-104.L01",
@@ -39,14 +42,17 @@
       "prerequisite_lessons": [],
       "reading": [
         "bio-ref-5",
-        "bio-ref-1"
+        "bio-ref-1",
+        "bio-104-hormones",
+        "bio-104-reproduction",
+        "bio-104-labtest"
       ],
       "teaching_focus": "Hormone signalling",
       "worked_example_brief": "Use a realistic fictional case involving hormone signalling; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to endocrine map and clinician questions.",
       "knowledge_check": "Explain hormone signalling from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of hormone signalling; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,17 @@
       ],
       "reading": [
         "bio-ref-5",
-        "bio-ref-1"
+        "bio-ref-1",
+        "bio-104-hormones",
+        "bio-104-reproduction",
+        "bio-104-labtest"
       ],
       "teaching_focus": "Reproductive feedback",
       "worked_example_brief": "Use a realistic fictional case involving reproductive feedback; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to endocrine map and clinician questions.",
       "knowledge_check": "Explain reproductive feedback from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reproductive feedback; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +90,17 @@
       ],
       "reading": [
         "bio-ref-5",
-        "bio-ref-1"
+        "bio-ref-1",
+        "bio-104-hormones",
+        "bio-104-reproduction",
+        "bio-104-labtest"
       ],
       "teaching_focus": "Normal variability",
       "worked_example_brief": "Use a realistic fictional case involving normal variability; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to endocrine map and clinician questions.",
       "knowledge_check": "Explain normal variability from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of normal variability; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +114,17 @@
       ],
       "reading": [
         "bio-ref-5",
-        "bio-ref-1"
+        "bio-ref-1",
+        "bio-104-hormones",
+        "bio-104-reproduction",
+        "bio-104-labtest"
       ],
       "teaching_focus": "Clinical interpretation",
       "worked_example_brief": "Use a realistic fictional case involving clinical interpretation; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to endocrine map and clinician questions.",
       "knowledge_check": "Explain clinical interpretation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of clinical interpretation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

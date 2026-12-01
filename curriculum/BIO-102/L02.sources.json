@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Energy use includes basal/resting metabolic needs and other expenditure components.",
+      "source_ids": [
+        "bio-102-energy"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-102-energy",
+          "locator": "24.6: Energy and Heat Balance; Metabolic Rate",
+          "limitations": "Energy-accounting concepts; simplified textbook descriptions cannot predict an individual weight trajectory."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/energy.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Catabolic and anabolic reactions transfer and use energy within metabolism.",
+      "source_ids": [
+        "bio-102-nutrients"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-102-nutrients",
+          "locator": "24.1: Metabolic Reactions; Anabolic and Catabolic Reactions",
+          "limitations": "Introductory biochemical overview; does not establish individual nutrient requirements."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/nutrients.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

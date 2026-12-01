@@ -1,0 +1,49 @@
+{
+  "id": "BIO-107",
+  "title": "Sexual and reproductive health",
+  "faculty": "BIO",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "BIO-101",
+    "REL-103"
+  ],
+  "competencies": [
+    "BIO-107.L01",
+    "BIO-107.L02",
+    "BIO-107.L03",
+    "BIO-107.L04"
+  ],
+  "reading": [
+    "bio-ref-8",
+    "bio-ref-9",
+    "bio-107-reproduction",
+    "bio-107-ovarian",
+    "bio-107-stitest",
+    "bio-107-consent",
+    "bio-107-fertility"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Reproductive anatomy",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Prevention and testing",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Fertility literacy",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Consent and referral",
+      "path": "L04.md"
+    }
+  ]
+}

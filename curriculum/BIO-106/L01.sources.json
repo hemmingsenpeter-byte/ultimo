@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NCI defines symptoms as personally felt/reported experiences and signs as observable examination or test findings.",
+      "source_ids": [
+        "bio-106-symptom"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-symptom",
+          "locator": "NCI dictionary: symptom, definition paragraph",
+          "limitations": "Vocabulary only; actual entry read via search_service after direct JavaScript shell. Does not establish diagnosis or urgency."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/symptom.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Signs are observable findings but do not by definition establish a specific diagnosis.",
+      "source_ids": [
+        "bio-106-sign"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-sign",
+          "locator": "NCI dictionary: sign, definition paragraph",
+          "limitations": "Vocabulary only; actual entry read via search_service after direct JavaScript shell. Observable findings still need clinical context."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/sign.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NZ HDC Right5 protects effective, understandable communication, including a competent interpreter where necessary and reasonably practicable.",
+      "source_ids": [
+        "bio-106-rights"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-rights",
+          "locator": "HDC Code: Rights5,6,7",
+          "limitations": "Current NZ consumer-rights text checked2026-12-01; includes qualifications/exceptions and is not personalised legal advice."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/rights.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

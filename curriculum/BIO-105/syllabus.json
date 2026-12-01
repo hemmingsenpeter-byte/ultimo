@@ -4,7 +4,7 @@
   "title": "Genetics and disease",
   "faculty": "BIO",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,11 @@
   ],
   "reading": [
     "bio-ref-6",
-    "bio-ref-7"
+    "bio-ref-7",
+    "bio-105-variants",
+    "bio-105-inheritance",
+    "bio-105-penetrance",
+    "bio-105-genetest"
   ],
   "competencies": [
     "BIO-105.L01",
@@ -40,14 +44,18 @@
       "prerequisite_lessons": [],
       "reading": [
         "bio-ref-6",
-        "bio-ref-7"
+        "bio-ref-7",
+        "bio-105-variants",
+        "bio-105-inheritance",
+        "bio-105-penetrance",
+        "bio-105-genetest"
       ],
       "teaching_focus": "DNA variation",
       "worked_example_brief": "Use a realistic fictional case involving dna variation; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to fictional genetic report critique.",
       "knowledge_check": "Explain dna variation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of dna variation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +69,18 @@
       ],
       "reading": [
         "bio-ref-6",
-        "bio-ref-7"
+        "bio-ref-7",
+        "bio-105-variants",
+        "bio-105-inheritance",
+        "bio-105-penetrance",
+        "bio-105-genetest"
       ],
       "teaching_focus": "Inheritance",
       "worked_example_brief": "Use a realistic fictional case involving inheritance; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to fictional genetic report critique.",
       "knowledge_check": "Explain inheritance from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of inheritance; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +94,18 @@
       ],
       "reading": [
         "bio-ref-6",
-        "bio-ref-7"
+        "bio-ref-7",
+        "bio-105-variants",
+        "bio-105-inheritance",
+        "bio-105-penetrance",
+        "bio-105-genetest"
       ],
       "teaching_focus": "Absolute risk and penetrance",
       "worked_example_brief": "Use a realistic fictional case involving absolute risk and penetrance; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to fictional genetic report critique.",
       "knowledge_check": "Explain absolute risk and penetrance from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of absolute risk and penetrance; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +119,18 @@
       ],
       "reading": [
         "bio-ref-6",
-        "bio-ref-7"
+        "bio-ref-7",
+        "bio-105-variants",
+        "bio-105-inheritance",
+        "bio-105-penetrance",
+        "bio-105-genetest"
       ],
       "teaching_focus": "Testing limitations",
       "worked_example_brief": "Use a realistic fictional case involving testing limitations; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to fictional genetic report critique.",
       "knowledge_check": "Explain testing limitations from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of testing limitations; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

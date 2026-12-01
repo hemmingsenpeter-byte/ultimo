@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Hormones affect target cells with appropriate receptors and initiate cell-specific responses.",
+      "source_ids": [
+        "bio-104-hormones"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-hormones",
+          "locator": "17.2: target cells/receptors; Types of Hormones; Regulation of Hormone Secretion",
+          "limitations": "Basic signalling and negative feedback only; not evidence for hormonal optimisation or a clinical diagnosis."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/hormones.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Hormone secretion commonly uses negative feedback in which rising downstream hormone activity reduces upstream stimulation.",
+      "source_ids": [
+        "bio-104-hormones"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-hormones",
+          "locator": "17.2: target cells/receptors; Types of Hormones; Regulation of Hormone Secretion",
+          "limitations": "Basic signalling and negative feedback only; not evidence for hormonal optimisation or a clinical diagnosis."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/hormones.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

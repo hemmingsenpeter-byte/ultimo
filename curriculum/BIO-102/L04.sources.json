@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-102.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "FSANZ specifies average nutrient values per serving and per100g/100mL, and serving sizes can differ between businesses.",
+      "source_ids": [
+        "bio-102-labels"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-102-labels",
+          "locator": "What is in a NIP; Serving size; Quantity per100g; Sugars",
+          "limitations": "FSANZ page updated20October2025; averages and manufacturer serving sizes require contextual interpretation."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/labels.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Sugars are included in carbohydrate in the NIP, and no-added-sugar foods can contain naturally occurring sugars.",
+      "source_ids": [
+        "bio-102-labels"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-102-labels",
+          "locator": "What is in a NIP; Serving size; Quantity per100g; Sugars",
+          "limitations": "FSANZ page updated20October2025; averages and manufacturer serving sizes require contextual interpretation."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/labels.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

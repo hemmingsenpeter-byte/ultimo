@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "GnRH stimulates pituitary LH/FSH; LH acts on Leydig cells and FSH on Sertoli cells in the testicular axis.",
+      "source_ids": [
+        "bio-104-reproduction"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-reproduction",
+          "locator": "27.1: Sertoli Cells; Leydig Cells; Regulation of Testosterone Production, Figure27.8",
+          "limitations": "Basic testicular reproductive-axis model; do not use the textbook’s simplified ageing/treatment discussion as clinical guidance."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/reproduction.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Testosterone and inhibin contribute inhibitory feedback in the reproductive signalling system.",
+      "source_ids": [
+        "bio-104-reproduction"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-104-reproduction",
+          "locator": "27.1: Sertoli Cells; Leydig Cells; Regulation of Testosterone Production, Figure27.8",
+          "limitations": "Basic testicular reproductive-axis model; do not use the textbook’s simplified ageing/treatment discussion as clinical guidance."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/reproduction.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

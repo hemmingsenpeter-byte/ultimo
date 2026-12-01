@@ -58,3 +58,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** clinical reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: DNA variation](L01.md) — Explain dNA variation in the context of genetics and disease.
+- [L02: Inheritance](L02.md) — Compare and distinguish inheritance in the context of genetics and disease.
+- [L03: Absolute risk and penetrance](L03.md) — Apply absolute risk and penetrance in the context of genetics and disease.
+- [L04: Testing limitations](L04.md) — Evaluate and justify decisions about testing limitations in the context of genetics and disease.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

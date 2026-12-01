@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "BIO-106.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZ HDC Rights5–7 address effective communication, being informed about options and informed choice/consent, with qualifications.",
+      "source_ids": [
+        "bio-106-rights"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-rights",
+          "locator": "HDC Code: Rights5,6,7",
+          "limitations": "Current NZ consumer-rights text checked2026-12-01; includes qualifications/exceptions and is not personalised legal advice."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/rights.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NCI describes shared screening decisions as discussion of benefits, harms and unknowns with a healthcare provider.",
+      "source_ids": [
+        "bio-106-screen"
+      ],
+      "locators": [
+        {
+          "source_id": "bio-106-screen",
+          "locator": "What Is Cancer Screening?; risks; Informed and Shared Decision-Making",
+          "limitations": "NCI patient overview; cancer-screening principles only, not NZ eligibility rules or a recommendation for a particular test."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/screen.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}
