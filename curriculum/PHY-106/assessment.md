@@ -10,7 +10,7 @@ Write a non-contact scenario plan: observable map facts; a short boundary and di
 
 ## Worked benchmark
 
-Use the staffed desk/open accessible route rather than the blocked exit. Replace threats with a brief boundary only if speaking is suitable; leaving need not await dialogue. Do not approach for filming or follow for punishment. Report observed facts from safety. Section48 is context-dependent and does not let the learner determine legality from the story.
+Use the staffed desk/open accessible route rather than the blocked exit. Replace threats with a brief boundary only if speaking is suitable; leaving need not await dialogue. Do not approach for filming or follow for punishment. Report observed facts from safety. Section 48 is context-dependent and does not let the learner determine legality from the story.
 
 ## Canonical criterion mapping
 
@@ -19,7 +19,7 @@ Use the staffed desk/open accessible route rather than the blocked exit. Replace
 | PHY-106.L01 | Accurate explanation of environmental awareness; correct application to a new case; clear rationale and limits. | Separates observed behaviour/access from stereotypes and assumed intent. |
 | PHY-106.L02 | Accurate explanation of verbal de-escalation; correct application to a new case; clear rationale and limits. | Drafts a brief non-threatening script with an exit and limit. |
 | PHY-106.L03 | Accurate explanation of escape and assistance; correct application to a new case; clear rationale and limits. | Prioritises distance and assistance without approaching for detail. |
-| PHY-106.L04 | Accurate explanation of legal boundaries; correct application to a new case; clear rationale and limits. | Names NZ section48, protection/retaliation distinction and legal uncertainty. |
+| PHY-106.L04 | Accurate explanation of legal boundaries; correct application to a new case; clear rationale and limits. | Names NZ section 48, protection/retaliation distinction and legal uncertainty. |
 
 ## Rubric and feedback
 

@@ -39,7 +39,7 @@
   ],
   "scoring": {
     "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
-    "practice": "An invented enterprise multiple is three on $50,000 earnings; debt is $20,000 and excess cash $5,000. Calculate simplified enterprise and equity values. Observable feedback: Enterprise value is $150,000; equity is 150,000 − 20,000 + 5,000 = $135,000. The answer is conditional on sustainable earnings, multiple relevance and the definitions of debt/cash.",
+    "practice": "An invented enterprise multiple is three on $50,000 annual operating earnings before financing, defined consistently with that multiple; debt is $20,000 and non-operating excess cash $5,000. Assume enterprise value excludes the stated non-operating excess cash, debt is given at its appropriate valuation-date amount, and there are no minority/preferred/other claims or other adjustments. Calculate enterprise and equity values. Observable feedback: Enterprise value is $150,000; equity is 150,000 − 20,000 + 5,000 = $135,000. The answer is conditional on sustainable earnings, multiple relevance and the definitions of debt/cash.",
     "transfer": "Value a fictional small enterprise using an asset approach and an invented earnings multiple. Reconcile debt/cash, explain the range and identify three pieces of evidence needed before a real valuation could be defensible.",
     "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
   }

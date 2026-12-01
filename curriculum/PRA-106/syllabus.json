@@ -13,7 +13,8 @@
   "reading": [
     "pra-ref-6",
     "pra-106-outdoor",
-    "pra-106-prepared"
+    "pra-106-prepared",
+    "pra-106-usgs-contours"
   ],
   "competencies": [
     "PRA-106.L01",
@@ -39,7 +40,8 @@
       "reading": [
         "pra-ref-6",
         "pra-106-prepared",
-        "pra-106-outdoor"
+        "pra-106-outdoor",
+        "pra-106-usgs-contours"
       ],
       "teaching_focus": "Maps and scale",
       "worked_example_brief": "Use a realistic fictional case involving maps and scale; show reasoning, a contrasting case and limitations.",

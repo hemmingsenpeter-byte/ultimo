@@ -39,7 +39,7 @@
   ],
   "scoring": {
     "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
-    "practice": "Classify a $5,000 customer invoice not yet paid, a $10,000 new loan and a $2,000 equipment purchase. Explain what extra details are needed. Observable feedback: The invoice creates revenue/receivable under the assumed accrual basis; the loan creates cash and liability, not sales; equipment uses cash and creates an asset rather than necessarily an immediate full expense. Timing, depreciation and applicable standards need checking.",
+    "practice": "Classify a $5,000 customer invoice for work completed and earned under the case’s assumed accrual policy but not yet paid, a $10,000 new loan and a $2,000 equipment purchase. Explain what extra details are needed. Observable feedback: Because the work is stipulated to be completed and earned, recognise revenue and a receivable under the assumed accrual policy. Issuing an invoice alone would not establish earned revenue. The loan creates cash and liability, not sales; equipment uses cash and creates an asset rather than necessarily an immediate full expense. Timing, depreciation and applicable standards need checking.",
     "transfer": "Create linked fictional statements with five transactions, label dates/periods and reconcile assets to liabilities plus equity. Annotate two limits that prevent book equity being treated as a sale price.",
     "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
   }

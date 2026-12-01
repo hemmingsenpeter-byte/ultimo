@@ -5,15 +5,15 @@
   "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "NZ HDC Rights5–7 address effective communication, being informed about options and informed choice/consent, with qualifications.",
+      "claim": "NZ HDC Rights 5–7 address effective communication, being informed about options and informed choice/consent, with qualifications.",
       "source_ids": [
         "bio-106-rights"
       ],
       "locators": [
         {
           "source_id": "bio-106-rights",
-          "locator": "HDC Code: Rights5,6,7",
-          "limitations": "Current NZ consumer-rights text checked2026-12-01; includes qualifications/exceptions and is not personalised legal advice."
+          "locator": "HDC Code: Rights 5, 6, 7",
+          "limitations": "Current NZ consumer-rights text checked 2026-12-01; includes qualifications/exceptions and is not personalised legal advice."
         }
       ],
       "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/rights.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."

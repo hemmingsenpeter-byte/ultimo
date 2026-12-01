@@ -1,6 +1,6 @@
 # BIO-108 — Ageing and preventive care
 
-Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [BIO-106 — Medical literacy](../BIO-106/syllabus.md)
@@ -67,3 +67,8 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 - [L04: Continuity of care](L04.md) — Evaluate and justify decisions about continuity of care in the context of ageing and preventive care.
 
 All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.
+
+
+## Additional checked references for L02 (draft)
+
+- [OpenStax Population Health for Nurses: 2.5 Levels of Prevention](https://openstax.org/books/population-health/pages/2-5-levels-of-prevention) — 2.5 Levels of Prevention: definition paragraphs beginning Primary prevention, Secondary prevention and Tertiary prevention; Population-health teaching taxonomy; the chapter also discusses primordial/quaternary categories. The three categories taught here are not exhaustive, and examples do not prescribe personal care or NZ schedules.

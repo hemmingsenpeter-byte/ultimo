@@ -19,7 +19,9 @@
     "bio-106-sign",
     "bio-106-screen",
     "bio-106-results",
-    "bio-106-rights"
+    "bio-106-rights",
+    "bio-106-diagnostic-accuracy",
+    "bio-106-diagnostic-predictive-values"
   ],
   "competencies": [
     "BIO-106.L01",
@@ -75,7 +77,9 @@
         "bio-106-sign",
         "bio-106-screen",
         "bio-106-results",
-        "bio-106-rights"
+        "bio-106-rights",
+        "bio-106-diagnostic-accuracy",
+        "bio-106-diagnostic-predictive-values"
       ],
       "teaching_focus": "Screening",
       "worked_example_brief": "Use a realistic fictional case involving screening; show reasoning, a contrasting case and limitations.",

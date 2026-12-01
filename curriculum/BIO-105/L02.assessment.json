@@ -15,7 +15,7 @@
     {
       "id": "BIO-105.L02.Q2",
       "competency": "BIO-105.L02",
-      "prompt": "Does25% mean exactly one of four children?",
+      "prompt": "Does 25% mean exactly one of four children?",
       "answer": "No. It is a probability for each conception under the model, not a schedule.",
       "points": 1,
       "feedback": "No. It is a probability for each conception under the model, not a schedule. Rework the case if your reasoning omitted this distinction."

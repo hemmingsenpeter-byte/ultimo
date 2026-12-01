@@ -18,7 +18,8 @@
     "bio-108-age",
     "bio-108-ageNZ",
     "bio-108-screen",
-    "bio-108-rights"
+    "bio-108-rights",
+    "bio-108-prevention-levels"
   ],
   "competencies": [
     "BIO-108.L01",
@@ -72,7 +73,8 @@
         "bio-108-age",
         "bio-108-ageNZ",
         "bio-108-screen",
-        "bio-108-rights"
+        "bio-108-rights",
+        "bio-108-prevention-levels"
       ],
       "teaching_focus": "Prevention",
       "worked_example_brief": "Use a realistic fictional case involving prevention; show reasoning, a contrasting case and limitations.",

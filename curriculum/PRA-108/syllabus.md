@@ -65,3 +65,8 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 - [L04 — Recovery](L04.md)
 
 [Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.
+
+## Targeted source follow-up
+
+[L02 source addition: Your two-factor authentication methods – ranked
+         -  Own Your Online](https://www.ownyouronline.govt.nz/news-and-alerts/most-secure-2fa-method/). Read the ranked-method comparison published 17 December 2024, especially authenticator apps, number matching and physical security keys. Consumer comparison, not a guarantee; service support, cost, access and recovery still matter. No passkey claim is made. Source located and relevant section read on 2026-12-01; independent review remains pending.
