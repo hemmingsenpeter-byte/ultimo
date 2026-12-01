@@ -1,0 +1,47 @@
+{
+  "id": "HAP-106",
+  "title": "Meaning and purpose",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PHI-105"
+  ],
+  "competencies": [
+    "HAP-106.L01",
+    "HAP-106.L02",
+    "HAP-106.L03",
+    "HAP-106.L04"
+  ],
+  "reading": [
+    "men-ref-5",
+    "rel-ref-6",
+    "hap-106-meaning",
+    "hap-106-wellbeing",
+    "hap-106-confucius",
+    "hap-106-design-process"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Meaning and purpose",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Cultural variation",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Values and contribution",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Adaptable projects",
+      "path": "L04.md"
+    }
+  ]
+}

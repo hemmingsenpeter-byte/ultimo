@@ -4,7 +4,7 @@
   "title": "Life design",
   "faculty": "HAP",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 5,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,11 @@
   ],
   "reading": [
     "bus-ref-6",
-    "hap-ref-4"
+    "hap-ref-4",
+    "hap-108-life-domains",
+    "hap-108-wellbeing",
+    "hap-108-life-scenarios",
+    "hap-108-design-process"
   ],
   "competencies": [
     "HAP-108.L01",
@@ -40,14 +44,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "bus-ref-6",
-        "hap-ref-4"
+        "hap-ref-4",
+        "hap-108-life-domains",
+        "hap-108-wellbeing"
       ],
       "teaching_focus": "Life domains",
       "worked_example_brief": "Use a realistic fictional case involving life domains; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to three life plans.",
       "knowledge_check": "Explain life domains from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of life domains; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +67,16 @@
       ],
       "reading": [
         "bus-ref-6",
-        "hap-ref-4"
+        "hap-ref-4",
+        "hap-108-life-scenarios",
+        "hap-108-life-domains"
       ],
       "teaching_focus": "Alternative futures",
       "worked_example_brief": "Use a realistic fictional case involving alternative futures; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to three life plans.",
       "knowledge_check": "Explain alternative futures from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of alternative futures; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +90,16 @@
       ],
       "reading": [
         "bus-ref-6",
-        "hap-ref-4"
+        "hap-ref-4",
+        "hap-108-design-process",
+        "hap-108-life-scenarios"
       ],
       "teaching_focus": "Reversible experiments",
       "worked_example_brief": "Use a realistic fictional case involving reversible experiments; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to three life plans.",
       "knowledge_check": "Explain reversible experiments from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reversible experiments; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +113,16 @@
       ],
       "reading": [
         "bus-ref-6",
-        "hap-ref-4"
+        "hap-ref-4",
+        "hap-108-life-domains",
+        "hap-108-wellbeing"
       ],
       "teaching_focus": "Trade-offs",
       "worked_example_brief": "Use a realistic fictional case involving trade-offs; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to three life plans.",
       "knowledge_check": "Explain trade-offs from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of trade-offs; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

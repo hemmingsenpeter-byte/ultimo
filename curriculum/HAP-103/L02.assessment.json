@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-103.L02",
+  "status": "draft",
+  "competency": "HAP-103.L02",
+  "questions": [
+    {
+      "id": "HAP-103.L02.Q1",
+      "competency": "HAP-103.L02",
+      "prompt": "Why distinguish a practice from a package?",
+      "answer": "A programme can combine several components, so its effect cannot automatically be assigned to one exercise.",
+      "points": 1,
+      "feedback": "A programme can combine several components, so its effect cannot automatically be assigned to one exercise. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L02.Q2",
+      "competency": "HAP-103.L02",
+      "prompt": "Why does the comparison matter?",
+      "answer": "A wait-list and an active alternative address different explanations, including attention and expectations.",
+      "points": 1,
+      "feedback": "A wait-list and an active alternative address different explanations, including attention and expectations. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L02.Q3",
+      "competency": "HAP-103.L02",
+      "prompt": "Does popularity establish safety?",
+      "answer": "No. Harm reporting and appropriate assessment are separate from popularity.",
+      "points": 1,
+      "feedback": "No. Harm reporting and appropriate assessment are separate from popularity. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L02.Q4",
+      "competency": "HAP-103.L02",
+      "prompt": "Can one null study settle the whole field?",
+      "answer": "No. Its activity, population, outcome and limitations define its scope.",
+      "points": 1,
+      "feedback": "No. Its activity, population, outcome and limitations define its scope. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of practice types and evidence; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique two fictional mindfulness study abstracts using the five-part audit. Identify an overgeneralised claim, one safety-reporting question and a conclusion that preserves the actual scope. Do not create or run an intervention.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

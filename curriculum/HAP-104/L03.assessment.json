@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-104.L03",
+  "status": "draft",
+  "competency": "HAP-104.L03",
+  "questions": [
+    {
+      "id": "HAP-104.L03.Q1",
+      "competency": "HAP-104.L03",
+      "prompt": "Why call it an option rather than a solution?",
+      "answer": "Enjoyment and fit are uncertain and context-dependent; the person retains choice.",
+      "points": 1,
+      "feedback": "Enjoyment and fit are uncertain and context-dependent; the person retains choice. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L03.Q2",
+      "competency": "HAP-104.L03",
+      "prompt": "What dimensions can vary?",
+      "answer": "Social demand, energy, cost, time, preparation and sensory/access features.",
+      "points": 1,
+      "feedback": "Social demand, energy, cost, time, preparation and sensory/access features. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L03.Q3",
+      "competency": "HAP-104.L03",
+      "prompt": "Why include an exit?",
+      "answer": "Stopping should be easy and consequence-free when the activity no longer fits.",
+      "points": 1,
+      "feedback": "Stopping should be easy and consequence-free when the activity no longer fits. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L03.Q4",
+      "competency": "HAP-104.L03",
+      "prompt": "Must an activity be completed for evidence?",
+      "answer": "No. A well-reasoned fictional menu demonstrates the educational outcome.",
+      "points": 1,
+      "feedback": "No. A well-reasoned fictional menu demonstrates the educational outcome. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of enjoyable options; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a four-option fictional leisure menu covering different social/energy demands. For each give purpose, resources, access check, stop option and one uncertainty. Choose a tentative fit while preserving the right to decline.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

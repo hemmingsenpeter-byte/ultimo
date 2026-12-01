@@ -4,7 +4,7 @@
   "title": "Play and leisure",
   "faculty": "HAP",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 1,
   "target_level": 2,
   "extension_target_level": 3,
@@ -12,7 +12,10 @@
   "prerequisites": [],
   "reading": [
     "hap-ref-4",
-    "rel-ref-6"
+    "rel-ref-6",
+    "hap-104-leisure",
+    "hap-104-recovery",
+    "hap-104-experiment"
   ],
   "competencies": [
     "HAP-104.L01",
@@ -37,14 +40,17 @@
       "prerequisite_lessons": [],
       "reading": [
         "hap-ref-4",
-        "rel-ref-6"
+        "rel-ref-6",
+        "hap-104-leisure",
+        "hap-104-recovery",
+        "hap-104-experiment"
       ],
       "teaching_focus": "Recreation versus productivity",
       "worked_example_brief": "Use a realistic fictional case involving recreation versus productivity; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to leisure design portfolio.",
       "knowledge_check": "Explain recreation versus productivity from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of recreation versus productivity; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -58,14 +64,17 @@
       ],
       "reading": [
         "hap-ref-4",
-        "rel-ref-6"
+        "rel-ref-6",
+        "hap-104-leisure",
+        "hap-104-recovery",
+        "hap-104-experiment"
       ],
       "teaching_focus": "Barriers",
       "worked_example_brief": "Use a realistic fictional case involving barriers; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to leisure design portfolio.",
       "knowledge_check": "Explain barriers from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of barriers; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -79,14 +88,17 @@
       ],
       "reading": [
         "hap-ref-4",
-        "rel-ref-6"
+        "rel-ref-6",
+        "hap-104-leisure",
+        "hap-104-recovery",
+        "hap-104-experiment"
       ],
       "teaching_focus": "Enjoyable options",
       "worked_example_brief": "Use a realistic fictional case involving enjoyable options; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to leisure design portfolio.",
       "knowledge_check": "Explain enjoyable options from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of enjoyable options; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -100,14 +112,17 @@
       ],
       "reading": [
         "hap-ref-4",
-        "rel-ref-6"
+        "rel-ref-6",
+        "hap-104-leisure",
+        "hap-104-recovery",
+        "hap-104-experiment"
       ],
       "teaching_focus": "Reflection",
       "worked_example_brief": "Use a realistic fictional case involving reflection; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to leisure design portfolio.",
       "knowledge_check": "Explain reflection from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reflection; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-103.L04",
+  "status": "draft",
+  "competency": "HAP-103.L04",
+  "questions": [
+    {
+      "id": "HAP-103.L04.Q1",
+      "competency": "HAP-103.L04",
+      "prompt": "Does discomfort prove therapeutic progress?",
+      "answer": "No. That is a clinical interpretation unsupported by the classroom observation.",
+      "points": 1,
+      "feedback": "No. That is a clinical interpretation unsupported by the classroom observation. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L04.Q2",
+      "competency": "HAP-103.L04",
+      "prompt": "Can someone decline mindfulness entirely?",
+      "answer": "Yes. Equivalent conceptual evidence and autonomy are part of this course.",
+      "points": 1,
+      "feedback": "Yes. Equivalent conceptual evidence and autonomy are part of this course. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L04.Q3",
+      "competency": "HAP-103.L04",
+      "prompt": "Does one comfortable person prove universal safety?",
+      "answer": "No. Experiences differ and safety evidence is incomplete.",
+      "points": 1,
+      "feedback": "No. Experiences differ and safety evidence is incomplete. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L04.Q4",
+      "competency": "HAP-103.L04",
+      "prompt": "Should conventional care be postponed for more meditation?",
+      "answer": "No. NCCIH advises against using meditation/mindfulness to replace care or delay assessment.",
+      "points": 1,
+      "feedback": "No. NCCIH advises against using meditation/mindfulness to replace care or delay assessment. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of discomfort and alternatives; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a fictional facilitator response card with stopping language, two non-experiential alternatives, a no-disclosure rule and an appropriate referral boundary. Add an evidence sentence that avoids both guaranteed benefit and universal harm claims.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

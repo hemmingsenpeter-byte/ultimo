@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Correlation can reflect direction ambiguity or confounding rather than the proposed causal effect.",
+      "source_ids": [
+        "hap-101-experiment"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-101-experiment",
+          "locator": "2.3: Correlational Research; experimental/control groups; random assignment; bias",
+          "limitations": "Introductory methods text; use for design distinctions, not an assertion that only experiments can ever support causal reasoning."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/experiment.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Random assignment and random sampling address different aspects of study design.",
+      "source_ids": [
+        "hap-101-experiment"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-101-experiment",
+          "locator": "2.3: Correlational Research; experimental/control groups; random assignment; bias",
+          "limitations": "Introductory methods text; use for design distinctions, not an assertion that only experiments can ever support causal reasoning."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/experiment.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

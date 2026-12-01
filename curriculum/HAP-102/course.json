@@ -1,0 +1,46 @@
+{
+  "id": "HAP-102",
+  "title": "Gratitude and contentment",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "HAP-101"
+  ],
+  "competencies": [
+    "HAP-102.L01",
+    "HAP-102.L02",
+    "HAP-102.L03",
+    "HAP-102.L04"
+  ],
+  "reading": [
+    "hap-ref-2",
+    "hap-ref-4",
+    "hap-102-gratitude",
+    "hap-102-adaptation",
+    "hap-102-experiment"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Gratitude versus forced positivity",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Adaptation",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Noticing",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Limits",
+      "path": "L04.md"
+    }
+  ]
+}

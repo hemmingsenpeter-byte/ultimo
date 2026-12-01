@@ -1,6 +1,6 @@
 # HAP-103 — Mindfulness
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 None; prior learning may be demonstrated.
@@ -56,3 +56,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** wellbeing researcher. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Awareness](L01.md) — Explain awareness in the context of mindfulness.
+- [L02: Practice types and evidence](L02.md) — Compare and distinguish practice types and evidence in the context of mindfulness.
+- [L03: Accessible exercises](L03.md) — Apply accessible exercises in the context of mindfulness.
+- [L04: Discomfort and alternatives](L04.md) — Evaluate and justify decisions about discomfort and alternatives in the context of mindfulness.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-102.L04",
+  "status": "draft",
+  "competency": "HAP-102.L04",
+  "questions": [
+    {
+      "id": "HAP-102.L04.Q1",
+      "competency": "HAP-102.L04",
+      "prompt": "Does an average benefit imply everyone benefits?",
+      "answer": "No. Variation and evidence limitations remain; individual fit cannot be assumed.",
+      "points": 1,
+      "feedback": "No. Variation and evidence limitations remain; individual fit cannot be assumed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-102.L04.Q2",
+      "competency": "HAP-102.L04",
+      "prompt": "Why examine consequences of refusal?",
+      "answer": "An activity is not freely optional if declining brings penalties or pressure.",
+      "points": 1,
+      "feedback": "An activity is not freely optional if declining brings penalties or pressure. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-102.L04.Q3",
+      "competency": "HAP-102.L04",
+      "prompt": "What should worsening discomfort produce?",
+      "answer": "Stopping/reconsideration and appropriate support if needed, not automatic escalation.",
+      "points": 1,
+      "feedback": "Stopping/reconsideration and appropriate support if needed, not automatic escalation. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-102.L04.Q4",
+      "competency": "HAP-102.L04",
+      "prompt": "What is the assessment outcome?",
+      "answer": "A careful critique with limits and alternatives, not gratitude level or symptom change.",
+      "points": 1,
+      "feedback": "A careful critique with limits and alternatives, not gratitude level or symptom change. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of limits; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write an ethical review of a fictional appreciation programme. Include evidence quality, choice/privacy, power, practical concerns, stopping rules and two equivalent assessment alternatives. Do not propose a treatment programme.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-106.L04",
+  "status": "draft",
+  "competency": "HAP-106.L04",
+  "questions": [
+    {
+      "id": "HAP-106.L04.Q1",
+      "competency": "HAP-106.L04",
+      "prompt": "What can remain stable while a project changes?",
+      "answer": "The underlying value or aim, even when format, tasks and schedule change.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The underlying value or aim, even when format, tasks and schedule change. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L04.Q2",
+      "competency": "HAP-106.L04",
+      "prompt": "Why set stopping conditions early?",
+      "answer": "They protect consent and resources and reduce pressure to continue merely because work has already begun.",
+      "points": 1,
+      "feedback": "Look for this reasoning: They protect consent and resources and reduce pressure to continue merely because work has already begun. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L04.Q3",
+      "competency": "HAP-106.L04",
+      "prompt": "Does a high output prove success?",
+      "answer": "No. Usefulness, burden, access and purpose must also be examined.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Usefulness, burden, access and purpose must also be examined. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-106.L04.Q4",
+      "competency": "HAP-106.L04",
+      "prompt": "Can pausing be responsible?",
+      "answer": "Yes. It can preserve people and values when the current method is unsustainable or unwanted.",
+      "points": 1,
+      "feedback": "Look for this reasoning: Yes. It can preserve people and values when the current method is unsustainable or unwanted. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of adaptable projects; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create a project adaptation memo for a fictional initiative. Include original plan, new evidence, retained value, two alternatives, a bounded test, stop/handover conditions and a delayed review.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

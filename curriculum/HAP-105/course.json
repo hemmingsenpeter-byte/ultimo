@@ -1,0 +1,45 @@
+{
+  "id": "HAP-105",
+  "title": "Flow",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "HAP-101"
+  ],
+  "competencies": [
+    "HAP-105.L01",
+    "HAP-105.L02",
+    "HAP-105.L03",
+    "HAP-105.L04"
+  ],
+  "reading": [
+    "hap-ref-3",
+    "hap-105-flow",
+    "hap-105-flowconcept",
+    "hap-105-experiment"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Flow construct",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Challenge and skill",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Activity design",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Model limitations",
+      "path": "L04.md"
+    }
+  ]
+}

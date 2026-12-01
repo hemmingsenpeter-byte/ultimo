@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-104.L04",
+  "status": "draft",
+  "competency": "HAP-104.L04",
+  "questions": [
+    {
+      "id": "HAP-104.L04.Q1",
+      "competency": "HAP-104.L04",
+      "prompt": "Does not enjoying an activity mean failure?",
+      "answer": "No. It informs fit and choice rather than the person’s worth or learning.",
+      "points": 1,
+      "feedback": "No. It informs fit and choice rather than the person’s worth or learning. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L04.Q2",
+      "competency": "HAP-104.L04",
+      "prompt": "How do feasibility and enjoyment differ?",
+      "answer": "An option can be accessible but unappealing, or appealing but difficult to access.",
+      "points": 1,
+      "feedback": "An option can be accessible but unappealing, or appealing but difficult to access. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L04.Q3",
+      "competency": "HAP-104.L04",
+      "prompt": "Does a mood change prove a lasting effect?",
+      "answer": "No. Timing alone does not remove alternative explanations or establish duration.",
+      "points": 1,
+      "feedback": "No. Timing alone does not remove alternative explanations or establish duration. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L04.Q4",
+      "competency": "HAP-104.L04",
+      "prompt": "What choices can follow reflection?",
+      "answer": "Keep, adapt, stop, postpone or choose another option; none requires a better mood score.",
+      "points": 1,
+      "feedback": "Keep, adapt, stop, postpone or choose another option; none requires a better mood score. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of reflection; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional leisure-design portfolio review with one successful fit, one mismatch, two contextual explanations, a revised menu and a causal-limit statement. Include a no-change/stop option and an accessible evidence format.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-102.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The gratitude review reports high risk of bias and heterogeneity that constrain certainty and generalisation.",
+      "source_ids": [
+        "hap-102-gratitude"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-102-gratitude",
+          "locator": "Results: Overview/Meta-analysis; Limitations",
+          "limitations": "2023 review includes varied interventions and high risk of bias/low certainty for outcomes. Its moralising discussion is not adopted; no treatment recommendation."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/gratitude.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "Research design and comparison matter when interpreting claims that an activity caused change.",
+      "source_ids": [
+        "hap-102-experiment"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-102-experiment",
+          "locator": "2.3: Correlational Research; experiments and bias",
+          "limitations": "Methods support critique of causal claims, not validation of this course’s original noticing exercise."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/experiment.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

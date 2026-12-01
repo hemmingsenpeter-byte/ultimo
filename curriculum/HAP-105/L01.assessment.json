@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-105.L01",
+  "status": "draft",
+  "competency": "HAP-105.L01",
+  "questions": [
+    {
+      "id": "HAP-105.L01.Q1",
+      "competency": "HAP-105.L01",
+      "prompt": "What does flow describe?",
+      "answer": "A rewarding deeply involved/absorbed experience in common research accounts, with definitions that vary.",
+      "points": 1,
+      "feedback": "A rewarding deeply involved/absorbed experience in common research accounts, with definitions that vary. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L01.Q2",
+      "competency": "HAP-105.L01",
+      "prompt": "Does a clear goal prove flow?",
+      "answer": "No. It is a possible condition, not evidence that the experience occurred.",
+      "points": 1,
+      "feedback": "No. It is a possible condition, not evidence that the experience occurred. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L01.Q3",
+      "competency": "HAP-105.L01",
+      "prompt": "Does flow automatically mean good performance?",
+      "answer": "No. Experience and performance are different constructs and their relation needs evidence.",
+      "points": 1,
+      "feedback": "No. Experience and performance are different constructs and their relation needs evidence. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L01.Q4",
+      "competency": "HAP-105.L01",
+      "prompt": "Can an absorbing activity still be unsuitable?",
+      "answer": "Yes. Safety, rest, consent and practical values need separate evaluation.",
+      "points": 1,
+      "feedback": "Yes. Safety, rest, consent and practical values need separate evaluation. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of flow construct; correct application to a new case; clear rationale and limits.",
+    "transfer": "Critique a fictional flow advertisement using the four-column model. Identify two construct jumps, a missing measure and a safety/value boundary. Provide a precise rewritten claim without promising a state.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

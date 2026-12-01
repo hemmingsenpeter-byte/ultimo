@@ -1,6 +1,6 @@
 # HAP-104 — Play and leisure
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 None; prior learning may be demonstrated.
@@ -57,3 +57,13 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** wellbeing researcher. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+
+## Authored draft lessons
+
+- [L01: Recreation versus productivity](L01.md) — Explain recreation versus productivity in the context of play and leisure.
+- [L02: Barriers](L02.md) — Compare and distinguish barriers in the context of play and leisure.
+- [L03: Enjoyable options](L03.md) — Apply enjoyable options in the context of play and leisure.
+- [L04: Reflection](L04.md) — Evaluate and justify decisions about reflection in the context of play and leisure.
+
+All lessons and companion assessments/source maps are draft. Independent source, qualified subject/safety and learner review remain pending.

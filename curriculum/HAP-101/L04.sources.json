@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "OECD’s component distinction supports separating feelings, reflective evaluation and meaning in a bounded reflection.",
+      "source_ids": [
+        "hap-101-oecd"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-101-oecd",
+          "locator": "Measuring subjective well-being: definition/components; good measurement practice; wording/order/scales",
+          "limitations": "OECD 2025 survey guidance; population measures are not clinical diagnosis or a grade of personal worth."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/oecd.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "A before/after association without adequate comparison does not by itself remove alternative causal explanations.",
+      "source_ids": [
+        "hap-101-experiment"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-101-experiment",
+          "locator": "2.3: Correlational Research; experimental/control groups; random assignment; bias",
+          "limitations": "Introductory methods text; use for design distinctions, not an assertion that only experiments can ever support causal reasoning."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/experiment.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

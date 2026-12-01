@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-108.L01",
+  "status": "draft",
+  "competency": "HAP-108.L01",
+  "questions": [
+    {
+      "id": "HAP-108.L01.Q1",
+      "competency": "HAP-108.L01",
+      "prompt": "Why call domains a map?",
+      "answer": "They help inspect a situation but do not define one correct life or grade a person.",
+      "points": 1,
+      "feedback": "Look for this reasoning: They help inspect a situation but do not define one correct life or grade a person. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L01.Q2",
+      "competency": "HAP-108.L01",
+      "prompt": "What can a dependency reveal?",
+      "answer": "A change in one area, such as study, may require time or resources from care, travel or rest.",
+      "points": 1,
+      "feedback": "Look for this reasoning: A change in one area, such as study, may require time or resources from care, travel or rest. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L01.Q3",
+      "competency": "HAP-108.L01",
+      "prompt": "Does balance mean equal time?",
+      "answer": "No. Appropriate priorities vary by situation and commitments.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Appropriate priorities vary by situation and commitments. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-108.L01.Q4",
+      "competency": "HAP-108.L01",
+      "prompt": "What does the OECD framework contribute here?",
+      "answer": "An example of multidimensional wellbeing analysis, not an individual diagnostic or prescriptive life score.",
+      "points": 1,
+      "feedback": "Look for this reasoning: An example of multidimensional wellbeing analysis, not an individual diagnostic or prescriptive life score. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of life domains; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create a domain-and-dependency map for an invented person planning a new creative commitment. Include chosen categories, access needs, non-negotiable commitments and two questions requiring more information.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

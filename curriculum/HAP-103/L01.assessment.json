@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-103.L01",
+  "status": "draft",
+  "competency": "HAP-103.L01",
+  "questions": [
+    {
+      "id": "HAP-103.L01.Q1",
+      "competency": "HAP-103.L01",
+      "prompt": "Does mindfulness require no thoughts?",
+      "answer": "No. Awareness can include thoughts and distraction; an empty mind is not the definition.",
+      "points": 1,
+      "feedback": "No. Awareness can include thoughts and distraction; an empty mind is not the definition. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L01.Q2",
+      "competency": "HAP-103.L01",
+      "prompt": "Does noticing imply agreement?",
+      "answer": "No. Observing an experience differs from endorsing its content.",
+      "points": 1,
+      "feedback": "No. Observing an experience differs from endorsing its content. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L01.Q3",
+      "competency": "HAP-103.L01",
+      "prompt": "Does non-judging mean ignore danger?",
+      "answer": "No. Safety-relevant information still needs appropriate action.",
+      "points": 1,
+      "feedback": "No. Safety-relevant information still needs appropriate action. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-103.L01.Q4",
+      "competency": "HAP-103.L01",
+      "prompt": "Can a transcript analysis replace personal practice here?",
+      "answer": "Yes. The educational outcome is conceptual explanation, not a required mental state or treatment response.",
+      "points": 1,
+      "feedback": "Yes. The educational outcome is conceptual explanation, not a required mental state or treatment response. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of awareness; correct application to a new case; clear rationale and limits.",
+    "transfer": "Annotate a fictional everyday attention transcript with event, attention, interpretation and choice. Include a safety counterexample and explain why the task neither measures mindfulness ability nor requires meditation.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

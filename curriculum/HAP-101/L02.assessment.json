@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L02",
+  "status": "draft",
+  "competency": "HAP-101.L02",
+  "questions": [
+    {
+      "id": "HAP-101.L02.Q1",
+      "competency": "HAP-101.L02",
+      "prompt": "How does reliability differ from validity?",
+      "answer": "Consistency differs from support for the intended interpretation; a stable measure can target the wrong construct.",
+      "points": 1,
+      "feedback": "Consistency differs from support for the intended interpretation; a stable measure can target the wrong construct. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L02.Q2",
+      "competency": "HAP-101.L02",
+      "prompt": "Why preserve exact wording?",
+      "answer": "Changes can alter what respondents interpret, undermining comparisons.",
+      "points": 1,
+      "feedback": "Changes can alter what respondents interpret, undermining comparisons. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L02.Q3",
+      "competency": "HAP-101.L02",
+      "prompt": "What limits an online volunteer poll?",
+      "answer": "Self-selection and non-response may make respondents unrepresentative of the target population.",
+      "points": 1,
+      "feedback": "Self-selection and non-response may make respondents unrepresentative of the target population. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L02.Q4",
+      "competency": "HAP-101.L02",
+      "prompt": "Does a numeric scale guarantee objectivity?",
+      "answer": "No. The response still depends on the construct, wording, context and interpretation.",
+      "points": 1,
+      "feedback": "No. The response still depends on the construct, wording, context and interpretation. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of research measures; correct application to a new case; clear rationale and limits.",
+    "transfer": "Audit two fictional survey summaries with different wording or samples. Produce a six-field table, identify two threats to interpretation and rewrite the conclusion at a scope the measures can support.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

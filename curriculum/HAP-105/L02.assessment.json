@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-105.L02",
+  "status": "draft",
+  "competency": "HAP-105.L02",
+  "questions": [
+    {
+      "id": "HAP-105.L02.Q1",
+      "competency": "HAP-105.L02",
+      "prompt": "Is challenge identical for everyone?",
+      "answer": "No. Perceived and actual demands depend on relevant skills, resources and context.",
+      "points": 1,
+      "feedback": "No. Perceived and actual demands depend on relevant skills, resources and context. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L02.Q2",
+      "competency": "HAP-105.L02",
+      "prompt": "Does equal challenge/skill guarantee flow?",
+      "answer": "No. The model is not a universal equation, and low-level balance may not produce absorption.",
+      "points": 1,
+      "feedback": "No. The model is not a universal equation, and low-level balance may not produce absorption. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L02.Q3",
+      "competency": "HAP-105.L02",
+      "prompt": "Can support change the fit?",
+      "answer": "Yes. Instructions, tools and accessible formats can alter effective demands without changing the goal.",
+      "points": 1,
+      "feedback": "Yes. Instructions, tools and accessible formats can alter effective demands without changing the goal. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L02.Q4",
+      "competency": "HAP-105.L02",
+      "prompt": "Should safety rules be overridden for challenge?",
+      "answer": "No. Qualified supervision and safety boundaries take priority over seeking a psychological state.",
+      "points": 1,
+      "feedback": "No. Qualified supervision and safety boundaries take priority over seeking a psychological state. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of challenge and skill; correct application to a new case; clear rationale and limits.",
+    "transfer": "Compare two fictional learners facing the same safe paper task. Map demand, capacity, support and voluntary adjustment for each, then state two reasons the model cannot predict a flow state or grade ability.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

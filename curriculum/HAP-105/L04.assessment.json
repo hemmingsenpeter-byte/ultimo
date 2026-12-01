@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-105.L04",
+  "status": "draft",
+  "competency": "HAP-105.L04",
+  "questions": [
+    {
+      "id": "HAP-105.L04.Q1",
+      "competency": "HAP-105.L04",
+      "prompt": "What does a scoping review primarily do?",
+      "answer": "Map concepts, evidence and gaps; its existence does not automatically establish a pooled causal benefit.",
+      "points": 1,
+      "feedback": "Map concepts, evidence and gaps; its existence does not automatically establish a pooled causal benefit. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L04.Q2",
+      "competency": "HAP-105.L04",
+      "prompt": "What is reverse causation in this case?",
+      "answer": "Successful performance could contribute to reported flow rather than flow causing success.",
+      "points": 1,
+      "feedback": "Successful performance could contribute to reported flow rather than flow causing success. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L04.Q3",
+      "competency": "HAP-105.L04",
+      "prompt": "Why worry about different instruments?",
+      "answer": "They may operationalise different aspects, so scores are not automatically comparable.",
+      "points": 1,
+      "feedback": "They may operationalise different aspects, so scores are not automatically comparable. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-105.L04.Q4",
+      "competency": "HAP-105.L04",
+      "prompt": "Does absence of flow mean poor competence?",
+      "answer": "No. Competence, value and psychological experience require separate evidence.",
+      "points": 1,
+      "feedback": "No. Competence, value and psychological experience require separate evidence. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of model limitations; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional flow-model critique including a causal-direction diagram, measurement issue, generalisability limit and revised conclusion. State one feasible research question without recruiting participants or collecting private data.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

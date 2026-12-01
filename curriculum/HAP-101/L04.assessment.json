@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-101.L04",
+  "status": "draft",
+  "competency": "HAP-101.L04",
+  "questions": [
+    {
+      "id": "HAP-101.L04.Q1",
+      "competency": "HAP-101.L04",
+      "prompt": "How does reflection differ from diagnosis?",
+      "answer": "It organises experiences and questions without establishing a clinical condition.",
+      "points": 1,
+      "feedback": "It organises experiences and questions without establishing a clinical condition. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L04.Q2",
+      "competency": "HAP-101.L04",
+      "prompt": "Does before/after change establish cause?",
+      "answer": "No. Context, expectations, measurement and other changes can explain it.",
+      "points": 1,
+      "feedback": "No. Context, expectations, measurement and other changes can explain it. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L04.Q3",
+      "competency": "HAP-101.L04",
+      "prompt": "Can someone choose no intervention?",
+      "answer": "Yes. Autonomy and equivalent fictional evidence are part of the learning design.",
+      "points": 1,
+      "feedback": "Yes. Autonomy and equivalent fictional evidence are part of the learning design. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-101.L04.Q4",
+      "competency": "HAP-101.L04",
+      "prompt": "What counts as success here?",
+      "answer": "Accurate distinctions, context-sensitive reasoning and honest limits, rather than increased happiness.",
+      "points": 1,
+      "feedback": "Accurate distinctions, context-sensitive reasoning and honest limits, rather than increased happiness. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of wellbeing reflection; correct application to a new case; clear rationale and limits.",
+    "transfer": "Write a fictional reflection using affect, evaluation and meaning, one access constraint, two possible next choices and a causal-limit sentence. Include the option to stop or use a different activity without penalty.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

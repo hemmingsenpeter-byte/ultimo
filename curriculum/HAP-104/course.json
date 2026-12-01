@@ -1,0 +1,44 @@
+{
+  "id": "HAP-104",
+  "title": "Play and leisure",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "HAP-104.L01",
+    "HAP-104.L02",
+    "HAP-104.L03",
+    "HAP-104.L04"
+  ],
+  "reading": [
+    "hap-ref-4",
+    "rel-ref-6",
+    "hap-104-leisure",
+    "hap-104-recovery",
+    "hap-104-experiment"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Recreation versus productivity",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Barriers",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Enjoyable options",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Reflection",
+      "path": "L04.md"
+    }
+  ]
+}

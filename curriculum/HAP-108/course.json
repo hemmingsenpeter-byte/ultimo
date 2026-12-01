@@ -1,0 +1,48 @@
+{
+  "id": "HAP-108",
+  "title": "Life design",
+  "faculty": "HAP",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "HAP-106",
+    "FIN-101"
+  ],
+  "competencies": [
+    "HAP-108.L01",
+    "HAP-108.L02",
+    "HAP-108.L03",
+    "HAP-108.L04"
+  ],
+  "reading": [
+    "bus-ref-6",
+    "hap-ref-4",
+    "hap-108-life-domains",
+    "hap-108-wellbeing",
+    "hap-108-life-scenarios",
+    "hap-108-design-process"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Life domains",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Alternative futures",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Reversible experiments",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Trade-offs",
+      "path": "L04.md"
+    }
+  ]
+}

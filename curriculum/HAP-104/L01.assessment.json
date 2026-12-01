@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-104.L01",
+  "status": "draft",
+  "competency": "HAP-104.L01",
+  "questions": [
+    {
+      "id": "HAP-104.L01.Q1",
+      "competency": "HAP-104.L01",
+      "prompt": "Can one activity be work or leisure?",
+      "answer": "Yes. Purpose, choice and context can change its meaning.",
+      "points": 1,
+      "feedback": "Yes. Purpose, choice and context can change its meaning. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L01.Q2",
+      "competency": "HAP-104.L01",
+      "prompt": "Must leisure produce an output?",
+      "answer": "No. Enjoyment or rest can be sufficient reasons without a measurable product.",
+      "points": 1,
+      "feedback": "No. Enjoyment or rest can be sufficient reasons without a measurable product. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L01.Q3",
+      "competency": "HAP-104.L01",
+      "prompt": "Does effort automatically make an activity non-leisure?",
+      "answer": "No. A freely chosen challenging activity can be enjoyable leisure.",
+      "points": 1,
+      "feedback": "No. A freely chosen challenging activity can be enjoyable leisure. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L01.Q4",
+      "competency": "HAP-104.L01",
+      "prompt": "Can research make leisure a duty to be happy?",
+      "answer": "No. Associations and varied evidence do not justify grading wellbeing or imposing a single activity.",
+      "points": 1,
+      "feedback": "No. Associations and varied evidence do not justify grading wellbeing or imposing a single activity. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of recreation versus productivity; correct application to a new case; clear rationale and limits.",
+    "transfer": "Compare two fictional uses of one activity, one freely chosen and one pressured. Explain the purpose/choice difference, include an output-free option and state why no wellbeing benefit is guaranteed.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

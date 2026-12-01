@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-107.L04",
+  "status": "draft",
+  "competency": "HAP-107.L04",
+  "questions": [
+    {
+      "id": "HAP-107.L04.Q1",
+      "competency": "HAP-107.L04",
+      "prompt": "Is enjoyment guaranteed by nature exposure?",
+      "answer": "No. Experience, context and preferences vary.",
+      "points": 1,
+      "feedback": "Look for this reasoning: No. Experience, context and preferences vary. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L04.Q2",
+      "competency": "HAP-107.L04",
+      "prompt": "What does a positive comment establish?",
+      "answer": "The reported preference in that context, not a clinical effect or universal benefit.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The reported preference in that context, not a clinical effect or universal benefit. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L04.Q3",
+      "competency": "HAP-107.L04",
+      "prompt": "Why avoid compulsory mood scores?",
+      "answer": "The learning task concerns planning and evidence, not grading feelings or collecting health information.",
+      "points": 1,
+      "feedback": "Look for this reasoning: The learning task concerns planning and evidence, not grading feelings or collecting health information. Revise your explanation and try a changed case."
+    },
+    {
+      "id": "HAP-107.L04.Q4",
+      "competency": "HAP-107.L04",
+      "prompt": "What makes adaptation useful?",
+      "answer": "It responds to specific access or choice information while preserving meaningful alternatives.",
+      "points": 1,
+      "feedback": "Look for this reasoning: It responds to specific access or choice information while preserving meaningful alternatives. Revise your explanation and try a changed case."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per reasoned answer; four points possible, formative only. Equivalent defensible answers are welcome.",
+    "practice": "Accurate explanation of enjoyment; correct application to a new case; clear rationale and limits. Look for the specific comparisons, intermediate steps and justified revision shown in the guided task.",
+    "transfer": "Create an accessible nature plan for an imagined mixed-preference group. Include three experience options, a non-outdoor route, optional non-sensitive feedback and a revision after an invented access concern.",
+    "pass": "All four canonical course criteria need appropriate evidence at Level 2; no automatic award from quizzes, reading, AI feedback or self-rating. Level 3 requires independent novel work, delayed reassessment and documented human review."
+  }
+}

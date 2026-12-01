@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-104.L02",
+  "status": "draft",
+  "competency": "HAP-104.L02",
+  "questions": [
+    {
+      "id": "HAP-104.L02.Q1",
+      "competency": "HAP-104.L02",
+      "prompt": "Does a barrier prove low motivation?",
+      "answer": "No. Constraints can limit options regardless of interest.",
+      "points": 1,
+      "feedback": "No. Constraints can limit options regardless of interest. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L02.Q2",
+      "competency": "HAP-104.L02",
+      "prompt": "Why distinguish available from usable?",
+      "answer": "An activity may exist but be inaccessible in travel, format, timing or other practical terms.",
+      "points": 1,
+      "feedback": "An activity may exist but be inaccessible in travel, format, timing or other practical terms. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L02.Q3",
+      "competency": "HAP-104.L02",
+      "prompt": "Who controls all barriers?",
+      "answer": "No single person necessarily does; shared and structural action may be needed.",
+      "points": 1,
+      "feedback": "No single person necessarily does; shared and structural action may be needed. Rework the case if your reasoning omitted this distinction."
+    },
+    {
+      "id": "HAP-104.L02.Q4",
+      "competency": "HAP-104.L02",
+      "prompt": "Does free mean costless?",
+      "answer": "No. Time, travel, data, equipment and energy can still matter.",
+      "points": 1,
+      "feedback": "No. Time, travel, data, equipment and energy can still matter. Rework the case if your reasoning omitted this distinction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
+    "practice": "Accurate explanation of barriers; correct application to a new case; clear rationale and limits.",
+    "transfer": "Create a fictional leisure-access map with three barriers at different control levels, two realistic alternatives and a structural/access question. Compare time, money and energy costs without asking anyone for personal records.",
+    "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
+  }
+}

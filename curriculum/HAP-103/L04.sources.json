@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "HAP-103.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NCCIH states that few studies have examined harms thoroughly and negative experiences have been reported.",
+      "source_ids": [
+        "hap-103-mindful"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-103-mindful",
+          "locator": "What are meditation and mindfulness?; Are practices safe?; Tips To Consider",
+          "limitations": "NCCIH evidence/safety overview. Practices and clinical programmes differ; harms are incompletely studied. No treatment protocol or guaranteed benefit."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/mindful.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    },
+    {
+      "claim": "NCCIH advises not replacing conventional care or postponing healthcare with meditation/mindfulness.",
+      "source_ids": [
+        "hap-103-mindful"
+      ],
+      "locators": [
+        {
+          "source_id": "hap-103-mindful",
+          "locator": "What are meditation and mindfulness?; Are practices safe?; Tips To Consider",
+          "limitations": "NCCIH evidence/safety overview. Practices and clinical programmes differ; harms are incompletely studied. No treatment protocol or guaranteed benefit."
+        }
+      ],
+      "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/mindful.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
+    }
+  ],
+  "original_material": "All fictional people, records, quantities, comparisons, reasoning aids, exercises and model answers are original instructional material. They are not validated interventions, clinical results or claims about particular people.",
+  "review_required": true
+}

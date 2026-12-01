@@ -6580,5 +6580,342 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant HTML read at Code of Health and Disability Services Consumers’ Rights: Rights 1–7, 8 and 10. NZ health/disability service rights; not a statement that every informal family interaction is governed by the Code. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "hap-101-causal",
+    "title": "OpenStax Psychology 2e: 2.2 Approaches to Research",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2.2: surveys; longitudinal and cross-sectional approaches. Descriptive research overview; sampling, self-report and design limitations remain relevant. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-101-experiment",
+    "title": "OpenStax Psychology 2 e:2.3 Analyzing Findings",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2.3: Correlational Research; experimental/control groups; random assignment; bias. Introductory methods text; use for design distinctions, not an assertion that only experiments can ever support causal reasoning. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-101-oecd",
+    "title": "OECD Guidelines on Measuring Subjective Well-being, 2025: Measuring subjective well-being",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.oecd.org/en/publications/oecd-guidelines-on-measuring-subjective-well-being-2025-update_9203632a-en/full-report/measuring-subjective-well-being_b4b53f27.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Measuring subjective well-being: definition/components; good measurement practice; wording/order/scales. OECD 2025 survey guidance; population measures are not clinical diagnosis or a grade of personal worth. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-102-adaptation",
+    "title": "Subjective well-being and adaptation to life events: meta-analysis, Luhmann etal.2012",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3289759/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Abstract; definitions of adaptation; General Discussion. 2012 longitudinal meta-analysis: event- and component-specific adaptation, not universal return-to-baseline or prediction for individuals. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-102-experiment",
+    "title": "OpenStax Psychology 2 e:2.3 Analyzing Findings",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2.3: Correlational Research; experiments and bias. Methods support critique of causal claims, not validation of this course’s original noticing exercise. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-102-gratitude",
+    "title": "The effects of gratitude interventions: a systematic review and meta-analysis",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393216/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Results: Overview/Meta-analysis; Limitations. 2023 review includes varied interventions and high risk of bias/low certainty for outcomes. Its moralising discussion is not adopted; no treatment recommendation. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-103-experiment",
+    "title": "OpenStax Psychology 2 e:2.3 Analyzing Findings",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2.3: Correlational Research; experiments, controls and bias. Research-method distinctions only; does not validate this lesson’s original attention-description task. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-103-mindful",
+    "title": "NCCIH: Meditation and Mindfulness, Effectiveness and Safety",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: What are meditation and mindfulness?; Are practices safe?; Tips To Consider. NCCIH evidence/safety overview. Practices and clinical programmes differ; harms are incompletely studied. No treatment protocol or guaranteed benefit. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-104-experiment",
+    "title": "OpenStax Psychology 2 e:2.3 Analyzing Findings",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2.3: correlation, confounding, comparison and bias. Research-method principles support cautious evaluation, not a validated leisure-design intervention. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-104-leisure",
+    "title": "WHO: What is the evidence on the role of the arts in improving health and well-being?",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://www.who.int/europe/publications/i/item/9789289054553",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: WHO 2019 report page: Overview, scope and included study designs. Official report overview read, not full report appraisal. Arts evidence includes diverse designs and does not prove every leisure activity benefits everyone. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-104-recovery",
+    "title": "A meta-analysis on antecedents and outcomes of detachment from work",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233687/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Abstract; Discussion; Limitations: detachment from work. 2017 meta-analysis of employee studies, largely associations with heterogeneous effects. Not a prescription or general proof about all leisure. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-105-experiment",
+    "title": "OpenStax Psychology 2 e:2.3 Analyzing Findings",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2.3: Correlational Research; comparison, random assignment and bias. Methods principles support critique; they do not validate the original activity-design checklist. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-105-flow",
+    "title": "A Scoping Review of Flow Research",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9022035/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: Introduction; challenge-skill models; Overarching Aspects for Future Research and Limitations. 2022 scoping review of 2000–2016 research. Definitions/measurement differ and many studies are correlational; no guaranteed induction method. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-105-flowconcept",
+    "title": "Advancing our understanding of psychological flow: Norsworthy, Jackson, Dimmock 2021",
+    "authors": [
+      "See linked institutional or research author record"
+    ],
+    "type": "resource",
+    "url": "https://research-repository.uwa.edu.au/en/publications/advancing-our-understanding-of-psychological-flow-a-scoping-revie/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01: 2021 Norsworthy, Jackson, Dimmock review: institutional abstract. Actual institutional abstract read, not full-text appraisal. Reports conceptual/measurement variation and largely correlational applied studies. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "hap-106-confucius",
+    "title": "Confucius (Stanford Encyclopedia of Philosophy)",
+    "authors": [
+      "Csikszentmihalyi, Mark"
+    ],
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/confucius/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-106-design-process",
+    "title": "The Double Diamond - Design Council",
+    "authors": [
+      "Design Council"
+    ],
+    "type": "resource",
+    "url": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-106-meaning",
+    "title": "The Meaning of Life (Stanford Encyclopedia of Philosophy)",
+    "authors": [
+      "Metz, Thaddeus"
+    ],
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/life-meaning/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-106-wellbeing",
+    "title": "Well-Being (Stanford Encyclopedia of Philosophy)",
+    "authors": [
+      "Crisp, Roger"
+    ],
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/well-being/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-107-nature-access",
+    "title": "Outdoor Accessibility Design Guidelines | Sport New Zealand - Ihi Aotearoa",
+    "authors": [
+      "Sport New Zealand; Recreation Aotearoa"
+    ],
+    "type": "resource",
+    "url": "https://sportnz.org.nz/resources/outdoor-accessibility-design-guidelines/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-107-nature-evidence",
+    "title": "Nature and mental health: An ecosystem service perspective - PMC",
+    "authors": [
+      "Gregory N Bratman",
+      "Christopher B Anderson",
+      "Marc G Berman",
+      "Bobby Cochran",
+      "Sjerp de Vries",
+      "Jon Flanders",
+      "Carl Folke",
+      "Howard Frumkin",
+      "James J Gross",
+      "Terry Hartig",
+      "Peter H Kahn, Jr",
+      "Ming Kuo",
+      "Joshua J Lawler",
+      "Phillip S Levin",
+      "Therese Lindahl",
+      "Andreas Meyer-Lindenberg",
+      "Richard Mitchell",
+      "Zhiyun Ouyang",
+      "Jenny Roe",
+      "Lynn Scarlett",
+      "Jeffrey R Smith",
+      "Matilda van den Bosch",
+      "Benedict W Wheeler",
+      "Mathew P White",
+      "Hua Zheng",
+      "Gretchen C Daily"
+    ],
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6656547/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-107-nature-impact",
+    "title": "Protect nature: Care for Aotearoa",
+    "authors": [
+      "New Zealand Department of Conservation"
+    ],
+    "type": "resource",
+    "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/protect-nature/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-107-nature-safety",
+    "title": "Be prepared with the Land Safety Code: Know before you go",
+    "authors": [
+      "New Zealand Department of Conservation"
+    ],
+    "type": "resource",
+    "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/land-safety-code/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-108-design-process",
+    "title": "The Double Diamond - Design Council",
+    "authors": [
+      "Design Council"
+    ],
+    "type": "resource",
+    "url": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-108-life-domains",
+    "title": "Measuring well-being and progress | OECD",
+    "authors": [
+      "Organisation for Economic Co-operation and Development"
+    ],
+    "type": "resource",
+    "url": "https://www.oecd.org/en/topics/sub-issues/measuring-well-being-and-progress.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-108-life-scenarios",
+    "title": "The Futures Toolkit HTML - GOV.UK",
+    "authors": [
+      "UK Government Office for Science"
+    ],
+    "type": "resource",
+    "url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "hap-108-wellbeing",
+    "title": "Well-Being (Stanford Encyclopedia of Philosophy)",
+    "authors": [
+      "Crisp, Roger"
+    ],
+    "type": "resource",
+    "url": "https://plato.stanford.edu/entries/well-being/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
   }
 ]
