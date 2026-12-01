@@ -2,41 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-108.L04",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Weak-ties research examines network information and job mobility under specific conditions, not a universal outreach frequency.",
+      "claim": "The weak-ties experiments concern platform recommendations/job mobility and do not establish a universal frequency for personal follow-up.",
       "source_ids": [
-        "soc-weak-ties",
-        "soc-weak-ties-causal"
+        "soc-108-soc-weak-ties-causal"
       ],
       "locators": [
         {
-          "source_id": "soc-weak-ties",
-          "locator": "1973, network theory and bridging ties",
-          "limitations": "Theoretical network account; not a universal contact strategy"
-        },
-        {
-          "source_id": "soc-weak-ties-causal",
-          "locator": "2022, abstract, LinkedIn experiments and job mobility",
-          "limitations": "Platform-specific intervention and outcomes; no guarantee of an individual job"
+          "source_id": "soc-108-soc-weak-ties-causal",
+          "locator": "2022 indexed Abstract — study scope and conditions",
+          "limitations": "Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Europe PMC indexed abstract of LinkedIn recommendation experiments, nonlinear tie-strength results and industry variation; full text not appraised. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "NZ privacy guidance addresses appropriate grounds for information disclosure.",
+      "claim": "NZ disclosure guidance sets purpose/authorisation and other fact-dependent grounds rather than treating any useful connection as sufficient authority to share details.",
       "source_ids": [
-        "soc-nz-disclosure"
+        "soc-108-soc-nz-disclosure"
       ],
       "locators": [
         {
-          "source_id": "soc-nz-disclosure",
-          "locator": "Public explanation of limits and grounds for disclosure",
-          "limitations": "NZ legal context, not personalised legal advice; exceptions and obligations depend on facts"
+          "source_id": "soc-108-soc-nz-disclosure",
+          "locator": "Information privacy principle11 — subsection1(a)–(i) and Further information",
+          "limitations": "Read Privacy Commissioner Principle 11 public explanation and grounds/exceptions. Not a legal ruling about an individual disclosure. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Privacy Commissioner Principle 11 public explanation and grounds/exceptions. Not a legal ruling about an individual disclosure. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

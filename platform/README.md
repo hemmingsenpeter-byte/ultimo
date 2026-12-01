@@ -3,12 +3,16 @@
 A static, dependency-free browser application. Canonical content lives in curriculum/, framework/, library/ and pathways/. Python compiles a public curriculum.json; HTML/CSS/JavaScript consume it. Do not hand-edit generated data.
 
 ## Features
+
+- Local progression diagnostics show criterion coverage, evidence gaps, changed rubric snapshots and due follow-ups separately from reading. Explained review-preparation readiness never awards competence.
+
+- Framework detail pages expose actual authored examples, counterexamples, scope and draft source locators. Guided practice saves to criterion-linked local evidence with a model revision and optional reassessment; no separate learner-data collection or automatic mastery is added.
 - Responsive dashboard; progress across all sixteen faculties is reading progress, not mastery.
-- Search all 134 courses and preview 536 lesson blueprints. The thirty-seven authored courses have full readers.
+- Search all 134 courses and preview 536 lesson blueprints. The twenty-six authored courses have full readers.
 - Formative open-answer quizzes with model answer reveal and learner self-marking.
 - Prerequisite-aware rolling study queue and four suggested spaced reviews (roughly day 1, 3, 7, 30 when performed on time).
 - Selectable local study plans: foundation semester, an authored faculty pathway, or all authored courses, with required prerequisites in the dashboard course list and new-study recommendations. The tutor studio highlights the next planner recommendation.
-- Search the reading library and the 148 frameworks extracted from written lessons.
+- Search the reading library and the 104 frameworks extracted from written lessons.
 - Local course notes plus criterion-linked evidence with self-judgements, dated reassessments and preserved attempt/rubric history; no automatic certification.
 - Export, validated import and deletion of learner data.
 
@@ -32,6 +36,7 @@ No user accounts, analytics or remote database on the static site. Optional mode
 python3 -m unittest discover -s tests -v
 node tests/test_state.mjs
 node tests/test_portfolio.mjs
+node tests/test_progression.mjs
 node tests/test_tutor.mjs
 node --check --input-type=module < platform/app.js
 python3 tools/build.py
@@ -63,7 +68,13 @@ For a later local learner pilot, run `python3 tools/build_pilot.py` from the rep
 A static host can publish dist/ after running python3 tools/build.py. Render static site: connect this repository, main, build command python3 tools/build.py, publish directory dist. Select the intended workspace before creating a site; do not provision paid services. GitHub Pages: set Settings > Pages > Source to GitHub Actions and run the included manual Publish Ultimo workflow. The hash-based routes work under repository subpaths. Deployment is not automatic until explicitly configured.
 
 ## Boundaries
-Draft materials only. No source-level approval, independent assessor, cloud sync, mentor verification, identity system or publicly hosted AI inference. No CASE/SCORM export yet; the portable versioned curriculum.json is a platform-neutral internal export, not a standards-certified adapter. The simple reader supports the Markdown subset used by current lessons, not arbitrary HTML/Markdown. Scoped automated keyboard, semantic and reflow checks are recorded in [the engineering audit](../docs/accessibility-audit.md); real screen-reader, device and learner sessions remain required. All evidence is self-recorded; no levels are awarded. See SPEC.md and framework/review-policy.md.
+Draft materials only. No source-level approval, independent assessor, cloud sync, mentor verification, identity system or publicly hosted AI inference. An [offline CASE 1.1 exporter](../docs/CASE_EXPORT.md) is available for public curriculum; it is not a hosted or certified CASE service. SCORM delivery remains deferred without a target LMS. The versioned curriculum.json remains the app’s internal portable export. The simple reader supports the Markdown subset used by current lessons, not arbitrary HTML/Markdown. Scoped automated keyboard, semantic and reflow checks are recorded in [the engineering audit](../docs/accessibility-audit.md); real screen-reader, device and learner sessions remain required. All evidence is self-recorded; no levels are awarded. See SPEC.md and framework/review-policy.md.
 
 ## Tutor studio
 Six role-based deterministic guides, curriculum passage retrieval, open-answer practice questions, prompt export and a review-first adaptive queue. A configured local Ollama or OpenAI gateway adds generative tutoring; see ../tutor/README.md. The public static site does not perform model inference.
+
+## Local progression diagnostics
+
+The **Progress & evidence** page derives course/criterion coverage from validated local portfolio records. It separates planned criteria from missing evidence for authored lessons, displays latest self-judgements, retained attempt counts, changed rubric snapshots and follow-ups, and links to evidence history or a new attempt. Search, faculty and availability filters affect the course list; programme totals remain global. No learner state or schema is added or changed by this view.
+
+“Ready to prepare a review” requires evidence for every criterion in an authored course. Every record’s latest attempt must match the current criterion and all seven rubric descriptions, be self-assessed as meeting it, have no follow-up due today or earlier and have no future attempt date. Earlier attempts remain historical and do not block a current reassessment. Mixed latest judgements block readiness; one favourable record cannot hide another developing or stale record. Reading marks, quiz scores and legacy course notes do not count as evidence. Reading prerequisite information does not change lesson eligibility. This organising aid grants no competency, level, course pass or reviewer verification; the assessment and independent-review policies still apply.

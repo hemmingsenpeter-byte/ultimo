@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-105.L03",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Narrative transportation research examines engagement and persuasion; story involvement does not itself establish accuracy.",
+      "claim": "Narrative transportation concerns involvement in a story’s world and has been studied in persuasion/marketing contexts.",
       "source_ids": [
-        "soc-narrative"
+        "soc-105-soc-narrative"
       ],
       "locators": [
         {
-          "source_id": "soc-narrative",
-          "locator": "2024, review of narrative transportation",
-          "limitations": "Persuasion and marketing research; engagement does not establish factual accuracy"
+          "source_id": "soc-105-soc-narrative",
+          "locator": "Publisher-deposited Abstract — definition, scope and 95-article review",
+          "limitations": "Read publisher-deposited abstract via Crossref API; narrative transportation marketing literature review; full text not appraised. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; narrative transportation marketing literature review; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Sharing a story involves disclosure decisions and possible relationship/privacy risks, rather than an automatic entitlement to another person’s information.",
+      "source_ids": [
+        "soc-105-disclosure"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-105-disclosure",
+          "locator": "The Process of Self-Disclosure; Effects of Disclosure on the Relationship",
+          "limitations": "Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook account of disclosure decisions and risks; disclosure is optional and does not guarantee closeness. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

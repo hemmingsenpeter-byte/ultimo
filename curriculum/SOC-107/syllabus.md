@@ -57,3 +57,18 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Social psychologist or experienced facilitator.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Contextual etiquette](L01.md): Explain contextual etiquette in the context of etiquette and presentation.
+- [L02 — Presentation](L02.md): Compare and distinguish presentation in the context of etiquette and presentation.
+- [L03 — Hosting](L03.md): Apply hosting in the context of etiquette and presentation.
+- [L04 — Unfamiliar norms](L04.md): Evaluate and justify decisions about unfamiliar norms in the context of etiquette and presentation.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `soc-107-soc-intercultural` — [Measuring intercultural dialogue: a conceptual and technical framework](https://www.unesco.org/en/articles/measuring-intercultural-dialogue-conceptual-and-technical-framework)
+- `soc-107-normreview` — [Mapping the Social-Norms Literature: An Overview of Reviews](https://pmc.ncbi.nlm.nih.gov/articles/PMC6970459/)
+- `soc-107-soc-warmth` — [Universal dimensions of social cognition: warmth and competence](https://pubmed.ncbi.nlm.nih.gov/17188552/)
+- `soc-107-soc-access-events` — [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
+- `soc-107-soc-nz-event-access` — [Accessible meetings and events](https://msd.govt.nz/about-msd-and-our-work/work-programmes/lead-programme-work/information-and-support/accessible-meetings-and-events.html)

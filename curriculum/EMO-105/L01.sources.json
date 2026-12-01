@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-105.L01",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Attachment theory describes relationship functions involving security, comfort and exploration.",
+      "claim": "Attachment theory distinguishes seeking comfort/protection from using a relationship as a base for exploration.",
       "source_ids": [
-        "emo-child-attachment"
+        "emo-105-attachment"
       ],
       "locators": [
         {
-          "source_id": "emo-child-attachment",
-          "locator": "2015, attachment theory, secure base",
-          "limitations": "Clinical guideline background; no individual classification from vignettes"
+          "source_id": "emo-105-attachment",
+          "locator": "Attachment Theory: A Brief History and Core Concepts",
+          "limitations": "Noba research overview; attachment measurements differ by age and method; associations are not destiny."
         }
       ],
-      "verification": "Relevant reference located; independent full-text appraisal and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Noba research overview; attachment measurements differ by age and method; associations are not destiny. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Adult attachment research examines anxiety and avoidance orientations in close relationships under stress.",
+      "claim": "Adult romantic attachment research examines anxiety and avoidance under chronic or acute stress.",
       "source_ids": [
-        "emo-adult-attachment"
+        "emo-105-emo-adult-attachment"
       ],
       "locators": [
         {
-          "source_id": "emo-adult-attachment",
-          "locator": "2017, abstract, adult attachment orientations and stress",
-          "limitations": "Review; context and relationship-specific limits"
+          "source_id": "emo-105-emo-adult-attachment",
+          "locator": "2017 Abstract — attachment anxiety/avoidance and diathesis-stress model",
+          "limitations": "Read PubMed abstract and Europe PMC indexed abstract; full text not appraised. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text appraisal and exact claim-level review pending."
+      "verification": "Author read Read PubMed abstract and Europe PMC indexed abstract; full text not appraised. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated test or therapy reproduced.",

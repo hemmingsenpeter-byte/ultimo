@@ -14,7 +14,12 @@
   ],
   "reading": [
     "soc-ref-5",
-    "soc-ref-6"
+    "soc-ref-6",
+    "soc-107-soc-intercultural",
+    "soc-107-normreview",
+    "soc-107-soc-warmth",
+    "soc-107-soc-access-events",
+    "soc-107-soc-nz-event-access"
   ],
   "competencies": [
     "SOC-107.L01",
@@ -39,7 +44,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-intercultural",
+        "soc-107-normreview"
       ],
       "teaching_focus": "Contextual etiquette",
       "worked_example_brief": "Use a realistic fictional case involving contextual etiquette; show reasoning, a contrasting case and limitations.",
@@ -60,7 +67,9 @@
       ],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-warmth",
+        "soc-107-soc-access-events"
       ],
       "teaching_focus": "Presentation",
       "worked_example_brief": "Use a realistic fictional case involving presentation; show reasoning, a contrasting case and limitations.",
@@ -81,7 +90,9 @@
       ],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-access-events",
+        "soc-107-soc-nz-event-access"
       ],
       "teaching_focus": "Hosting",
       "worked_example_brief": "Use a realistic fictional case involving hosting; show reasoning, a contrasting case and limitations.",
@@ -102,7 +113,9 @@
       ],
       "reading": [
         "soc-ref-5",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-107-soc-intercultural",
+        "soc-107-soc-nz-event-access"
       ],
       "teaching_focus": "Unfamiliar norms",
       "worked_example_brief": "Use a realistic fictional case involving unfamiliar norms; show reasoning, a contrasting case and limitations.",

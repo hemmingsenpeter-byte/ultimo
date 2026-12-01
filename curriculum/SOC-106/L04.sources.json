@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-106.L04",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "W3C provides guidance for accessible in-person, remote and hybrid events.",
+      "claim": "Accessible participation requires attention to venue/platform, materials and individual access requirements, not attendance alone.",
       "source_ids": [
-        "soc-access-events"
+        "soc-106-soc-access-events"
       ],
       "locators": [
         {
-          "source_id": "soc-access-events",
-          "locator": "Organiser and presenter guidance",
-          "limitations": "Checklist is not a certification of venue or individual access"
+          "source_id": "soc-106-soc-access-events",
+          "locator": "Organizers: Planning the Event — venue, platform and accessibility requirements",
+          "limitations": "Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Psychological safety research examines interpersonal risk and team learning.",
+      "claim": "A stated intention to be safe is distinct from evidence about a team’s shared experience of interpersonal risk and learning.",
       "source_ids": [
-        "soc-psych-safety"
+        "soc-106-soc-psych-safety"
       ],
       "locators": [
         {
-          "source_id": "soc-psych-safety",
-          "locator": "1999, abstract, 51 manufacturing teams",
-          "limitations": "Association in studied teams, not proof every facilitation technique works"
+          "source_id": "soc-106-soc-psych-safety",
+          "locator": "1999 publisher-deposited Abstract — shared belief and association; declaration/evidence distinction is original course reasoning",
+          "limitations": "Read publisher-deposited abstract via Crossref API: shared interpersonal-risk belief and association with learning in 51 manufacturing teams; full text not appraised. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read publisher-deposited abstract via Crossref API: shared interpersonal-risk belief and association with learning in 51 manufacturing teams; full text not appraised. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

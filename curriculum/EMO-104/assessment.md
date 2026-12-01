@@ -20,3 +20,29 @@ All four criteria require Level 2; no averaging away missing or safety-critical 
 ## Feedback and boundaries
 
 Review the fictional artefact against each criterion. Identify one strength, one gap and a corrective task; retest on a novel case. Written, oral, visual or simulated alternatives accepted. No disclosure, clinical treatment, distress induction or certification. Independent source, qualified subject, cultural, safety and learner review required.
+
+## Concrete fictional brief and output
+
+Rangi and Jo jointly organise a fictional weekend workshop. Rangi sends an unverified start time; Jo has to rearrange transport, then receives a demand to share private messages to prove they were not complaining to others. The venue record later shows that both the booking template and Rangi’s unchecked notice contributed to the error. Produce a four-part scenario response portfolio of approximately two pages or an equivalent spoken/visual account.
+
+1. Separate a specific error from a global character verdict and identify the relevant duties.
+2. Distinguish anger, fear, jealousy and envy as possible reported appraisals, without assigning feelings to either person.
+3. Compare a legitimate coordination need with the demand for private access; give two feasible alternatives and a safety boundary.
+4. Propose a specific correction, an evidence-based acknowledgement and a follow-through check; show how Jo can decline further contact.
+
+## Worked benchmark and comparison
+
+A benchmark identifies the incorrect notice and omitted verification as actions within Rangi’s role, while preserving the template owner’s contribution. Anger about disruption does not establish malicious intent; jealousy does not prove betrayal. Coordination can use a shared public schedule and an authorised event channel, with no access to private messages. Correct the notice and verify the next one against the venue record. Acknowledging the transport impact does not require Jo to forgive or resume a conversation. If the private-access demand is part of intimidation or control, stop the joint-repair exercise and identify specialist support; the learner does not devise a personal safety plan. A weaker response says “Rangi is toxic” or treats a dramatic apology as evidence that the problem is fixed.
+
+This is one defensible benchmark, not a mandatory script or a guaranteed interpersonal outcome. Alternative answers can meet the criteria with accurate reasoning, consent, feasible actions and explicit limits.
+
+## Canonical criterion mapping
+
+| Competency | Unchanged criterion |
+|---|---|
+| `EMO-104.L01` | Accurate explanation of shame and guilt; correct application to a new case; clear rationale and limits. |
+| `EMO-104.L02` | Accurate explanation of anger fear and jealousy; correct application to a new case; clear rationale and limits. |
+| `EMO-104.L03` | Accurate explanation of needs versus control; correct application to a new case; clear rationale and limits. |
+| `EMO-104.L04` | Accurate explanation of repair; correct application to a new case; clear rationale and limits. |
+
+Check the four criteria separately. Evidence that is missing or compromises consent/safety remains not yet demonstrated; do not average it away. The lesson-to-component sequence is L01 through L04. Retest after an agreed delay using a new setting and changed power or access conditions; one to four weeks is an adjustable example. Offer written, oral, AAC, diagram-with-text or simulated alternatives and an independent appeal. Keep all evidence fictional/private; do not save learner records here.

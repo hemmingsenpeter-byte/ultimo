@@ -14,7 +14,12 @@
   ],
   "reading": [
     "soc-ref-4",
-    "soc-ref-3"
+    "soc-ref-3",
+    "soc-104-efficacy",
+    "soc-104-socialanxiety",
+    "soc-104-soc-feedback",
+    "soc-104-men-debrief-review",
+    "soc-104-men-who-work"
   ],
   "competencies": [
     "SOC-104.L01",
@@ -39,7 +44,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-efficacy",
+        "soc-104-socialanxiety"
       ],
       "teaching_focus": "Confidence versus skill",
       "worked_example_brief": "Use a realistic fictional case involving confidence versus skill; show reasoning, a contrasting case and limitations.",
@@ -60,7 +67,9 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-efficacy",
+        "soc-104-socialanxiety"
       ],
       "teaching_focus": "Voluntary graded practice",
       "worked_example_brief": "Use a realistic fictional case involving voluntary graded practice; show reasoning, a contrasting case and limitations.",
@@ -81,7 +90,9 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-soc-feedback",
+        "soc-104-men-debrief-review"
       ],
       "teaching_focus": "Feedback",
       "worked_example_brief": "Use a realistic fictional case involving feedback; show reasoning, a contrasting case and limitations.",
@@ -102,7 +113,9 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-3"
+        "soc-ref-3",
+        "soc-104-socialanxiety",
+        "soc-104-men-who-work"
       ],
       "teaching_focus": "Support needs",
       "worked_example_brief": "Use a realistic fictional case involving support needs; show reasoning, a contrasting case and limitations.",

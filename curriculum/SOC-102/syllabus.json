@@ -14,7 +14,14 @@
   ],
   "reading": [
     "soc-ref-2",
-    "soc-ref-5"
+    "soc-ref-5",
+    "soc-102-soc-email-cues",
+    "soc-102-perception",
+    "soc-102-soc-intercultural",
+    "soc-102-culture",
+    "soc-102-normreview",
+    "soc-102-groups",
+    "soc-102-listen"
   ],
   "competencies": [
     "SOC-102.L01",
@@ -39,7 +46,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-2",
-        "soc-ref-5"
+        "soc-ref-5",
+        "soc-102-soc-email-cues",
+        "soc-102-perception"
       ],
       "teaching_focus": "Ambiguous cues",
       "worked_example_brief": "Use a realistic fictional case involving ambiguous cues; show reasoning, a contrasting case and limitations.",
@@ -60,7 +69,9 @@
       ],
       "reading": [
         "soc-ref-2",
-        "soc-ref-5"
+        "soc-ref-5",
+        "soc-102-soc-intercultural",
+        "soc-102-culture"
       ],
       "teaching_focus": "Culture and context",
       "worked_example_brief": "Use a realistic fictional case involving culture and context; show reasoning, a contrasting case and limitations.",
@@ -81,7 +92,9 @@
       ],
       "reading": [
         "soc-ref-2",
-        "soc-ref-5"
+        "soc-ref-5",
+        "soc-102-normreview",
+        "soc-102-groups"
       ],
       "teaching_focus": "Group norms",
       "worked_example_brief": "Use a realistic fictional case involving group norms; show reasoning, a contrasting case and limitations.",
@@ -102,7 +115,9 @@
       ],
       "reading": [
         "soc-ref-2",
-        "soc-ref-5"
+        "soc-ref-5",
+        "soc-102-listen",
+        "soc-102-perception"
       ],
       "teaching_focus": "Clarifying questions",
       "worked_example_brief": "Use a realistic fictional case involving clarifying questions; show reasoning, a contrasting case and limitations.",

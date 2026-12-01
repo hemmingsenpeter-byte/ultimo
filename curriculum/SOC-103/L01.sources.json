@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-103.L01",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Hall's studies relate time and shared activities to reported friendship closeness, with observational limitations.",
+      "claim": "Hall’s two studies associate shared time and some leisure/everyday talk activities with reported friendship closeness; the designs do not establish a universal time requirement.",
       "source_ids": [
-        "soc-friendship-hours"
+        "soc-103-soc-friendship-hours"
       ],
       "locators": [
         {
-          "source_id": "soc-friendship-hours",
-          "locator": "2019 issue; first published 2018, studies of time and friendship closeness",
-          "limitations": "Observational and self-report findings; no required hours or guarantee of friendship"
+          "source_id": "soc-103-soc-friendship-hours",
+          "locator": "Publisher-deposited Abstract — Study1 and Study2",
+          "limitations": "Read publisher-deposited abstract via Crossref API; observational time/activity and closeness associations; full text not appraised. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; observational time/activity and closeness associations; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Friendships change with contexts and life stages, and shared settings can provide opportunities without guaranteeing closeness.",
+      "source_ids": [
+        "soc-103-friends"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-103-friends",
+          "locator": "The Life Span of Friendships; Friendships across the Life Span",
+          "limitations": "Textbook synthesis; friendship patterns vary with culture, disability, resources and life stage."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook synthesis; friendship patterns vary with culture, disability, resources and life stage. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",

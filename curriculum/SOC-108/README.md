@@ -25,3 +25,12 @@ Draft · Year 3 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [Principle 11 — Disclosure of personal information](https://www.privacy.org.nz/privacy-principles/11/) — Public explanation of limits and grounds for disclosure.
 
 Syllabus reading candidates remain available. Independent source and subject review pending. Educational communication and planning literacy only; no legal or clinical certification.
+
+## Authored outcomes and source audit
+
+- [L01 — Reciprocal networks](L01.md): Explain reciprocal networks in the context of networking.
+- [L02 — Low-pressure requests](L02.md): Compare and distinguish low-pressure requests in the context of networking.
+- [L03 — Consent-based introductions](L03.md): Apply consent-based introductions in the context of networking.
+- [L04 — Follow-up](L04.md): Evaluate and justify decisions about follow-up in the context of networking.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

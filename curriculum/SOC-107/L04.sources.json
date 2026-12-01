@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-107.L04",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "UNESCO's dialogue framework emphasises engagement across differences.",
+      "claim": "UNESCO’s dialogue framework supports enquiry and understanding across differences rather than fixed rules about a person’s customs.",
       "source_ids": [
-        "soc-intercultural"
+        "soc-107-soc-intercultural"
       ],
       "locators": [
         {
-          "source_id": "soc-intercultural",
-          "locator": "2020, overview of dialogue and cultural diversity",
-          "limitations": "Policy-level framework, not a guide to any individual's customs"
+          "source_id": "soc-107-soc-intercultural",
+          "locator": "Public framework overview",
+          "limitations": "Read UNESCO public framework overview; policy concept rather than an individual cultural protocol. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read UNESCO public framework overview; policy concept rather than an individual cultural protocol. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "MSD event guidance addresses access and participation arrangements.",
+      "claim": "MSD guidance makes access information and participant requirements explicit in registration and facilitation.",
       "source_ids": [
-        "soc-nz-event-access"
+        "soc-107-soc-nz-event-access"
       ],
       "locators": [
         {
-          "source_id": "soc-nz-event-access",
-          "locator": "Event planning and registration checklist",
-          "limitations": "General guidance; verify venue, local requirements and individual preferences"
+          "source_id": "soc-107-soc-nz-event-access",
+          "locator": "Section3 Registration checklist; Section4 Accessibility tips for workshop presenters and facilitators",
+          "limitations": "Read MSD Planning, Registration form and pre-event information, Workshop presenters and facilitators and Accessible information checklists. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read MSD Planning, Registration form and pre-event information, Workshop presenters and facilitators and Accessible information checklists. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

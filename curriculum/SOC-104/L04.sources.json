@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-104.L04",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "NIMH public guidance distinguishes social anxiety disorder from ordinary shyness and discusses professional assessment and treatment.",
+      "claim": "NIMH advises professional help when anxiety disrupts everyday life, without making a peer the diagnostician.",
       "source_ids": [
-        "soc-anxiety-nimh"
+        "soc-104-socialanxiety"
       ],
       "locators": [
         {
-          "source_id": "soc-anxiety-nimh",
-          "locator": "Public guidance, symptoms and professional support",
-          "limitations": "US public education; no individual diagnosis or self-treatment protocol"
+          "source_id": "soc-104-socialanxiety",
+          "locator": "Know when to seek help; How can I find help?",
+          "limitations": "Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol."
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Public health information; US treatments and service pathways are not NZ instructions, no self-diagnosis or exposure protocol. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "WHO mental health at work guidance recognises organisational conditions and accommodations as relevant support.",
+      "claim": "WHO identifies organisational conditions, reasonable accommodations and support for participation as relevant alongside individual support.",
       "source_ids": [
-        "men-who-work"
+        "soc-104-men-who-work"
       ],
       "locators": [
         {
-          "source_id": "men-who-work",
-          "locator": "Fact sheet, psychosocial risks and organisational interventions; accessed 2026-11-26",
-          "limitations": "General occupational guidance; local duties and individual circumstances differ"
+          "source_id": "soc-104-men-who-work",
+          "locator": "Risks to mental health at work; Support people with mental health conditions to participate in and thrive at work",
+          "limitations": "Read WHO sections on organisational risks and support/participation, including reasonable accommodations; not an individual legal ruling. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read WHO sections on organisational risks and support/participation, including reasonable accommodations; not an individual legal ruling. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",

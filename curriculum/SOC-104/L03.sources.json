@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-104.L03",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Hattie and Timperley's review distinguishes feedback functions, levels and context-dependent effects.",
+      "claim": "The feedback review says learning effects can be positive or negative and depend on type and circumstances.",
       "source_ids": [
-        "soc-feedback"
+        "soc-104-soc-feedback"
       ],
       "locators": [
         {
-          "source_id": "soc-feedback",
-          "locator": "2007, review, goals, progress and next steps",
-          "limitations": "Educational research; effects depend on feedback design and context"
+          "source_id": "soc-104-soc-feedback",
+          "locator": "Publisher-deposited Abstract — conceptual analysis and context-dependent effects",
+          "limitations": "Read publisher-deposited abstract via Crossref API; positive and negative effects depend on feedback type and context; full text not appraised. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; positive and negative effects depend on feedback type and context; full text not appraised. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Debrief research examines structured learning reviews and performance outcomes.",
+      "claim": "The debrief meta-analysis describes structured reflection, discussion and goal-setting with effects varying by design and alignment.",
       "source_ids": [
-        "men-debrief-review"
+        "soc-104-men-debrief-review"
       ],
       "locators": [
         {
-          "source_id": "men-debrief-review",
-          "locator": "2013, abstract, structured debriefs and performance",
-          "limitations": "Heterogeneous training settings; no guaranteed gain for any individual"
+          "source_id": "soc-104-men-debrief-review",
+          "locator": "2013 indexed Abstract — Background; Results; Application",
+          "limitations": "Read Europe PMC indexed abstract of meta-analysis; did not appraise included studies or import its headline average as an individual promise. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Europe PMC indexed abstract of meta-analysis; did not appraise included studies or import its headline average as an individual promise. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",

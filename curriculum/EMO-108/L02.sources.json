@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-108.L02",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "SAMHSA's reflective-listening guidance describes checking interpretations of communicated meaning.",
+      "claim": "Paraphrasing and questions can check understanding rather than substitute the listener’s story or advice.",
       "source_ids": [
-        "emo-reflective"
+        "emo-108-listen"
       ],
       "locators": [
         {
-          "source_id": "emo-reflective",
-          "locator": "2019, reflective listening section",
-          "limitations": "Clinical training context; ordinary listening exercise does not teach clinical MI"
+          "source_id": "emo-108-listen",
+          "locator": "Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Listening can signal attention through summarising previous statements and seeking clarification, with contextual variation.",
+      "source_ids": [
+        "emo-108-listen"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-108-listen",
+          "locator": "Active Listening Behaviors; Listening and Culture",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",

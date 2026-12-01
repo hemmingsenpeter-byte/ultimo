@@ -25,3 +25,12 @@ Draft · Year 2 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [Accessible meetings and events](https://msd.govt.nz/about-msd-and-our-work/work-programmes/lead-programme-work/information-and-support/accessible-meetings-and-events.html) — Event planning and registration checklist.
 
 Syllabus reading candidates remain available. Independent source and subject review pending. Educational communication and planning literacy only; no legal or clinical certification.
+
+## Authored outcomes and source audit
+
+- [L01 — Contextual etiquette](L01.md): Explain contextual etiquette in the context of etiquette and presentation.
+- [L02 — Presentation](L02.md): Compare and distinguish presentation in the context of etiquette and presentation.
+- [L03 — Hosting](L03.md): Apply hosting in the context of etiquette and presentation.
+- [L04 — Unfamiliar norms](L04.md): Evaluate and justify decisions about unfamiliar norms in the context of etiquette and presentation.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

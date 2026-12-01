@@ -14,7 +14,13 @@
   ],
   "reading": [
     "emo-ref-6",
-    "emo-ref-2"
+    "emo-ref-2",
+    "emo-108-emo-empathy",
+    "emo-108-perception",
+    "emo-108-listen",
+    "emo-108-emo-assertiveness",
+    "emo-108-pfa",
+    "emo-108-socialanxiety"
   ],
   "competencies": [
     "EMO-108.L01",
@@ -39,7 +45,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "emo-ref-6",
-        "emo-ref-2"
+        "emo-ref-2",
+        "emo-108-emo-empathy",
+        "emo-108-perception"
       ],
       "teaching_focus": "Perspective-taking",
       "worked_example_brief": "Use a realistic fictional case involving perspective-taking; show reasoning, a contrasting case and limitations.",
@@ -60,7 +68,8 @@
       ],
       "reading": [
         "emo-ref-6",
-        "emo-ref-2"
+        "emo-ref-2",
+        "emo-108-listen"
       ],
       "teaching_focus": "Reflective listening",
       "worked_example_brief": "Use a realistic fictional case involving reflective listening; show reasoning, a contrasting case and limitations.",
@@ -81,7 +90,9 @@
       ],
       "reading": [
         "emo-ref-6",
-        "emo-ref-2"
+        "emo-ref-2",
+        "emo-108-emo-empathy",
+        "emo-108-emo-assertiveness"
       ],
       "teaching_focus": "Empathy versus agreement",
       "worked_example_brief": "Use a realistic fictional case involving empathy versus agreement; show reasoning, a contrasting case and limitations.",
@@ -102,7 +113,9 @@
       ],
       "reading": [
         "emo-ref-6",
-        "emo-ref-2"
+        "emo-ref-2",
+        "emo-108-pfa",
+        "emo-108-socialanxiety"
       ],
       "teaching_focus": "Compassionate limits",
       "worked_example_brief": "Use a realistic fictional case involving compassionate limits; show reasoning, a contrasting case and limitations.",

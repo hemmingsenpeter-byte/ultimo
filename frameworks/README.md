@@ -1,9 +1,13 @@
 # Reusable framework library
 
-The course syllabus blueprints identify where frameworks belong. Author original model entries alongside lessons rather than filling this folder with placeholder models.
+The compiler derives 104 reusable framework records from the existing authored draft lessons. Canonical lesson Markdown, syllabuses and source maps remain the source of truth; this folder documents their generated representation rather than duplicating teaching material. No new courses or research claims are introduced.
 
-Each framework record should contain a stable ID, title, linked competency IDs, purpose, origin, source references, evidence strength, assumptions, when to use/not use, steps, accessible diagram or text equivalent, worked case, counterexample, practice and revision history.
+Each record preserves its existing lesson-based `id`, `course`, `title`, `body` and `status`. Rich metadata adds purpose, competency links, source-map provenance, worked and contrasting cases, guided practice, transfer, safety boundaries and text access. See [SCHEMA.md](SCHEMA.md) for field types, extraction and version rules.
 
-Initial backlog: retrieval and spacing (INT-101); argument mapping (INT-102); base rates (INT-103); causal loops (INT-106); decision journals (INT-105/108); habit cues (MEN-101); demands/resources (MEN-106); event-interpretation-feeling-action (EMO-101); boundaries (EMO-106); reflective listening (COM-103); interests versus positions (COM-106); cash-flow and balance-sheet models (FIN-101); unit economics (BUS-102); bottleneck mapping (BUS-106); strategic diagnosis (LEA-107); ethical frameworks (PHI-105); scenario planning (CIV-109).
+The lesson outcome supplies the purpose. Actual guided practice and safety text supply the use/context fields; these are not separately validated claims about when a model succeeds or fails. Model paragraphs are preserved as authored, including caveats. Worked examples and counterexamples remain fictional teaching cases. Nested practice tasks and worked solutions are retained; hidden knowledge-check answer keys are omitted.
 
-These are proposed entries, not authored interactive models. Use evidence and limits rather than treating models as universal rules.
+`source_ids` contains references actually mapped to lesson claims, while `source_locators` preserves those exact claims, locators, limitations and pending-verification text. Additional syllabus reading candidates do not automatically become supporting citations. A lesson-level reference mapping does not independently validate a framework, every step or its practical effectiveness. All records retain `draft` status and `draft_reference_mapping` evidence strength.
+
+The compiler fails with the lesson ID and missing section or reference problem if a required authored component is absent. It does not manufacture a case, procedure, provenance, source locator or review approval. Human source, subject, safety, cultural, accessibility and learner review remain required under the [review policy](../framework/review-policy.md).
+
+Version hashes identify the generated record's actual content and provenance. They do not invent publication dates, named model authors or revision history. The existing lesson ID remains stable when that content changes. Future model entries should be authored within the existing lesson structure and follow the same evidence and review boundaries; blueprint-only courses do not produce framework records.

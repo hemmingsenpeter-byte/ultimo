@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-103.L02",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Social support research distinguishes support types and context-dependent functions.",
+      "claim": "Friendship accounts distinguish different relational functions and forms of support across the life span.",
       "source_ids": [
-        "men-social-buffer"
+        "soc-103-friends"
       ],
       "locators": [
         {
-          "source_id": "men-social-buffer",
-          "locator": "1985, abstract, main-effect and buffering models",
-          "limitations": "Effects vary with support type, measures and context"
+          "source_id": "soc-103-friends",
+          "locator": "Defining and Classifying Friends; Friendships across the Life Span",
+          "limitations": "Textbook synthesis; friendship patterns vary with culture, disability, resources and life stage."
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook synthesis; friendship patterns vary with culture, disability, resources and life stage. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Adult friendship research considers shared time and activities alongside closeness.",
+      "claim": "Shared activities and reported closeness were associated in Hall’s studies, but these observations do not make an unsolicited favour a debt.",
       "source_ids": [
-        "soc-friendship-hours"
+        "soc-103-soc-friendship-hours"
       ],
       "locators": [
         {
-          "source_id": "soc-friendship-hours",
-          "locator": "2019 issue; first published 2018, studies of time and friendship closeness",
-          "limitations": "Observational and self-report findings; no required hours or guarantee of friendship"
+          "source_id": "soc-103-soc-friendship-hours",
+          "locator": "Publisher-deposited Abstract — leisure activities and closeness; no-debt rule is original course ethics",
+          "limitations": "Read publisher-deposited abstract via Crossref API; observational time/activity and closeness associations; full text not appraised. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read publisher-deposited abstract via Crossref API; observational time/activity and closeness associations; full text not appraised. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated assessment or therapeutic intervention reproduced.",

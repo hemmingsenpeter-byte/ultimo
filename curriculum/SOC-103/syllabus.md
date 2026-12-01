@@ -57,3 +57,19 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Social psychologist or experienced facilitator.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Recurring contact](L01.md): Explain recurring contact in the context of friendship and community.
+- [L02 — Reciprocity](L02.md): Compare and distinguish reciprocity in the context of friendship and community.
+- [L03 — Inclusive invitations](L03.md): Apply inclusive invitations in the context of friendship and community.
+- [L04 — Repair](L04.md): Evaluate and justify decisions about repair in the context of friendship and community.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `soc-103-soc-friendship-hours` — [How many hours does it take to make a friend?](https://doi.org/10.1177/0265407518761225)
+- `soc-103-friends` — [7.2 Communication and Friends](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/07%3A_Communication_in_Relationships/7.02%3A_Communication_and_Friends)
+- `soc-103-soc-access-events` — [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/)
+- `soc-103-soc-nz-event-access` — [Accessible meetings and events](https://msd.govt.nz/about-msd-and-our-work/work-programmes/lead-programme-work/information-and-support/accessible-meetings-and-events.html)
+- `soc-103-emo-apologies` — [An Exploration of the Structure of Effective Apologies](https://doi.org/10.1111/ncmr.12073)
+- `soc-103-listen` — [5.3 Improving Listening Competence](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/05%3A_Listening/5.03%3A_Improving_Listening_Competence)

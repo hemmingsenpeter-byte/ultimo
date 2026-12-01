@@ -14,7 +14,13 @@
   ],
   "reading": [
     "soc-ref-4",
-    "soc-ref-1"
+    "soc-ref-1",
+    "soc-105-soc-warmth",
+    "soc-105-listen",
+    "soc-105-humourpaper",
+    "soc-105-soc-narrative",
+    "soc-105-disclosure",
+    "soc-105-authenticpaper"
   ],
   "competencies": [
     "SOC-105.L01",
@@ -39,7 +45,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-4",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-105-soc-warmth",
+        "soc-105-listen"
       ],
       "teaching_focus": "Warmth and attention",
       "worked_example_brief": "Use a realistic fictional case involving warmth and attention; show reasoning, a contrasting case and limitations.",
@@ -60,7 +68,8 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-105-humourpaper"
       ],
       "teaching_focus": "Humour",
       "worked_example_brief": "Use a realistic fictional case involving humour; show reasoning, a contrasting case and limitations.",
@@ -81,7 +90,9 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-105-soc-narrative",
+        "soc-105-disclosure"
       ],
       "teaching_focus": "Engaging stories",
       "worked_example_brief": "Use a realistic fictional case involving engaging stories; show reasoning, a contrasting case and limitations.",
@@ -102,7 +113,9 @@
       ],
       "reading": [
         "soc-ref-4",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-105-authenticpaper",
+        "soc-105-disclosure"
       ],
       "teaching_focus": "Authenticity",
       "worked_example_brief": "Use a realistic fictional case involving authenticity; show reasoning, a contrasting case and limitations.",

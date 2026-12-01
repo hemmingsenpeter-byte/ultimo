@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-106.L01",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "OpenStax describes group structure in terms of roles, norms and status.",
+      "claim": "Work roles concern expected behaviour attached to a position, and perceived and enacted roles can diverge.",
       "source_ids": [
-        "soc-group-structure"
+        "soc-106-soc-group-structure"
       ],
       "locators": [
         {
-          "source_id": "soc-group-structure",
-          "locator": "Section 9.2, roles, norms and status",
-          "limitations": "Introductory organisational context, not universal group taxonomy"
+          "source_id": "soc-106-soc-group-structure",
+          "locator": "Work Roles — role differentiation and role episode",
+          "limitations": "Read OpenStax sections Work Roles, Work Group Norms and Status Systems. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read OpenStax sections Work Roles, Work Group Norms and Status Systems. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Group norms and rules are conveyed through technical and social information in group socialisation.",
+      "source_ids": [
+        "soc-106-groups"
+      ],
+      "locators": [
+        {
+          "source_id": "soc-106-groups",
+          "locator": "Socializing Group Members",
+          "limitations": "Group concepts are context dependent; cohesion and conformity are not sufficient evidence of a sound decision."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Group concepts are context dependent; cohesion and conformity are not sufficient evidence of a sound decision. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

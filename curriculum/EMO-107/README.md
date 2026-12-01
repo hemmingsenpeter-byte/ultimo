@@ -24,3 +24,12 @@ Draft · Year 2 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [Psychological first aid: Guide for field workers](https://www.who.int/publications-detail-redirect/9789241548205) — 2011, humane practical support and communication principles.
 
 Syllabus reading candidates remain available. Independent source and qualified subject review pending. Educational literacy only, not clinical assessment or treatment.
+
+## Authored outcomes and source audit
+
+- [L01 — Grief variability](L01.md): Explain grief variability in the context of grief and vulnerability.
+- [L02 — Cultural context](L02.md): Compare and distinguish cultural context in the context of grief and vulnerability.
+- [L03 — Voluntary disclosure](L03.md): Apply voluntary disclosure in the context of grief and vulnerability.
+- [L04 — Support options](L04.md): Evaluate and justify decisions about support options in the context of grief and vulnerability.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

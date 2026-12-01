@@ -25,3 +25,12 @@ Draft · Year 2 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [Mental health at work](https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work) — Fact sheet, psychosocial risks and organisational interventions; accessed 2026-11-26.
 
 Syllabus reading candidates remain available. Independent source and qualified subject review pending. Educational communication literacy, not psychological assessment or treatment.
+
+## Authored outcomes and source audit
+
+- [L01 — Confidence versus skill](L01.md): Explain confidence versus skill in the context of social confidence.
+- [L02 — Voluntary graded practice](L02.md): Compare and distinguish voluntary graded practice in the context of social confidence.
+- [L03 — Feedback](L03.md): Apply feedback in the context of social confidence.
+- [L04 — Support needs](L04.md): Evaluate and justify decisions about support needs in the context of social confidence.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

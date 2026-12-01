@@ -1,5 +1,28 @@
 # Changelog
 
+## Unreleased — Offline CASE 1.1 export
+
+- Export the public faculty/course/competency hierarchy, declared prerequisite relationships and draft seven-level rubrics with stable UUID identities and explicit publisher URLs/snapshot dates.
+- Validate package structure against the pinned official CASE 1.1 schema and check internal identities, links and hierarchy separately. Exclude learner records and arbitrary source fields.
+- Keep generated packages offline/unpublished with URI resolution unchecked; no CASE service, certification or SCORM delivery claim.
+
+## Unreleased — Local progression diagnostics
+
+- Add course and criterion evidence coverage, missing evidence, latest self-judgements, changed rubrics, follow-up dates and links to retained history. Separate authored and planned criteria and reading marks.
+- Explain conservative readiness to prepare a future review without granting competence, levels, verification or access. Derive the view locally without a learner-state migration.
+
+## Unreleased — Model-specific tutor evaluation
+
+- Add an explicit, bounded model runner for eight public, fictional cases using the real gateway grounding, role prompts and citation-ID checks.
+- Record actual responses separately from shareable metadata and blank human-review templates; hash inputs and an optional installed model file. Keep raw runs ignored and never read learner records.
+- Support explicitly selected loopback llama.cpp/Ollama and an optional fixed OpenAI endpoint, without automatic fallback, proxy use or redirects. Mechanical results do not establish answer quality or curriculum approval.
+
+## Unreleased — Interactive framework practice
+
+- Expand all 104 existing draft framework records with their actual lesson provenance, mapped source locators, scope, worked cases, counterexamples and practice; preserve stable IDs and review status.
+- Add searchable framework detail pages and accessible guided workspaces. Save practice to the existing local evidence history with the model revision, criterion rubric, explicit self-judgement and optional follow-up.
+- Keep reading candidates distinct from mapped support and retain nested practice tasks. Content hashes identify revisions without claiming independent approval.
+
 ## Unreleased — Criterion-linked local evidence and reassessment
 
 - Add lesson/competency evidence, explicit self-judgements, reassessment dates and attempt history with saved criterion/rubric snapshots; keep existing course notes separate.

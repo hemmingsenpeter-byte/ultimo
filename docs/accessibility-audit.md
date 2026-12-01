@@ -81,3 +81,9 @@ Severity follows the [human pilot guide](learner-pilot.md#severity-and-exit-deci
 - Independent INT-101 source/subject review remains pending under [the review brief](INT101_REVIEW_BRIEF.md). Teaching efficacy, model safety/quality, deployment and hosted inference remain separate gates.
 
 Keep [roadmap milestone 2](../PRODUCT_ROADMAP.md#2-browser-and-accessibility-pilot--in-progress) in progress until its human gates are met. Record a dated product review decision and disposition for remaining issues/coverage limits; automated results alone do not close the milestone.
+
+## 29 November 2026 — progression diagnostics extension
+
+The `#progress` route adds labelled search/faculty/availability filters with a live result count and preserves filter focus while updating course results. Course and criterion headings follow h1 → h2 → h3 → h4. Evidence history remains linked from its criterion; the diagnostics themselves show metadata, not note contents.
+
+The four focused [progression browser tests](../tests/browser/progression.spec.js) passed in the local working tree: keyboard navigation, reading/notes excluded from evidence coverage, conservative blockers, no storage mutation or private-note requests, expanded axe checks with no violations, layouts at 320/390/768/1280 CSS pixels and doubled rendered text on desktop. These are automated Chromium observations, not human screen-reader, real-device or actual browser-zoom results. Human sessions and independent assessment remain pending.

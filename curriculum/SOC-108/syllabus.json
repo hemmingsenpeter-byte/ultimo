@@ -14,7 +14,11 @@
   ],
   "reading": [
     "soc-ref-3",
-    "soc-ref-1"
+    "soc-ref-1",
+    "soc-108-soc-weak-ties-causal",
+    "soc-108-emo-assertiveness",
+    "soc-108-disclosure",
+    "soc-108-soc-nz-disclosure"
   ],
   "competencies": [
     "SOC-108.L01",
@@ -39,7 +43,8 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-soc-weak-ties-causal"
       ],
       "teaching_focus": "Reciprocal networks",
       "worked_example_brief": "Use a realistic fictional case involving reciprocal networks; show reasoning, a contrasting case and limitations.",
@@ -60,7 +65,9 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-emo-assertiveness",
+        "soc-108-disclosure"
       ],
       "teaching_focus": "Low-pressure requests",
       "worked_example_brief": "Use a realistic fictional case involving low-pressure requests; show reasoning, a contrasting case and limitations.",
@@ -81,7 +88,8 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-soc-nz-disclosure"
       ],
       "teaching_focus": "Consent-based introductions",
       "worked_example_brief": "Use a realistic fictional case involving consent-based introductions; show reasoning, a contrasting case and limitations.",
@@ -102,7 +110,9 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-1"
+        "soc-ref-1",
+        "soc-108-soc-weak-ties-causal",
+        "soc-108-soc-nz-disclosure"
       ],
       "teaching_focus": "Follow-up",
       "worked_example_brief": "Use a realistic fictional case involving follow-up; show reasoning, a contrasting case and limitations.",

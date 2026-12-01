@@ -1,6 +1,7 @@
 import {KEY,fresh,clean,today,addDays,complete,review,due,courseProgress,nextLessons,studyOptions,studySelection} from "./state.mjs";
 import {ROLES,grounding,guide,makePrompt,recommendations} from "./tutor.mjs";
 import {LIMITS,JUDGEMENTS,isISODate,evidenceTargets,newAttempt,makePortfolio,appendAttempt,validatePortfolios,duePortfolios,assertBackupSize} from "./portfolio.mjs";
+import {progressionSummary} from "./progression.mjs";
 const main=document.querySelector("#main"), notice=document.querySelector("#notice");
 let data, courses, sourceMap, compMap, facultyMap, valid, courseIds, targets, state, storageOK=true, storageBlocked=false, recoveryData=null, sessionSnapshot=null;
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -148,6 +149,41 @@ function home(){
  portfolioDueSection()+'<section class="section">'+heading("Your faculties")+'<p class="muted compact">Reading progress only, not a measure of your competence or worth.</p>'+box(data.faculties.map(f=>{const cs=data.courses.filter(c=>c.faculty===f.id);const n=cs.reduce((a,c)=>a+courseProgress(state,c),0),d=cs.reduce((a,c)=>a+c.lessons.length,0);return '<div class="bar"><span>'+esc(f.title)+'</span>'+bar(n,d,f.title+" completion")+'<span>'+n+' / '+d+'</span></div>';}).join(""))+'</section>'+
  '<section class="section"><div class="row between">'+heading("Courses in your study plan")+link("courses","","Full catalogue")+'</div><p class="muted">'+esc(selection.title)+' · Written courses and any prerequisites.</p><div class="cards">'+(selection.order.length?selection.order.map(id=>courseCard(courses.get(id))).join(""):'<p class="empty">No written courses are available for this focus yet. Choose another study plan or explore the catalogue.</p>')+'</div></section>');
 }
+const progressionReasons=Object.freeze({
+ missing_criteria:"No lesson criteria are available for review preparation",
+ planned:"Syllabus only: authored practice is not available",
+ missing_evidence:"Not yet demonstrated: no criterion-linked evidence",
+ stale_rubric:"Latest attempt uses a changed rubric",
+ not_yet:"A latest self-judgement is not yet demonstrated",
+ developing:"A latest self-judgement is developing",
+ mixed_judgements:"Latest self-judgements differ",
+ reassessment_due:"A follow-up is due today or earlier",
+ future_attempt:"A latest attempt is dated in the future",
+});
+const progressionBlockers=codes=>'<ul class="compact">'+codes.map(code=>'<li>'+esc(progressionReasons[code]??code)+'</li>').join("")+'</ul>';
+function progressCriterion(item){
+ const records=item.records.map(record=>'<li>'+link("portfolio",record.id,"View evidence and history")+'<p class="compact">'+esc(JUDGEMENTS[record.judgement])+' · Latest '+esc(record.latestDate)+' · '+record.attemptCount+' attempt(s), '+record.historicalAttemptCount+' earlier</p><p class="compact">'+esc(record.stale?"Changed rubric":"Current rubric")+' · '+esc(record.reassessOn?"Follow-up "+record.reassessOn:"No follow-up scheduled")+(record.due?' · Due today or earlier':'')+(record.futureDated?' · Future-dated attempt':'')+'</p></li>').join("");
+ return '<section class="progress-criterion" data-progress-criterion="'+esc(item.key)+'" data-progress-ready="'+item.readyToPrepareReview+'" data-progress-blockers="'+esc(item.blockers.join(" "))+'"><h4>'+esc(item.key+" · "+item.title)+'</h4><p class="compact">Competency <code>'+esc(item.competency)+'</code></p><p>'+esc(item.criterion)+'</p><p><strong>'+esc(item.readyToPrepareReview?"Ready to prepare a review":"Evidence gaps remain")+'</strong></p>'+(item.blockers.length?progressionBlockers(item.blockers):'<p class="compact">Every record’s latest attempt uses the current rubric and is self-assessed as meeting it, with no due follow-up or future date.</p>')+'<p class="compact">'+item.recordCount+' evidence record(s) · '+item.attemptCount+' attempt(s)</p>'+(item.currentRubricVersion?'<p class="compact">Current rubric <code title="'+esc(item.currentRubricVersion)+'">'+esc(shortRubric(item.currentRubricVersion))+'</code></p>':'')+(records?'<ul class="progress-records">'+records+'</ul>':'')+'<div class="row">'+(item.authored?link("portfolio",item.key,"Add evidence","primary"):"")+link("lesson",item.key,item.authored?"Open lesson":"View lesson blueprint")+'</div></section>';
+}
+function progressCourse(item){
+ const course=courses.get(item.id),prerequisites=course.prerequisites.map(id=>{const c=courses.get(id),read=courseProgress(state,c);return link("course",id,c.title)+' ('+read+' / '+c.lessons.length+' lessons marked read)';});
+ return '<article class="card progress-course" data-progress-course="'+esc(item.id)+'" data-progress-ready="'+item.readyToPrepareReview+'" data-progress-blockers="'+esc(item.blockers.join(" "))+'"><div class="row between"><p class="eyebrow">'+esc(item.id+" · "+facultyMap.get(course.faculty).title)+'</p>'+badge(item.authored?"Draft lessons":"Syllabus only")+'</div><h3>'+esc(item.title)+'</h3><p><strong>'+esc(item.readyToPrepareReview?"Ready to prepare a review":"Evidence gaps remain")+'</strong></p><p>'+item.criteria.filter(c=>c.recordCount>0).length+' / '+item.criteria.length+' criteria with evidence · '+item.criteria.filter(c=>c.readyToPrepareReview).length+' ready to prepare review</p><p class="compact">Reading separately: '+item.reading.markedRead+' / '+item.reading.total+' lessons marked read.</p>'+(prerequisites.length?'<p class="compact">Reading prerequisites (information only): '+prerequisites.join(", ")+'.</p>':'<p class="compact">No course reading prerequisites.</p>')+(item.blockers.length?progressionBlockers(item.blockers):'')+'<details><summary>Review '+item.criteria.length+' criteria for '+esc(item.id)+'</summary>'+item.criteria.map(progressCriterion).join("")+'</details>'+link("course",item.id,"View course")+'</article>';
+}
+function progress(){
+ const summary=progressionSummary(state,data,today()),t=summary.totals;
+ setPage(hero("Your development","Progress and evidence","Find gaps in your local practice evidence and prepare for a future human review. Reading marks and self-assessments do not verify competence.")+
+ '<section class="section progress-summary" aria-labelledby="progressSummaryTitle"><h2 id="progressSummaryTitle">Across the programme</h2><div class="stats">'+box('<p class="eyebrow">Authored criteria with evidence</p><div class="stat"><span id="progressCovered">'+t.withEvidence+'</span> / '+t.authoredCriteria+'</div>')+box('<p class="eyebrow">Authored criteria missing evidence</p><div class="stat" id="progressMissing">'+t.missingEvidence+'</div>')+box('<p class="eyebrow">Courses ready to prepare review</p><div class="stat" id="progressReady">'+t.readyCourses+'</div>')+'</div><p>'+t.criteria+' lesson criteria: '+t.authoredCriteria+' authored and '+t.plannedCriteria+' planned. Planned criteria are separate from missing evidence for authored lessons.</p><p class="compact">'+t.records+' evidence records · '+t.attempts+' attempts ('+t.historicalAttempts+' earlier) · '+t.staleRecords+' latest records with a changed rubric · '+t.dueRecords+' due follow-ups.</p></section>'+
+ '<details id="progressRules"><summary>How review preparation is shown</summary><p>This is a local organising aid. Every criterion in an authored course needs evidence. Every record’s latest attempt must use the current criterion and all seven rubric descriptions, be self-assessed as meeting the criterion, have no follow-up due today or earlier, and have no future attempt date. Earlier attempts remain in history.</p><p>Reading marks, quiz scores and course notes do not count as criterion evidence. Reading prerequisites are information only here. These checks grant no pass, level, mentor verification or course access; appropriate independent review, delayed demonstrations and the assessment policy still apply. Curriculum and rubrics remain draft.</p>'+link("portfolio","","Open evidence portfolio")+'</details>'+
+ '<section class="section" aria-labelledby="progressCoursesTitle"><h2 id="progressCoursesTitle">Course evidence</h2><div class="controls"><div><label for="progressSearch">Search courses or criteria</label><input type="search" id="progressSearch"></div><div><label for="progressFaculty">Faculty</label><select id="progressFaculty"><option value="">All faculties</option>'+data.faculties.map(f=>'<option value="'+esc(f.id)+'">'+esc(f.title)+'</option>').join("")+'</select></div><div><label for="progressScope">Availability</label><select id="progressScope"><option value="authored">Written drafts</option><option value="planned">Syllabus only</option><option value="all">All courses</option></select></div></div><p class="muted" id="progressCount" aria-live="polite"></p><div class="stack" id="progressCourses"></div></section>');
+ const update=()=>{
+  const query=document.querySelector("#progressSearch").value.trim().toLowerCase(),faculty=document.querySelector("#progressFaculty").value,scope=document.querySelector("#progressScope").value;
+  const rows=summary.courses.filter(item=>(!faculty||courses.get(item.id).faculty===faculty)&&(scope==="all"||(scope==="authored")===item.authored)&&(!query||[item.id,item.title,...item.criteria.flatMap(c=>[c.key,c.title,c.competency,c.criterion])].join(" ").toLowerCase().includes(query)));
+  document.querySelector("#progressCount").textContent=rows.length+' courses shown. Totals above cover the entire programme.';
+  document.querySelector("#progressCourses").innerHTML=rows.length?rows.map(progressCourse).join(""):'<p class="empty">No courses match your filters.</p>';
+ };
+ for(const id of ["progressSearch","progressFaculty","progressScope"])document.querySelector("#"+id).addEventListener("input",update);update();
+}
+
 function catalogue(){
  setPage(hero("Curriculum","Faculties & courses","Explore all sixteen faculties. Draft courses can be studied now; other courses show their learning outcomes and planned lessons.")+
  '<div class="controls"><div><label for="search">Search courses</label><input id="search" type="search" placeholder="e.g. negotiation, sleep, philosophy"></div><div><label for="faculty">Faculty</label><select id="faculty"><option value="">All faculties</option>'+data.faculties.map(f=>'<option value="'+esc(f.id)+'">'+esc(f.title)+'</option>').join("")+'</select></div><div><label for="availability">Availability</label><select id="availability"><option value="">All courses</option><option value="authored">Written drafts</option><option value="planned">Syllabus only</option></select></div></div><p id="result-count" class="muted" aria-live="polite"></p><div id="results" class="cards"></div>');
@@ -214,9 +250,62 @@ function library(){
  const update=()=>{const q=document.querySelector("#librarySearch").value.toLowerCase().trim(),rows=data.sources.filter(s=>[s.title,s.authors,s.type,s.notes].join(" ").toLowerCase().includes(q));document.querySelector("#libraryCount").textContent=rows.length+" references";document.querySelector("#libraryResults").innerHTML=rows.length?rows.map(sourceCard).join(""):'<p class="empty">No matching references.</p>';};document.querySelector("#librarySearch").addEventListener("input",update);update();
 }
 function frameworks(){
- setPage(hero("Mental models","Framework library","Reusable frameworks extracted directly from the written draft lessons. These are teaching heuristics, not independently validated interventions.")+
+ setPage(hero("Mental models","Framework library","Explore the framework, its scope and its source lesson, then practise applying it to a fictional case.")+
  '<label for="frameworkSearch">Search frameworks</label><input id="frameworkSearch" type="search" placeholder="e.g. retrieval, budget, listening"><p id="frameworkCount" class="muted" aria-live="polite"></p><div id="frameworkResults" class="cards"></div>');
- const update=()=>{const q=document.querySelector("#frameworkSearch").value.toLowerCase().trim(),rows=data.frameworks.filter(f=>[f.title,f.body,courseTitle(f.course)].join(" ").toLowerCase().includes(q));document.querySelector("#frameworkCount").textContent=rows.length+" frameworks";document.querySelector("#frameworkResults").innerHTML=rows.length?rows.map(f=>box('<p class="eyebrow">'+esc(courseTitle(f.course))+'</p><h2>'+esc(f.title)+'</h2>'+md(f.body)+link("lesson",f.id,"Study original lesson"))).join(""):'<p class="empty">No matching frameworks.</p>';};document.querySelector("#frameworkSearch").addEventListener("input",update);update();
+ const update=()=>{
+  const query=document.querySelector("#frameworkSearch").value.toLowerCase().trim();
+  const rows=data.frameworks.filter(model=>[model.title,model.body,model.purpose,courseTitle(model.course)].join(" ").toLowerCase().includes(query));
+  document.querySelector("#frameworkCount").textContent=rows.length+" frameworks";
+  document.querySelector("#frameworkResults").innerHTML=rows.length?rows.map(model=>box('<p class="eyebrow">'+esc(courseTitle(model.course))+'</p><h2>'+esc(model.title)+'</h2><p>'+esc(model.purpose)+'</p>'+badge("Draft source mapping")+'<div class="lesson-nav">'+link("framework",model.id,"Open framework","primary")+link("lesson",model.origin.lesson_key,"Study original lesson")+'</div>')).join(""):'<p class="empty">No matching frameworks.</p>';
+ };
+ document.querySelector("#frameworkSearch").addEventListener("input",update);update();
+}
+function frameworkDetail(id){
+ const model=data.frameworks.find(item=>item.id===id);if(!model)return missing();
+ const target=targets.get(model.origin.lesson_key),related=state.portfolios.filter(record=>model.competency_ids.includes(record.competency));
+ const section=(name,title,body)=>'<section class="section" id="'+name+'">'+heading(title)+body+'</section>';
+ const sourceUrl="https://github.com/hemmingsenpeter-byte/ultimo/blob/main/"+model.origin.source_path;
+ const references=model.source_ids.map(ref=>sourceMap.get(ref)).filter(Boolean);
+ const fields=[["fScenario","Your fictional scenario"],["fApplication","How you apply the framework"],["fChallenge","Counterexample or limitation"],["fNext","Next action or check"]];
+ const workspace=target?box('<p>Use a fictional or non-sensitive example. Each field has an 800-character limit. You can describe written, oral, diagrammatic or simulated practice.</p><div class="notice">'+criterionMarkup(target)+'</div>'+fields.map(([name,label])=>'<label for="'+name+'">'+label+'</label><textarea id="'+name+'" maxlength="800" aria-describedby="frameworkPracticeError"></textarea>').join("")+
+ '<label for="fJudgement">Your judgement against the linked criterion</label><select id="fJudgement" aria-describedby="frameworkPracticeError">'+Object.entries(JUDGEMENTS).map(([value,label])=>'<option value="'+value+'">'+esc(label)+'</option>').join("")+'</select>'+
+ '<label for="fReview">Next practice review date (optional)</label><input id="fReview" type="date" min="'+today()+'" value="'+addDays(today(),7)+'" aria-describedby="frameworkPracticeError"><p id="frameworkPracticeError" class="field-error" role="alert"></p>'+button("saveFramework","Save practice as evidence",true)+'<p id="frameworkPracticeStatus" tabindex="-1" role="status"></p><div id="frameworkPracticeLink"></div>'):'<p class="notice">This draft has no current authored criterion available for saved practice.</p>';
+ setPage('<p>'+link("frameworks","","← Framework library")+'</p>'+hero(model.id,model.title,model.purpose)+'<p class="notice">Draft teaching model and source mapping. Independent source and subject review remain pending. Treat the published examples and practice as instructional material.</p>'+
+ section("frameworkPurpose","Purpose",'<p>'+esc(model.purpose)+'</p><p>'+model.competency_ids.map(comp=>'<code>'+esc(comp)+'</code>').join(", ")+'</p>')+
+ section("frameworkOrigin","Provenance",'<p>Extracted from '+link("lesson",model.origin.lesson_key,"the authored source lesson")+'; '+ext(sourceUrl,model.origin.source_path)+'.</p><p>Source status: '+esc(model.origin.source_status)+'. Evidence strength: '+esc(model.evidence_strength)+'.</p><details><summary>Model revision</summary><p class="source-title">'+esc(model.version)+'</p><p>Source extraction preserves the lesson’s draft status; a content hash is not independent approval.</p></details>')+
+ section("frameworkScope","When to use and when to pause",'<h3>Use in this context</h3>'+md(model.when_to_use)+'<h3>Scope and boundaries</h3>'+md(model.when_not_to_use)+'<h3>Assumptions and context</h3><ul>'+model.assumptions.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>')+
+ section("frameworkSteps","Framework steps and notes",'<ol>'+model.steps.map(item=>'<li>'+md(item)+'</li>').join("")+'</ol><details><summary>Accessible text model</summary>'+md(model.accessible_text)+'</details>')+
+ section("frameworkWorked","Worked case",md(model.worked_case))+
+ section("frameworkCounterexample","Counterexample",md(model.counterexample))+
+ section("frameworkPractice","Guided practice",'<h3>Practice tasks</h3>'+md(model.practice)+'<h3>Transfer to another case</h3>'+md(model.transfer)+workspace)+
+ section("frameworkSources","References and source mapping",'<div class="stack">'+references.map(sourceCard).join("")+'</div><details><summary>Draft claim locators and limitations</summary>'+model.source_locators.map(item=>'<div class="review"><p><strong>'+esc(item.source_id)+'</strong>: '+esc(item.locator)+'</p><p>'+esc(item.claim)+'</p><p class="muted">'+esc(item.limitations)+' '+esc(item.verification)+'</p></div>').join("")+'</details>')+
+ section("frameworkLimits","Limitations",'<ul>'+model.limitations.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>')+
+ section("frameworkEvidence","Your evidence for this criterion",related.length?box(related.map(record=>'<div class="review"><p>'+esc(JUDGEMENTS[record.attempts.at(-1).judgement])+' · '+record.attempts.length+' attempt(s)</p>'+link("portfolio",record.id,"View evidence and history")+'</div>').join("")):'<p class="empty">No evidence recorded for this criterion. Practice and reading do not award verified competence.</p>'));
+ if(!target)return;
+ let savedId=null;
+ for(const name of [...fields.map(([name])=>name),"fJudgement","fReview"]){
+  clearFieldError("#"+name,"frameworkPracticeError");
+  document.querySelector("#"+name).addEventListener("input",()=>{const save=document.querySelector("#saveFramework");save.disabled=false;if(savedId)save.textContent="Save a new practice attempt";});
+ }
+ document.querySelector("#saveFramework").addEventListener("click",()=>{
+  const entries=fields.map(([name,label])=>({name,label,text:document.querySelector("#"+name).value.trim()}));
+  for(const entry of entries){if(!entry.text||entry.text.length>800){fieldError("#"+entry.name,"frameworkPracticeError","Complete this field using 1–800 characters.");return;}}
+  const date=document.querySelector("#fReview").value||null;
+  if(document.querySelector("#fReview").validity.badInput||(date&&(!isISODate(date)||date<today()))){fieldError("#fReview","frameworkPracticeError","Choose today or a later valid date, or leave it blank.");return;}
+  try{
+   const note="Framework: "+model.title+" ("+model.id+")\nFramework revision: "+model.version+"\n\n"+entries.map(entry=>entry.label+":\n"+entry.text).join("\n\n");
+   const attempt=newAttempt(target,{id:evidenceId(),date:today(),note,judgement:document.querySelector("#fJudgement").value,reassessOn:date});
+   const previous=savedId?state.portfolios.find(record=>record.id===savedId):null;
+   const record=previous?appendAttempt(previous,target,attempt):makePortfolio(target,{id:evidenceId(),attempt});
+   const portfolios=previous?state.portfolios.map(item=>item.id===record.id?record:item):[record,...state.portfolios];
+   state=assertBackupSize({...state,portfolios:validatePortfolios(portfolios,targets)});persist();savedId=record.id;
+   document.querySelector("#saveFramework").disabled=true;
+   document.querySelector("#frameworkPracticeStatus").textContent=storageOK?"Practice saved in your evidence history. Self-assessment only; no verified competency awarded.":"Practice kept for this session only. Export before leaving.";
+   document.querySelector("#frameworkPracticeLink").innerHTML='<a id="savedFrameworkPractice" class="primary" href="'+href("portfolio",record.id)+'">View saved practice</a>';
+   document.querySelector("#frameworkEvidence").innerHTML=heading("Your evidence for this criterion")+box(state.portfolios.filter(item=>model.competency_ids.includes(item.competency)).map(item=>'<div class="review"><p>'+esc(JUDGEMENTS[item.attempts.at(-1).judgement])+' · '+item.attempts.length+' attempt(s)</p>'+link("portfolio",item.id,"View evidence and history")+'</div>').join(""));
+   focus("#frameworkPracticeStatus");
+  }catch(error){fieldError("#fApplication","frameworkPracticeError",error.message);}
+ });
 }
 function portfolio(selected=""){
  const portfolioArg=selected,record=state.portfolios.find(item=>item.id===selected);
@@ -308,9 +397,9 @@ function missing(){setPage(hero("Ultimo","Page not found","This course or lesson
 function route(focus=true){
  const raw=location.hash.slice(1)==="main"?"home":location.hash.slice(1)||"home";
  let [page,arg=""]=raw.split("/");try{arg=decodeURIComponent(arg);}catch{page="missing";}
- const pages={home,tutor:()=>tutorStudio(arg),courses:catalogue,course:()=>showCourse(arg),lesson:()=>showLesson(arg),planner,library,frameworks,portfolio:()=>portfolio(arg),settings};
+ const pages={home,tutor:()=>tutorStudio(arg),courses:catalogue,course:()=>showCourse(arg),lesson:()=>showLesson(arg),planner,progress,library,frameworks,framework:()=>frameworkDetail(arg),portfolio:()=>portfolio(arg),settings};
  const render=Object.hasOwn(pages,page)?pages[page]:missing;
- document.querySelectorAll("nav a").forEach(a=>{if(a.dataset.nav===(["course","lesson"].includes(page)?"courses":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+ document.querySelectorAll("nav a").forEach(a=>{if(a.dataset.nav===(["course","lesson"].includes(page)?"courses":page==="framework"?"frameworks":page))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
  document.querySelector("#sidebar").classList.remove("open");document.querySelector("#menu").setAttribute("aria-expanded","false");
  render();document.title=(main.querySelector("h1")?.textContent??"Ultimo")+" · Ultimo";if(focus){main.focus({preventScroll:true});window.scrollTo(0,0);}
 }

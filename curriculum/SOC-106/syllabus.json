@@ -14,7 +14,13 @@
   ],
   "reading": [
     "soc-ref-2",
-    "soc-ref-6"
+    "soc-ref-6",
+    "soc-106-soc-group-structure",
+    "soc-106-groups",
+    "soc-106-soc-conformity",
+    "soc-106-soc-psych-safety",
+    "soc-106-soc-group-decisions",
+    "soc-106-soc-access-events"
   ],
   "competencies": [
     "SOC-106.L01",
@@ -39,7 +45,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-2",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-106-soc-group-structure",
+        "soc-106-groups"
       ],
       "teaching_focus": "Roles and norms",
       "worked_example_brief": "Use a realistic fictional case involving roles and norms; show reasoning, a contrasting case and limitations.",
@@ -60,7 +68,9 @@
       ],
       "reading": [
         "soc-ref-2",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-106-soc-conformity",
+        "soc-106-soc-psych-safety"
       ],
       "teaching_focus": "Conformity",
       "worked_example_brief": "Use a realistic fictional case involving conformity; show reasoning, a contrasting case and limitations.",
@@ -81,7 +91,9 @@
       ],
       "reading": [
         "soc-ref-2",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-106-soc-group-decisions",
+        "soc-106-soc-access-events"
       ],
       "teaching_focus": "Facilitation",
       "worked_example_brief": "Use a realistic fictional case involving facilitation; show reasoning, a contrasting case and limitations.",
@@ -102,7 +114,9 @@
       ],
       "reading": [
         "soc-ref-2",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-106-soc-access-events",
+        "soc-106-soc-psych-safety"
       ],
       "teaching_focus": "Inclusion",
       "worked_example_brief": "Use a realistic fictional case involving inclusion; show reasoning, a contrasting case and limitations.",

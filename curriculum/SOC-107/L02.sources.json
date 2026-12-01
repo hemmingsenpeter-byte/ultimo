@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-107.L02",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Social perception research distinguishes perceived warmth and competence.",
+      "claim": "Warmth/competence research concerns impressions, not proof that costly clothing, an accent or a style demonstrates ability.",
       "source_ids": [
-        "soc-warmth"
+        "soc-107-soc-warmth"
       ],
       "locators": [
         {
-          "source_id": "soc-warmth",
-          "locator": "2007, abstract, perceived warmth and competence",
-          "limitations": "Social perception dimensions, not actual character or skill"
+          "source_id": "soc-107-soc-warmth",
+          "locator": "2007 indexed Abstract — social perception dimensions; clothing/ability distinction is original application",
+          "limitations": "Read Europe PMC indexed abstract on warmth and competence as perceived dimensions; full text not appraised. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Europe PMC indexed abstract on warmth and competence as perceived dimensions; full text not appraised. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "W3C event guidance covers accessible presentation formats and planning.",
+      "claim": "W3C guidance addresses legible accessible materials, clear language and describing visual information in presentations.",
       "source_ids": [
-        "soc-access-events"
+        "soc-107-soc-access-events"
       ],
       "locators": [
         {
-          "source_id": "soc-access-events",
-          "locator": "Organiser and presenter guidance",
-          "limitations": "Checklist is not a certification of venue or individual access"
+          "source_id": "soc-107-soc-access-events",
+          "locator": "Preparing Slides and Projected Material; Participants and Speakers: During the Meeting or Presentation",
+          "limitations": "Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read W3C Organizers: Planning the Event and Participants and Speakers: During the Meeting or Presentation, including formats, access requests and processing time. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

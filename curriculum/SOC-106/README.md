@@ -25,3 +25,12 @@ Draft · Year 2 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/) — Organiser and presenter guidance.
 
 Syllabus reading candidates remain available. Independent source and subject review pending. Educational communication literacy only.
+
+## Authored outcomes and source audit
+
+- [L01 — Roles and norms](L01.md): Explain roles and norms in the context of group dynamics.
+- [L02 — Conformity](L02.md): Compare and distinguish conformity in the context of group dynamics.
+- [L03 — Facilitation](L03.md): Apply facilitation in the context of group dynamics.
+- [L04 — Inclusion](L04.md): Evaluate and justify decisions about inclusion in the context of group dynamics.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

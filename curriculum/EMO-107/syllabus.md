@@ -57,3 +57,19 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** psychology reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons and checked references
+
+- [L01 — Grief variability](L01.md): Explain grief variability in the context of grief and vulnerability.
+- [L02 — Cultural context](L02.md): Compare and distinguish cultural context in the context of grief and vulnerability.
+- [L03 — Voluntary disclosure](L03.md): Apply voluntary disclosure in the context of grief and vulnerability.
+- [L04 — Support options](L04.md): Evaluate and justify decisions about support options in the context of grief and vulnerability.
+
+[Capstone with fictional benchmark](assessment.md). Added references below were read by the author on 2026-12-01 at the scope recorded; independent review is pending. Earlier candidate readings remain candidates.
+
+- `emo-107-emo-grief-dual` — [The dual process model of coping with bereavement: rationale and description](https://pubmed.ncbi.nlm.nih.gov/10848151/)
+- `emo-107-grief` — [Get help with grief after bereavement or loss](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/)
+- `emo-107-emo-grief-culture` — [Grief, Bereavement, and Coping With Loss (PDQ), Health Professional Version](https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-hp-pdq)
+- `emo-107-pfa` — [Psychological first aid: Guide for field workers — Overview](https://www.who.int/publications/i/item/9789241548205)
+- `emo-107-disclosure` — [6.4 Self-Disclosure and Interpersonal Communication](https://socialsci.libretexts.org/Bookshelves/Communication/Introduction_to_Communication/Communication_in_the_Real_World_-_An_Introduction_to_Communication_Studies/06%3A_Interpersonal_Communication_Processes/6.04%3A_Self-Disclosure_and_Interpersonal_Communication)
+- `emo-107-nzviolence` — [Understand family violence](https://www.justice.govt.nz/family/family-violence/what-is-family-violence/understand-family-violence/)

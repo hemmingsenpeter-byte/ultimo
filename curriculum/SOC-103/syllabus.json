@@ -14,7 +14,13 @@
   ],
   "reading": [
     "soc-ref-3",
-    "soc-ref-6"
+    "soc-ref-6",
+    "soc-103-soc-friendship-hours",
+    "soc-103-friends",
+    "soc-103-soc-access-events",
+    "soc-103-soc-nz-event-access",
+    "soc-103-emo-apologies",
+    "soc-103-listen"
   ],
   "competencies": [
     "SOC-103.L01",
@@ -39,7 +45,9 @@
       "prerequisite_lessons": [],
       "reading": [
         "soc-ref-3",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-103-soc-friendship-hours",
+        "soc-103-friends"
       ],
       "teaching_focus": "Recurring contact",
       "worked_example_brief": "Use a realistic fictional case involving recurring contact; show reasoning, a contrasting case and limitations.",
@@ -60,7 +68,9 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-103-friends",
+        "soc-103-soc-friendship-hours"
       ],
       "teaching_focus": "Reciprocity",
       "worked_example_brief": "Use a realistic fictional case involving reciprocity; show reasoning, a contrasting case and limitations.",
@@ -81,7 +91,9 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-103-soc-access-events",
+        "soc-103-soc-nz-event-access"
       ],
       "teaching_focus": "Inclusive invitations",
       "worked_example_brief": "Use a realistic fictional case involving inclusive invitations; show reasoning, a contrasting case and limitations.",
@@ -102,7 +114,9 @@
       ],
       "reading": [
         "soc-ref-3",
-        "soc-ref-6"
+        "soc-ref-6",
+        "soc-103-emo-apologies",
+        "soc-103-listen"
       ],
       "teaching_focus": "Repair",
       "worked_example_brief": "Use a realistic fictional case involving repair; show reasoning, a contrasting case and limitations.",

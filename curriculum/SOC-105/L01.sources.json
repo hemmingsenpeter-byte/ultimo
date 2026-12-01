@@ -2,35 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "SOC-105.L01",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-29",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Social perception research distinguishes perceived warmth and competence.",
+      "claim": "Warmth and competence are dimensions of social perception; perceived intentions and capacity are distinct from verified conduct or skill.",
       "source_ids": [
-        "soc-warmth"
+        "soc-105-soc-warmth"
       ],
       "locators": [
         {
-          "source_id": "soc-warmth",
-          "locator": "2007, abstract, perceived warmth and competence",
-          "limitations": "Social perception dimensions, not actual character or skill"
+          "source_id": "soc-105-soc-warmth",
+          "locator": "2007 indexed Abstract — two dimensions of social cognition",
+          "limitations": "Read Europe PMC indexed abstract on warmth and competence as perceived dimensions; full text not appraised. "
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Europe PMC indexed abstract on warmth and competence as perceived dimensions; full text not appraised. Independent claim-level and qualified subject review remains pending."
     },
     {
-      "claim": "Reflective listening guidance encourages checking communicated meaning.",
+      "claim": "Referring accurately to previous statements and checking meaning are observable listening behaviours.",
       "source_ids": [
-        "emo-reflective"
+        "soc-105-listen"
       ],
       "locators": [
         {
-          "source_id": "emo-reflective",
-          "locator": "2019, reflective listening section",
-          "limitations": "Clinical training context; ordinary listening exercise does not teach clinical MI"
+          "source_id": "soc-105-listen",
+          "locator": "Active Listening Behaviors; Becoming a Better Empathetic Listener",
+          "limitations": "Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required."
         }
       ],
-      "verification": "Relevant abstract or guidance located; independent full-text and exact claim-level review pending."
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Textbook discussion, not an experimentally validated listening intervention; cultural and disability adaptation required. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional cases, exercises, questions and feedback; no validated instrument reproduced.",

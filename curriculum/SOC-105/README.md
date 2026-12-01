@@ -25,3 +25,12 @@ Draft · Year 2 · Level 2 guided practice · 6 indicative study hours. Not accr
 - [The Authentic Personality: A Theoretical and Empirical Conceptualization and the Development of the Authenticity Scale](https://eric.ed.gov/?id=EJ802539) — 2008, abstract, conceptualisation and scale.
 
 Syllabus reading candidates remain available. Independent source and subject review pending. Educational communication literacy only.
+
+## Authored outcomes and source audit
+
+- [L01 — Warmth and attention](L01.md): Explain warmth and attention in the context of charisma and humour.
+- [L02 — Humour](L02.md): Compare and distinguish humour in the context of charisma and humour.
+- [L03 — Engaging stories](L03.md): Apply engaging stories in the context of charisma and humour.
+- [L04 — Authenticity](L04.md): Evaluate and justify decisions about authenticity in the context of charisma and humour.
+
+[Concrete integrative capstone](assessment.md). Author source checks dated 2026-12-01 distinguish public full sections, indexed/publisher abstracts and unavailable full texts. All content remains draft; independent factual, qualified subject/safeguarding, cultural, accessibility and learner review remains required. Original drafts were recovered from an existing focused course/faculty branch and revised without changing canonical outcomes or criteria.

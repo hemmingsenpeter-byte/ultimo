@@ -2,21 +2,35 @@
   "schema_version": "0.3.0",
   "lesson": "EMO-108.L01",
   "status": "draft_reference_mapping",
-  "access_date": "2026-11-28",
+  "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "Empathy research distinguishes perspective-related and self–other processes.",
+      "claim": "The empathy model distinguishes recognising another person’s experience from losing track of whose experience it is.",
       "source_ids": [
-        "emo-empathy"
+        "emo-108-emo-empathy"
       ],
       "locators": [
         {
-          "source_id": "emo-empathy",
-          "locator": "2004, abstract and conceptual components",
-          "limitations": "Conceptual and neuroscience review, not a personality test"
+          "source_id": "emo-108-emo-empathy",
+          "locator": "2004 indexed Abstract — self/other distinction and minimal recognition",
+          "limitations": "Read Europe PMC indexed abstract on self–other distinction and macrocomponents; full text not appraised. "
         }
       ],
-      "verification": "Relevant reference located; independent full-text and exact claim-level review pending."
+      "verification": "Author read Read Europe PMC indexed abstract on self–other distinction and macrocomponents; full text not appraised. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Attributions can connect behaviour to personal or situational causes, and the explanation shapes a listener’s response.",
+      "source_ids": [
+        "emo-108-perception"
+      ],
+      "locators": [
+        {
+          "source_id": "emo-108-perception",
+          "locator": "Attribution and Interpretation — Attribution",
+          "limitations": "Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality."
+        }
+      ],
+      "verification": "Author fetched and read the public section named in the locator on 2026-12-01; Introductory account of attribution and impressions; individual behaviour cannot establish motive or personality. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "Original instructional frameworks, fictional examples, exercises, questions and feedback. No validated diagnostic or therapeutic instrument reproduced.",

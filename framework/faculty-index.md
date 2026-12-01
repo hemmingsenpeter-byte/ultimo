@@ -1,6 +1,6 @@
 # Faculty and course index
 
-Every course has a syllabus. Thirty-seven courses have authored draft lessons; the other 97 have syllabuses only.
+Every course has a syllabus. Twenty-six courses have authored draft lessons; the other 108 have syllabuses only.
 
 ## Physical
 
@@ -46,11 +46,11 @@ Recognise, interpret and respond to emotions with autonomy and care.
 - [EMO-101 — Emotional identification](../curriculum/EMO-101/syllabus.md) · Year 1 · draft
 - [EMO-102 — Personality and temperament](../curriculum/EMO-102/syllabus.md) · Year 2 · draft
 - [EMO-103 — Emotional regulation](../curriculum/EMO-103/syllabus.md) · Year 2 · draft
-- [EMO-104 — Shame, anger, fear and jealousy](../curriculum/EMO-104/syllabus.md) · Year 2 · draft
-- [EMO-105 — Attachment and development](../curriculum/EMO-105/syllabus.md) · Year 2 · draft
+- [EMO-104 — Shame, anger, fear and jealousy](../curriculum/EMO-104/syllabus.md) · Year 2 · planned
+- [EMO-105 — Attachment and development](../curriculum/EMO-105/syllabus.md) · Year 2 · planned
 - [EMO-106 — Boundaries and assertiveness](../curriculum/EMO-106/syllabus.md) · Year 2 · draft
-- [EMO-107 — Grief and vulnerability](../curriculum/EMO-107/syllabus.md) · Year 2 · draft
-- [EMO-108 — Empathy](../curriculum/EMO-108/syllabus.md) · Year 2 · draft
+- [EMO-107 — Grief and vulnerability](../curriculum/EMO-107/syllabus.md) · Year 2 · planned
+- [EMO-108 — Empathy](../curriculum/EMO-108/syllabus.md) · Year 2 · planned
 
 ## Intellectual
 
@@ -71,13 +71,13 @@ Reason independently, evaluate evidence, model complexity and learn transferable
 Build reciprocal connection, confidence, inclusion and social judgement without manipulation.
 
 - [SOC-101 — Conversation](../curriculum/SOC-101/syllabus.md) · Year 1 · draft
-- [SOC-102 — Social awareness](../curriculum/SOC-102/syllabus.md) · Year 2 · draft
-- [SOC-103 — Friendship and community](../curriculum/SOC-103/syllabus.md) · Year 2 · draft
-- [SOC-104 — Social confidence](../curriculum/SOC-104/syllabus.md) · Year 2 · draft
-- [SOC-105 — Charisma and humour](../curriculum/SOC-105/syllabus.md) · Year 2 · draft
-- [SOC-106 — Group dynamics](../curriculum/SOC-106/syllabus.md) · Year 2 · draft
-- [SOC-107 — Etiquette and presentation](../curriculum/SOC-107/syllabus.md) · Year 2 · draft
-- [SOC-108 — Networking](../curriculum/SOC-108/syllabus.md) · Year 3 · draft
+- [SOC-102 — Social awareness](../curriculum/SOC-102/syllabus.md) · Year 2 · planned
+- [SOC-103 — Friendship and community](../curriculum/SOC-103/syllabus.md) · Year 2 · planned
+- [SOC-104 — Social confidence](../curriculum/SOC-104/syllabus.md) · Year 2 · planned
+- [SOC-105 — Charisma and humour](../curriculum/SOC-105/syllabus.md) · Year 2 · planned
+- [SOC-106 — Group dynamics](../curriculum/SOC-106/syllabus.md) · Year 2 · planned
+- [SOC-107 — Etiquette and presentation](../curriculum/SOC-107/syllabus.md) · Year 2 · planned
+- [SOC-108 — Networking](../curriculum/SOC-108/syllabus.md) · Year 3 · planned
 
 ## Relationships
 
