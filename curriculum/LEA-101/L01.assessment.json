@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-101.L01",
+  "status": "draft",
+  "competency": "LEA-101.L01",
+  "questions": [
+    {
+      "id": "LEA-101.L01.Q1",
+      "competency": "LEA-101.L01",
+      "prompt": "Why separate responsibility and blame?",
+      "answer": "They ask different questions about duty, control and fault.",
+      "points": 1,
+      "feedback": "Repair need not wait for condemnation."
+    },
+    {
+      "id": "LEA-101.L01.Q2",
+      "competency": "LEA-101.L01",
+      "prompt": "Does delegation remove managerial answerability?",
+      "answer": "Not automatically.",
+      "points": 1,
+      "feedback": "Authority and reporting relationships remain relevant."
+    },
+    {
+      "id": "LEA-101.L01.Q3",
+      "competency": "LEA-101.L01",
+      "prompt": "Can constraints matter without excusing all harm?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "They help judge reasonable control and needed remedies."
+    },
+    {
+      "id": "LEA-101.L01.Q4",
+      "competency": "LEA-101.L01",
+      "prompt": "Who should own immediate repair?",
+      "answer": "Someone with appropriate authority and capacity.",
+      "points": 1,
+      "feedback": "The person blamed is not necessarily able to fix the process."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A fact/control/accountability/repair table with uncertainty, fair attribution and a feasible immediate owner.",
+    "transfer": "Write an accountability account for a fictional delayed newsletter caused by an unclear approval chain. Include a plausible counterexample to your first fault assumption.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

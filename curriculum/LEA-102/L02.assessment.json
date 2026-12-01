@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-102.L02",
+  "status": "draft",
+  "competency": "LEA-102.L02",
+  "questions": [
+    {
+      "id": "LEA-102.L02.Q1",
+      "competency": "LEA-102.L02",
+      "prompt": "What is role ambiguity?",
+      "answer": "Unclear expectations.",
+      "points": 1,
+      "feedback": "It differs from incompatible demands or excessive volume."
+    },
+    {
+      "id": "LEA-102.L02.Q2",
+      "competency": "LEA-102.L02",
+      "prompt": "What is role conflict?",
+      "answer": "Incompatible expectations.",
+      "points": 1,
+      "feedback": "Naming a role does not resolve competing instructions."
+    },
+    {
+      "id": "LEA-102.L02.Q3",
+      "competency": "LEA-102.L02",
+      "prompt": "Why ask people to paraphrase a role?",
+      "answer": "Expected and perceived roles can differ.",
+      "points": 1,
+      "feedback": "Agreement must be checked, not assumed."
+    },
+    {
+      "id": "LEA-102.L02.Q4",
+      "competency": "LEA-102.L02",
+      "prompt": "Why can one-person ownership fail?",
+      "answer": "It may overload capacity or remove useful checks.",
+      "points": 1,
+      "feedback": "Clarity needs feasible work and safeguards."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A role/interface map identifying decision rights, ambiguity/conflict, capacity questions and backup.",
+    "transfer": "Create a role/interface map for a fictional public timetable update with a backup during absence and a clear rule for urgent changes.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

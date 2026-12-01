@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-108.L03",
+  "status": "draft",
+  "competency": "LEA-108.L03",
+  "questions": [
+    {
+      "id": "LEA-108.L03.Q1",
+      "competency": "LEA-108.L03",
+      "prompt": "Why is urgency different from hierarchy?",
+      "answer": "Immediate danger may require emergency channels without waiting for routine approval.",
+      "points": 1,
+      "feedback": "Match the route to the need."
+    },
+    {
+      "id": "LEA-108.L03.Q2",
+      "competency": "LEA-108.L03",
+      "prompt": "What should a request contain?",
+      "answer": "Relevant facts, location/context and the specific help/decision needed.",
+      "points": 1,
+      "feedback": "Avoid speculation and vague alarm."
+    },
+    {
+      "id": "LEA-108.L03.Q3",
+      "competency": "LEA-108.L03",
+      "prompt": "Does no response grant permission?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Use the appropriate fallback and preserve safety/scope boundaries."
+    },
+    {
+      "id": "LEA-108.L03.Q4",
+      "competency": "LEA-108.L03",
+      "prompt": "Who directs a real medical emergency call?",
+      "answer": "The emergency call handler and relevant responders.",
+      "points": 1,
+      "feedback": "This course does not replace their instructions."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A consequence-matched escalation, fact-based request, acknowledged backup and safe boundaries preserving agency.",
+    "transfer": "Produce a tabletop escalation matrix for a fictional multi-site service with a missing leader and an access need. Include a no-response fallback and the boundary against improvised rescue.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

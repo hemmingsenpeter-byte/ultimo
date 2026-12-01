@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-105.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Role conflict, ambiguity and overload arise from incompatible, unclear or excessive role messages.",
+      "source_ids": [
+        "lea-105-roles"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-105-roles",
+          "locator": "Work Roles",
+          "limitations": "Read Work Roles and Work Group Norms in section 9.2; role conflict/ambiguity and shared expectations; textbook synthesis."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Inaccurate role perceptions and environmental constraints can limit performance despite effort.",
+      "source_ids": [
+        "lea-105-motivation"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-105-motivation",
+          "locator": "7.1 Motivation: Direction and Intensity: role perceptions and performance environment",
+          "limitations": "Read section 7.1 direction/intensity, determinants of performance and intrinsic/extrinsic motivation; textbook synthesis, not individual diagnosis."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

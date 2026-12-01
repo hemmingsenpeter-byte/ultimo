@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-108.L04",
+  "status": "draft",
+  "competency": "LEA-108.L04",
+  "questions": [
+    {
+      "id": "LEA-108.L04.Q1",
+      "competency": "LEA-108.L04",
+      "prompt": "How is a review different from an investigation?",
+      "answer": "It focuses on learning/process improvement without replacing formal findings.",
+      "points": 1,
+      "feedback": "Serious issues may need another independent route."
+    },
+    {
+      "id": "LEA-108.L04.Q2",
+      "competency": "LEA-108.L04",
+      "prompt": "Why record information at the time?",
+      "answer": "To avoid judging solely with hindsight.",
+      "points": 1,
+      "feedback": "Later knowledge was not available to the original decision-maker."
+    },
+    {
+      "id": "LEA-108.L04.Q3",
+      "competency": "LEA-108.L04",
+      "prompt": "What is wrong with “communicate better”?",
+      "answer": "It lacks an owner, action and verification.",
+      "points": 1,
+      "feedback": "A usable recommendation must be observable."
+    },
+    {
+      "id": "LEA-108.L04.Q4",
+      "competency": "LEA-108.L04",
+      "prompt": "Does attending a review prove improved practice?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Check later evidence of the intended change."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A fair timeline-based review with original-information context, specific actions, owners and verified follow-up.",
+    "transfer": "Conduct a document-only after-action review of a different fictional supply disruption. Include one decision that was reasonable at the time and one process change justified by later evidence.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

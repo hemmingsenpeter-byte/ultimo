@@ -1,0 +1,48 @@
+{
+  "id": "LEA-108",
+  "title": "Crisis leadership",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "LEA-107",
+    "PRA-109"
+  ],
+  "competencies": [
+    "LEA-108.L01",
+    "LEA-108.L02",
+    "LEA-108.L03",
+    "LEA-108.L04"
+  ],
+  "reading": [
+    "lea-ref-7",
+    "lea-ref-6",
+    "lea-108-cims",
+    "lea-108-alerts",
+    "lea-108-firstcall",
+    "lea-108-governance2"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Crisis roles",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Safety and information",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Escalation",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "After-action review",
+      "path": "L04.md"
+    }
+  ]
+}

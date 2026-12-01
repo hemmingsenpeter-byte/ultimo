@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-108.L01",
+  "status": "draft",
+  "competency": "LEA-108.L01",
+  "questions": [
+    {
+      "id": "LEA-108.L01.Q1",
+      "competency": "LEA-108.L01",
+      "prompt": "What does CIMS provide?",
+      "answer": "NZ’s official framework for coordinated incident management.",
+      "points": 1,
+      "feedback": "This overview lesson does not qualify a role-holder."
+    },
+    {
+      "id": "LEA-108.L01.Q2",
+      "competency": "LEA-108.L01",
+      "prompt": "Does an internal coordinator command emergency agencies?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Internal and official authority must be distinguished."
+    },
+    {
+      "id": "LEA-108.L01.Q3",
+      "competency": "LEA-108.L01",
+      "prompt": "Why name backups?",
+      "answer": "Availability may change during disruption.",
+      "points": 1,
+      "feedback": "Handover needs an authorised recipient."
+    },
+    {
+      "id": "LEA-108.L01.Q4",
+      "competency": "LEA-108.L01",
+      "prompt": "Can a useful volunteer lack decision authority?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "Information contribution and command rights differ."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "An internal role/backup map distinguishing official authority, handover facts and unresolved competence needs.",
+    "transfer": "Produce a tabletop handover for a different fictional service disruption with one decision beyond the internal team’s competence.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

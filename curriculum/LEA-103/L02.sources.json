@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-103.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Performance is affected by ability, role perceptions and the environment as well as motivation.",
+      "source_ids": [
+        "lea-103-motivation"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-103-motivation",
+          "locator": "7.1 Motivation: Direction and Intensity: opening determinants of performance",
+          "limitations": "Read section 7.1 direction/intensity, determinants of performance and intrinsic/extrinsic motivation; textbook synthesis, not individual diagnosis."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Plans need resources and role assignments as well as goals.",
+      "source_ids": [
+        "lea-103-implementation"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-103-implementation",
+          "locator": "9.5 Planning Firm Actions to Implement Strategies: opening planning description",
+          "limitations": "Read Goal Setting, Planning Process and Implementing Planned Strategies in section 9.5; textbook synthesis, fictional calculations not empirical findings."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

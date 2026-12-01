@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-104.L01",
+  "status": "draft",
+  "competency": "LEA-104.L01",
+  "questions": [
+    {
+      "id": "LEA-104.L01.Q1",
+      "competency": "LEA-104.L01",
+      "prompt": "How does coaching differ from directing?",
+      "answer": "It supports the person’s reflection/choice rather than simply issuing decisions.",
+      "points": 1,
+      "feedback": "The role must match the need."
+    },
+    {
+      "id": "LEA-104.L01.Q2",
+      "competency": "LEA-104.L01",
+      "prompt": "What if a quality standard is unknown?",
+      "answer": "Provide appropriate teaching or clarification first.",
+      "points": 1,
+      "feedback": "Questions cannot reveal information never supplied."
+    },
+    {
+      "id": "LEA-104.L01.Q3",
+      "competency": "LEA-104.L01",
+      "prompt": "Why disclose managerial power?",
+      "answer": "It affects consent and perceived reporting risk.",
+      "points": 1,
+      "feedback": "Apparent agreement may not be freely chosen."
+    },
+    {
+      "id": "LEA-104.L01.Q4",
+      "competency": "LEA-104.L01",
+      "prompt": "Does this course qualify a coach?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It teaches educational decision and boundary literacy."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A reasoned role choice, explicit role switch, consent/power statement and appropriate safety/competence boundary.",
+    "transfer": "Write a fictional role-switch script for a manager helping someone prepare a presentation. Include a clear voluntary coaching option and a mandatory work standard.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

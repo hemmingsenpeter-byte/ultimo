@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-108.L02",
+  "status": "draft",
+  "competency": "LEA-108.L02",
+  "questions": [
+    {
+      "id": "LEA-108.L02.Q1",
+      "competency": "LEA-108.L02",
+      "prompt": "What distinguishes a report from a confirmed fact?",
+      "answer": "Verification and source/context evidence.",
+      "points": 1,
+      "feedback": "Confidence should follow evidence, not tone."
+    },
+    {
+      "id": "LEA-108.L02.Q2",
+      "competency": "LEA-108.L02",
+      "prompt": "Do repeated reposts give independent confirmation?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "They may share one original source."
+    },
+    {
+      "id": "LEA-108.L02.Q3",
+      "competency": "LEA-108.L02",
+      "prompt": "Why correct an error explicitly?",
+      "answer": "Earlier recipients may still rely on it.",
+      "points": 1,
+      "feedback": "A silent edit may not reach them."
+    },
+    {
+      "id": "LEA-108.L02.Q4",
+      "competency": "LEA-108.L02",
+      "prompt": "Does no mobile alert establish safety?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "The channel itself can fail."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A source/time/area information log, explicit uncertainty, authorised update and visible correction.",
+    "transfer": "Create a tabletop information log for a fictional power disruption with conflicting restoration estimates and one inaccessible message format.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

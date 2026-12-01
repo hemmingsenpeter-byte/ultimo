@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-101.L02",
+  "status": "draft",
+  "competency": "LEA-101.L02",
+  "questions": [
+    {
+      "id": "LEA-101.L02.Q1",
+      "competency": "LEA-101.L02",
+      "prompt": "How does authority differ from obligation?",
+      "answer": "Authority permits decisions; obligations specify responsibilities or constraints.",
+      "points": 1,
+      "feedback": "A role can have one without enough of the other."
+    },
+    {
+      "id": "LEA-101.L02.Q2",
+      "competency": "LEA-101.L02",
+      "prompt": "Does a title prove permission for an exception?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Check the actual delegation and limits."
+    },
+    {
+      "id": "LEA-101.L02.Q3",
+      "competency": "LEA-101.L02",
+      "prompt": "What should happen when a promise exceeds scope?",
+      "answer": "Seek the proper decision and make the dependency explicit.",
+      "points": 1,
+      "feedback": "Do not silently commit another role."
+    },
+    {
+      "id": "LEA-101.L02.Q4",
+      "competency": "LEA-101.L02",
+      "prompt": "Can authority override every safeguard?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Relevant obligations remain constraints on discretion."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A decision-rights table identifying obligations, limits, cross-role dependencies and proper escalation.",
+    "transfer": "Build a decision-rights table for a fictional volunteer library with a budget limit and a safeguarding policy. Explain an obligation that cannot be delegated away by convenience.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

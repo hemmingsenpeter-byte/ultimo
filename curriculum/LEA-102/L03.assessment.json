@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-102.L03",
+  "status": "draft",
+  "competency": "LEA-102.L03",
+  "questions": [
+    {
+      "id": "LEA-102.L03.Q1",
+      "competency": "LEA-102.L03",
+      "prompt": "What interpersonal risks are relevant?",
+      "answer": "Asking questions, reporting errors and offering dissent.",
+      "points": 1,
+      "feedback": "The construct concerns expected responses to such acts."
+    },
+    {
+      "id": "LEA-102.L03.Q2",
+      "competency": "LEA-102.L03",
+      "prompt": "Does safety mean no standards?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Respectful challenge and accountability can coexist."
+    },
+    {
+      "id": "LEA-102.L03.Q3",
+      "competency": "LEA-102.L03",
+      "prompt": "What does the 1999 abstract establish?",
+      "answer": "An association in a particular field study.",
+      "points": 1,
+      "feedback": "It does not validate this lesson’s worksheet or prove universal causation."
+    },
+    {
+      "id": "LEA-102.L03.Q4",
+      "competency": "LEA-102.L03",
+      "prompt": "Why provide an independent route?",
+      "answer": "The leader may be involved in the concern.",
+      "points": 1,
+      "feedback": "A route controlled only by the subject can be unusable."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A response/action/follow-up sequence, bounded confidentiality and a usable independent concern route without diagnostic claims.",
+    "transfer": "Audit a fictional charter that demands positivity and sends all complaints to the team leader. Propose an independent route and observable evidence for later review.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

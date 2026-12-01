@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-104.L02",
+  "status": "draft",
+  "competency": "LEA-104.L02",
+  "questions": [
+    {
+      "id": "LEA-104.L02.Q1",
+      "competency": "LEA-104.L02",
+      "prompt": "What is a leading question?",
+      "answer": "A question that pushes a preferred answer.",
+      "points": 1,
+      "feedback": "It may conceal advice or authority."
+    },
+    {
+      "id": "LEA-104.L02.Q2",
+      "competency": "LEA-104.L02",
+      "prompt": "How does feedback add value?",
+      "answer": "It supplies specific relevant observations against an agreed standard.",
+      "points": 1,
+      "feedback": "The person may not have that information."
+    },
+    {
+      "id": "LEA-104.L02.Q3",
+      "competency": "LEA-104.L02",
+      "prompt": "Why check a paraphrase?",
+      "answer": "The listener may have misunderstood.",
+      "points": 1,
+      "feedback": "Listening is not mind-reading."
+    },
+    {
+      "id": "LEA-104.L02.Q4",
+      "competency": "LEA-104.L02",
+      "prompt": "Must a learner explain private causes?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "The task can remain within fictional work evidence."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A dialogue separating observations, inquiry and advice, with checked understanding and no forced disclosure.",
+    "transfer": "Write a ten-line fictional conversation about an unclear handover. Include feedback, an open question, a checked paraphrase and a chosen next action.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

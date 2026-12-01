@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Formal organisation comprises official relationships while informal organisation emerges through interpersonal networks.",
+      "source_ids": [
+        "lea-106-structure"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-106-structure",
+          "locator": "10.1 Organizational Structures and Design: formal and informal organisation",
+          "limitations": "Read formal/informal structure, coordination and mechanistic/organic structures; textbook synthesis, context varies."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Good governance requires clear structures, relevant information and independent oversight.",
+      "source_ids": [
+        "lea-106-governance2"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-106-governance2",
+          "locator": "Effective governance: Infrastructure; Application",
+          "limitations": "Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

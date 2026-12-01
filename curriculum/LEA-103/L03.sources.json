@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-103.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Planning combines role/resource allocation and oversight of correct timely work.",
+      "source_ids": [
+        "lea-103-implementation"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-103-implementation",
+          "locator": "9.5 Planning Firm Actions to Implement Strategies: opening planning description",
+          "limitations": "Read Goal Setting, Planning Process and Implementing Planned Strategies in section 9.5; textbook synthesis, fictional calculations not empirical findings."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Relevant, accurate, up-to-date information and review of implementation/risks support oversight.",
+      "source_ids": [
+        "lea-103-governance2"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-103-governance2",
+          "locator": "Effective governance: Infrastructure; Monitor and review",
+          "limitations": "Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

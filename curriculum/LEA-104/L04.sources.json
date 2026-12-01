@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "ICF requires agreements about confidentiality, information exchange, disclosure and secure records.",
+      "source_ids": [
+        "lea-104-coaching"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-104-coaching",
+          "locator": "Ethical Standards 2.1–2.5",
+          "limitations": "Read 2025 Code ethical standards 1–5 and definitions; professional normative code, not evidence that coaching is effective."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The code requires managing conflicts/power and staying within competence, with support or suspension/ending where appropriate.",
+      "source_ids": [
+        "lea-104-coaching"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-104-coaching",
+          "locator": "Ethical Standards 3.1–3.4; 4.1–4.3; 5.1",
+          "limitations": "Read 2025 Code ethical standards 1–5 and definitions; professional normative code, not evidence that coaching is effective."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

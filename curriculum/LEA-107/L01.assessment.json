@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-107.L01",
+  "status": "draft",
+  "competency": "LEA-107.L01",
+  "questions": [
+    {
+      "id": "LEA-107.L01.Q1",
+      "competency": "LEA-107.L01",
+      "prompt": "How does a diagnosis differ from a solution?",
+      "answer": "It explains the challenge and possible cause rather than prescribing action.",
+      "points": 1,
+      "feedback": "Advertising is a choice to evaluate, not a diagnosis."
+    },
+    {
+      "id": "LEA-107.L01.Q2",
+      "competency": "LEA-107.L01",
+      "prompt": "Does a stage loss establish causation?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It identifies a question and possible constraint."
+    },
+    {
+      "id": "LEA-107.L01.Q3",
+      "competency": "LEA-107.L01",
+      "prompt": "Why compare definitions/time windows?",
+      "answer": "Inconsistent counts can create false pathway losses.",
+      "points": 1,
+      "feedback": "Arithmetic needs comparable data."
+    },
+    {
+      "id": "LEA-107.L01.Q4",
+      "competency": "LEA-107.L01",
+      "prompt": "When should diagnosis change?",
+      "answer": "When relevant evidence challenges its assumptions.",
+      "points": 1,
+      "feedback": "Strategy is an ongoing cycle, not a fixed slogan."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A pathway calculation, distinction between symptom/goal/solution, competing explanations and a testable diagnosis.",
+    "transfer": "Write a diagnosis for a fictional museum workshop with low attendance but high wait-list numbers. Separate symptom, mechanism hypothesis, missing evidence and a competing explanation.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

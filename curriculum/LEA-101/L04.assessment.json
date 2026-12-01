@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-101.L04",
+  "status": "draft",
+  "competency": "LEA-101.L04",
+  "questions": [
+    {
+      "id": "LEA-101.L04.Q1",
+      "competency": "LEA-101.L04",
+      "prompt": "Does sending an apology prove repair?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Check whether the practical problem and effects were addressed."
+    },
+    {
+      "id": "LEA-101.L04.Q2",
+      "competency": "LEA-101.L04",
+      "prompt": "Can forgiveness be an acceptance criterion?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It belongs to the affected person."
+    },
+    {
+      "id": "LEA-101.L04.Q3",
+      "competency": "LEA-101.L04",
+      "prompt": "Why record authority for a remedy?",
+      "answer": "A promise outside scope may create another failure.",
+      "points": 1,
+      "feedback": "Obtain the necessary decision."
+    },
+    {
+      "id": "LEA-101.L04.Q4",
+      "competency": "LEA-101.L04",
+      "prompt": "When is informal repair insufficient?",
+      "answer": "Where serious harm or applicable reporting/legal processes require other action.",
+      "points": 1,
+      "feedback": "Do not substitute a worksheet for qualified processes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A proportionate repair plan with authorised remedies, privacy, prevention, closure evidence and a fair response route.",
+    "transfer": "Write a repair decision for a fictional incorrect public timetable that caused missed attendance. Compare a statement-only response with an action-and-follow-up response.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

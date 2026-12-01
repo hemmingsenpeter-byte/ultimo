@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L03",
+  "status": "draft",
+  "competency": "LEA-106.L03",
+  "questions": [
+    {
+      "id": "LEA-106.L03.Q1",
+      "competency": "LEA-106.L03",
+      "prompt": "How does reporting differ from accountability?",
+      "answer": "Accountability includes a forum able to question and require response.",
+      "points": 1,
+      "feedback": "Information alone may have no consequence."
+    },
+    {
+      "id": "LEA-106.L03.Q2",
+      "competency": "LEA-106.L03",
+      "prompt": "Why identify the review forum?",
+      "answer": "It makes challenge and correction usable.",
+      "points": 1,
+      "feedback": "A vague promise of openness is insufficient."
+    },
+    {
+      "id": "LEA-106.L03.Q3",
+      "competency": "LEA-106.L03",
+      "prompt": "What closes an action?",
+      "answer": "Appropriate evidence that the required response was completed.",
+      "points": 1,
+      "feedback": "Repeated reporting is not completion."
+    },
+    {
+      "id": "LEA-106.L03.Q4",
+      "competency": "LEA-106.L03",
+      "prompt": "Does transparency require all private details?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Disclose relevant reasons while protecting necessary privacy."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A decision/review/response chain with proportionate reasons, privacy, independence and verifiable closure.",
+    "transfer": "Create an accountability chain for a fictional community procurement decision. Show who can question a recommendation and how a corrective action is verified.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

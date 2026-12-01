@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-109.L01",
+  "status": "draft",
+  "competency": "LEA-109.L01",
+  "questions": [
+    {
+      "id": "LEA-109.L01.Q1",
+      "competency": "LEA-109.L01",
+      "prompt": "What does governance oversee?",
+      "answer": "Purpose, strategy, boundaries, delivery and accountability.",
+      "points": 1,
+      "feedback": "It is broader than choosing daily tasks."
+    },
+    {
+      "id": "LEA-109.L01.Q2",
+      "competency": "LEA-109.L01",
+      "prompt": "Does separation eliminate manager input into strategy?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Expert information can inform the authorised forum."
+    },
+    {
+      "id": "LEA-109.L01.Q3",
+      "competency": "LEA-109.L01",
+      "prompt": "Can one person hold two roles?",
+      "answer": "Yes, with explicit boundaries and conflict management.",
+      "points": 1,
+      "feedback": "Role overlap does not erase accountability."
+    },
+    {
+      "id": "LEA-109.L01.Q4",
+      "competency": "LEA-109.L01",
+      "prompt": "Does calling a decision operational place it within scope?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Check the actual delegation and reserved matters."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A decision-boundary table with reserved matters, delegated limits, reporting and dual-role clarity.",
+    "transfer": "Write a boundary table for a fictional small museum where a trustee also volunteers as a shift coordinator. Explain how the person signals which hat applies.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

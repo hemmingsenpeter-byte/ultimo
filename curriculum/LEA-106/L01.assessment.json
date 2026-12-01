@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L01",
+  "status": "draft",
+  "competency": "LEA-106.L01",
+  "questions": [
+    {
+      "id": "LEA-106.L01.Q1",
+      "competency": "LEA-106.L01",
+      "prompt": "What does a chart show best?",
+      "answer": "Formal roles and reporting/decision relationships.",
+      "points": 1,
+      "feedback": "It may omit informal information networks."
+    },
+    {
+      "id": "LEA-106.L01.Q2",
+      "competency": "LEA-106.L01",
+      "prompt": "Is influence identical to legitimate authority?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Being able to affect a decision does not establish permission."
+    },
+    {
+      "id": "LEA-106.L01.Q3",
+      "competency": "LEA-106.L01",
+      "prompt": "Why avoid motive claims?",
+      "answer": "The process evidence may not establish intent.",
+      "points": 1,
+      "feedback": "Map observed pathways and uncertainty."
+    },
+    {
+      "id": "LEA-106.L01.Q4",
+      "competency": "LEA-106.L01",
+      "prompt": "What ethical purpose can a power map serve?",
+      "answer": "Making exclusion and accountability gaps visible.",
+      "points": 1,
+      "feedback": "It should not become a coercion guide."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A layered power/information map, evidence limits and a non-coercive challenge safeguard.",
+    "transfer": "Create a layered map for a fictional community hall allocation process. Include an informal information gate and an observable accountability safeguard.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

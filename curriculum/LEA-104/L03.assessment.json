@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-104.L03",
+  "status": "draft",
+  "competency": "LEA-104.L03",
+  "questions": [
+    {
+      "id": "LEA-104.L03.Q1",
+      "competency": "LEA-104.L03",
+      "prompt": "Why is “be confident” insufficient?",
+      "answer": "It does not specify an observable capability.",
+      "points": 1,
+      "feedback": "Feelings and communication styles should not substitute for work evidence."
+    },
+    {
+      "id": "LEA-104.L03.Q2",
+      "competency": "LEA-104.L03",
+      "prompt": "Is watching a video the target output?",
+      "answer": "Usually it is a learning input.",
+      "points": 1,
+      "feedback": "Demonstrate the capability separately."
+    },
+    {
+      "id": "LEA-104.L03.Q3",
+      "competency": "LEA-104.L03",
+      "prompt": "What makes the plan feasible?",
+      "answer": "Agreed time, examples, resources and support.",
+      "points": 1,
+      "feedback": "A goal without means can become an unfair demand."
+    },
+    {
+      "id": "LEA-104.L03.Q4",
+      "competency": "LEA-104.L03",
+      "prompt": "What should a review permit?",
+      "answer": "Revision of task, support or goal based on evidence.",
+      "points": 1,
+      "feedback": "Do not assume non-improvement proves poor attitude."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "An agreed, feasible goal card with observable capability evidence, feedback and an adaptive review choice.",
+    "transfer": "Write a development goal for a fictional team member learning to facilitate a short agenda. Distinguish activity, output and later outcome; include an accessible alternative.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

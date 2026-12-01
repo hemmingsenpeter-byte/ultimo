@@ -1,0 +1,49 @@
+{
+  "id": "LEA-105",
+  "title": "Organisational psychology",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "LEA-102",
+    "INT-104"
+  ],
+  "competencies": [
+    "LEA-105.L01",
+    "LEA-105.L02",
+    "LEA-105.L03",
+    "LEA-105.L04"
+  ],
+  "reading": [
+    "lea-ref-3",
+    "lea-ref-6",
+    "lea-105-motivation",
+    "lea-105-roles",
+    "lea-105-change",
+    "lea-105-sampling",
+    "lea-105-design"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Motivation and incentives",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Role conflict",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Culture measurement",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Intervention",
+      "path": "L04.md"
+    }
+  ]
+}

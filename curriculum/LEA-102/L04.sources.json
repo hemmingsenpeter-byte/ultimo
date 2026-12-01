@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-102.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Feedback can come from tasks, supervisors, coworkers and the person, and is evaluated for accuracy, credibility and fairness.",
+      "source_ids": [
+        "lea-102-feedback"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-102-feedback",
+          "locator": "8.3 Feedback",
+          "limitations": "Read section 8.3 feedback and its effects/context; textbook synthesis, no universal feedback formula."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Unclear and conflicting role expectations can affect enacted work.",
+      "source_ids": [
+        "lea-102-roles"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-102-roles",
+          "locator": "Work Roles",
+          "limitations": "Read Work Roles and Work Group Norms in section 9.2; role conflict/ambiguity and shared expectations; textbook synthesis."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

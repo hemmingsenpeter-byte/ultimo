@@ -1,0 +1,47 @@
+{
+  "id": "LEA-103",
+  "title": "Delegation",
+  "faculty": "LEA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "LEA-102"
+  ],
+  "competencies": [
+    "LEA-103.L01",
+    "LEA-103.L02",
+    "LEA-103.L03",
+    "LEA-103.L04"
+  ],
+  "reading": [
+    "bus-ref-3",
+    "lea-ref-1",
+    "lea-103-authority",
+    "lea-103-motivation",
+    "lea-103-implementation",
+    "lea-103-governance2"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Outcomes and decision rights",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Capacity",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Checkpoints",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Escalation",
+      "path": "L04.md"
+    }
+  ]
+}

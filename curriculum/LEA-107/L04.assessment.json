@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-107.L04",
+  "status": "draft",
+  "competency": "LEA-107.L04",
+  "questions": [
+    {
+      "id": "LEA-107.L04.Q1",
+      "competency": "LEA-107.L04",
+      "prompt": "How does implementation failure differ from hypothesis failure?",
+      "answer": "One concerns whether the change happened; the other whether it addresses the cause.",
+      "points": 1,
+      "feedback": "They call for different revisions."
+    },
+    {
+      "id": "LEA-107.L04.Q2",
+      "competency": "LEA-107.L04",
+      "prompt": "What is sunk-cost persistence?",
+      "answer": "Continuing because of past expenditure rather than future justification.",
+      "points": 1,
+      "feedback": "Past effort does not make the next action useful."
+    },
+    {
+      "id": "LEA-107.L04.Q3",
+      "competency": "LEA-107.L04",
+      "prompt": "Why avoid reacting to every fluctuation?",
+      "answer": "Noise or context may explain it.",
+      "points": 1,
+      "feedback": "Check comparable evidence and consequences."
+    },
+    {
+      "id": "LEA-107.L04.Q4",
+      "competency": "LEA-107.L04",
+      "prompt": "What should a revision record contain?",
+      "answer": "Old assumption, new evidence, options, authority and next review.",
+      "points": 1,
+      "feedback": "This makes adaptation accountable."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A justified continue/adjust/stop comparison with evidence quality, changed assumptions and authorised follow-up.",
+    "transfer": "Write a strategy revision for a fictional outreach programme after new evidence shows capacity, rather than awareness, is the constraint. Explain one useful element retained and one commitment changed.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-105.L02",
+  "status": "draft",
+  "competency": "LEA-105.L02",
+  "questions": [
+    {
+      "id": "LEA-105.L02.Q1",
+      "competency": "LEA-105.L02",
+      "prompt": "What is role conflict?",
+      "answer": "Incompatible expectations.",
+      "points": 1,
+      "feedback": "It is not simply disliking a task."
+    },
+    {
+      "id": "LEA-105.L02.Q2",
+      "competency": "LEA-105.L02",
+      "prompt": "What differs in ambiguity?",
+      "answer": "The expectation is unclear.",
+      "points": 1,
+      "feedback": "Clarification is needed before compliance can be judged."
+    },
+    {
+      "id": "LEA-105.L02.Q3",
+      "competency": "LEA-105.L02",
+      "prompt": "What is overload?",
+      "answer": "Demand exceeding available capacity.",
+      "points": 1,
+      "feedback": "A clear task can still be too much."
+    },
+    {
+      "id": "LEA-105.L02.Q4",
+      "competency": "LEA-105.L02",
+      "prompt": "Who should reconcile incompatible demands?",
+      "answer": "The appropriately authorised role with relevant evidence.",
+      "points": 1,
+      "feedback": "Do not leave the contradiction hidden with the least powerful worker."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A classified demand table, authority analysis and feasible resolution of conflict/ambiguity/capacity gaps.",
+    "transfer": "Write a role-conflict analysis for a fictional community centre where speed, confidentiality and sponsor reporting collide. Name the proper clarification route and safeguards.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

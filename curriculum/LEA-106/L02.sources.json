@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Effective governance includes stakeholder relationships and acting in the public interest.",
+      "source_ids": [
+        "lea-106-governance2"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-106-governance2",
+          "locator": "Effective governance: Application; Monitor and review",
+          "limitations": "Read What is governance and Effective governance; NZ public-sector good practice, not organisation-specific legal advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "People commonly hold multiple interests; a conflict depends on overlap with their duties.",
+      "source_ids": [
+        "lea-106-conflictbasics"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-106-conflictbasics",
+          "locator": "Having an interest does not necessarily mean you have a conflict of interest",
+          "limitations": "Read Part 2 definition, interests versus conflicts and public confidence; NZ public-sector guidance, not a determination of wrongdoing."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

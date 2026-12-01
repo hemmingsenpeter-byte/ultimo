@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "LEA-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Alerts may not arrive because of coverage, damaged towers or power outage.",
+      "source_ids": [
+        "lea-108-alerts"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-108-alerts",
+          "locator": "About Emergency Mobile Alert",
+          "limitations": "Read About Emergency Mobile Alert, How it works and Other ways to stay informed; current NZ public guidance, not a live alert feed."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The overview emphasises coordination, common objectives and consideration of consequences.",
+      "source_ids": [
+        "lea-108-cims"
+      ],
+      "locators": [
+        {
+          "source_id": "lea-108-cims",
+          "locator": "About CIMS 3rd edition",
+          "limitations": "Read official CIMS 3rd edition overview, functions/role-card descriptions and three phase summaries; full manual not appraised."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}
