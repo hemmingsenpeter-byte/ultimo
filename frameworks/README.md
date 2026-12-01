@@ -1,6 +1,6 @@
 # Reusable framework library
 
-The compiler derives 104 reusable framework records from the existing authored draft lessons. Canonical lesson Markdown, syllabuses and source maps remain the source of truth; this folder documents their generated representation rather than duplicating teaching material. No new courses or research claims are introduced.
+The compiler derives 536 reusable framework records from the existing authored draft lessons. Canonical lesson Markdown, syllabuses and source maps remain the source of truth; this folder documents their generated representation rather than duplicating teaching material. The library extracts existing authored material; it does not establish independent source or subject approval.
 
 Each record preserves its existing lesson-based `id`, `course`, `title`, `body` and `status`. Rich metadata adds purpose, competency links, source-map provenance, worked and contrasting cases, guided practice, transfer, safety boundaries and text access. See [SCHEMA.md](SCHEMA.md) for field types, extraction and version rules.
 

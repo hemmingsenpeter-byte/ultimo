@@ -1,6 +1,6 @@
 # CIV-109 — Civilisational futures
 
-Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [CIV-102 — Economics](../CIV-102/syllabus.md)

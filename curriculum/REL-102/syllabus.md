@@ -1,6 +1,6 @@
 # REL-102 — Attachment and compatibility
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [EMO-105 — Attachment and development](../EMO-105/syllabus.md)

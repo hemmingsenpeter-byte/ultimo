@@ -1,6 +1,6 @@
 # REL-105 — Conflict repair
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [EMO-103 — Emotional regulation](../EMO-103/syllabus.md)

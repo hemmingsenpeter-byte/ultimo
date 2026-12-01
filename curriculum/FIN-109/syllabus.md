@@ -1,6 +1,6 @@
 # FIN-109 — Succession
 
-Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [FIN-103 — Tax and insurance](../FIN-103/syllabus.md)

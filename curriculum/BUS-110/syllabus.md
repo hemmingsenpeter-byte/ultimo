@@ -1,6 +1,6 @@
 # BUS-110 — Organisational design
 
-Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 4; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [BUS-106 — Operations](../BUS-106/syllabus.md)

@@ -1,6 +1,6 @@
 # LEA-104 — Coaching
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [COM-103 — Listening and questioning](../COM-103/syllabus.md)

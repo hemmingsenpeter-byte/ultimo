@@ -2,11 +2,12 @@
 
 An open curriculum for lifelong human development: capability, character, connection and flourishing.
 
-**v0.5 — tutor studio and personalised learning pilot.** 16 faculties, 134 course syllabuses, 536 lesson blueprints, 537 competencies. Twenty-six courses now contain 104 authored draft lessons, 348 knowledge-check questions and twenty-six capstones. Not accredited; independent review pending.
+**v0.5 — tutor studio and personalised learning pilot.** 16 faculties, 134 course syllabuses, 536 lesson blueprints, 537 competencies. All 134 courses now contain authored drafts: 536 lessons, 2,076 formative questions and 134 capstones. The latest authoring pass added 432 lessons across the 108 previously unwritten courses. Not accredited; independent review pending.
 
 - [Tutor architecture and local model setup](tutor/README.md)
 - [Student application and deployment guide](platform/README.md)
 - [Product roadmap](PRODUCT_ROADMAP.md)
+- [Full draft curriculum: coverage, source audit and review limits](docs/FULL_DRAFT_CURRICULUM.md)
 - [Prepare the take-away phone/desktop pilot kit](docs/learner-pilot.md#build-the-take-away-pilot-kit)
 - [Learner and assistive technology pilot](docs/learner-pilot.md), [engineering audit](docs/accessibility-audit.md) and [independent INT-101 review brief](docs/INT101_REVIEW_BRIEF.md)
 - [Local competency evidence, reassessment and backup migration](docs/LEARNER_STATE.md)
@@ -31,6 +32,7 @@ Requires Python 3.11+ and Node 22.12+ for the development checks below. The appl
     python tools/validate_content.py
     node tests/test_state.mjs
     node tests/test_portfolio.mjs
+    node tests/test_progression.mjs
     node tests/test_tutor.mjs
     python tools/build.py
     python -m http.server 8000 --directory dist

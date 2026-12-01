@@ -1,6 +1,6 @@
 # HAP-105 — Flow
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [HAP-101 — Science of wellbeing](../HAP-101/syllabus.md)

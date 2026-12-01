@@ -1,6 +1,6 @@
 # FIN-104 — Financial psychology
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [FIN-101 — Budget and balance sheet](../FIN-101/syllabus.md)

@@ -1,6 +1,6 @@
 # BUS-107 — Product development
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [BUS-103 — Sales](../BUS-103/syllabus.md)

@@ -1,6 +1,6 @@
 # CIV-106 — Energy and infrastructure
 
-Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [INT-106 — Systems thinking](../INT-106/syllabus.md)

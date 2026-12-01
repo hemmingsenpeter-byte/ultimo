@@ -1,6 +1,6 @@
 # PRA-104 — Tools and carpentry
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [PRA-103 — Household maintenance](../PRA-103/syllabus.md)

@@ -1,6 +1,6 @@
 # CIV-108 — Media literacy
 
-Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours.
 
 ## Prerequisites
 - [INT-104 — Scientific reasoning](../INT-104/syllabus.md)
