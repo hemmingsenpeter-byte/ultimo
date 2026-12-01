@@ -8,9 +8,9 @@
       "id": "PHY-106.L04.Q1",
       "competency": "PHY-106.L04",
       "prompt": "Which NZ provision is considered here?",
-      "answer": "Crimes Act1961 section48, checked in current consolidated text on 2026-12-01; it concerns defence of self or another.",
+      "answer": "Crimes Act 1961 section 48, checked in current consolidated text on 2026-12-01; it concerns defence of self or another.",
       "points": 1,
-      "feedback": "Crimes Act1961 section48, checked in current consolidated text on 2026-12-01; it concerns defence of self or another. Rework the case if your reasoning omitted this distinction."
+      "feedback": "Crimes Act 1961 section 48, checked in current consolidated text on 2026-12-01; it concerns defence of self or another. Rework the case if your reasoning omitted this distinction."
     },
     {
       "id": "PHY-106.L04.Q2",
@@ -40,7 +40,7 @@
   "scoring": {
     "knowledge": "Four one-point formative questions. Compare reasons as well as conclusions; no automatic competency award.",
     "practice": "Accurate explanation of legal boundaries; correct application to a new case; clear rationale and limits.",
-    "transfer": "Write a fictional legal-literacy memo comparing protective action and later retaliation. Name section48, identify three missing factual questions and explain why your memo cannot determine a real case. Include the date and NZ jurisdiction.",
+    "transfer": "Write a fictional legal-literacy memo comparing protective action and later retaliation. Name section 48, identify three missing factual questions and explain why your memo cannot determine a real case. Include the date and NZ jurisdiction.",
     "pass": "All four canonical course criteria need evidence at Level 2 and appropriate human review; a quiz, reading completion or AI feedback cannot award verified competence."
   }
 }

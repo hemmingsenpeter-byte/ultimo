@@ -4,7 +4,7 @@ Status: draft. Use the fictional case only; no personal health, relationship or 
 
 ## Case and deliverable
 
-A fictional accessible non-contact event programme contains three named phases, but its goal is only “get athletic”. Logs show20 minutes at effort4,5 and7/10, followed by one missing entry. The facility then closes. The draft doubles the remaining session and promises event readiness.
+A fictional accessible non-contact event programme contains three named phases, but its goal is only “get athletic”. Logs show 20 minutes at effort 4, 5 and 7/10, followed by one missing entry. The facility then closes. The draft doubles the remaining session and promises event readiness.
 
 Submit a fictional periodised-plan critique and revision memo. Define a concrete task goal; map demands and gaps; replace date-only phase changes with evidence gates; interpret monitoring and revise the access assumption. Use descriptive programme categories, not exercise prescriptions.
 
