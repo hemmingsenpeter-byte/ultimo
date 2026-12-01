@@ -19,18 +19,18 @@
       "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
     },
     {
-      "claim": "Emergency call handlers provide instructions tailored to the reported event.",
+      "claim": "NZQA provides a First Aid education-organisation search listing organisations with consent to assess for the domain and their listed scope/level.",
       "source_ids": [
-        "pra-102-firstcall"
+        "pra-102-nzqa-provider-search"
       ],
       "locators": [
         {
-          "source_id": "pra-102-firstcall",
-          "locator": "What to do when your 111 call is answered",
-          "limitations": "Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only."
+          "source_id": "pra-102-nzqa-provider-search",
+          "locator": "Find Education Organisations – First Aid: introductory consent-to-assess statement and Name / Location / Consent to assess for table",
+          "limitations": "NZQA First Aid education-organisation search snapshot read on 2026-12-01: heading and Name/Location/Consent to assess for columns. Confirms a listed consent scope, not that every advertised session is assessed or fits a particular venue, employer or regulated role. Entries can change; check the exact course and current record."
         }
       ],
-      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+      "verification": "Author fetched and read the specified actual public page section on 2026-12-01 following peer review; independent claim and qualified subject review remain pending."
     }
   ],
   "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",

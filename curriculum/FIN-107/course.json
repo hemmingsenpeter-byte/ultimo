@@ -20,7 +20,9 @@
     "fin107-statements",
     "fin107-balance",
     "fin107-cash",
-    "fin107-valuation"
+    "fin107-valuation",
+    "fin107-relative-valuation",
+    "fin107-enterprise-equity"
   ],
   "status": "draft",
   "lessons": [

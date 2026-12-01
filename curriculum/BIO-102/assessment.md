@@ -4,13 +4,13 @@ Status: draft. Use the fictional case only; no personal health, relationship or 
 
 ## Case and deliverable
 
-Fictional lunches repeat bread/spread/drink for three days; the rest of the diet is unknown. A snack labelA uses25g servings and8g sugars/100g; labelB uses50g servings and6g sugars/100g. An app estimates9000kJ intake and8500kJ expenditure with substantial uncertainty, then promises exact weight change.
+Fictional lunches repeat bread/spread/drink for three days; the rest of the diet is unknown. A snack labelA uses 25 g servings and 8 g sugars/100 g; labelB uses 50 g servings and 6 g sugars/100 g. An app estimates 9000 kJ intake and 8500 kJ expenditure with substantial uncertainty, then promises exact weight change.
 
 Produce a fictional meal audit. Map nutrient roles; explain the limits of the energy calculation; compare the lunch pattern with current NZ food-group guidance; calculate label comparisons and critique the app/marketing claims. Suggest one feasible conditional alternative without personal targets.
 
 ## Worked benchmark
 
-The nominal energy difference is500kJ, not a reliable weight forecast. Limited lunches cannot diagnose deficiency. A has2g sugars per listed serve and B3g, while B is lower per100g. Sugars are already included in carbohydrate. A conditional affordable variety option and explicit clinical/access questions are more defensible than a prescribed diet.
+The nominal energy difference is 500 kJ, not a reliable weight forecast. Limited lunches cannot diagnose deficiency. A has 2 g sugars per listed serve and B 3 g, while B is lower per 100 g. Sugars are already included in carbohydrate. A conditional affordable variety option and explicit clinical/access questions are more defensible than a prescribed diet.
 
 ## Canonical criterion mapping
 

@@ -4,7 +4,7 @@ Status: draft. Use the fictional case only; no personal health, relationship or 
 
 ## Case and deliverable
 
-Fictional76-year-old Rangi wants to continue a community role but faces poor hearing access and transport. A leaflet promises longer survival from earlier diagnosis without mortality evidence. A referral has been sent without follow-up ownership, and a separate letter requests medicine review.
+Fictional 76-year-old Rangi wants to continue a community role but faces poor hearing access and transport. A leaflet promises longer survival from earlier diagnosis without mortality evidence. A referral has been sent without follow-up ownership, and a separate letter requests medicine review.
 
 Create a preventive-care question list: valued activity/function/environment; distinct prevention purposes; screening benefit/harm/outcome questions; and a coordination sheet with responsible roles, access and consent. No screening schedule or medicine change is assigned.
 

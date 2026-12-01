@@ -69,3 +69,7 @@ Four original lessons, formative companion records and the [integrative capstone
 - [fin107-valuation — 16.2 Net Present Value (NPV) Method - Principles of Finance 2e | OpenStax](https://openstax.org/books/principles-finance-2e/pages/16-2-net-present-value-npv-method)
 
 Independent source, subject, safety/cultural and learner review remain pending.
+
+- [Targeted peer-review addition: fin107-relative-valuation — An Introduction to Valuation](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm). Scope: Relative Valuation — Basis for approach; Variations on Relative Valuation; Applicability of multiples and limitations. Public finance teaching material, not an appraisal of the fictional enterprise or a current market multiple. Comparable assets require attention to cash flows, growth, risk and metric consistency; peer prices can all be mispriced.
+
+- [Targeted peer-review addition: fin107-enterprise-equity — Financial Ratios and Measures — Enterprise Value](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/definitions.html). Scope: Enterprise Value row and its accompanying explanation of cash, minority interests and market versus book debt values. Teaching definition includes minority interests and distinguishes market from book debt. The lesson’s rearranged EV-to-equity bridge assumes all stated cash is non-operating excess and that no minority/preferred/other claims or non-operating adjustments exist; these are stipulated simplifications, not a full real-company valuation.

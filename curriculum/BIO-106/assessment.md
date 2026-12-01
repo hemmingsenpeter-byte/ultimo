@@ -4,13 +4,13 @@ Status: draft. Use the fictional case only; no personal health, relationship or 
 
 ## Case and deliverable
 
-A fictional consultation involves ongoing fatigue, one measured finding and a flagged testQ result10.2against an invented2–10interval. A screening leaflet gives8true positives and99false positives among1000people, promises certainty and requests an immediate signature. The person prefers accessible plain-language discussion.
+A fictional consultation involves ongoing fatigue, one measured finding and a flagged test Q result 10.2 against an invented 2–10 interval. A screening leaflet gives 8 true positives and 99 false positives among 1000 people, promises certainty and requests an immediate signature. The person prefers accessible plain-language discussion.
 
 Prepare a fictional consultation brief: distinguish symptoms/signs; calculate what the screening positives mean; audit the lab flag; draft shared-decision questions and follow-up using NZ communication rights. Do not choose treatment.
 
 ## Worked benchmark
 
-Reported fatigue is a symptom; a measured finding is a sign, neither alone a diagnosis.8/107positive results are true in the invented screen,about7.5%. An isolated slight flag does not establish disease. The brief requests understandable options, common-basis benefits/harms, alternatives and follow-up rather than treating a signature as understanding.
+Reported fatigue is a symptom; a measured finding is a sign, neither alone a diagnosis.8/107 positive results are true in the invented screen, about 7.5%. An isolated slight flag does not establish disease. The brief requests understandable options, common-basis benefits/harms, alternatives and follow-up rather than treating a signature as understanding.
 
 ## Canonical criterion mapping
 

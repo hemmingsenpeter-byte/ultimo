@@ -4,7 +4,7 @@ Draft integrative assessment. Work with the fictional case below, using the four
 
 ## Case and required output
 
-Fictional Harbour Repairs reports $40,000 profit including $5,000 depreciation. Receivables rise $12,000, stock rises $3,000 and payables rise $2,000. It buys $18,000 equipment. An invented enterprise multiple is three to four on sustainable earnings of $30,000 to $40,000. Debt is $30,000 and excess cash $10,000. A separate one-year project costs $90,000 with possible receipts $99,000 or $110,000.
+Fictional Harbour Repairs reports $40,000 profit including $5,000 depreciation. Receivables rise $12,000, stock rises $3,000 and payables rise $2,000. It buys $18,000 equipment. An invented enterprise multiple is three to four on separately assumed sustainable annual operating earnings before financing of $30,000 to $40,000, defined consistently with the multiple. Debt is $30,000 and non-operating excess cash $10,000. Assume enterprise value excludes that cash, debt is given at its appropriate valuation-date amount, and no minority interests, preferred claims, other non-operating assets or additional adjustments exist. A separate one-year project costs $90,000 with possible receipts $99,000 or $110,000.
 
 Produce a brief, labelled table or spreadsheet plus an explanation of its assumptions. Retain the initial version, a revised version responding to feedback, and a short record of what changed. Use invented figures only; do not upload private financial, family or legal records.
 

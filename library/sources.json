@@ -3640,6 +3640,26 @@
     "notes": "Relevant HTML read at 2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs. Introductory model; values and constraints differ across people and institutions. Independent claim-level, subject and learner review pending."
   },
   {
+    "id": "fin104-present-bias",
+    "title": "Present Bias (2021) — article abstract and bibliographic record",
+    "authors": "Anujit Chakraborty",
+    "type": "resource",
+    "url": "https://ideas.repec.org/a/wly/emetrp/v89y2021i4p1921-1961.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual targeted source text read on 2026-12-01 at Abstract; Suggested Citation: Econometrica 89(4), 1921–1961, DOI 10.3982/ECTA16467. Read the scholarly article abstract as reproduced by RePEc, not the full article/proofs. Supports the formal smaller-now/larger-later reversal definition; does not establish prevalence, diagnose a person, or validate this lesson’s reminder/checklist. Independent claim-level and qualified review pending."
+  },
+  {
+    "id": "fin104-social-norms",
+    "title": "Social Norms for Behavior Change: A Synopsis (AEC745/WC406)",
+    "authors": "University of Florida IFAS Extension",
+    "type": "resource",
+    "url": "https://ask.ifas.ufl.edu/publication/WC406",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual targeted source text read on 2026-12-01 at Injunctive and Descriptive Norms; Perceived versus Actual Norms. University extension synthesis; the definitions are used for message analysis only. It does not establish an individual’s motives, a universal effect size or that perceived norms describe actual group behaviour. Independent claim-level and qualified review pending."
+  },
+  {
     "id": "fin105-finance",
     "title": "7.2 Time Value of Money (TVM) Basics - Principles of Finance 2e | OpenStax",
     "authors": "OpenStax",
@@ -3728,6 +3748,26 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant HTML read at 5.5 The Statement of Cash Flows: Importance of the Statement of Cash Flows; Operating Activities; Investing Activities; Financing Activities. General accrual/cash distinction; no audit of an actual entity. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin107-enterprise-equity",
+    "title": "Financial Ratios and Measures — Enterprise Value",
+    "authors": "Aswath Damodaran — NYU Stern",
+    "type": "resource",
+    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/definitions.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual targeted source text read on 2026-12-01 at Enterprise Value row and its accompanying explanation of cash, minority interests and market versus book debt values. Teaching definition includes minority interests and distinguishes market from book debt. The lesson’s rearranged EV-to-equity bridge assumes all stated cash is non-operating excess and that no minority/preferred/other claims or non-operating adjustments exist; these are stipulated simplifications, not a full real-company valuation. Independent claim-level and qualified review pending."
+  },
+  {
+    "id": "fin107-relative-valuation",
+    "title": "An Introduction to Valuation",
+    "authors": "Aswath Damodaran — NYU Stern",
+    "type": "resource",
+    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual targeted source text read on 2026-12-01 at Relative Valuation — Basis for approach; Variations on Relative Valuation; Applicability of multiples and limitations. Public finance teaching material, not an appraisal of the fictional enterprise or a current market multiple. Comparable assets require attention to cash flows, growth, risk and metric consistency; peer prices can all be mispriced. Independent claim-level and qualified review pending."
   },
   {
     "id": "fin107-statements",
@@ -3880,6 +3920,18 @@
     "notes": "Relevant text read on 2026-12-01. Read Assessment of the area and training referral; procedural patient-assessment material is not reproduced or assessed here. Independent claim, subject and learner review pending."
   },
   {
+    "id": "pra-102-nzqa-provider-search",
+    "title": "Find Education Organisations - First Aid",
+    "authors": [
+      "New Zealand Qualifications Authority"
+    ],
+    "type": "resource",
+    "url": "https://www.nzqa.govt.nz/providers/results.do?frameworkId=1415815793",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text fetched and read on 2026-12-01 for targeted peer-review follow-up. NZQA First Aid education-organisation search snapshot read on 2026-12-01: heading and Name/Location/Consent to assess for columns. Confirms a listed consent scope, not that every advertised session is assessed or fits a particular venue, employer or regulated role. Entries can change; check the exact course and current record. Independent qualified review pending."
+  },
+  {
     "id": "pra-103-ewrb",
     "title": "About licences | Electrical Workers Registration Board",
     "authors": [
@@ -3988,6 +4040,18 @@
     "notes": "Relevant text read on 2026-12-01. Read preparation topics and referrals including maps, weather and visitor-centre advice; linked pages not automatically verified. Independent claim, subject and learner review pending."
   },
   {
+    "id": "pra-106-usgs-contours",
+    "title": "US Topo Cartographic Specifications - Map Symbol Guide | U.S. Geological Survey",
+    "authors": [
+      "U.S. Geological Survey"
+    ],
+    "type": "resource",
+    "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text fetched and read on 2026-12-01 for targeted peer-review follow-up. US cartographic guidance used only for scale/contour concepts. US map colours, scales, feet-based intervals and route conditions are not assumed for NZ maps; desk reading is not field competence. Independent qualified review pending."
+  },
+  {
     "id": "pra-107-garden",
     "title": "Growing plants in containers",
     "authors": [
@@ -4046,6 +4110,18 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant text read on 2026-12-01. Read What is 2FA, Why it matters, Enable 2FA and method choice; defensive consumer advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-108-mfa-method-comparison",
+    "title": "Your two-factor authentication methods – ranked\n         -  Own Your Online",
+    "authors": [
+      "National Cyber Security Centre – Own Your Online"
+    ],
+    "type": "resource",
+    "url": "https://www.ownyouronline.govt.nz/news-and-alerts/most-secure-2fa-method/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text fetched and read on 2026-12-01 for targeted peer-review follow-up. Read the ranked-method comparison published 17 December 2024, especially authenticator apps, number matching and physical security keys. Consumer comparison, not a guarantee; service support, cost, access and recovery still matter. No passkey claim is made. Independent qualified review pending."
   },
   {
     "id": "pra-109-alerts",
@@ -4252,6 +4328,26 @@
     "notes": "Relevant text read on 2026-12-01: Inherited and non-inherited variants; de novo variants; most variants. MedlinePlus Genetics educational explanation; no individual variant classification or ancestry inference. Independent claim, subject and safety review pending."
   },
   {
+    "id": "bio-106-diagnostic-accuracy",
+    "title": "FDA: Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests (2007)",
+    "authors": "U.S. Food and Drug Administration",
+    "type": "resource",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text directly fetched and read on 2026-12-01: 8. Glossary: sensitivity; specificity; predictive value of a positive result; prevalence. 2007 US technical reporting guidance used only for statistical definitions and denominators, not NZ screening policy or individual diagnostic decisions. Independent claim and qualified subject review remain pending."
+  },
+  {
+    "id": "bio-106-diagnostic-predictive-values",
+    "title": "Foundational Statistical Principles in Medical Research: Sensitivity, Specificity, Positive Predictive Value, and Negative Predictive Value",
+    "authors": "Thomas F. Monaghan et al.",
+    "type": "resource",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8156826/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text directly fetched and read on 2026-12-01: 2. Sensitivity and Specificity, Table 1; 4. Positive Predictive Value and Negative Predictive Value; 5. Predictive Values vs. Pretest Probability. 2021 methodological article. Use the conditional prevalence/predictive-value relationship, not its prostate-test thresholds or an assumption that sensitivity/specificity are invariant across all clinical populations. Independent claim and qualified subject review remain pending."
+  },
+  {
     "id": "bio-106-results",
     "title": "MedlinePlus: How to Understand Your Lab Results",
     "authors": [
@@ -4394,6 +4490,16 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant text read on 2026-12-01: Staying active; senses; screening; medicines; safety/fall prevention. NZ HealthEd HE1148 reviewedSeptember2025; broad preventive-care topics, not individual screening eligibility or treatment instructions. Independent claim, subject and safety review pending."
+  },
+  {
+    "id": "bio-108-prevention-levels",
+    "title": "OpenStax Population Health for Nurses: 2.5 Levels of Prevention",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/population-health/pages/2-5-levels-of-prevention",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text directly fetched and read on 2026-12-01: 2.5 Levels of Prevention: definition paragraphs beginning Primary prevention, Secondary prevention and Tertiary prevention. Population-health teaching taxonomy; the chapter also discusses primordial/quaternary categories. The three categories taught here are not exhaustive, and examples do not prescribe personal care or NZ schedules. Independent claim and qualified subject review remain pending."
   },
   {
     "id": "bio-108-rights",

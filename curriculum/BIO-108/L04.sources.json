@@ -5,15 +5,15 @@
   "access_date": "2026-12-01",
   "claims": [
     {
-      "claim": "NZ HDC Rights5–7 protect communication, information and informed choice with relevant qualifications.",
+      "claim": "NZ HDC Rights 5–7 protect communication, information and informed choice with relevant qualifications.",
       "source_ids": [
         "bio-108-rights"
       ],
       "locators": [
         {
           "source_id": "bio-108-rights",
-          "locator": "HDC Code Rights5–7: communication, information and informed choice",
-          "limitations": "Current NZ text read2026-12-01; apply with its qualifications. No personalised legal advice."
+          "locator": "HDC Code Rights 5–7: communication, information and informed choice",
+          "limitations": "Current NZ text read 2026-12-01; apply with its qualifications. No personalised legal advice."
         }
       ],
       "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/rights.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."
@@ -27,7 +27,7 @@
         {
           "source_id": "bio-108-ageNZ",
           "locator": "Staying active; senses; screening; medicines; safety/fall prevention",
-          "limitations": "NZ HealthEd HE1148 reviewedSeptember2025; broad preventive-care topics, not individual screening eligibility or treatment instructions."
+          "limitations": "NZ HealthEd HE1148 reviewedSeptember 2025; broad preventive-care topics, not individual screening eligibility or treatment instructions."
         }
       ],
       "verification": "Read relevant accessible page/section text on 2026-12-01; cached research/health/ageNZ.txt. This supports the bounded claim stated, not the original case or its invented numbers. Independent claim-level and qualified review pending."

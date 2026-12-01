@@ -4,13 +4,13 @@ Status: draft. Use the fictional case only; no personal health, relationship or 
 
 ## Case and deliverable
 
-A fictional panel examines ten selected variants, detectsV and labels it “disease inevitable”. A leaflet calls a two-in100 to four-in100ten-year change “100%more disease”. It also says a relative with a negative panel has no genetic risk. The actual inheritance assumptions and clinical classification are absent.
+A fictional panel examines ten selected variants, detectsV and labels it “disease inevitable”. A leaflet calls a two-in 100 to four-in 100 ten-year change “100% more disease”. It also says a relative with a negative panel has no genetic risk. The actual inheritance assumptions and clinical classification are absent.
 
 Write a genetic-report critique. Separate variant origin/detection from meaning; show one clearly labelled hypothetical inheritance model; communicate absolute versus relative risk and penetrance; audit test scope and privacy/family questions.
 
 ## Worked benchmark
 
-Detection alone does not establish pathogenicity or inheritance. A hypothetical square is valid only under stated assumptions.2to4in100is a2percentage-point increase and a relative doubling in the invented population, not individual certainty. A negative limited panel cannot exclude all causes. Genetics-professional questions and consent/privacy boundaries are required.
+Detection alone does not establish pathogenicity or inheritance. A hypothetical square is valid only under stated assumptions.2 to 4 in 100 is a 2 percentage-point increase and a relative doubling in the invented population, not individual certainty. A negative limited panel cannot exclude all causes. Genetics-professional questions and consent/privacy boundaries are required.
 
 ## Canonical criterion mapping
 

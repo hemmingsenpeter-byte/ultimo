@@ -19,7 +19,9 @@
     "fin107-statements",
     "fin107-balance",
     "fin107-cash",
-    "fin107-valuation"
+    "fin107-valuation",
+    "fin107-relative-valuation",
+    "fin107-enterprise-equity"
   ],
   "competencies": [
     "FIN-107.L01",
@@ -93,7 +95,9 @@
         "fin-ref-5",
         "fin-ref-6",
         "fin107-valuation",
-        "fin107-balance"
+        "fin107-balance",
+        "fin107-relative-valuation",
+        "fin107-enterprise-equity"
       ],
       "teaching_focus": "Valuation methods",
       "worked_example_brief": "Use a realistic fictional case involving valuation methods; show reasoning, a contrasting case and limitations.",

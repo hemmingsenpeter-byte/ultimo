@@ -31,6 +31,20 @@
         }
       ],
       "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Injunctive norms concern perceived approval or disapproval, while descriptive norms concern what others do or are perceived to do; the two can conflict and perceived norms can differ from actual behaviour.",
+      "source_ids": [
+        "fin104-social-norms"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-social-norms",
+          "locator": "Injunctive and Descriptive Norms; Perceived versus Actual Norms",
+          "limitations": "University extension synthesis; the definitions are used for message analysis only. It does not establish an individual’s motives, a universal effect size or that perceived norms describe actual group behaviour."
+        }
+      ],
+      "verification": "Targeted source text actually fetched and read on 2026-12-01. Independent claim-level and qualified subject review remains pending."
     }
   ],
   "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",

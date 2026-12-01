@@ -14,7 +14,8 @@
     "pra-ref-8",
     "pra-108-mfa",
     "pra-108-backup",
-    "pra-108-cyberhelp"
+    "pra-108-cyberhelp",
+    "pra-108-mfa-method-comparison"
   ],
   "competencies": [
     "PRA-108.L01",
@@ -61,7 +62,8 @@
       ],
       "reading": [
         "pra-ref-8",
-        "pra-108-mfa"
+        "pra-108-mfa",
+        "pra-108-mfa-method-comparison"
       ],
       "teaching_focus": "Passwords and MFA",
       "worked_example_brief": "Use a realistic fictional case involving passwords and mfa; show reasoning, a contrasting case and limitations.",

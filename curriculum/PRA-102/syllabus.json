@@ -13,7 +13,8 @@
   "reading": [
     "pra-ref-3",
     "pra-102-firstscene",
-    "pra-102-firstcall"
+    "pra-102-firstcall",
+    "pra-102-nzqa-provider-search"
   ],
   "competencies": [
     "PRA-102.L01",
@@ -104,7 +105,8 @@
       "reading": [
         "pra-ref-3",
         "pra-102-firstscene",
-        "pra-102-firstcall"
+        "pra-102-firstcall",
+        "pra-102-nzqa-provider-search"
       ],
       "teaching_focus": "Accredited training",
       "worked_example_brief": "Use a realistic fictional case involving accredited training; show reasoning, a contrasting case and limitations.",

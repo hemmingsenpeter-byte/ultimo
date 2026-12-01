@@ -20,7 +20,9 @@
     "bio-106-sign",
     "bio-106-screen",
     "bio-106-results",
-    "bio-106-rights"
+    "bio-106-rights",
+    "bio-106-diagnostic-accuracy",
+    "bio-106-diagnostic-predictive-values"
   ],
   "status": "draft",
   "lessons": [

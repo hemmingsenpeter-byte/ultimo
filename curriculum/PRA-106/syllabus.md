@@ -65,3 +65,7 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 - [L04 — Local advice](L04.md)
 
 [Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.
+
+## Targeted source follow-up
+
+[L01 source addition: US Topo Cartographic Specifications - Map Symbol Guide | U.S. Geological Survey](https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide). US cartographic guidance used only for scale/contour concepts. US map colours, scales, feet-based intervals and route conditions are not assumed for NZ maps; desk reading is not field competence. Source located and relevant section read on 2026-12-01; independent review remains pending.
