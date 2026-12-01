@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L01",
+  "status": "draft",
+  "competency": "PRA-102.L01",
+  "questions": [
+    {
+      "id": "PRA-102.L01.Q1",
+      "competency": "PRA-102.L01",
+      "prompt": "Why assess the area first?",
+      "answer": "A helper can also become a casualty.",
+      "points": 1,
+      "feedback": "Preventing additional exposure is part of helping."
+    },
+    {
+      "id": "PRA-102.L01.Q2",
+      "competency": "PRA-102.L01",
+      "prompt": "Is recognising electricity the same as controlling it?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Competence and safe isolation cannot be inferred from recognition."
+    },
+    {
+      "id": "PRA-102.L01.Q3",
+      "competency": "PRA-102.L01",
+      "prompt": "Can a scene assessment remain unchanged indefinitely?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Conditions change, so observations need updating."
+    },
+    {
+      "id": "PRA-102.L01.Q4",
+      "competency": "PRA-102.L01",
+      "prompt": "What useful help can be given from safety?",
+      "answer": "Warn others and communicate accurate information to emergency services.",
+      "points": 1,
+      "feedback": "A useful contribution need not involve entering a hazard."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A marked hazard map, named people at risk, a defensible non-entry boundary and a factual request for help.",
+    "transfer": "Analyse a fictional riverbank incident from a written description. Produce a boundary map and a help request without proposing entry into water or physical rescue.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

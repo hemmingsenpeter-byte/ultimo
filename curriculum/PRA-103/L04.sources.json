@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-103.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Consumers should inspect licence identity/expiry and can check suspension and classes on the public register.",
+      "source_ids": [
+        "pra-103-ewrb"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-103-ewrb",
+          "locator": "About licences; Electrical Worker Public Register",
+          "limitations": "Current NZ public licence checking guidance, licence expiry and public register; no DIY electrical authorisation."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "NZ sanitary plumbing, gasfitting and drainlaying are restricted to appropriately registered and licensed tradespeople.",
+      "source_ids": [
+        "pra-103-licensed"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-103-licensed",
+          "locator": "Plumbers, gasfitters and drainlayers",
+          "limitations": "Current NZ consumer guidance on licensed practitioners, checking registers and restricted work; no individual legal opinion."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

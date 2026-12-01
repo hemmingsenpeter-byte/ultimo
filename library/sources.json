@@ -3858,5 +3858,305 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Relevant HTML read at Probate Information and Guidance: What is an estate?; What is a Will?; What is probate?. General NZ estate/probate information; exceptions, ownership and disputes require legal advice. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "pra-101-allergy2",
+    "title": "Allergen labelling for consumers | Food Standards Australia New Zealand",
+    "authors": [
+      "Food Standards Australia New Zealand"
+    ],
+    "type": "resource",
+    "url": "https://www.foodstandards.gov.au/consumer/labelling/allergen-labelling",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Australia/New Zealand consumer allergen-labelling guidance; read What must be declared and May contain statements; not personalised allergy advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-101-cook",
+    "title": "Healthy cooking methods - Canada.ca",
+    "authors": [
+      "Health Canada"
+    ],
+    "type": "resource",
+    "url": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/cooking/healthy-cooking-methods.html",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Public cooking-method descriptions; Canadian context; NZ food-safety rules use the HealthEd source. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-101-food",
+    "title": "Food safety English HE2657\n– HealthEd",
+    "authors": [
+      "Health New Zealand – Te Whatu Ora"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/products/food-safety-english-he2657",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Official NZ public food-safety leaflet, reviewed May 2024; specific guidance, not an individual allergy plan. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-102-firstcall",
+    "title": "What happens when you call 111 | Hato Hone St John",
+    "authors": [
+      "Hato Hone St John"
+    ],
+    "type": "resource",
+    "url": "https://www.stjohn.org.nz/what-we-do/st-john-ambulance-services/about-emergency-ambulance-services/what-happens-when-you-call-111/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Quick Help, call information, triage and worsening-condition guidance; educational escalation literacy only. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-102-firstscene",
+    "title": "St John first aid guide to assessment procedures",
+    "authors": [
+      "Hato Hone St John"
+    ],
+    "type": "resource",
+    "url": "https://www.stjohn.org.nz/first-aid/first-aid-library/immediate-first-aid1/resuscitation/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Assessment of the area and training referral; procedural patient-assessment material is not reproduced or assessed here. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-102-nzqa-provider-search",
+    "title": "Find Education Organisations - First Aid",
+    "authors": [
+      "New Zealand Qualifications Authority"
+    ],
+    "type": "resource",
+    "url": "https://www.nzqa.govt.nz/providers/results.do?frameworkId=1415815793",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text fetched and read on 2026-12-01 for targeted peer-review follow-up. NZQA First Aid education-organisation search snapshot read on 2026-12-01: heading and Name/Location/Consent to assess for columns. Confirms a listed consent scope, not that every advertised session is assessed or fits a particular venue, employer or regulated role. Entries can change; check the exact course and current record. Independent qualified review pending."
+  },
+  {
+    "id": "pra-103-ewrb",
+    "title": "About licences | Electrical Workers Registration Board",
+    "authors": [
+      "Electrical Workers Registration Board"
+    ],
+    "type": "resource",
+    "url": "https://www.ewrb.govt.nz/for-consumers/about-licences/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Current NZ public licence checking guidance, licence expiry and public register; no DIY electrical authorisation. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-103-licensed",
+    "title": "Using licensed practitioners for your property »\n        Tenancy Services",
+    "authors": [
+      "Ministry of Business, Innovation and Employment – Tenancy Services"
+    ],
+    "type": "resource",
+    "url": "https://www.tenancy.govt.nz/maintenance-and-inspections/regular-maintenance/using-licensed-practitioners-for-your-property/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Current NZ consumer guidance on licensed practitioners, checking registers and restricted work; no individual legal opinion. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-104-wooddust",
+    "title": "Wood dust - HSE",
+    "authors": [
+      "UK Health and Safety Executive"
+    ],
+    "type": "resource",
+    "url": "https://www.hse.gov.uk/woodworking/wooddust.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read wood-dust health risks and extraction; UK workplace context, no NZ legal thresholds adopted. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-104-woodtrain",
+    "title": "Training and supervision - HSE",
+    "authors": [
+      "UK Health and Safety Executive"
+    ],
+    "type": "resource",
+    "url": "https://www.hse.gov.uk/woodworking/training.htm",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Training schemes, Familiarisation and Demonstrating competence; UK context, not a NZ qualification. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-105-drivejourney",
+    "title": "Preparing and planning for a journey | Drive",
+    "authors": [
+      "Drive – NZ Transport Agency Waka Kotahi and ACC"
+    ],
+    "type": "resource",
+    "url": "https://drive.govt.nz/restricted-licence/skills/bonus-skills/preparing-and-planning-for-a-journey",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read Planning your drive and Driver fatigue; no learner road trial or individual fitness advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-105-drivemaint",
+    "title": "Maintaining your car | Drive",
+    "authors": [
+      "Drive – NZ Transport Agency Waka Kotahi and ACC"
+    ],
+    "type": "resource",
+    "url": "https://drive.govt.nz/car-ownership-and-maintenance/maintaining-your-car",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read WoF, ongoing condition, safety checks and owner manual; no mechanical repair instruction. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-105-drivespeed",
+    "title": "Controlling your speed and sticking to the limits | Drive",
+    "authors": [
+      "Drive – NZ Transport Agency Waka Kotahi and ACC"
+    ],
+    "type": "resource",
+    "url": "https://drive.govt.nz/restricted-licence/skills/driving-to-the-conditions/controlling-your-speed-and-sticking-to-the-limits",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read speed-limit context, temporary limits and choosing speed for conditions; current NZ public driving guidance, document exercises only. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-106-outdoor",
+    "title": "Be prepared with the Land Safety Code: Know before you go",
+    "authors": [
+      "Department of Conservation"
+    ],
+    "type": "resource",
+    "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/land-safety-code",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read all five Land Safety Code points; NZ public trip-planning advice, not field navigation training. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-106-prepared",
+    "title": "Be prepared: Care for Aotearoa",
+    "authors": [
+      "Department of Conservation"
+    ],
+    "type": "resource",
+    "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/be-prepared",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read preparation topics and referrals including maps, weather and visitor-centre advice; linked pages not automatically verified. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-106-usgs-contours",
+    "title": "US Topo Cartographic Specifications - Map Symbol Guide | U.S. Geological Survey",
+    "authors": [
+      "U.S. Geological Survey"
+    ],
+    "type": "resource",
+    "url": "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text fetched and read on 2026-12-01 for targeted peer-review follow-up. US cartographic guidance used only for scale/contour concepts. US map colours, scales, feet-based intervals and route conditions are not assumed for NZ maps; desk reading is not field competence. Independent qualified review pending."
+  },
+  {
+    "id": "pra-107-garden",
+    "title": "Growing plants in containers",
+    "authors": [
+      "Royal Horticultural Society"
+    ],
+    "type": "resource",
+    "url": "https://www.rhs.org.uk/container-gardening/growing-plants-in-containers",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Full relevant web text read through web open after direct request was blocked; Choosing containers/compost, Planting, Aftercare, Problem solving. UK seasons must not be transferred to NZ dates. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-107-gardensafe",
+    "title": "Safer and Healthier Gardening - HE4605\n– HealthEd",
+    "authors": [
+      "Health New Zealand – Te Whatu Ora"
+    ],
+    "type": "resource",
+    "url": "https://healthed.govt.nz/collections/topic-environmental-health/products/safer-and-healthier-gardening",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read soil/potting-mix hazards, pests and diseases and general safety; NZ public guidance, not pesticide prescription. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-108-backup",
+    "title": "Back up your data and devices\n         -  Own Your Online",
+    "authors": [
+      "National Cyber Security Centre – Own Your Online"
+    ],
+    "type": "resource",
+    "url": "https://www.ownyouronline.govt.nz/personal/get-protected/guides/backing-up-your-data-and-devices/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read regular/different/offline/test/protected backups; defensive consumer advice, not forensic recovery assurance. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-108-cyberhelp",
+    "title": "Get help now\n         -  Own Your Online",
+    "authors": [
+      "National Cyber Security Centre – Own Your Online"
+    ],
+    "type": "resource",
+    "url": "https://www.ownyouronline.govt.nz/personal/get-help-now/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read suspicious-message and compromised-account guidance; legitimate recovery/reporting only, no compromise testing. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-108-mfa",
+    "title": "Use two-factor authentication to protect your accounts\n         -  Own Your Online",
+    "authors": [
+      "National Cyber Security Centre – Own Your Online"
+    ],
+    "type": "resource",
+    "url": "https://www.ownyouronline.govt.nz/personal/get-protected/guides/use-two-factor-authentication-to-protect-your-accounts/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read What is 2FA, Why it matters, Enable 2FA and method choice; defensive consumer advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-108-mfa-method-comparison",
+    "title": "Your two-factor authentication methods – ranked\n         -  Own Your Online",
+    "authors": [
+      "National Cyber Security Centre – Own Your Online"
+    ],
+    "type": "resource",
+    "url": "https://www.ownyouronline.govt.nz/news-and-alerts/most-secure-2fa-method/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text fetched and read on 2026-12-01 for targeted peer-review follow-up. Read the ranked-method comparison published 17 December 2024, especially authenticator apps, number matching and physical security keys. Consumer comparison, not a guarantee; service support, cost, access and recovery still matter. No passkey claim is made. Independent qualified review pending."
+  },
+  {
+    "id": "pra-109-alerts",
+    "title": "Emergency Mobile Alert — Get Ready (NZ Civil Defence) — Emergency preparedness in New Zealand",
+    "authors": [
+      "National Emergency Management Agency"
+    ],
+    "type": "resource",
+    "url": "https://getready.govt.nz/prepared/ema",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read About Emergency Mobile Alert, How it works and Other ways to stay informed; current NZ public guidance, not a live alert feed. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-109-disabled",
+    "title": "Steps to get ready — Get Ready (NZ Civil Defence) — Emergency preparedness in New Zealand",
+    "authors": [
+      "National Emergency Management Agency"
+    ],
+    "type": "resource",
+    "url": "https://getready.govt.nz/prepared/advice-for-disabled-people/steps-to-get-ready",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read support networks, supplies and planning questions; preferences and medical arrangements need consent and qualified advice. Independent claim, subject and learner review pending."
+  },
+  {
+    "id": "pra-109-plan2",
+    "title": "Make a plan — Get Ready (NZ Civil Defence) — Emergency preparedness in New Zealand",
+    "authors": [
+      "National Emergency Management Agency"
+    ],
+    "type": "resource",
+    "url": "https://getready.govt.nz/prepared/household/make-a-plan",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant text read on 2026-12-01. Read household-plan questions and preparation information; NZ preparedness, not live incident direction. Independent claim, subject and learner review pending."
   }
 ]

@@ -1,0 +1,43 @@
+{
+  "id": "PRA-102",
+  "title": "First aid",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-102.L01",
+    "PRA-102.L02",
+    "PRA-102.L03",
+    "PRA-102.L04"
+  ],
+  "reading": [
+    "pra-ref-3",
+    "pra-102-firstscene",
+    "pra-102-firstcall",
+    "pra-102-nzqa-provider-search"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Scene safety",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Emergency escalation",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Official first-aid resources",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Accredited training",
+      "path": "L04.md"
+    }
+  ]
+}

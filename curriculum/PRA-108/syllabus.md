@@ -1,6 +1,6 @@
 # PRA-108 — Digital security
 
-Framework defined; lesson content: **planned**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 1; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 None; prior learning may be demonstrated.
@@ -56,3 +56,17 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** qualified practical safety reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+- [L01 — Authentication and threats](L01.md)
+- [L02 — Passwords and MFA](L02.md)
+- [L03 — Phishing and backups](L03.md)
+- [L04 — Recovery](L04.md)
+
+[Integrative capstone and observable rubric](assessment.md). Canonical blueprint briefs above remain unchanged. All four lessons are draft; verified reading additions are reference-located only.
+
+## Targeted source follow-up
+
+[L02 source addition: Your two-factor authentication methods – ranked
+         -  Own Your Online](https://www.ownyouronline.govt.nz/news-and-alerts/most-secure-2fa-method/). Read the ranked-method comparison published 17 December 2024, especially authenticator apps, number matching and physical security keys. Consumer comparison, not a guarantee; service support, cost, access and recovery still matter. No passkey claim is made. Source located and relevant section read on 2026-12-01; independent review remains pending.

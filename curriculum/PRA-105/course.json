@@ -1,0 +1,43 @@
+{
+  "id": "PRA-105",
+  "title": "Driving and mechanics",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-105.L01",
+    "PRA-105.L02",
+    "PRA-105.L03",
+    "PRA-105.L04"
+  ],
+  "reading": [
+    "pra-ref-5",
+    "pra-105-drivemaint",
+    "pra-105-drivespeed",
+    "pra-105-drivejourney"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Road risk",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Vehicle systems",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Inspection and warning signs",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Local rules",
+      "path": "L04.md"
+    }
+  ]
+}

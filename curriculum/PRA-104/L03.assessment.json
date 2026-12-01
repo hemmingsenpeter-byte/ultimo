@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-104.L03",
+  "status": "draft",
+  "competency": "PRA-104.L03",
+  "questions": [
+    {
+      "id": "PRA-104.L03.Q1",
+      "competency": "PRA-104.L03",
+      "prompt": "What makes supervision specific?",
+      "answer": "Named competence, tasks, presence and stop/escalation arrangements.",
+      "points": 1,
+      "feedback": "Proximity alone does not show adequate oversight."
+    },
+    {
+      "id": "PRA-104.L03.Q2",
+      "competency": "PRA-104.L03",
+      "prompt": "Is design approval machine authorisation?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Different evidence is required."
+    },
+    {
+      "id": "PRA-104.L03.Q3",
+      "competency": "PRA-104.L03",
+      "prompt": "What happens when intended use changes?",
+      "answer": "Reassess design and hazards.",
+      "points": 1,
+      "feedback": "The original scope may no longer fit."
+    },
+    {
+      "id": "PRA-104.L03.Q4",
+      "competency": "PRA-104.L03",
+      "prompt": "What if a supervisor is unavailable?",
+      "answer": "Stop practical work and use the paper alternative.",
+      "points": 1,
+      "feedback": "Schedule pressure cannot replace controls."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A staged plan with named approval roles, entry evidence, change control, stop conditions and a document alternative.",
+    "transfer": "Prepare a supervised plan for a different fictional tabletop object. Include who approves changes, how uncertainties are reported and a fully equivalent document-only demonstration.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

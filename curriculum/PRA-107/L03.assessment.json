@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-107.L03",
+  "status": "draft",
+  "competency": "PRA-107.L03",
+  "questions": [
+    {
+      "id": "PRA-107.L03.Q1",
+      "competency": "PRA-107.L03",
+      "prompt": "Why does footprint alone underestimate space?",
+      "answer": "People need circulation and maintenance access.",
+      "points": 1,
+      "feedback": "The plant is not the only user of the site."
+    },
+    {
+      "id": "PRA-107.L03.Q2",
+      "competency": "PRA-107.L03",
+      "prompt": "Can an empty pot’s weight confirm balcony suitability?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Filled loading and placement need proper review."
+    },
+    {
+      "id": "PRA-107.L03.Q3",
+      "competency": "PRA-107.L03",
+      "prompt": "Is the exercise route width a legal standard?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It is a supplied fictional constraint."
+    },
+    {
+      "id": "PRA-107.L03.Q4",
+      "competency": "PRA-107.L03",
+      "prompt": "What should a layout comparison preserve?",
+      "answer": "Required access, function and safe maintenance.",
+      "points": 1,
+      "feedback": "Sun exposure alone is insufficient."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A dimensioned layout comparison, clear route, care access and unresolved loading/safety review questions.",
+    "transfer": "Produce two layouts for a fictional shared courtyard with competing sun and access needs. Explain the chosen trade-off and how the users’ preferences are obtained.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-109.L01",
+  "status": "draft",
+  "competency": "PRA-109.L01",
+  "questions": [
+    {
+      "id": "PRA-109.L01.Q1",
+      "competency": "PRA-109.L01",
+      "prompt": "Does no alert mean no danger?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Coverage, towers or power may fail."
+    },
+    {
+      "id": "PRA-109.L01.Q2",
+      "competency": "PRA-109.L01",
+      "prompt": "What does a timestamp help establish?",
+      "answer": "The information’s temporal context.",
+      "points": 1,
+      "feedback": "A once-valid warning can be stale."
+    },
+    {
+      "id": "PRA-109.L01.Q3",
+      "competency": "PRA-109.L01",
+      "prompt": "Who issues Emergency Mobile Alerts?",
+      "answer": "Authorised emergency agencies.",
+      "points": 1,
+      "feedback": "A repost is not a new official alert."
+    },
+    {
+      "id": "PRA-109.L01.Q4",
+      "competency": "PRA-109.L01",
+      "prompt": "Should alert receipt replace an emergency plan?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "NEMA describes it as an extra channel."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A warning annotation, hazard/channel distinction, backup information routes and honest limits on stale or absent alerts.",
+    "transfer": "Create a fictional hazard/information card for a household with unreliable cellular coverage. Include two information routes and a rule against stale-warning redistribution.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

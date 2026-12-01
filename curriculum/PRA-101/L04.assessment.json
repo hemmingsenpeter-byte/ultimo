@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L04",
+  "status": "draft",
+  "competency": "PRA-101.L04",
+  "questions": [
+    {
+      "id": "PRA-101.L04.Q1",
+      "competency": "PRA-101.L04",
+      "prompt": "Where should waste prevention begin?",
+      "answer": "With stock, purchasing and portion planning.",
+      "points": 1,
+      "feedback": "Disposal is late in the process."
+    },
+    {
+      "id": "PRA-101.L04.Q2",
+      "competency": "PRA-101.L04",
+      "prompt": "Does freezing erase an unsafe history?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Storage choices cannot establish that earlier handling was safe."
+    },
+    {
+      "id": "PRA-101.L04.Q3",
+      "competency": "PRA-101.L04",
+      "prompt": "Why separate safety discards in the log?",
+      "answer": "They reveal process failures without encouraging unsafe reuse.",
+      "points": 1,
+      "feedback": "A lower waste number alone is an incomplete measure."
+    },
+    {
+      "id": "PRA-101.L04.Q4",
+      "competency": "PRA-101.L04",
+      "prompt": "What is a defensible response to unknown storage?",
+      "answer": "Do not use it on an unsupported assumption.",
+      "points": 1,
+      "feedback": "Seek reliable information where possible; otherwise choose a safe alternative/discard."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A waste log that distinguishes causes, a safe reuse decision, a justified discard and a preventive change.",
+    "transfer": "Create a fictional one-week waste log for a two-person household. Include an over-purchase, a safe leftover opportunity and an uncertain item. Compare two changes using safety, money, effort and likely waste prevented.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

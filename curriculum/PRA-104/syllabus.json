@@ -4,7 +4,7 @@
   "title": "Tools and carpentry",
   "faculty": "PRA",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -13,7 +13,9 @@
     "PRA-103"
   ],
   "reading": [
-    "pra-ref-4"
+    "pra-ref-4",
+    "pra-104-woodtrain",
+    "pra-104-wooddust"
   ],
   "competencies": [
     "PRA-104.L01",
@@ -37,14 +39,16 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "pra-ref-4"
+        "pra-ref-4",
+        "pra-104-woodtrain",
+        "pra-104-wooddust"
       ],
       "teaching_focus": "Tools and materials",
       "worked_example_brief": "Use a realistic fictional case involving tools and materials; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to low-risk project plan.",
       "knowledge_check": "Explain tools and materials from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of tools and materials; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -57,14 +61,16 @@
         "L01"
       ],
       "reading": [
-        "pra-ref-4"
+        "pra-ref-4",
+        "pra-104-woodtrain",
+        "pra-104-wooddust"
       ],
       "teaching_focus": "Measurement and joining",
       "worked_example_brief": "Use a realistic fictional case involving measurement and joining; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to low-risk project plan.",
       "knowledge_check": "Explain measurement and joining from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of measurement and joining; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -77,14 +83,15 @@
         "L02"
       ],
       "reading": [
-        "pra-ref-4"
+        "pra-ref-4",
+        "pra-104-woodtrain"
       ],
       "teaching_focus": "Supervised project planning",
       "worked_example_brief": "Use a realistic fictional case involving supervised project planning; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to low-risk project plan.",
       "knowledge_check": "Explain supervised project planning from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of supervised project planning; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -97,14 +104,16 @@
         "L03"
       ],
       "reading": [
-        "pra-ref-4"
+        "pra-ref-4",
+        "pra-104-wooddust",
+        "pra-104-woodtrain"
       ],
       "teaching_focus": "Hazards",
       "worked_example_brief": "Use a realistic fictional case involving hazards; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to low-risk project plan.",
       "knowledge_check": "Explain hazards from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of hazards; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

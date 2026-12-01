@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-108.L04",
+  "status": "draft",
+  "competency": "PRA-108.L04",
+  "questions": [
+    {
+      "id": "PRA-108.L04.Q1",
+      "competency": "PRA-108.L04",
+      "prompt": "Does phone loss prove compromise?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It establishes a loss/dependency that needs investigation."
+    },
+    {
+      "id": "PRA-108.L04.Q2",
+      "competency": "PRA-108.L04",
+      "prompt": "Who handles account lockout recovery?",
+      "answer": "The official provider through its process.",
+      "points": 1,
+      "feedback": "A bypass promise is not legitimate authority."
+    },
+    {
+      "id": "PRA-108.L04.Q3",
+      "competency": "PRA-108.L04",
+      "prompt": "Is file restoration the same as account recovery?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "They restore different things."
+    },
+    {
+      "id": "PRA-108.L04.Q4",
+      "competency": "PRA-108.L04",
+      "prompt": "What should follow recovery?",
+      "answer": "Check legitimate control and review the original weakness.",
+      "points": 1,
+      "feedback": "Restoration without prevention leaves recurrence possible."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A provider-based recovery card with incident distinctions, privacy boundaries, closure evidence and recurrence review.",
+    "transfer": "Prepare an incident/recovery note for a fictional volunteer leaving with the only recovery phone. Distinguish planned access handover, possible compromise and data restoration.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

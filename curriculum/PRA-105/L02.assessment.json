@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-105.L02",
+  "status": "draft",
+  "competency": "PRA-105.L02",
+  "questions": [
+    {
+      "id": "PRA-105.L02.Q1",
+      "competency": "PRA-105.L02",
+      "prompt": "Does starting prove roadworthiness?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Safety depends on several interacting systems."
+    },
+    {
+      "id": "PRA-105.L02.Q2",
+      "competency": "PRA-105.L02",
+      "prompt": "What does a warning lamp establish?",
+      "answer": "A reported monitored condition, interpreted through the correct manual.",
+      "points": 1,
+      "feedback": "It does not by itself identify a repair."
+    },
+    {
+      "id": "PRA-105.L02.Q3",
+      "competency": "PRA-105.L02",
+      "prompt": "What does a WoF say about a new fault?",
+      "answer": "It does not resolve it.",
+      "points": 1,
+      "feedback": "The inspection reflects the condition at its time."
+    },
+    {
+      "id": "PRA-105.L02.Q4",
+      "competency": "PRA-105.L02",
+      "prompt": "Why avoid a trial drive?",
+      "answer": "It can expose people to an unresolved fault.",
+      "points": 1,
+      "feedback": "Use competent assessment rather than a hazardous experiment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A function-based system table, manual-specific questions and a justified assessment/referral decision.",
+    "transfer": "Analyse a fictional electric vehicle warning and a separate tyre-damage report. Use system functions to route enquiries without opening or touching any components.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-106.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "DOC recommends choosing the right map for the trip.",
+      "source_ids": [
+        "pra-106-prepared"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-106-prepared",
+          "locator": "Tips to help you follow the Land Safety Code: maps",
+          "limitations": "Read preparation topics and referrals including maps, weather and visitor-centre advice; linked pages not automatically verified."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The Land Safety Code asks people to choose a trip matched to their skills.",
+      "source_ids": [
+        "pra-106-outdoor"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-106-outdoor",
+          "locator": "1. Choose the right trip for you",
+          "limitations": "Read all five Land Safety Code points; NZ public trip-planning advice, not field navigation training."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Contours join points of equal elevation; close spacing indicates steeper slopes, and contour interval is the elevation difference between adjacent contours.",
+      "source_ids": [
+        "pra-106-usgs-contours"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-106-usgs-contours",
+          "locator": "Symbols on US Topo maps: scale paragraph; contour paragraph (equal elevation, spacing and contour interval)",
+          "limitations": "US cartographic guidance used only for scale/contour concepts. US map colours, scales, feet-based intervals and route conditions are not assumed for NZ maps; desk reading is not field competence."
+        }
+      ],
+      "verification": "Author fetched and read the specified actual public page section on 2026-12-01 following peer review; independent claim and qualified subject review remain pending."
+    },
+    {
+      "claim": "A representative-fraction scale relates map distance to ground distance in the same units.",
+      "source_ids": [
+        "pra-106-usgs-contours"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-106-usgs-contours",
+          "locator": "Symbols on US Topo maps: scale paragraph; contour paragraph (equal elevation, spacing and contour interval)",
+          "limitations": "US cartographic guidance used only for scale/contour concepts. US map colours, scales, feet-based intervals and route conditions are not assumed for NZ maps; desk reading is not field competence."
+        }
+      ],
+      "verification": "Author fetched and read the specified actual public page section on 2026-12-01 following peer review; independent claim and qualified subject review remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

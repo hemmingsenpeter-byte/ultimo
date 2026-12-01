@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-104.L02",
+  "status": "draft",
+  "competency": "PRA-104.L02",
+  "questions": [
+    {
+      "id": "PRA-104.L02.Q1",
+      "competency": "PRA-104.L02",
+      "prompt": "What must accompany a measurement?",
+      "answer": "Unit and reference points.",
+      "points": 1,
+      "feedback": "A bare number is ambiguous."
+    },
+    {
+      "id": "PRA-104.L02.Q2",
+      "competency": "PRA-104.L02",
+      "prompt": "What is the external width of a 240 mm opening with two 12 mm outer sides?",
+      "answer": "264 mm.",
+      "points": 1,
+      "feedback": "Add material thickness according to the stated geometry."
+    },
+    {
+      "id": "PRA-104.L02.Q3",
+      "competency": "PRA-104.L02",
+      "prompt": "Does a fit calculation prove joint strength?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Geometry and load-bearing adequacy are separate."
+    },
+    {
+      "id": "PRA-104.L02.Q4",
+      "competency": "PRA-104.L02",
+      "prompt": "Why state nominal-thickness assumptions?",
+      "answer": "Actual material variation may affect fit.",
+      "points": 1,
+      "feedback": "A drawing is conditional on its inputs."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A labelled dimension chain with units, two geometries compared and clear limits on strength claims.",
+    "transfer": "Create two alternative paper joining arrangements for a stationery tray. Show one dimension chain for each and identify the questions a supervisor must answer about material and joint suitability.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

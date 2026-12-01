@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-103.L04",
+  "status": "draft",
+  "competency": "PRA-103.L04",
+  "questions": [
+    {
+      "id": "PRA-103.L04.Q1",
+      "competency": "PRA-103.L04",
+      "prompt": "Why check licence classes?",
+      "answer": "They specify the work the holder may undertake.",
+      "points": 1,
+      "feedback": "Registration is not unlimited authorisation."
+    },
+    {
+      "id": "PRA-103.L04.Q2",
+      "competency": "PRA-103.L04",
+      "prompt": "What should match on a licence?",
+      "answer": "The person’s identity and current status.",
+      "points": 1,
+      "feedback": "Check expiry and register information."
+    },
+    {
+      "id": "PRA-103.L04.Q3",
+      "competency": "PRA-103.L04",
+      "prompt": "Does a cheap quote resolve permission questions?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Authority, scope and legal requirements remain separate."
+    },
+    {
+      "id": "PRA-103.L04.Q4",
+      "competency": "PRA-103.L04",
+      "prompt": "Does this lesson authorise DIY electrical work?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It teaches referral and verification literacy."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A scoped engagement enquiry, correct register/identity checks and separate authority and completion evidence.",
+    "transfer": "Compare two invented maintenance proposals: a detailed scoped licensed engagement and a cheap unverified bundled offer. Explain a conditional choice and unresolved permission/consent questions.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

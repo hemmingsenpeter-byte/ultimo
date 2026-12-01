@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-108.L01",
+  "status": "draft",
+  "competency": "PRA-108.L01",
+  "questions": [
+    {
+      "id": "PRA-108.L01.Q1",
+      "competency": "PRA-108.L01",
+      "prompt": "How does authorisation differ from authentication?",
+      "answer": "It controls permitted actions after identity checks.",
+      "points": 1,
+      "feedback": "A valid login is not unlimited permission."
+    },
+    {
+      "id": "PRA-108.L01.Q2",
+      "competency": "PRA-108.L01",
+      "prompt": "Does a backup prevent stolen-password login?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "It supports recovery of information."
+    },
+    {
+      "id": "PRA-108.L01.Q3",
+      "competency": "PRA-108.L01",
+      "prompt": "Why identify the asset?",
+      "answer": "Impact depends on what could be affected.",
+      "points": 1,
+      "feedback": "Control priorities need a concrete consequence."
+    },
+    {
+      "id": "PRA-108.L01.Q4",
+      "competency": "PRA-108.L01",
+      "prompt": "What boundary applies to testing?",
+      "answer": "Only harmless owned fictional/lab material.",
+      "points": 1,
+      "feedback": "No scanning or account-compromise trials are authorised."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A threat/control map distinguishing authentication, authorisation and availability, with residual gaps.",
+    "transfer": "Produce a threat/control map for a fictional booking service with a separate billing role and a lost-device risk. Use no real accounts or credentials.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

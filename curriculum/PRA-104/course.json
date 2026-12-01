@@ -1,0 +1,44 @@
+{
+  "id": "PRA-104",
+  "title": "Tools and carpentry",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "PRA-103"
+  ],
+  "competencies": [
+    "PRA-104.L01",
+    "PRA-104.L02",
+    "PRA-104.L03",
+    "PRA-104.L04"
+  ],
+  "reading": [
+    "pra-ref-4",
+    "pra-104-woodtrain",
+    "pra-104-wooddust"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Tools and materials",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Measurement and joining",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Supervised project planning",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Hazards",
+      "path": "L04.md"
+    }
+  ]
+}

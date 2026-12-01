@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "2FA may be described by different service labels and adds an extra login check.",
+      "source_ids": [
+        "pra-108-mfa"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-108-mfa",
+          "locator": "What is 2FA?; Enable 2FA on your accounts",
+          "limitations": "Read What is 2FA, Why it matters, Enable 2FA and method choice; defensive consumer advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The guidance recommends a method other than text message where possible.",
+      "source_ids": [
+        "pra-108-mfa"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-108-mfa",
+          "locator": "Choose a method other than a text message if possible",
+          "limitations": "Read What is 2FA, Why it matters, Enable 2FA and method choice; defensive consumer advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The comparison explains that one-time authenticator codes can still be elicited through impersonation, while physical security keys provide phishing resistance.",
+      "source_ids": [
+        "pra-108-mfa-method-comparison"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-108-mfa-method-comparison",
+          "locator": "4. Authenticator apps; 2. Number matching; 1. Physical security keys (How secure is it?)",
+          "limitations": "Read the ranked-method comparison published 17 December 2024, especially authenticator apps, number matching and physical security keys. Consumer comparison, not a guarantee; service support, cost, access and recovery still matter. No passkey claim is made."
+        }
+      ],
+      "verification": "Author fetched and read the specified actual public page section on 2026-12-01 following peer review; independent claim and qualified subject review remain pending."
+    },
+    {
+      "claim": "Physical security keys have cost and service-support constraints, so a supported method and recovery/access planning remain relevant.",
+      "source_ids": [
+        "pra-108-mfa-method-comparison"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-108-mfa-method-comparison",
+          "locator": "4. Authenticator apps; 2. Number matching; 1. Physical security keys (How secure is it?)",
+          "limitations": "Read the ranked-method comparison published 17 December 2024, especially authenticator apps, number matching and physical security keys. Consumer comparison, not a guarantee; service support, cost, access and recovery still matter. No passkey claim is made."
+        }
+      ],
+      "verification": "Author fetched and read the specified actual public page section on 2026-12-01 following peer review; independent claim and qualified subject review remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

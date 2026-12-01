@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-106.L04",
+  "status": "draft",
+  "competency": "PRA-106.L04",
+  "questions": [
+    {
+      "id": "PRA-106.L04.Q1",
+      "competency": "PRA-106.L04",
+      "prompt": "What makes local advice useful?",
+      "answer": "Specific current information relevant to the place and question.",
+      "points": 1,
+      "feedback": "A familiar voice alone is insufficient."
+    },
+    {
+      "id": "PRA-106.L04.Q2",
+      "competency": "PRA-106.L04",
+      "prompt": "Can reviews cancel an official closure?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "A popularity count does not authorise access."
+    },
+    {
+      "id": "PRA-106.L04.Q3",
+      "competency": "PRA-106.L04",
+      "prompt": "How should access needs be established?",
+      "answer": "Ask the person about useful route information and preferences.",
+      "points": 1,
+      "feedback": "Avoid assumptions from disability labels."
+    },
+    {
+      "id": "PRA-106.L04.Q4",
+      "competency": "PRA-106.L04",
+      "prompt": "What remains after local advice?",
+      "answer": "The group’s judgement about fit, skills and readiness.",
+      "points": 1,
+      "feedback": "Advice has a defined scope."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A question-specific source comparison, resolved access conflict and conditional route choice reflecting group preferences.",
+    "transfer": "Prepare five precise enquiries for a fictional route whose access, surface and emergency-communication information is incomplete. Explain which answers would lead to postponement.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-106.L03",
+  "status": "draft",
+  "competency": "PRA-106.L03",
+  "questions": [
+    {
+      "id": "PRA-106.L03.Q1",
+      "competency": "PRA-106.L03",
+      "prompt": "How is turnaround different from overdue action?",
+      "answer": "One guides the group’s return; the other guides the trusted contact.",
+      "points": 1,
+      "feedback": "They serve different people and times."
+    },
+    {
+      "id": "PRA-106.L03.Q2",
+      "competency": "PRA-106.L03",
+      "prompt": "Must a group wait for the turnaround time in worsening conditions?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "New hazards can require earlier change."
+    },
+    {
+      "id": "PRA-106.L03.Q3",
+      "competency": "PRA-106.L03",
+      "prompt": "Does sending a message confirm a contact’s role?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Receipt and agreement need checking."
+    },
+    {
+      "id": "PRA-106.L03.Q4",
+      "competency": "PRA-106.L03",
+      "prompt": "Does a beacon make every route suitable?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Communication does not replace trip-fit and skills."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A fictional intentions/turnaround card with agreed roles, distinct times, alternative route and communication limits.",
+    "transfer": "Create a communication plan for a different fictional group with no phone reception and a shorter route option. Specify the questions to resolve with a qualified/local adviser.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

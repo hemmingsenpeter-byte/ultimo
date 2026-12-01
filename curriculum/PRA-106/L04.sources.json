@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-106.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "DOC recommends checking conservation-area changes and contacting visitor centres for advice.",
+      "source_ids": [
+        "pra-106-prepared"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-106-prepared",
+          "locator": "Tips to help you follow the Land Safety Code",
+          "limitations": "Read preparation topics and referrals including maps, weather and visitor-centre advice; linked pages not automatically verified."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "The Land Safety Code includes choosing the right trip and making decisions together.",
+      "source_ids": [
+        "pra-106-outdoor"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-106-outdoor",
+          "locator": "1. Choose the right trip for you; 5. Take care of yourself and each other",
+          "limitations": "Read all five Land Safety Code points; NZ public trip-planning advice, not field navigation training."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

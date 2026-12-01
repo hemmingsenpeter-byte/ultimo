@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A password alone can be stolen, and 2FA adds a further login check.",
+      "source_ids": [
+        "pra-108-mfa"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-108-mfa",
+          "locator": "What is 2FA?; Why it matters",
+          "limitations": "Read What is 2FA, Why it matters, Enable 2FA and method choice; defensive consumer advice."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Backups provide another copy when a device or its data is lost.",
+      "source_ids": [
+        "pra-108-backup"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-108-backup",
+          "locator": "Why it matters",
+          "limitations": "Read regular/different/offline/test/protected backups; defensive consumer advice, not forensic recovery assurance."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

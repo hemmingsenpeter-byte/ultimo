@@ -1,0 +1,43 @@
+{
+  "id": "PRA-109",
+  "title": "Emergency preparedness",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-109.L01",
+    "PRA-109.L02",
+    "PRA-109.L03",
+    "PRA-109.L04"
+  ],
+  "reading": [
+    "pra-ref-9",
+    "pra-109-plan2",
+    "pra-109-disabled",
+    "pra-109-alerts"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Local hazards and alerts",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Supplies and communication",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Evacuation and shelter",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Accessibility",
+      "path": "L04.md"
+    }
+  ]
+}

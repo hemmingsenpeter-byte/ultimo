@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-105.L03",
+  "status": "draft",
+  "competency": "PRA-105.L03",
+  "questions": [
+    {
+      "id": "PRA-105.L03.Q1",
+      "competency": "PRA-105.L03",
+      "prompt": "What does TWIRL organise?",
+      "answer": "Tyres, windscreen, indicators, rust and lights.",
+      "points": 1,
+      "feedback": "It is a memory aid, not a certification."
+    },
+    {
+      "id": "PRA-105.L03.Q2",
+      "competency": "PRA-105.L03",
+      "prompt": "Is an unseen defect absent?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Missing evidence should remain a gap."
+    },
+    {
+      "id": "PRA-105.L03.Q3",
+      "competency": "PRA-105.L03",
+      "prompt": "Can working lights offset an unresolved tyre concern?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Independent safety requirements cannot be averaged."
+    },
+    {
+      "id": "PRA-105.L03.Q4",
+      "competency": "PRA-105.L03",
+      "prompt": "What makes a warning record useful?",
+      "answer": "Specific symptom, timing, source guidance and follow-up.",
+      "points": 1,
+      "feedback": "A vague reassurance prevents proper assessment."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "An evidence-based fictional inspection record with unknowns, dispositions, qualified follow-up and no invented pass.",
+    "transfer": "Review a fictional borrowed-car handover with incomplete light information and a new vibration report. Produce a go/no-go information decision and safe alternative while unresolved.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

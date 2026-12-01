@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-101.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Baking, poaching, steaming and stir-frying use different heating arrangements.",
+      "source_ids": [
+        "pra-101-cook"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-101-cook",
+          "locator": "Baking; Poaching; Stir-frying or sautéing; Steaming",
+          "limitations": "Public cooking-method descriptions; Canadian context; NZ food-safety rules use the HealthEd source."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Safe preparation and handling remain necessary alongside cooking.",
+      "source_ids": [
+        "pra-101-food"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-101-food",
+          "locator": "Clean; Cook; Chill",
+          "limitations": "Official NZ public food-safety leaflet, reviewed May 2024; specific guidance, not an individual allergy plan."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

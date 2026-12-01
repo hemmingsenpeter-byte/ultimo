@@ -1,0 +1,44 @@
+{
+  "id": "PRA-108",
+  "title": "Digital security",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-108.L01",
+    "PRA-108.L02",
+    "PRA-108.L03",
+    "PRA-108.L04"
+  ],
+  "reading": [
+    "pra-ref-8",
+    "pra-108-mfa",
+    "pra-108-backup",
+    "pra-108-cyberhelp",
+    "pra-108-mfa-method-comparison"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Authentication and threats",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Passwords and MFA",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Phishing and backups",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Recovery",
+      "path": "L04.md"
+    }
+  ]
+}

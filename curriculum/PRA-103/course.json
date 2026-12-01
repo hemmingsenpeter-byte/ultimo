@@ -1,0 +1,42 @@
+{
+  "id": "PRA-103",
+  "title": "Household maintenance",
+  "faculty": "PRA",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "PRA-103.L01",
+    "PRA-103.L02",
+    "PRA-103.L03",
+    "PRA-103.L04"
+  ],
+  "reading": [
+    "pra-ref-4",
+    "pra-103-licensed",
+    "pra-103-ewrb"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Building systems",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Observation versus diagnosis",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Maintenance priorities",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Licensed trades",
+      "path": "L04.md"
+    }
+  ]
+}

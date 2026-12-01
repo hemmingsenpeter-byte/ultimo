@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-102.L04",
+  "status": "draft",
+  "competency": "PRA-102.L04",
+  "questions": [
+    {
+      "id": "PRA-102.L04.Q1",
+      "competency": "PRA-102.L04",
+      "prompt": "Is attendance the same as assessed competence?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "They are different evidence claims."
+    },
+    {
+      "id": "PRA-102.L04.Q2",
+      "competency": "PRA-102.L04",
+      "prompt": "Where should recognition be checked?",
+      "answer": "With the provider and relevant responsible body or organisation.",
+      "points": 1,
+      "feedback": "A familiar name alone cannot establish role fit."
+    },
+    {
+      "id": "PRA-102.L04.Q3",
+      "competency": "PRA-102.L04",
+      "prompt": "Why ask about access before enrolling?",
+      "answer": "The provider can plan suitable participation and assessment.",
+      "points": 1,
+      "feedback": "No public medical disclosure is needed."
+    },
+    {
+      "id": "PRA-102.L04.Q4",
+      "competency": "PRA-102.L04",
+      "prompt": "What can this course award?",
+      "answer": "No first-aid credential or verified practical competence.",
+      "points": 1,
+      "feedback": "It teaches resource and decision literacy."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A conditional provider comparison distinguishing attendance, assessment and recognition, plus access and currency enquiries.",
+    "transfer": "Compare two invented course descriptions for a remote-work team. Produce a conditional recommendation and a list of requirements to verify with the employer and qualified provider.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

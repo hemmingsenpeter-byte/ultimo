@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-103.L02",
+  "status": "draft",
+  "competency": "PRA-103.L02",
+  "questions": [
+    {
+      "id": "PRA-103.L02.Q1",
+      "competency": "PRA-103.L02",
+      "prompt": "Is “loose wiring” an observation?",
+      "answer": "Usually a diagnosis or hypothesis in this context.",
+      "points": 1,
+      "feedback": "A learner has not inspected it competently."
+    },
+    {
+      "id": "PRA-103.L02.Q2",
+      "competency": "PRA-103.L02",
+      "prompt": "Can neutral language convey urgency?",
+      "answer": "Yes.",
+      "points": 1,
+      "feedback": "Describe the concerning observation and prompt escalation without inventing a cause."
+    },
+    {
+      "id": "PRA-103.L02.Q3",
+      "competency": "PRA-103.L02",
+      "prompt": "Why identify a reported observation’s source?",
+      "answer": "Its reliability and access differ from direct observation.",
+      "points": 1,
+      "feedback": "The receiver can decide what needs checking."
+    },
+    {
+      "id": "PRA-103.L02.Q4",
+      "competency": "PRA-103.L02",
+      "prompt": "Should a hazardous test resolve an unknown?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Refer the investigation to an appropriately qualified person."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A precise handover distinguishing fact, report and hypothesis, with urgency and a safe investigation route.",
+    "transfer": "Convert a fictional maintenance complaint containing three causal guesses into a fact/hypothesis/referral table. Add a revised handover in under 120 words.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}

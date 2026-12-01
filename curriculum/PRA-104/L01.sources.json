@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Training should cover general skills, machine-specific skills and supervised familiarisation.",
+      "source_ids": [
+        "pra-104-woodtrain"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-104-woodtrain",
+          "locator": "Training schemes; Familiarisation",
+          "limitations": "Read Training schemes, Familiarisation and Demonstrating competence; UK context, not a NZ qualification."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    },
+    {
+      "claim": "Wood dust can harm respiratory health and needs effective control.",
+      "source_ids": [
+        "pra-104-wooddust"
+      ],
+      "locators": [
+        {
+          "source_id": "pra-104-wooddust",
+          "locator": "What you need to know; Extraction",
+          "limitations": "Read wood-dust health risks and extraction; UK workplace context, no NZ legal thresholds adopted."
+        }
+      ],
+      "verification": "Author fetched and read the named relevant section on 2026-12-01. This is preliminary claim mapping; independent verification and full-context appraisal remain pending."
+    }
+  ],
+  "original_material": "All fictional cases, numerical assumptions, reasoning aids, exercises, questions and worked benchmarks are original educational material, not validated instruments or certified procedures.",
+  "review_required": true
+}

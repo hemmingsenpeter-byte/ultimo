@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "PRA-109.L03",
+  "status": "draft",
+  "competency": "PRA-109.L03",
+  "questions": [
+    {
+      "id": "PRA-109.L03.Q1",
+      "competency": "PRA-109.L03",
+      "prompt": "Does a location outside a hazard area guarantee suitability?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Access, support and permission still matter."
+    },
+    {
+      "id": "PRA-109.L03.Q2",
+      "competency": "PRA-109.L03",
+      "prompt": "Can this evacuation example govern every hazard?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Protective actions depend on current hazard-specific guidance."
+    },
+    {
+      "id": "PRA-109.L03.Q3",
+      "competency": "PRA-109.L03",
+      "prompt": "Why confirm pet arrangements?",
+      "answer": "An unplanned restriction can make the destination unusable.",
+      "points": 1,
+      "feedback": "Household needs include animals."
+    },
+    {
+      "id": "PRA-109.L03.Q4",
+      "competency": "PRA-109.L03",
+      "prompt": "Should coursework test a hazardous route?",
+      "answer": "No.",
+      "points": 1,
+      "feedback": "Use supplied information and official/local advice."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; formative self-check only. Use explained feedback and delayed reassessment.",
+    "practice": "A current-instruction-based destination/support comparison, route information gaps and a revised fallback plan.",
+    "transfer": "Create a tabletop response to a changed fictional instruction affecting a workday household. Explain the revised destination/contact plan and why the old plan no longer suffices.",
+    "pass": "All four mapped criteria require Level 2 evidence without averaging away missing or safety-critical evidence. A human reviewer determines evidence sufficiency; no automatic competency awards."
+  }
+}
