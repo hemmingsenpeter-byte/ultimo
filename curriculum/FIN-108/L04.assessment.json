@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L04",
+  "status": "draft",
+  "competency": "FIN-108.L04",
+  "questions": [
+    {
+      "id": "FIN-108.L04.Q1",
+      "competency": "FIN-108.L04",
+      "prompt": "Why apply gates before scores?",
+      "answer": "Some conditions are necessary for feasibility or legitimacy and should not be averaged away.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Some conditions are necessary for feasibility or legitimacy and should not be averaged away. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L04.Q2",
+      "competency": "FIN-108.L04",
+      "prompt": "Does passing a cash gate establish value?",
+      "answer": "No. It establishes one constraint; benefits, alternatives and uncertainty still matter.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It establishes one constraint; benefits, alternatives and uncertainty still matter. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L04.Q3",
+      "competency": "FIN-108.L04",
+      "prompt": "Why include a trial option?",
+      "answer": "A reversible small commitment may obtain useful information before a larger irreversible one.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A reversible small commitment may obtain useful information before a larger irreversible one. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L04.Q4",
+      "competency": "FIN-108.L04",
+      "prompt": "What makes a principle reviewable?",
+      "answer": "Its decision criteria, authority, assumptions and change triggers are explicit.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Its decision criteria, authority, assumptions and change triggers are explicit. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Allocate a fictional $6,000 where $2,500 is committed soon. Options require $4,000, $2,000 or $500 now. Identify which can pass the stated cash gate individually. Observable feedback: Available uncommitted cash is $3,500. The $4,000 option does not fit without a supported change; the $2,000 and $500 options do. Further mission, risk and combined-commitment analysis is still needed.",
+    "transfer": "Write an allocation memo for a fictional community body with three competing projects. Show hard gates, a comparison table, opportunity cost, one conflict-of-interest safeguard and a dated review condition.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

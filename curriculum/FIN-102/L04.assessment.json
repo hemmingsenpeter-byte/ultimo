@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L04",
+  "status": "draft",
+  "competency": "FIN-102.L04",
+  "questions": [
+    {
+      "id": "FIN-102.L04.Q1",
+      "competency": "FIN-102.L04",
+      "prompt": "Does a payment holiday necessarily stop interest?",
+      "answer": "No. The contract and revised agreement determine interest and fees; postponement alone is not cancellation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. The contract and revised agreement determine interest and fees; postponement alone is not cancellation. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L04.Q2",
+      "competency": "FIN-102.L04",
+      "prompt": "What distinguishes a hardship application from any repayment discussion?",
+      "answer": "It is a formal route with eligibility and timing conditions; ordinary negotiation may involve other circumstances.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It is a formal route with eligibility and timing conditions; ordinary negotiation may involve other circumstances. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L04.Q3",
+      "competency": "FIN-102.L04",
+      "prompt": "Why contact a mentor early?",
+      "answer": "They can help organise affordable options and lender discussions while applicable deadlines and alternatives are checked.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They can help organise affordable options and lender discussions while applicable deadlines and alternatives are checked. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L04.Q4",
+      "competency": "FIN-102.L04",
+      "prompt": "Can this lesson establish eligibility?",
+      "answer": "No. It teaches questions and document literacy; facts, current law and individual circumstances need qualified checking.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It teaches questions and document literacy; facts, current law and individual circumstances need qualified checking. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional holiday suspends two $300 payments but interest of $25 a month continues. State the immediate cash released, balance effect before later payments and two questions to ask. Observable feedback: The holiday releases $600 of near-term payments. With no other changes, $50 interest is added over the two months; the unpaid principal also remains. Ask about the revised end date and later instalments, plus any fees. Do not describe $600 as a gift or debt cancellation.",
+    "transfer": "Write a fictional one-page mentor/lender question brief after a household income interruption. Include a dated gap calculation, two possible schedule changes and their unknown consequences, a verified official information route and a review point. Do not submit or send an actual application.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

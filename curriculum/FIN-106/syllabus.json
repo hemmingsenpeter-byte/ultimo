@@ -4,7 +4,7 @@
   "title": "Property",
   "faculty": "FIN",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "fin-ref-7",
-    "fin-ref-8"
+    "fin-ref-8",
+    "fin106-rent",
+    "fin106-costs",
+    "fin106-finance",
+    "fin106-diligence"
   ],
   "competencies": [
     "FIN-106.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "fin-ref-7",
-        "fin-ref-8"
+        "fin-ref-8",
+        "fin106-rent",
+        "fin106-costs"
       ],
       "teaching_focus": "Property cash flow",
       "worked_example_brief": "Use a realistic fictional case involving property cash flow; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to property sensitivity model.",
       "knowledge_check": "Explain property cash flow from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of property cash flow; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "fin-ref-7",
-        "fin-ref-8"
+        "fin-ref-8",
+        "fin106-rent",
+        "fin106-costs"
       ],
       "teaching_focus": "Leverage",
       "worked_example_brief": "Use a realistic fictional case involving leverage; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to property sensitivity model.",
       "knowledge_check": "Explain leverage from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of leverage; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "fin-ref-7",
-        "fin-ref-8"
+        "fin-ref-8",
+        "fin106-rent",
+        "fin106-finance"
       ],
       "teaching_focus": "Vacancy and rate shocks",
       "worked_example_brief": "Use a realistic fictional case involving vacancy and rate shocks; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to property sensitivity model.",
       "knowledge_check": "Explain vacancy and rate shocks from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of vacancy and rate shocks; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "fin-ref-7",
-        "fin-ref-8"
+        "fin-ref-8",
+        "fin106-diligence",
+        "fin106-costs"
       ],
       "teaching_focus": "Due diligence",
       "worked_example_brief": "Use a realistic fictional case involving due diligence; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to property sensitivity model.",
       "knowledge_check": "Explain due diligence from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of due diligence; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

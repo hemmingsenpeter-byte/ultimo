@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-103.L03",
+  "status": "draft",
+  "competency": "FIN-103.L03",
+  "questions": [
+    {
+      "id": "FIN-103.L03.Q1",
+      "competency": "FIN-103.L03",
+      "prompt": "How does an exclusion differ from an excess?",
+      "answer": "An exclusion removes a type of cover; an excess leaves an agreed portion of an otherwise covered loss with the policyholder.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: An exclusion removes a type of cover; an excess leaves an agreed portion of an otherwise covered loss with the policyholder. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L03.Q2",
+      "competency": "FIN-103.L03",
+      "prompt": "Why read positive cover before calculating payment?",
+      "answer": "A payout formula is irrelevant unless the event falls within the contract after conditions and exclusions are considered.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A payout formula is irrelevant unless the event falls within the contract after conditions and exclusions are considered. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L03.Q3",
+      "competency": "FIN-103.L03",
+      "prompt": "What should unknown cause produce?",
+      "answer": "An evidence request and an explicitly uncertain conclusion, rather than an invented covered event.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: An evidence request and an explicitly uncertain conclusion, rather than an invented covered event. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L03.Q4",
+      "competency": "FIN-103.L03",
+      "prompt": "Does a policy summary settle every claim?",
+      "answer": "No. Full wording, schedule, evidence and applicable current law need checking.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Full wording, schedule, evidence and applicable current law need checking. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional policy covers theft, excludes unattended unlocked storage, limits a covered claim to $900 and then subtracts $100 excess. A $1,200 item is stolen from locked storage. Calculate the stipulated payout; identify what changes if the lock status is unknown. Observable feedback: On the stated facts, min(1,200, 900) − 100 = $800. With lock status unknown, the exclusion cannot be resolved; ask for relevant evidence. The clause's stated order matters, and other real-policy terms have intentionally been omitted.",
+    "transfer": "Write two short fictional losses under a policy you invent: one clearly covered and one genuinely uncertain. Supply a coverage ladder, necessary evidence and a neutral question to the insurer. Include definitions, an exclusion, a limit and an excess without presenting them as real policy terms.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

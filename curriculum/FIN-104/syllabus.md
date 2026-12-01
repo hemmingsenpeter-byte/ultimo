@@ -1,13 +1,13 @@
 # FIN-104 — Financial psychology
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [FIN-101 — Budget and balance sheet](../FIN-101/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Present bias
+### L01 — [Present bias](L01.md)
 
 - **Outcome:** Explain present bias in the context of financial psychology.
 - **Example brief:** Use a realistic fictional case involving present bias; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice,
 - **Evidence:** Accurate explanation of present bias; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-104.L01`
 
-### L02 — Social pressure
+### L02 — [Social pressure](L02.md)
 
 - **Outcome:** Compare and distinguish social pressure in the context of financial psychology.
 - **Example brief:** Use a realistic fictional case involving social pressure; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice,
 - **Evidence:** Accurate explanation of social pressure; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-104.L02`
 
-### L03 — Decision checklist
+### L03 — [Decision checklist](L03.md)
 
 - **Outcome:** Apply decision checklist in the context of financial psychology.
 - **Example brief:** Use a realistic fictional case involving decision checklist; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice,
 - **Evidence:** Accurate explanation of decision checklist; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-104.L03`
 
-### L04 — Trade-offs
+### L04 — [Trade-offs](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about trade-offs in the context of financial psychology.
 - **Example brief:** Use a realistic fictional case involving trade-offs; show reasoning, a contrasting case and limitations.
@@ -56,3 +56,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** financial/legal reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [fin104-behaviour — 6.3 Behavioral Economics: An Alternative Framework for Consumer Choice - Principles of Microeconomics 3e | OpenStax](https://openstax.org/books/principles-microeconomics-3e/pages/6-3-behavioral-economics-an-alternative-framework-for-consumer-choice)
+- [fin104-econ — 2.1 How Individuals Make Choices Based on Their Budget Constraint - Principles of Economics 3e | OpenStax](https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint)
+
+Independent source, subject, safety/cultural and learner review remain pending.

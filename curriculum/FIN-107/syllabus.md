@@ -1,6 +1,6 @@
 # FIN-107 — Business valuation
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [FIN-105 — Investing](../FIN-105/syllabus.md)
@@ -8,7 +8,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 
 ## Lesson blueprints
 
-### L01 — Financial statements
+### L01 — [Financial statements](L01.md)
 
 - **Outcome:** Explain financial statements in the context of business valuation.
 - **Example brief:** Use a realistic fictional case involving financial statements; show reasoning, a contrasting case and limitations.
@@ -17,7 +17,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of financial statements; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-107.L01`
 
-### L02 — Profit cash and value
+### L02 — [Profit cash and value](L02.md)
 
 - **Outcome:** Compare and distinguish profit cash and value in the context of business valuation.
 - **Example brief:** Use a realistic fictional case involving profit cash and value; show reasoning, a contrasting case and limitations.
@@ -26,7 +26,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of profit cash and value; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-107.L02`
 
-### L03 — Valuation methods
+### L03 — [Valuation methods](L03.md)
 
 - **Outcome:** Apply valuation methods in the context of business valuation.
 - **Example brief:** Use a realistic fictional case involving valuation methods; show reasoning, a contrasting case and limitations.
@@ -35,7 +35,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of valuation methods; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-107.L03`
 
-### L04 — Sensitivity
+### L04 — [Sensitivity](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about sensitivity in the context of business valuation.
 - **Example brief:** Use a realistic fictional case involving sensitivity; show reasoning, a contrasting case and limitations.
@@ -58,3 +58,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** financial/legal reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [fin107-statements — 5.1 The Income Statement - Principles of Finance 2e | OpenStax](https://openstax.org/books/principles-finance-2e/pages/5-1-the-income-statement)
+- [fin107-balance — 5.2 The Balance Sheet - Principles of Finance 2e | OpenStax](https://openstax.org/books/principles-finance-2e/pages/5-2-the-balance-sheet)
+- [fin107-cash — 5.5 The Statement of Cash Flows - Principles of Finance 2e | OpenStax](https://openstax.org/books/principles-finance-2e/pages/5-5-the-statement-of-cash-flows)
+- [fin107-valuation — 16.2 Net Present Value (NPV) Method - Principles of Finance 2e | OpenStax](https://openstax.org/books/principles-finance-2e/pages/16-2-net-present-value-npv-method)
+
+Independent source, subject, safety/cultural and learner review remain pending.

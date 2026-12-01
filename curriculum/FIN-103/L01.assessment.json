@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-103.L01",
+  "status": "draft",
+  "competency": "FIN-103.L01",
+  "questions": [
+    {
+      "id": "FIN-103.L01.Q1",
+      "competency": "FIN-103.L01",
+      "prompt": "How do marginal and average tax rates differ?",
+      "answer": "Marginal rate applies to an additional dollar in its band; average rate is total tax divided by the specified income.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Marginal rate applies to an additional dollar in its band; average rate is total tax divided by the specified income. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L01.Q2",
+      "competency": "FIN-103.L01",
+      "prompt": "Does withholding necessarily settle final tax?",
+      "answer": "No. The final result can differ because total income, codes and other relevant facts affect assessment.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. The final result can differ because total income, codes and other relevant facts affect assessment. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L01.Q3",
+      "competency": "FIN-103.L01",
+      "prompt": "Why state the tax year?",
+      "answer": "Schedules and rules can change; a rate from another period may not apply.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Schedules and rules can change; a rate from another period may not apply. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L01.Q4",
+      "competency": "FIN-103.L01",
+      "prompt": "Is a $100 deduction necessarily a $100 tax saving?",
+      "answer": "No. It changes the base if eligible; the resulting tax effect depends on the applicable rules and rate.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It changes the base if eligible; the resulting tax effect depends on the applicable rules and rate. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Under an invented schedule, the first $10,000 is taxed at 5% and the next $10,000 at 15%. Calculate tax and average rate on $16,000. Compare with $1,200 withheld. Observable feedback: The bands give $500 + $900 = $1,400. The average is 1,400 ÷ 16,000 = 8.75%. Withholding is $200 below this model's liability. This is a model gap, not a real tax bill; no levies, credits or other income were included.",
+    "transfer": "Build a question brief for fictional employment plus a small side activity. Distinguish income type, gross receipts, possible expenses and withholding; identify which facts a tax adviser or IRD would need. Include one invented marginal-rate calculation clearly separated from NZ rules.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

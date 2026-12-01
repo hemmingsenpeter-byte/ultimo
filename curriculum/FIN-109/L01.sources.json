@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-109.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The Ministry of Justice distinguishes estates, wills, executors and probate, and states that probate requirements depend on circumstances.",
+      "source_ids": [
+        "fin109-will"
+      ],
+      "locators": [
+        {
+          "source_id": "fin109-will",
+          "locator": "Probate Information and Guidance: What is an estate?; What is a Will?; What is probate?",
+          "limitations": "General NZ estate/probate information; exceptions, ownership and disputes require legal advice."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "An EPA sets out who can manage specified personal or financial matters if the person cannot, and legal setup/review processes apply.",
+      "source_ids": [
+        "fin109-epa"
+      ],
+      "locators": [
+        {
+          "source_id": "fin109-epa",
+          "locator": "The court & enduring power of attorney (EPA): Setting up an EPA; Involving the Family Court; Types of EPA application",
+          "limitations": "NZ public information; no legal forms completed or capacity determination taught."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

@@ -588,7 +588,7 @@
     "id": "FIN-102",
     "faculty": "FIN",
     "title": "Debt and credit",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-102/syllabus.json",
     "year": 1
@@ -597,7 +597,7 @@
     "id": "FIN-103",
     "faculty": "FIN",
     "title": "Tax and insurance",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-103/syllabus.json",
     "year": 2
@@ -606,7 +606,7 @@
     "id": "FIN-104",
     "faculty": "FIN",
     "title": "Financial psychology",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-104/syllabus.json",
     "year": 2
@@ -615,7 +615,7 @@
     "id": "FIN-105",
     "faculty": "FIN",
     "title": "Investing",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-105/syllabus.json",
     "year": 3
@@ -624,7 +624,7 @@
     "id": "FIN-106",
     "faculty": "FIN",
     "title": "Property",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-106/syllabus.json",
     "year": 3
@@ -633,7 +633,7 @@
     "id": "FIN-107",
     "faculty": "FIN",
     "title": "Business valuation",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-107/syllabus.json",
     "year": 3
@@ -642,7 +642,7 @@
     "id": "FIN-108",
     "faculty": "FIN",
     "title": "Capital allocation",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-108/syllabus.json",
     "year": 4
@@ -651,7 +651,7 @@
     "id": "FIN-109",
     "faculty": "FIN",
     "title": "Succession",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/FIN-109/syllabus.json",
     "year": 5

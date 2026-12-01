@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L02",
+  "status": "draft",
+  "competency": "FIN-102.L02",
+  "questions": [
+    {
+      "id": "FIN-102.L02.Q1",
+      "competency": "FIN-102.L02",
+      "prompt": "How does a fee differ from principal repayment?",
+      "answer": "A fee is a contractual charge; principal repayment returns borrowed capital and reduces what remains borrowed.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A fee is a contractual charge; principal repayment returns borrowed capital and reduces what remains borrowed. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L02.Q2",
+      "competency": "FIN-102.L02",
+      "prompt": "Can equal monthly payments imply different total costs?",
+      "answer": "Yes. Term, upfront charges, recurring fees and balloon balances can differ.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. Term, upfront charges, recurring fees and balloon balances can differ. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L02.Q3",
+      "competency": "FIN-102.L02",
+      "prompt": "What is missing if a comparison stops at the last regular instalment?",
+      "answer": "Any remaining balance, balloon, exit charge or other contractual outflow; an unpaid liability has not disappeared.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Any remaining balance, balloon, exit charge or other contractual outflow; an unpaid liability has not disappeared. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L02.Q4",
+      "competency": "FIN-102.L02",
+      "prompt": "Why show cash timing alongside totals?",
+      "answer": "Equal totals can have different affordability because money may not be available on each due date.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Equal totals can have different affordability because money may not be available on each due date. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Offer C advances $1,000 with a separate $40 fee and ten $110 payments. D advances $1,000 with ten $112 payments and no other charges. Compare total outflows and first-day needs. Observable feedback: C costs $1,140 outflow, or $140 above the advance; D costs $1,120, or $120 above it. D is $20 lower in this simplified case. C also requires the fee immediately. Neither comparison establishes affordability or the real legal fee position.",
+    "transfer": "Create a two-offer comparison in which one option has a balloon and the other has a higher monthly payment. Include a missed-payment scenario using explicitly invented charges. Explain why the preferred option depends on cash timing and contract conditions.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

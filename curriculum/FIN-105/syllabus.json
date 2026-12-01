@@ -4,7 +4,7 @@
   "title": "Investing",
   "faculty": "FIN",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,10 @@
   ],
   "reading": [
     "fin-ref-2",
-    "fin-ref-3"
+    "fin-ref-3",
+    "fin105-flatrisk",
+    "fin105-funds",
+    "fin105-finance"
   ],
   "competencies": [
     "FIN-105.L01",
@@ -40,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "fin-ref-2",
-        "fin-ref-3"
+        "fin-ref-3",
+        "fin105-flatrisk",
+        "fin105-funds"
       ],
       "teaching_focus": "Asset classes",
       "worked_example_brief": "Use a realistic fictional case involving asset classes; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to fictional investment policy.",
       "knowledge_check": "Explain asset classes from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of asset classes; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +66,16 @@
       ],
       "reading": [
         "fin-ref-2",
-        "fin-ref-3"
+        "fin-ref-3",
+        "fin105-funds",
+        "fin105-flatrisk"
       ],
       "teaching_focus": "Diversification and fees",
       "worked_example_brief": "Use a realistic fictional case involving diversification and fees; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to fictional investment policy.",
       "knowledge_check": "Explain diversification and fees from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of diversification and fees; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +89,16 @@
       ],
       "reading": [
         "fin-ref-2",
-        "fin-ref-3"
+        "fin-ref-3",
+        "fin105-finance",
+        "fin105-flatrisk"
       ],
       "teaching_focus": "Compounding",
       "worked_example_brief": "Use a realistic fictional case involving compounding; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to fictional investment policy.",
       "knowledge_check": "Explain compounding from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of compounding; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +112,16 @@
       ],
       "reading": [
         "fin-ref-2",
-        "fin-ref-3"
+        "fin-ref-3",
+        "fin105-flatrisk",
+        "fin105-funds"
       ],
       "teaching_focus": "Investment policy",
       "worked_example_brief": "Use a realistic fictional case involving investment policy; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to fictional investment policy.",
       "knowledge_check": "Explain investment policy from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of investment policy; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

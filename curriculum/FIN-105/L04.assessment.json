@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-105.L04",
+  "status": "draft",
+  "competency": "FIN-105.L04",
+  "questions": [
+    {
+      "id": "FIN-105.L04.Q1",
+      "competency": "FIN-105.L04",
+      "prompt": "Why write policy before a market shock?",
+      "answer": "It records goals and decision conditions when there is more time to inspect them, supporting a reviewable response.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It records goals and decision conditions when there is more time to inspect them, supporting a reviewable response. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L04.Q2",
+      "competency": "FIN-105.L04",
+      "prompt": "How do willingness and capacity for loss differ?",
+      "answer": "Someone may accept risk emotionally while lacking resources to absorb its consequences.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Someone may accept risk emotionally while lacking resources to absorb its consequences. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L04.Q3",
+      "competency": "FIN-105.L04",
+      "prompt": "Does licensing guarantee returns?",
+      "answer": "No. It concerns regulatory authorisation and standards, not investment success.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It concerns regulatory authorisation and standards, not investment success. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L04.Q4",
+      "competency": "FIN-105.L04",
+      "prompt": "What makes a review trigger useful?",
+      "answer": "It identifies a material change in goals, constraints, terms or evidence rather than reacting automatically to headlines.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It identifies a material change in goals, constraints, terms or evidence rather than reacting automatically to headlines. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Draft a policy clause for an invented fund with a $2,000 payment due in four months. A product requires six months' notice to withdraw. Explain the conflict. Observable feedback: The notice period exceeds the obligation horizon. The clause must require access by the payment date and reject assumptions of instant withdrawal. Whether other accessible money exists must be stated before considering that product.",
+    "transfer": "Write a one-page fictional policy for a small community fund with short- and long-term goals. Test two shocks, document advice questions and define a review trigger without presenting a personalised asset allocation.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-106.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "REA explains title interests, date checks, legal interpretation and the distinction between LIM and other council property information.",
+      "source_ids": [
+        "fin106-diligence"
+      ],
+      "locators": [
+        {
+          "source_id": "fin106-diligence",
+          "locator": "Doing your homework: Title search; Local council files; Valuation",
+          "limitations": "NZ property information; documents require professional interpretation and do not guarantee absence of defects."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "REA’s buyer journey recommends professional support, finance checks and property research before offers.",
+      "source_ids": [
+        "fin106-costs"
+      ],
+      "locators": [
+        {
+          "source_id": "fin106-costs",
+          "locator": "Understanding the home buying journey: Summary of important things to know; Researching the property; Making an offer",
+          "limitations": "Overview, not personalised conveyancing or finance advice."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

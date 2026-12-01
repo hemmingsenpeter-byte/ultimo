@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Simple interest applies a rate to principal; compound growth includes returns on prior interest under fixed-rate assumptions.",
+      "source_ids": [
+        "fin102-finance"
+      ],
+      "locators": [
+        {
+          "source_id": "fin102-finance",
+          "locator": "7.2 Time Value of Money (TVM) Basics: Single-Period Scenario; The Impact of Compounding",
+          "limitations": "Textbook mathematical model; fixed rates and reinvestment assumptions do not forecast returns."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "A consumer credit disclosure statement includes the interest rate, its calculation basis, fees and total repayment information.",
+      "source_ids": [
+        "fin102-credit"
+      ],
+      "locators": [
+        {
+          "source_id": "fin102-credit",
+          "locator": "What is a credit contract?; Check if your contract has all required information; Definitions",
+          "limitations": "NZ consumer credit guidance, not a legal determination for a specific contract."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

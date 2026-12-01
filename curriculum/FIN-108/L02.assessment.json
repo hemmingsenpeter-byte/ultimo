@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L02",
+  "status": "draft",
+  "competency": "FIN-108.L02",
+  "questions": [
+    {
+      "id": "FIN-108.L02.Q1",
+      "competency": "FIN-108.L02",
+      "prompt": "Is expected value a promised outcome?",
+      "answer": "No. It is a weighted model average across specified possibilities.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It is a weighted model average across specified possibilities. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L02.Q2",
+      "competency": "FIN-108.L02",
+      "prompt": "Can a higher expected value be less feasible?",
+      "answer": "Yes. A downside may breach essential obligations or loss capacity.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. A downside may breach essential obligations or loss capacity. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L02.Q3",
+      "competency": "FIN-108.L02",
+      "prompt": "What must probability inputs satisfy?",
+      "answer": "They must cover the modelled alternatives consistently and sum to one, with their evidence or stipulated status stated.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They must cover the modelled alternatives consistently and sum to one, with their evidence or stipulated status stated. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L02.Q4",
+      "competency": "FIN-108.L02",
+      "prompt": "Why show scenarios beside a discount rate?",
+      "answer": "They expose concrete assumptions and losses that one adjustment percentage may hide.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They expose concrete assumptions and losses that one adjustment percentage may hide. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "An invented $2,000 outlay returns $3,000 with probability .4 and $1,500 with .6. Calculate expected receipt/net and worst specified loss. Observable feedback: Expected receipt is .4 × 3,000 + .6 × 1,500 = $2,100; expected net is $100. The downside case loses $500. This is before discounting, tax and omitted outcomes; the expected $100 is not guaranteed.",
+    "transfer": "Compare two fictional projects using stipulated probabilities, expected net, downside and essential-cash constraints. Then remove the probability information and explain how the recommendation should become more conditional.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

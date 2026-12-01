@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-103.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "IRD describes progressive rates and distinguishes income taxed before receipt from income not taxed before receipt.",
+      "source_ids": [
+        "fin103-irdrates"
+      ],
+      "locators": [
+        {
+          "source_id": "fin103-irdrates",
+          "locator": "Tax rates for individuals: introductory income/withholding explanation; Income tax rates",
+          "limitations": "Official NZ page read on authoring date; no current rates reproduced. Illustrative course brackets are explicitly invented; individual obligations require qualified checking."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "IRD distinguishes tax codes, which inform payer deductions, from tax rates, which specify percentages.",
+      "source_ids": [
+        "fin103-irdcodes"
+      ],
+      "locators": [
+        {
+          "source_id": "fin103-irdcodes",
+          "locator": "Tax codes and tax rates for individuals, introductory overview",
+          "limitations": "Overview and topic links only; no rates or eligibility inferred from this page."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

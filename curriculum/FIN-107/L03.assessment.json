@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-107.L03",
+  "status": "draft",
+  "competency": "FIN-107.L03",
+  "questions": [
+    {
+      "id": "FIN-107.L03.Q1",
+      "competency": "FIN-107.L03",
+      "prompt": "What does discounting do?",
+      "answer": "It translates future cash flows to a common present-value date at an assumed rate.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It translates future cash flows to a common present-value date at an assumed rate. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L03.Q2",
+      "competency": "FIN-107.L03",
+      "prompt": "Why is a multiple conditional?",
+      "answer": "Its relevance depends on comparable risk, growth, accounting and transaction definitions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Its relevance depends on comparable risk, growth, accounting and transaction definitions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L03.Q3",
+      "competency": "FIN-107.L03",
+      "prompt": "Is enterprise value automatically the owners’ equity value?",
+      "answer": "No. Debt, excess cash and other claims must be reconciled consistently.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Debt, excess cash and other claims must be reconciled consistently. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L03.Q4",
+      "competency": "FIN-107.L03",
+      "prompt": "Why avoid averaging incompatible estimates?",
+      "answer": "The methods may value different targets or rest on inconsistent assumptions; a mean can hide those errors.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The methods may value different targets or rest on inconsistent assumptions; a mean can hide those errors. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "An invented enterprise multiple is three on $50,000 earnings; debt is $20,000 and excess cash $5,000. Calculate simplified enterprise and equity values. Observable feedback: Enterprise value is $150,000; equity is 150,000 − 20,000 + 5,000 = $135,000. The answer is conditional on sustainable earnings, multiple relevance and the definitions of debt/cash.",
+    "transfer": "Value a fictional small enterprise using an asset approach and an invented earnings multiple. Reconcile debt/cash, explain the range and identify three pieces of evidence needed before a real valuation could be defensible.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

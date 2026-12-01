@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NPV can compare dated flows and its discount rate can be changed for different risk assumptions; inputs remain uncertain.",
+      "source_ids": [
+        "fin108-valuation"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-valuation",
+          "locator": "16.2 Net Present Value (NPV) Method: Net Present Value (NPV) Calculation; Advantages; Disadvantages; NPV Profile",
+          "limitations": "Model-based valuation; cash-flow and discount-rate estimates remain uncertain."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "FMA advises considering how much loss can be afforded, researching risks and avoiding unsupported high-return claims.",
+      "source_ids": [
+        "fin108-flatrisk"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-flatrisk",
+          "locator": "Investing basics: Do your research; Plan ahead; Use a licensed provider",
+          "limitations": "General NZ investor education; licensing does not guarantee returns or suitability."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

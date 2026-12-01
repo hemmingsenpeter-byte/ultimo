@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-103.L04",
+  "status": "draft",
+  "competency": "FIN-103.L04",
+  "questions": [
+    {
+      "id": "FIN-103.L04.Q1",
+      "competency": "FIN-103.L04",
+      "prompt": "What makes a local rule applicable?",
+      "answer": "Its jurisdiction, effective date, scope and the relevant facts must match the question.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Its jurisdiction, effective date, scope and the relevant facts must match the question. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L04.Q2",
+      "competency": "FIN-103.L04",
+      "prompt": "Does an official page eliminate factual uncertainty?",
+      "answer": "No. It can explain rules but cannot supply missing facts or decide every exception.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It can explain rules but cannot supply missing facts or decide every exception. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L04.Q3",
+      "competency": "FIN-103.L04",
+      "prompt": "Why retain the access date?",
+      "answer": "It makes the information trail reviewable and alerts a later reader that guidance may have changed.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It makes the information trail reviewable and alerts a later reader that guidance may have changed. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L04.Q4",
+      "competency": "FIN-103.L04",
+      "prompt": "When is a question brief successful?",
+      "answer": "When a qualified person can see the facts, sources and unresolved decision without having to reconstruct them from unsupported conclusions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: When a qualified person can see the facts, sources and unresolved decision without having to reconstruct them from unsupported conclusions. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify three statements: “IRD explains progressive income-tax rates”; “this overseas blog says all casual sales are exempt”; “our policy excludes specified business use”. State the next check for each. Observable feedback: The first is official general guidance whose date and section should be recorded. The second is an unverified, jurisdiction-dependent claim needing local checking. The third is a contractual assertion needing actual wording, schedule and facts. None alone determines this household's liability or claim.",
+    "transfer": "Prepare a two-column tax-and-insurance question brief for a fictional person with two income sources and equipment used at home. Include at least four precise questions, two dated official sources and an explicit boundary between education and the professional decisions still needed.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

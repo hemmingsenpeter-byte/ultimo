@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Disclosure information includes fees, total repayments and security, rather than the headline interest rate alone.",
+      "source_ids": [
+        "fin102-credit"
+      ],
+      "locators": [
+        {
+          "source_id": "fin102-credit",
+          "locator": "What is a credit contract?; Check if your contract has all required information; Definitions",
+          "limitations": "NZ consumer credit guidance, not a legal determination for a specific contract."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Repayment extensions or holidays can increase total interest and administration costs even when near-term payments fall.",
+      "source_ids": [
+        "fin102-hardship"
+      ],
+      "locators": [
+        {
+          "source_id": "fin102-hardship",
+          "locator": "Agree to change repayments; Apply for hardship",
+          "limitations": "NZ public guidance; eligibility, deadlines and remedies need qualified review; no hardship approval is promised."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

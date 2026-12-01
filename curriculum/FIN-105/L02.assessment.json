@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-105.L02",
+  "status": "draft",
+  "competency": "FIN-105.L02",
+  "questions": [
+    {
+      "id": "FIN-105.L02.Q1",
+      "competency": "FIN-105.L02",
+      "prompt": "Why is product count a weak diversification measure?",
+      "answer": "Different wrappers may hold the same assets or share concentrated economic exposure.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Different wrappers may hold the same assets or share concentrated economic exposure. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L02.Q2",
+      "competency": "FIN-105.L02",
+      "prompt": "Can diversification prevent every loss?",
+      "answer": "No. Shared market risks and other hazards remain.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Shared market risks and other hazards remain. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L02.Q3",
+      "competency": "FIN-105.L02",
+      "prompt": "What is 0.8% of $15,000?",
+      "answer": "$120 for the stated period and balance, before any additional charges.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: $120 for the stated period and balance, before any additional charges. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L02.Q4",
+      "competency": "FIN-105.L02",
+      "prompt": "Why do recurring fees matter over time?",
+      "answer": "They reduce retained wealth and the amount available to earn subsequent returns.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They reduce retained wealth and the amount available to earn subsequent returns. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Two $4,000 funds each hold 25% in the same company. Calculate the combined company exposure. Compare 0.5% and 1% annual fees on $8,000. Observable feedback: Overlap is $1,000 + $1,000 = $2,000, or 25%. Fees are $40 and $80 before other charges. Do not double the investment balance or infer future outperformance from the $40 cost gap.",
+    "transfer": "Compare two invented portfolios with at least one hidden overlap and two fee types. Provide an exposure table, same-balance fee calculation and a statement of risks that remain after diversification.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

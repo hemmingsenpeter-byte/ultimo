@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "FMA warns that property borrowing, price falls and negative equity can create significant risks.",
+      "source_ids": [
+        "fin106-rent"
+      ],
+      "locators": [
+        {
+          "source_id": "fin106-rent",
+          "locator": "Property investment: Understanding returns; Understanding the risks; Understanding costs",
+          "limitations": "Educational guidance; no current mortgage rates, tax advice or property recommendation."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "REA advises confirming finances and using professional support before committing to a property.",
+      "source_ids": [
+        "fin106-costs"
+      ],
+      "locators": [
+        {
+          "source_id": "fin106-costs",
+          "locator": "Understanding the home buying journey: Summary of important things to know; Researching the property; Making an offer",
+          "limitations": "Overview, not personalised conveyancing or finance advice."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

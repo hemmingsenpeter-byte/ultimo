@@ -1,13 +1,13 @@
 # FIN-106 — Property
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [FIN-102 — Debt and credit](../FIN-102/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Property cash flow
+### L01 — [Property cash flow](L01.md)
 
 - **Outcome:** Explain property cash flow in the context of property.
 - **Example brief:** Use a realistic fictional case involving property cash flow; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of property cash flow; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-106.L01`
 
-### L02 — Leverage
+### L02 — [Leverage](L02.md)
 
 - **Outcome:** Compare and distinguish leverage in the context of property.
 - **Example brief:** Use a realistic fictional case involving leverage; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of leverage; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-106.L02`
 
-### L03 — Vacancy and rate shocks
+### L03 — [Vacancy and rate shocks](L03.md)
 
 - **Outcome:** Apply vacancy and rate shocks in the context of property.
 - **Example brief:** Use a realistic fictional case involving vacancy and rate shocks; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of vacancy and rate shocks; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-106.L03`
 
-### L04 — Due diligence
+### L04 — [Due diligence](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about due diligence in the context of property.
 - **Example brief:** Use a realistic fictional case involving due diligence; show reasoning, a contrasting case and limitations.
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** financial/legal reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [fin106-rent — Property investment | Financial Markets Authority](https://www.fma.govt.nz/consumer/investing/types-of-investments/property-investment/)
+- [fin106-costs — Understanding the home buying journey  | Settled.govt.nz](https://www.settled.govt.nz/buying-a-home/thinking-of-buying/understanding-the-home-buying-journey/)
+- [fin106-finance — 7.2 Time Value of Money (TVM) Basics - Principles of Finance 2e | OpenStax](https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics)
+- [fin106-diligence — Doing your homework | Settled.govt.nz](https://www.settled.govt.nz/buying-a-home/researching-the-property/doing-your-homework/)
+
+Independent source, subject, safety/cultural and learner review remain pending.

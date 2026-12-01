@@ -1,0 +1,47 @@
+{
+  "id": "FIN-103",
+  "title": "Tax and insurance",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-101"
+  ],
+  "competencies": [
+    "FIN-103.L01",
+    "FIN-103.L02",
+    "FIN-103.L03",
+    "FIN-103.L04"
+  ],
+  "reading": [
+    "fin-ref-8",
+    "fin-ref-7",
+    "fin103-irdrates",
+    "fin103-irdcodes",
+    "fin103-pool",
+    "fin103-insurance"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Tax concepts",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Insurance pooling",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Exclusions",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Local rules",
+      "path": "L04.md"
+    }
+  ]
+}

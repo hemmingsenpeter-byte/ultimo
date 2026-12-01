@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L03",
+  "status": "draft",
+  "competency": "FIN-102.L03",
+  "questions": [
+    {
+      "id": "FIN-102.L03.Q1",
+      "competency": "FIN-102.L03",
+      "prompt": "What is the opportunity cost of a repayment?",
+      "answer": "The value of the next best feasible use of that money, such as another need or a cash buffer.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The value of the next best feasible use of that money, such as another need or a cash buffer. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L03.Q2",
+      "competency": "FIN-102.L03",
+      "prompt": "Why separate the need from the proposed purchase?",
+      "answer": "Several alternatives may meet the same need with different costs, risks and accessibility.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Several alternatives may meet the same need with different costs, risks and accessibility. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L03.Q3",
+      "competency": "FIN-102.L03",
+      "prompt": "Should hoped-for extra earnings be treated as certain?",
+      "answer": "No. Put them in a separate scenario and test whether repayment is possible without them.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Put them in a separate scenario and test whether repayment is possible without them. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L03.Q4",
+      "competency": "FIN-102.L03",
+      "prompt": "Why does security matter beyond the rate?",
+      "answer": "Failure to meet obligations may put a named asset at risk; consequences are part of the comparison.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Failure to meet obligations may put a named asset at risk; consequences are part of the comparison. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A repair costs $180 plus $15 a month for four months. A replacement loan costs $40 now plus four $75 payments. The fictional budget has $50 monthly headroom. Compare cost and feasibility without inventing extra income. Observable feedback: Repair totals $240; replacement totals $340. Replacement payments exceed the $50 headroom by $25 each month. Repair's initial affordability still needs checking. A recommendation should explain the shortfall and seek other feasible options, not merely choose the lower monthly advertised price.",
+    "transfer": "For a fictional laptop needed for training, compare repair, refurbished purchase, delay and borrowing. Make your own small dataset, include one accessibility constraint and one uncertain benefit, and explain which information you would verify before any real commitment.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

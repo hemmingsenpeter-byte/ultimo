@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-109.L01",
+  "status": "draft",
+  "competency": "FIN-109.L01",
+  "questions": [
+    {
+      "id": "FIN-109.L01.Q1",
+      "competency": "FIN-109.L01",
+      "prompt": "Is a beneficiary automatically an executor?",
+      "answer": "No. Receiving an entitlement and administering an estate are distinct roles.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Receiving an entitlement and administering an estate are distinct roles. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L01.Q2",
+      "competency": "FIN-109.L01",
+      "prompt": "What is probate in general terms?",
+      "answer": "A High Court order confirming a will and an executor’s authority where required; circumstances and exceptions need checking.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A High Court order confirming a will and an executor’s authority where required; circumstances and exceptions need checking. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L01.Q3",
+      "competency": "FIN-109.L01",
+      "prompt": "Does a family expectation prove ownership?",
+      "answer": "No. Ownership needs appropriate evidence and legal interpretation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Ownership needs appropriate evidence and legal interpretation. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L01.Q4",
+      "competency": "FIN-109.L01",
+      "prompt": "Why distinguish an EPA from an executor?",
+      "answer": "They concern different authority contexts; one label cannot be assumed to confer the other’s powers.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They concern different authority contexts; one label cannot be assumed to confer the other’s powers. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify “owns the shares”, “named executor” and “expects a gift” as ownership, administration role or unverified future expectation. Identify one document question each. Observable feedback: Share ownership needs the relevant ownership record; executor status needs the will and any required court authority; an expected gift needs legal/document checking and is not present ownership. Do not infer entitlement from family seniority.",
+    "transfer": "Create a fictional six-row ownership/authority/beneficiary map with at least two overlapping roles and two uncertainties. Write neutral questions for a lawyer without drafting legal clauses or naming actual beneficiaries.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

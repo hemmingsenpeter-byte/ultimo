@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-106.L04",
+  "status": "draft",
+  "competency": "FIN-106.L04",
+  "questions": [
+    {
+      "id": "FIN-106.L04.Q1",
+      "competency": "FIN-106.L04",
+      "prompt": "What does a title principally establish?",
+      "answer": "Recorded ownership and registered interests at its date; it is not a structural report.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Recorded ownership and registered interests at its date; it is not a structural report. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L04.Q2",
+      "competency": "FIN-106.L04",
+      "prompt": "Why check document dates?",
+      "answer": "Changes after the document may be absent, so a genuine document can still be stale.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Changes after the document may be absent, so a genuine document can still be stale. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L04.Q3",
+      "competency": "FIN-106.L04",
+      "prompt": "Does a LIM replace every council file or inspection?",
+      "answer": "No. Its content and scope differ; REA recommends complementary research.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Its content and scope differ; REA recommends complementary research. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L04.Q4",
+      "competency": "FIN-106.L04",
+      "prompt": "What should unresolved material uncertainty produce?",
+      "answer": "A specific evidence request and qualified review, rather than invented certainty or legal wording.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A specific evidence request and qualified review, rather than invented certainty or legal wording. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Match an easement question, a roof-condition question and a council-record question to suitable evidence and a reviewer. State one limitation each. Observable feedback: Use current title plus lawyer for easements; scoped inspection by an appropriate qualified inspector for roof condition; LIM/property files and relevant council/professional clarification for council matters. Each has scope/date limits and cannot replace the other two.",
+    "transfer": "Prepare a fictional six-row property due-diligence register with a conflicting marketing claim and report. Prioritise two unresolved issues and explain what evidence would change your confidence without making an offer or legal determination.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Profit and cash flow can diverge, and cash-flow information helps understand operating, investing and financing movements.",
+      "source_ids": [
+        "fin108-cash"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-cash",
+          "locator": "5.5 The Statement of Cash Flows: Importance of the Statement of Cash Flows; Operating Activities; Investing Activities; Financing Activities",
+          "limitations": "General accrual/cash distinction; no audit of an actual entity."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "FMA explains that withdrawal access and notice requirements differ across managed funds.",
+      "source_ids": [
+        "fin108-funds"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-funds",
+          "locator": "Managed funds: Understanding returns; Understanding the risks; Understanding costs; What to do before you invest",
+          "limitations": "Product features differ; historical or illustrative return ranges on the page are not reproduced as forecasts."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

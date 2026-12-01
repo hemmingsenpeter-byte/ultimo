@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L04",
+  "status": "draft",
+  "competency": "FIN-104.L04",
+  "questions": [
+    {
+      "id": "FIN-104.L04.Q1",
+      "competency": "FIN-104.L04",
+      "prompt": "Is opportunity cost the sum of all rejected options?",
+      "answer": "No. It is the value of the next best feasible alternative.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It is the value of the next best feasible alternative. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L04.Q2",
+      "competency": "FIN-104.L04",
+      "prompt": "Can a score override a hard constraint?",
+      "answer": "No. A funding, consent or access condition must be addressed before ranking.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. A funding, consent or access condition must be addressed before ranking. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L04.Q3",
+      "competency": "FIN-104.L04",
+      "prompt": "Why might a more expensive choice be reasonable?",
+      "answer": "It may provide valued time, reliability or access that outweighs the extra cost for that person.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It may provide valued time, reliability or access that outweighs the extra cost for that person. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L04.Q4",
+      "competency": "FIN-104.L04",
+      "prompt": "What does sensitivity reveal?",
+      "answer": "Which uncertain assumptions materially affect the recommendation and make it conditional.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Which uncertain assumptions materially affect the recommendation and make it conditional. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional budget is $160. Option A costs $120 and four hours; B costs $150 and one hour; C costs $170 and two hours. Identify feasibility and the time-money trade-off. Observable feedback: C is infeasible under the stated budget. B costs $30 more than A and saves three hours: an implicit $10 per hour saved. Whether that is worthwhile depends on priorities and constraints, not the arithmetic alone.",
+    "transfer": "Write a fictional decision journal comparing three feasible uses of $200 and one infeasible use. Explain the next best alternative, one non-financial value and the assumption that would reverse your recommendation.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

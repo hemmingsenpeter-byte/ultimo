@@ -1,0 +1,48 @@
+{
+  "id": "FIN-108",
+  "title": "Capital allocation",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-105"
+  ],
+  "competencies": [
+    "FIN-108.L01",
+    "FIN-108.L02",
+    "FIN-108.L03",
+    "FIN-108.L04"
+  ],
+  "reading": [
+    "fin-ref-4",
+    "fin-ref-6",
+    "fin108-econ",
+    "fin108-valuation",
+    "fin108-flatrisk",
+    "fin108-cash",
+    "fin108-funds"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Opportunity cost",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Risk-adjusted options",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Liquidity",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Allocation principles",
+      "path": "L04.md"
+    }
+  ]
+}

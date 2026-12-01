@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L01",
+  "status": "draft",
+  "competency": "FIN-102.L01",
+  "questions": [
+    {
+      "id": "FIN-102.L01.Q1",
+      "competency": "FIN-102.L01",
+      "prompt": "Why must an interest rate include a period?",
+      "answer": "A rate is a proportion per interval; 1% per month and 1% per year imply different charges.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A rate is a proportion per interval; 1% per month and 1% per year imply different charges. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L01.Q2",
+      "competency": "FIN-102.L01",
+      "prompt": "Does a $100 payment always reduce principal by $100?",
+      "answer": "No. Interest and fees may consume part of the payment; the ledger must show the split.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Interest and fees may consume part of the payment; the ledger must show the split. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L01.Q3",
+      "competency": "FIN-102.L01",
+      "prompt": "What is compound interest?",
+      "answer": "Interest calculated on a balance that includes earlier interest, under the specified reinvestment or capitalisation rules.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Interest calculated on a balance that includes earlier interest, under the specified reinvestment or capitalisation rules. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-102.L01.Q4",
+      "competency": "FIN-102.L01",
+      "prompt": "Why is this ledger not a real loan quote?",
+      "answer": "The rate, fees, payment timing and calculation basis are invented; contractual disclosure must be checked.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The rate, fees, payment timing and calculation basis are invented; contractual disclosure must be checked. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Build two rows for an $800 opening balance at 2% per month with $100 paid at each month end and no fees. Identify total interest and principal reduction. Observable feedback: Month one interest $16 gives closing $716. Month two interest $14.32 gives closing $630.32. Total interest is $30.32 and principal falls $169.68. A $600 answer has omitted interest; $632 uses the original balance twice.",
+    "transfer": "Model three months for a different fictional $900 loan at 1% per month, comparing $90 month-end payments with no payments. Show six ledger rows, reconcile the balances and state two features of a real contract you would need before applying the model.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

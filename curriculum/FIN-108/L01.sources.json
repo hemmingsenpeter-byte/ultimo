@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Opportunity cost includes forgone alternatives, and sunk costs differ from costs affected by a current choice.",
+      "source_ids": [
+        "fin108-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Cash flows at different dates need a common present-value basis for an NPV comparison.",
+      "source_ids": [
+        "fin108-valuation"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-valuation",
+          "locator": "16.2 Net Present Value (NPV) Method: Net Present Value (NPV) Calculation; Advantages; Disadvantages; NPV Profile",
+          "limitations": "Model-based valuation; cash-flow and discount-rate estimates remain uncertain."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

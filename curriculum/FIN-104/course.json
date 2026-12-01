@@ -1,0 +1,44 @@
+{
+  "id": "FIN-104",
+  "title": "Financial psychology",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-101"
+  ],
+  "competencies": [
+    "FIN-104.L01",
+    "FIN-104.L02",
+    "FIN-104.L03",
+    "FIN-104.L04"
+  ],
+  "reading": [
+    "fin-ref-1",
+    "fin104-behaviour",
+    "fin104-econ"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Present bias",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Social pressure",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Decision checklist",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Trade-offs",
+      "path": "L04.md"
+    }
+  ]
+}

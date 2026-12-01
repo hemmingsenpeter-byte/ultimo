@@ -4,7 +4,7 @@
   "title": "Tax and insurance",
   "faculty": "FIN",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "fin-ref-8",
-    "fin-ref-7"
+    "fin-ref-7",
+    "fin103-irdrates",
+    "fin103-irdcodes",
+    "fin103-pool",
+    "fin103-insurance"
   ],
   "competencies": [
     "FIN-103.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "fin-ref-8",
-        "fin-ref-7"
+        "fin-ref-7",
+        "fin103-irdrates",
+        "fin103-irdcodes"
       ],
       "teaching_focus": "Tax concepts",
       "worked_example_brief": "Use a realistic fictional case involving tax concepts; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to tax and insurance question brief.",
       "knowledge_check": "Explain tax concepts from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of tax concepts; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "fin-ref-8",
-        "fin-ref-7"
+        "fin-ref-7",
+        "fin103-pool",
+        "fin103-insurance"
       ],
       "teaching_focus": "Insurance pooling",
       "worked_example_brief": "Use a realistic fictional case involving insurance pooling; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to tax and insurance question brief.",
       "knowledge_check": "Explain insurance pooling from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of insurance pooling; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "fin-ref-8",
-        "fin-ref-7"
+        "fin-ref-7",
+        "fin103-insurance",
+        "fin103-pool"
       ],
       "teaching_focus": "Exclusions",
       "worked_example_brief": "Use a realistic fictional case involving exclusions; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to tax and insurance question brief.",
       "knowledge_check": "Explain exclusions from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of exclusions; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "fin-ref-8",
-        "fin-ref-7"
+        "fin-ref-7",
+        "fin103-irdrates",
+        "fin103-insurance"
       ],
       "teaching_focus": "Local rules",
       "worked_example_brief": "Use a realistic fictional case involving local rules; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to tax and insurance question brief.",
       "knowledge_check": "Explain local rules from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of local rules; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

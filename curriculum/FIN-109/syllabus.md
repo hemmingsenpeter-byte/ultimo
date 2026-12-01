@@ -1,13 +1,13 @@
 # FIN-109 — Succession
 
-Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [FIN-103 — Tax and insurance](../FIN-103/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Ownership and beneficiaries
+### L01 — [Ownership and beneficiaries](L01.md)
 
 - **Outcome:** Explain ownership and beneficiaries in the context of succession.
 - **Example brief:** Use a realistic fictional case involving ownership and beneficiaries; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 - **Evidence:** Accurate explanation of ownership and beneficiaries; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-109.L01`
 
-### L02 — Continuity risks
+### L02 — [Continuity risks](L02.md)
 
 - **Outcome:** Compare and distinguish continuity risks in the context of succession.
 - **Example brief:** Use a realistic fictional case involving continuity risks; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 - **Evidence:** Accurate explanation of continuity risks; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-109.L02`
 
-### L03 — Governance
+### L03 — [Governance](L03.md)
 
 - **Outcome:** Apply governance in the context of succession.
 - **Example brief:** Use a realistic fictional case involving governance; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 - **Evidence:** Accurate explanation of governance; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-109.L03`
 
-### L04 — Professional advice
+### L04 — [Professional advice](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about professional advice in the context of succession.
 - **Example brief:** Use a realistic fictional case involving professional advice; show reasoning, a contrasting case and limitations.
@@ -57,3 +57,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** financial/legal reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [fin109-will — Probate Information and Guidance | New Zealand Ministry of Justice](https://www.justice.govt.nz/courts/high-court/probate-information-and-guidance/)
+- [fin109-epa — The court & enduring power of attorney (EPA) | New Zealand Ministry of Justice](https://www.justice.govt.nz/family/powers-to-make-decisions/the-court-and-enduring-power-of-attorney-epa/)
+
+Independent source, subject, safety/cultural and learner review remain pending.

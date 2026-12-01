@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-103.L02",
+  "status": "draft",
+  "competency": "FIN-103.L02",
+  "questions": [
+    {
+      "id": "FIN-103.L02.Q1",
+      "competency": "FIN-103.L02",
+      "prompt": "What does pooling change?",
+      "answer": "It shares specified financial risks across participants; it does not remove underlying events or guarantee every loss is covered.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It shares specified financial risks across participants; it does not remove underlying events or guarantee every loss is covered. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L02.Q2",
+      "competency": "FIN-103.L02",
+      "prompt": "Is expected loss the most that can occur?",
+      "answer": "No. It is a probability-weighted mean; actual losses can be much larger or smaller.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It is a probability-weighted mean; actual losses can be much larger or smaller. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L02.Q3",
+      "competency": "FIN-103.L02",
+      "prompt": "Why do correlated losses matter?",
+      "answer": "Many claims may arise together, limiting the protection obtained from averaging separate risks.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Many claims may arise together, limiting the protection obtained from averaging separate risks. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-103.L02.Q4",
+      "competency": "FIN-103.L02",
+      "prompt": "Why is a premium not simply expected claims?",
+      "answer": "The insurer also faces expenses, capital needs and uncertainty, while contractual terms determine which claims it owes.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The insurer also faces expenses, capital needs and uncertainty, while contractual terms determine which claims it owes. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "For 200 fictional bikes with an assumed 2% theft probability and $800 loss each, calculate expected claims. Then introduce a $100 excess per covered theft and explain the difference. Observable feedback: Before excesses, expected claims are 200 × .02 × 800 = $3,200. If every otherwise covered claim pays $700, expected insurer claims become $2,800. Policyholders retain $400 of expected losses. These averages omit expenses, correlated theft and coverage conditions.",
+    "transfer": "Design a fictional three-event risk table for a community equipment library. Compare keeping all losses with a specified insurance contract. Include one correlated event, calculate an expected value and explain why that value cannot settle the premium or the decision alone.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

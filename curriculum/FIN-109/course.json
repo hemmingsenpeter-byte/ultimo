@@ -1,0 +1,45 @@
+{
+  "id": "FIN-109",
+  "title": "Succession",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-103"
+  ],
+  "competencies": [
+    "FIN-109.L01",
+    "FIN-109.L02",
+    "FIN-109.L03",
+    "FIN-109.L04"
+  ],
+  "reading": [
+    "fin-ref-7",
+    "fin-ref-8",
+    "fin109-will",
+    "fin109-epa"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Ownership and beneficiaries",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Continuity risks",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Governance",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Professional advice",
+      "path": "L04.md"
+    }
+  ]
+}

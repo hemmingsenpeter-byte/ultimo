@@ -3538,5 +3538,285 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "fin102-credit",
+    "title": "Credit contracts: Plain English definitions | Consumer Protection",
+    "authors": "Consumer Protection",
+    "type": "resource",
+    "url": "https://www.consumerprotection.govt.nz/help-product-service/borrowing-money/credit-contracts-plain-english",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at What is a credit contract?; Check if your contract has all required information; Definitions. NZ consumer credit guidance, not a legal determination for a specific contract. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin102-econ",
+    "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs. Introductory model; values and constraints differ across people and institutions. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin102-finance",
+    "title": "7.2 Time Value of Money (TVM) Basics - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 7.2 Time Value of Money (TVM) Basics: Single-Period Scenario; The Impact of Compounding. Textbook mathematical model; fixed rates and reinvestment assumptions do not forecast returns. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin102-hardship",
+    "title": "Payment problems | Consumer Protection",
+    "authors": "Consumer Protection",
+    "type": "resource",
+    "url": "https://www.consumerprotection.govt.nz/help-product-service/borrowing-money/payment-problems",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Agree to change repayments; Apply for hardship. NZ public guidance; eligibility, deadlines and remedies need qualified review; no hardship approval is promised. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin103-insurance",
+    "title": "Insurance | Consumer Protection",
+    "authors": "Consumer Protection",
+    "type": "resource",
+    "url": "https://www.consumerprotection.govt.nz/help-product-service/managing-money/insurance",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at What is insurance; What you need to tell insurers — disclosure; Common problems. General NZ guidance; actual policy wording, cover type and current law control; not all insurance is indemnity cover. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin103-irdcodes",
+    "title": "Tax codes and tax rates for individuals",
+    "authors": "Inland Revenue",
+    "type": "resource",
+    "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Tax codes and tax rates for individuals, introductory overview. Overview and topic links only; no rates or eligibility inferred from this page. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin103-irdrates",
+    "title": "Tax rates for individuals",
+    "authors": "Inland Revenue",
+    "type": "resource",
+    "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Tax rates for individuals: introductory income/withholding explanation; Income tax rates. Official NZ page read on authoring date; no current rates reproduced. Illustrative course brackets are explicitly invented; individual obligations require qualified checking. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin103-pool",
+    "title": "16.2 Insurance and Imperfect Information - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/16-2-insurance-and-imperfect-information",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 16.2 Insurance and Imperfect Information: introductory pooling explanation; How Insurance Works. Stylised US-oriented economic model; actual correlated losses, capital, administration and contract limits differ; not a premium quotation. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin104-behaviour",
+    "title": "6.3 Behavioral Economics: An Alternative Framework for Consumer Choice - Principles of Microeconomics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 6.3 Behavioral Economics: An Alternative Framework for Consumer Choice, discussion of context, self-control and mental accounting. Introductory secondary synthesis; no universal effect sizes, diagnoses or validated checklist claimed. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin104-econ",
+    "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs. Introductory model; values and constraints differ across people and institutions. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin105-finance",
+    "title": "7.2 Time Value of Money (TVM) Basics - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 7.2 Time Value of Money (TVM) Basics: Single-Period Scenario; The Impact of Compounding. Textbook mathematical model; fixed rates and reinvestment assumptions do not forecast returns. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin105-flatrisk",
+    "title": "Investing basics | Financial Markets Authority",
+    "authors": "Financial Markets Authority",
+    "type": "resource",
+    "url": "https://www.fma.govt.nz/consumer/investing/investing-basics/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Investing basics: Do your research; Plan ahead; Use a licensed provider. General NZ investor education; licensing does not guarantee returns or suitability. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin105-funds",
+    "title": "Managed funds | Financial Markets Authority",
+    "authors": "Financial Markets Authority",
+    "type": "resource",
+    "url": "https://www.fma.govt.nz/consumer/investing/types-of-investments/managed-funds/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Managed funds: Understanding returns; Understanding the risks; Understanding costs; What to do before you invest. Product features differ; historical or illustrative return ranges on the page are not reproduced as forecasts. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin106-costs",
+    "title": "Understanding the home buying journey  | Settled.govt.nz",
+    "authors": "Real Estate Authority — Settled.govt.nz",
+    "type": "resource",
+    "url": "https://www.settled.govt.nz/buying-a-home/thinking-of-buying/understanding-the-home-buying-journey/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Understanding the home buying journey: Summary of important things to know; Researching the property; Making an offer. Overview, not personalised conveyancing or finance advice. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin106-diligence",
+    "title": "Doing your homework | Settled.govt.nz",
+    "authors": "Real Estate Authority — Settled.govt.nz",
+    "type": "resource",
+    "url": "https://www.settled.govt.nz/buying-a-home/researching-the-property/doing-your-homework/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Doing your homework: Title search; Local council files; Valuation. NZ property information; documents require professional interpretation and do not guarantee absence of defects. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin106-finance",
+    "title": "7.2 Time Value of Money (TVM) Basics - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/7-2-time-value-of-money-tvm-basics",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 7.2 Time Value of Money (TVM) Basics: Single-Period Scenario; The Impact of Compounding. Textbook mathematical model; fixed rates and reinvestment assumptions do not forecast returns. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin106-rent",
+    "title": "Property investment | Financial Markets Authority",
+    "authors": "Financial Markets Authority",
+    "type": "resource",
+    "url": "https://www.fma.govt.nz/consumer/investing/types-of-investments/property-investment/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Property investment: Understanding returns; Understanding the risks; Understanding costs. Educational guidance; no current mortgage rates, tax advice or property recommendation. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin107-balance",
+    "title": "5.2 The Balance Sheet - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/5-2-the-balance-sheet",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 5.2 The Balance Sheet: The Accounting Equation and the Classified Balance Sheet; Limitations of the Balance Sheet. Textbook accounting concepts; book values may differ from market values. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin107-cash",
+    "title": "5.5 The Statement of Cash Flows - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/5-5-the-statement-of-cash-flows",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 5.5 The Statement of Cash Flows: Importance of the Statement of Cash Flows; Operating Activities; Investing Activities; Financing Activities. General accrual/cash distinction; no audit of an actual entity. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin107-statements",
+    "title": "5.1 The Income Statement - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/5-1-the-income-statement",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 5.1 The Income Statement: Functionality of the Income Statement; Sales and Gross Profit. US-oriented finance education; not NZ accounting or tax compliance guidance. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin107-valuation",
+    "title": "16.2 Net Present Value (NPV) Method - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/16-2-net-present-value-npv-method",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 16.2 Net Present Value (NPV) Method: Net Present Value (NPV) Calculation; Advantages; Disadvantages; NPV Profile. Model-based valuation; cash-flow and discount-rate estimates remain uncertain. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin108-cash",
+    "title": "5.5 The Statement of Cash Flows - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/5-5-the-statement-of-cash-flows",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 5.5 The Statement of Cash Flows: Importance of the Statement of Cash Flows; Operating Activities; Investing Activities; Financing Activities. General accrual/cash distinction; no audit of an actual entity. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin108-econ",
+    "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint - Principles of Economics 3e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs. Introductory model; values and constraints differ across people and institutions. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin108-flatrisk",
+    "title": "Investing basics | Financial Markets Authority",
+    "authors": "Financial Markets Authority",
+    "type": "resource",
+    "url": "https://www.fma.govt.nz/consumer/investing/investing-basics/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Investing basics: Do your research; Plan ahead; Use a licensed provider. General NZ investor education; licensing does not guarantee returns or suitability. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin108-funds",
+    "title": "Managed funds | Financial Markets Authority",
+    "authors": "Financial Markets Authority",
+    "type": "resource",
+    "url": "https://www.fma.govt.nz/consumer/investing/types-of-investments/managed-funds/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Managed funds: Understanding returns; Understanding the risks; Understanding costs; What to do before you invest. Product features differ; historical or illustrative return ranges on the page are not reproduced as forecasts. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin108-valuation",
+    "title": "16.2 Net Present Value (NPV) Method - Principles of Finance 2e | OpenStax",
+    "authors": "OpenStax",
+    "type": "resource",
+    "url": "https://openstax.org/books/principles-finance-2e/pages/16-2-net-present-value-npv-method",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at 16.2 Net Present Value (NPV) Method: Net Present Value (NPV) Calculation; Advantages; Disadvantages; NPV Profile. Model-based valuation; cash-flow and discount-rate estimates remain uncertain. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin109-epa",
+    "title": "The court & enduring power of attorney (EPA) | New Zealand Ministry of Justice",
+    "authors": "Ministry of Justice New Zealand",
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/family/powers-to-make-decisions/the-court-and-enduring-power-of-attorney-epa/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at The court & enduring power of attorney (EPA): Setting up an EPA; Involving the Family Court; Types of EPA application. NZ public information; no legal forms completed or capacity determination taught. Independent claim-level, subject and learner review pending."
+  },
+  {
+    "id": "fin109-will",
+    "title": "Probate Information and Guidance | New Zealand Ministry of Justice",
+    "authors": "Ministry of Justice New Zealand",
+    "type": "resource",
+    "url": "https://www.justice.govt.nz/courts/high-court/probate-information-and-guidance/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Relevant HTML read at Probate Information and Guidance: What is an estate?; What is a Will?; What is probate?. General NZ estate/probate information; exceptions, ownership and disputes require legal advice. Independent claim-level, subject and learner review pending."
   }
 ]
