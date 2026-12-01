@@ -4,7 +4,7 @@
   "title": "Negotiation",
   "faculty": "COM",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,9 @@
   ],
   "reading": [
     "com-ref-3",
-    "com-ref-2"
+    "com-ref-2",
+    "com-106-negotiation",
+    "com-106-conflict"
   ],
   "competencies": [
     "COM-106.L01",
@@ -39,14 +41,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "com-ref-3",
-        "com-ref-2"
+        "com-ref-2",
+        "com-106-negotiation",
+        "com-106-conflict"
       ],
       "teaching_focus": "Interests and positions",
       "worked_example_brief": "Use a realistic fictional case involving interests and positions; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to negotiation simulation.",
       "knowledge_check": "Explain interests and positions from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of interests and positions; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +64,15 @@
       ],
       "reading": [
         "com-ref-3",
-        "com-ref-2"
+        "com-ref-2",
+        "com-106-negotiation"
       ],
       "teaching_focus": "Alternatives",
       "worked_example_brief": "Use a realistic fictional case involving alternatives; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to negotiation simulation.",
       "knowledge_check": "Explain alternatives from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of alternatives; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +86,16 @@
       ],
       "reading": [
         "com-ref-3",
-        "com-ref-2"
+        "com-ref-2",
+        "com-106-negotiation",
+        "com-106-conflict"
       ],
       "teaching_focus": "Objective criteria",
       "worked_example_brief": "Use a realistic fictional case involving objective criteria; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to negotiation simulation.",
       "knowledge_check": "Explain objective criteria from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of objective criteria; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +109,16 @@
       ],
       "reading": [
         "com-ref-3",
-        "com-ref-2"
+        "com-ref-2",
+        "com-106-negotiation",
+        "com-106-conflict"
       ],
       "teaching_focus": "Agreement",
       "worked_example_brief": "Use a realistic fictional case involving agreement; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to negotiation simulation.",
       "knowledge_check": "Explain agreement from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of agreement; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

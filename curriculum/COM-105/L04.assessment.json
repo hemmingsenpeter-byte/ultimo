@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-105.L04",
+  "status": "draft",
+  "competency": "COM-105.L04",
+  "questions": [
+    {
+      "id": "COM-105.L04.Q1",
+      "competency": "COM-105.L04",
+      "prompt": "When can a manuscript be useful?",
+      "answer": "When exact wording matters, provided it remains intelligible and accessible in delivery.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When exact wording matters, provided it remains intelligible and accessible in delivery."
+    },
+    {
+      "id": "COM-105.L04.Q2",
+      "competency": "COM-105.L04",
+      "prompt": "What should be cut first in an overlong speech?",
+      "answer": "Material that does not carry the core reasoning or required conditions; do not remove important qualifications simply to sound concise.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Material that does not carry the core reasoning or required conditions; do not remove important qualifications simply to sound concise."
+    },
+    {
+      "id": "COM-105.L04.Q3",
+      "competency": "COM-105.L04",
+      "prompt": "Why avoid “as you can see” as the whole explanation?",
+      "answer": "Some listeners cannot access the visual; the relevant information needs a spoken or text equivalent.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Some listeners cannot access the visual; the relevant information needs a spoken or text equivalent."
+    },
+    {
+      "id": "COM-105.L04.Q4",
+      "competency": "COM-105.L04",
+      "prompt": "Does polished delivery prove accuracy?",
+      "answer": "No. Delivery and factual support are separate judgements.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Delivery and factual support are separate judgements."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Justifies delivery mode, preserves material claims under a time constraint, supplies an access alternative and plans for a plausible equipment failure.",
+    "transfer": "Prepare a short evidence-based fictional speech or annotated script. Conduct a solo timing and access rehearsal; document one revision, a failure fallback and the comprehension question used to judge success.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

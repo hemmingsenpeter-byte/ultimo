@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-106.L01",
+  "status": "draft",
+  "competency": "COM-106.L01",
+  "questions": [
+    {
+      "id": "COM-106.L01.Q1",
+      "competency": "COM-106.L01",
+      "prompt": "What is a position?",
+      "answer": "A stated demand or preferred arrangement, rather than the reason it matters.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A stated demand or preferred arrangement, rather than the reason it matters."
+    },
+    {
+      "id": "COM-106.L01.Q2",
+      "competency": "COM-106.L01",
+      "prompt": "Why ask about interests?",
+      "answer": "Different arrangements may meet the same underlying need, creating options beyond the opening demands.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Different arrangements may meet the same underlying need, creating options beyond the opening demands."
+    },
+    {
+      "id": "COM-106.L01.Q3",
+      "competency": "COM-106.L01",
+      "prompt": "Does an interest map guarantee agreement?",
+      "answer": "No. Resources, incompatible needs, power differences and legitimate refusals may remain.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Resources, incompatible needs, power differences and legitimate refusals may remain."
+    },
+    {
+      "id": "COM-106.L01.Q4",
+      "competency": "COM-106.L01",
+      "prompt": "What is wrong with “You only want status”?",
+      "answer": "It asserts an unverified motive and can escalate conflict; ask and confirm rather than mind-read.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It asserts an unverified motive and can escalate conflict; ask and confirm rather than mind-read."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Accurately distinguishes demand from underlying reason, asks open questions, labels assumptions and offers options that respond to stated interests.",
+    "transfer": "Create a fictional shared-garden disagreement over a storage shed. Map two positions, at least two confirmed or explicitly hypothetical interests and three possible arrangements. Mark what still needs checking.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

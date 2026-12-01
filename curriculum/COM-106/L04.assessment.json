@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-106.L04",
+  "status": "draft",
+  "competency": "COM-106.L04",
+  "questions": [
+    {
+      "id": "COM-106.L04.Q1",
+      "competency": "COM-106.L04",
+      "prompt": "Why is a friendly conclusion insufficient?",
+      "answer": "People may still understand different terms; implementable commitments must be checked explicitly.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: People may still understand different terms; implementable commitments must be checked explicitly."
+    },
+    {
+      "id": "COM-106.L04.Q2",
+      "competency": "COM-106.L04",
+      "prompt": "What does provisional mean?",
+      "answer": "The proposal depends on stated conditions or approval and is not yet an unconditional commitment.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The proposal depends on stated conditions or approval and is not yet an unconditional commitment."
+    },
+    {
+      "id": "COM-106.L04.Q3",
+      "competency": "COM-106.L04",
+      "prompt": "How can understanding be checked?",
+      "answer": "Ask each party to restate relevant obligations and compare the accounts, rather than rely on silence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Ask each party to restate relevant obligations and compare the accounts, rather than rely on silence."
+    },
+    {
+      "id": "COM-106.L04.Q4",
+      "competency": "COM-106.L04",
+      "prompt": "Does this summary replace contract advice?",
+      "answer": "No. It is an educational implementation tool; real legal commitments may need qualified local advice.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It is an educational implementation tool; real legal commitments may need qualified local advice."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Specifies implementable commitments, distinguishes provisional from final status, checks authority and consent, and includes a proportionate change or fallback process.",
+    "transfer": "Write a one-page fictional agreement for a shared event including commitments, a stated unresolved condition, a check-back and a respectful no-agreement path. Explain how the record would expose misunderstanding.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

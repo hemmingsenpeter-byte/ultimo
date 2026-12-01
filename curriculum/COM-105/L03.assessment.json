@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-105.L03",
+  "status": "draft",
+  "competency": "COM-105.L03",
+  "questions": [
+    {
+      "id": "COM-105.L03.Q1",
+      "competency": "COM-105.L03",
+      "prompt": "Can a true statistic mislead?",
+      "answer": "Yes. Omitting its population, denominator or selection process can invite an inference it does not support.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Omitting its population, denominator or selection process can invite an inference it does not support."
+    },
+    {
+      "id": "COM-105.L03.Q2",
+      "competency": "COM-105.L03",
+      "prompt": "What makes a false dilemma?",
+      "answer": "Presenting too few options as exhaustive when relevant alternatives exist.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Presenting too few options as exhaustive when relevant alternatives exist."
+    },
+    {
+      "id": "COM-105.L03.Q3",
+      "competency": "COM-105.L03",
+      "prompt": "Does one compelling case show prevalence?",
+      "answer": "No. A particular case illustrates an event; frequency needs appropriate broader evidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. A particular case illustrates an event; frequency needs appropriate broader evidence."
+    },
+    {
+      "id": "COM-105.L03.Q4",
+      "competency": "COM-105.L03",
+      "prompt": "What makes a fair rebuttal?",
+      "answer": "It targets the actual claim and inference, preserves supported parts and supplies reasons for the correction.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It targets the actual claim and inference, preserves supported parts and supplies reasons for the correction."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Identifies an exact misleading inference, explains the evidential gap and writes a truthful repair without attacking personal traits or teaching covert manipulation.",
+    "transfer": "Write three labelled fictional promotional statements with different misleading inferences, then repair them. For each, show the implied conclusion, the missing evidence and the supported claim that survives.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-102.L04",
+  "status": "draft",
+  "competency": "COM-102.L04",
+  "questions": [
+    {
+      "id": "COM-102.L04.Q1",
+      "competency": "COM-102.L04",
+      "prompt": "How does revision differ from proofreading?",
+      "answer": "Revision can alter reasoning and organisation; proofreading mainly catches remaining surface errors.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Revision can alter reasoning and organisation; proofreading mainly catches remaining surface errors."
+    },
+    {
+      "id": "COM-102.L04.Q2",
+      "competency": "COM-102.L04",
+      "prompt": "What does a reverse outline reveal?",
+      "answer": "The actual function and order of existing paragraphs, including repetition, gaps and misplaced background.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The actual function and order of existing paragraphs, including repetition, gaps and misplaced background."
+    },
+    {
+      "id": "COM-102.L04.Q3",
+      "competency": "COM-102.L04",
+      "prompt": "Should every reader suggestion be accepted?",
+      "answer": "No. Evaluate it against purpose, evidence and factual conditions; preferences do not justify misleading certainty.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Evaluate it against purpose, evidence and factual conditions; preferences do not justify misleading certainty."
+    },
+    {
+      "id": "COM-102.L04.Q4",
+      "competency": "COM-102.L04",
+      "prompt": "What makes a useful revision log?",
+      "answer": "It identifies a concrete change and explains how that change improves accuracy, structure or the reader’s ability to act.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It identifies a concrete change and explains how that change improves accuracy, structure or the reader’s ability to act."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Identifies a substantive weakness, makes an evidence-proportionate revision, improves the order of information and explains the effect of selected wording changes.",
+    "transfer": "Write a deliberately imperfect 180-word fictional proposal, leave it briefly, then reverse-outline and revise it. Submit both versions and three reasons tied to purpose, evidence or reader action rather than “sounds better”.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

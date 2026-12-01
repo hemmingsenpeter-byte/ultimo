@@ -1,0 +1,45 @@
+{
+  "id": "COM-109",
+  "title": "Language acquisition",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-101"
+  ],
+  "competencies": [
+    "COM-109.L01",
+    "COM-109.L02",
+    "COM-109.L03",
+    "COM-109.L04"
+  ],
+  "reading": [
+    "com-ref-7",
+    "com-109-cefr",
+    "com-109-cefrassessment",
+    "com-109-nation"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Functional goals",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Input and retrieval",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Corrective feedback",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Contextual exchange",
+      "path": "L04.md"
+    }
+  ]
+}

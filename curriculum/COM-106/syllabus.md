@@ -1,6 +1,6 @@
 # COM-106 — Negotiation
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [COM-103 — Listening and questioning](../COM-103/syllabus.md)
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Communication instructor; language instructor as needed.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft lessons
+
+Content status: draft. Original content is now available; the canonical briefs above are retained. Independent review and pilots remain pending.
+
+- [L01 — Interests and positions](L01.md): Explain interests and positions in the context of negotiation.
+- [L02 — Alternatives](L02.md): Compare and distinguish alternatives in the context of negotiation.
+- [L03 — Objective criteria](L03.md): Apply objective criteria in the context of negotiation.
+- [L04 — Agreement](L04.md): Evaluate and justify decisions about agreement in the context of negotiation.
+
+See [capstone and observable rubric](assessment.md).

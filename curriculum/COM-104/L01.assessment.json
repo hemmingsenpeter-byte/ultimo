@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-104.L01",
+  "status": "draft",
+  "competency": "COM-104.L01",
+  "questions": [
+    {
+      "id": "COM-104.L01.Q1",
+      "competency": "COM-104.L01",
+      "prompt": "How does narrative purpose guide selection?",
+      "answer": "It helps choose which events and details contribute to the intended experience or understanding.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It helps choose which events and details contribute to the intended experience or understanding."
+    },
+    {
+      "id": "COM-104.L01.Q2",
+      "competency": "COM-104.L01",
+      "prompt": "Does a coherent story establish truth?",
+      "answer": "No. Coherence and emotional plausibility do not verify events or establish representativeness.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Coherence and emotional plausibility do not verify events or establish representativeness."
+    },
+    {
+      "id": "COM-104.L01.Q3",
+      "competency": "COM-104.L01",
+      "prompt": "What must be clear when events are invented?",
+      "answer": "The fictional or composite status, so readers do not mistake invented particulars for documented evidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The fictional or composite status, so readers do not mistake invented particulars for documented evidence."
+    },
+    {
+      "id": "COM-104.L01.Q4",
+      "competency": "COM-104.L01",
+      "prompt": "Can a story explore a question without resolving it?",
+      "answer": "Yes. Exploration, ambiguity or reflection can be a deliberate purpose if the audience receives a coherent experience.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Exploration, ambiguity or reflection can be a deliberate purpose if the audience receives a coherent experience."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes topic from purpose, signals fiction or factual status, selects an opening that creates a relevant question and avoids a population claim from one case.",
+    "transfer": "Write two 100-word openings about a borrowed umbrella: one for comic entertainment, one exploring responsibility. Label the different audience promise and one factual boundary you would retain if adapting a real incident.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

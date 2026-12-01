@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-108.L01",
+  "status": "draft",
+  "competency": "COM-108.L01",
+  "questions": [
+    {
+      "id": "COM-108.L01.Q1",
+      "competency": "COM-108.L01",
+      "prompt": "How does rebuttal differ from contradiction?",
+      "answer": "A rebuttal supplies reasons addressing the opposing evidence, inference or scope; contradiction merely denies the conclusion.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A rebuttal supplies reasons addressing the opposing evidence, inference or scope; contradiction merely denies the conclusion."
+    },
+    {
+      "id": "COM-108.L01.Q2",
+      "competency": "COM-108.L01",
+      "prompt": "What is a straw-person move?",
+      "answer": "Replacing an opponent’s actual argument with an easier, distorted version.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Replacing an opponent’s actual argument with an easier, distorted version."
+    },
+    {
+      "id": "COM-108.L01.Q3",
+      "competency": "COM-108.L01",
+      "prompt": "Can a rebuttal concede evidence?",
+      "answer": "Yes. It can accept a datum while showing that the conclusion goes beyond what it supports.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. It can accept a datum while showing that the conclusion goes beyond what it supports."
+    },
+    {
+      "id": "COM-108.L01.Q4",
+      "competency": "COM-108.L01",
+      "prompt": "Why explain the weight of a rebuttal?",
+      "answer": "A flaw may narrow a claim without reversing the whole decision; its consequence must be assessed.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A flaw may narrow a claim without reversing the whole decision; its consequence must be assessed."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Reconstructs an opposing argument accurately, identifies the disputed inference and gives a proportionate rebuttal with a reasoned effect on the conclusion.",
+    "transfer": "Write an argument and a fair rebuttal about a fictional shared-library reservation rule. Label claim, grounds, warrant and qualification on both sides, then state the remaining disagreement.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-106.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A BATNA is the best alternative to a negotiated agreement and can affect whether an agreement is worthwhile.",
+      "source_ids": [
+        "com-106-negotiation"
+      ],
+      "locators": [
+        {
+          "source_id": "com-106-negotiation",
+          "locator": "The Negotiation Process — BATNA discussion",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Negotiators can compare several dimensions rather than assume the only issue is a single fixed price.",
+      "source_ids": [
+        "com-106-negotiation"
+      ],
+      "locators": [
+        {
+          "source_id": "com-106-negotiation",
+          "locator": "Bargaining Strategies — Integrative Bargaining",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

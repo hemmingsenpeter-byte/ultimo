@@ -3192,5 +3192,351 @@
     "access_date": "2026-12-01",
     "review_status": "reference_located",
     "notes": "Fetched and read the relevant accessible page sections listed in lesson maps; no independent academic review. Copyright remains with the source; no source passages reproduced."
+  },
+  {
+    "id": "com-101-audience",
+    "title": "10.5 Adapting To Your Audience – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/adapting-to-your-audience/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-101-vocal",
+    "title": "14.5 Vocal Delivery – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/vocal-delivery/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-101-voice",
+    "title": "Taking Care of Your Voice | NIDCD",
+    "authors": [
+      "National Institute on Deafness and Other Communication Disorders"
+    ],
+    "type": "resource",
+    "url": "https://www.nidcd.nih.gov/health/taking-care-your-voice",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-102-argument",
+    "title": "7.2 The Parts of an Argument – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/h1-the-parts-of-an-argument/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-102-revision",
+    "title": "How to Revise Drafts | University of Minnesota Crookston",
+    "authors": [],
+    "type": "resource",
+    "url": "https://crk.umn.edu/writing-center/how-revise-drafts",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-102-writingdraft",
+    "title": "Chapter 6. Working toward the End Product: Composing a Draft – Writing for Success – 1st Canadian Edition",
+    "authors": [],
+    "type": "resource",
+    "url": "https://opentextbc.ca/writingforsuccess/chapter/working-toward-the-end-product-composing-a-draft/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-102-writingpurpose",
+    "title": "Chapter 4. What Are You Writing, to Whom, and How? – Writing for Success – 1st Canadian Edition",
+    "authors": [],
+    "type": "resource",
+    "url": "https://opentextbc.ca/writingforsuccess/chapter/chapter-4-what-are-you-writing-to-whom-and-how-2/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-104-revision",
+    "title": "How to Revise Drafts | University of Minnesota Crookston",
+    "authors": [],
+    "type": "resource",
+    "url": "https://crk.umn.edu/writing-center/how-revise-drafts",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-104-story",
+    "title": "11.5 How To Tell A Good Story – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/how-to-tell-a-good-story/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-104-storylimits",
+    "title": "11.4 The Downsides of Stories – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/the-downsides-of-stories/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-104-writingpurpose",
+    "title": "Chapter 4. What Are You Writing, to Whom, and How? – Writing for Success – 1st Canadian Edition",
+    "authors": [],
+    "type": "resource",
+    "url": "https://opentextbc.ca/writingforsuccess/chapter/chapter-4-what-are-you-writing-to-whom-and-how-2/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-105-argument",
+    "title": "7.2 The Parts of an Argument – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/h1-the-parts-of-an-argument/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-105-ethics",
+    "title": "3.3 Specific Ethical Guidelines – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/the-tares-model/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-105-rebuttal",
+    "title": "7.4 Rebuttal: How to Respond to Opposing Arguments – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/rebuttal-how-to-respond-to-opposing-arguments/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-105-speechstructure",
+    "title": "13.6 Structure and Theme – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/structure-and-theme/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-105-storylimits",
+    "title": "11.4 The Downsides of Stories – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/the-downsides-of-stories/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-105-vocal",
+    "title": "14.5 Vocal Delivery – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/vocal-delivery/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-106-conflict",
+    "title": "17.5 What Helps to Resolve Conflict – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/what-helps-to-resolve-conflict/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-106-negotiation",
+    "title": "14.4 Negotiation Behavior - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/14-4-negotiation-behavior",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-107-conflict",
+    "title": "17.5 What Helps to Resolve Conflict – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/what-helps-to-resolve-conflict/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-107-escalation",
+    "title": "17.4 What Exacerbates Conflict – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/what-exacerbates-conflict/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-107-negotiation",
+    "title": "14.4 Negotiation Behavior - Organizational Behavior | OpenStax",
+    "authors": [
+      "OpenStax, Rice University"
+    ],
+    "type": "resource",
+    "url": "https://openstax.org/books/organizational-behavior/pages/14-4-negotiation-behavior",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-108-argument",
+    "title": "7.2 The Parts of an Argument – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/h1-the-parts-of-an-argument/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-108-conflict",
+    "title": "17.5 What Helps to Resolve Conflict – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/what-helps-to-resolve-conflict/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-108-rebuttal",
+    "title": "7.4 Rebuttal: How to Respond to Opposing Arguments – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/rebuttal-how-to-respond-to-opposing-arguments/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-108-revision",
+    "title": "How to Revise Drafts | University of Minnesota Crookston",
+    "authors": [],
+    "type": "resource",
+    "url": "https://crk.umn.edu/writing-center/how-revise-drafts",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-108-storylimits",
+    "title": "11.4 The Downsides of Stories – Communication in Practice",
+    "authors": [
+      "Jeremy Rose"
+    ],
+    "type": "resource",
+    "url": "https://open.lib.umn.edu/commpractice/chapter/the-downsides-of-stories/",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-109-cefr",
+    "title": "The CEFR in the classroom - Common European Framework of Reference for Languages (CEFR)",
+    "authors": [
+      "Council of Europe"
+    ],
+    "type": "resource",
+    "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-in-the-classroom",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-109-cefrassessment",
+    "title": "Assessment - Common European Framework of Reference for Languages (CEFR)",
+    "authors": [
+      "Council of Europe"
+    ],
+    "type": "resource",
+    "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/assessment",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
+  },
+  {
+    "id": "com-109-nation",
+    "title": "Paul Nation (2007), The Four Strands",
+    "authors": [],
+    "type": "resource",
+    "url": "https://www.wgtn.ac.nz/lals/resources/paul-nations-resources/paul-nations-publications/publications/documents/2007-four-strands.pdf",
+    "access_date": "2026-12-01",
+    "review_status": "reference_located",
+    "notes": "Actual relevant page sections fetched and read by the author. Reference located; independent claim-level and subject review pending. Examples and reasoning aids in the curriculum are original, not validated by this source."
   }
 ]

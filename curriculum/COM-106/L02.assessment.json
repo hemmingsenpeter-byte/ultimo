@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-106.L02",
+  "status": "draft",
+  "competency": "COM-106.L02",
+  "questions": [
+    {
+      "id": "COM-106.L02.Q1",
+      "competency": "COM-106.L02",
+      "prompt": "What does BATNA refer to?",
+      "answer": "The best available course of action if no negotiated agreement is reached.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: The best available course of action if no negotiated agreement is reached."
+    },
+    {
+      "id": "COM-106.L02.Q2",
+      "competency": "COM-106.L02",
+      "prompt": "Is an opening demand an alternative?",
+      "answer": "No. It is a desired term inside the negotiation; a fallback is an action outside that agreement.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It is a desired term inside the negotiation; a fallback is an action outside that agreement."
+    },
+    {
+      "id": "COM-106.L02.Q3",
+      "competency": "COM-106.L02",
+      "prompt": "Why include non-price conditions?",
+      "answer": "A price-only comparison can conceal access, time, attendance or reliability differences.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A price-only comparison can conceal access, time, attendance or reliability differences."
+    },
+    {
+      "id": "COM-106.L02.Q4",
+      "competency": "COM-106.L02",
+      "prompt": "Can no agreement be a good outcome?",
+      "answer": "Yes, if a feasible alternative better meets legitimate needs or the proposed terms are unacceptable.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes, if a feasible alternative better meets legitimate needs or the proposed terms are unacceptable."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Distinguishes a genuine fallback from an aspiration, compares complete relevant conditions and gives a conditional accept/decline rationale without bluffing.",
+    "transfer": "For a fictional community workshop, construct two no-agreement alternatives and a proposed agreement. Create a consistent comparison table, identify a hard constraint and explain which offer you would accept or decline under the stated conditions.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

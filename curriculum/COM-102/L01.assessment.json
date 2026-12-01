@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-102.L01",
+  "status": "draft",
+  "competency": "COM-102.L01",
+  "questions": [
+    {
+      "id": "COM-102.L01.Q1",
+      "competency": "COM-102.L01",
+      "prompt": "How does purpose differ from topic?",
+      "answer": "A topic names the subject; a purpose names what the text is meant to achieve for a reader.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A topic names the subject; a purpose names what the text is meant to achieve for a reader."
+    },
+    {
+      "id": "COM-102.L01.Q2",
+      "competency": "COM-102.L01",
+      "prompt": "What is wrong with “Please respond soon”?",
+      "answer": "It leaves timing undefined. An explicit deadline helps the reader act and the organiser plan.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It leaves timing undefined. An explicit deadline helps the reader act and the organiser plan."
+    },
+    {
+      "id": "COM-102.L01.Q3",
+      "competency": "COM-102.L01",
+      "prompt": "Why might two audiences need different openings?",
+      "answer": "Their tasks, authority and prior knowledge differ, so relevant information has a different priority.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Their tasks, authority and prior knowledge differ, so relevant information has a different priority."
+    },
+    {
+      "id": "COM-102.L01.Q4",
+      "competency": "COM-102.L01",
+      "prompt": "Does plain language mean deleting qualifications?",
+      "answer": "No. It means making necessary meaning accessible while retaining important conditions and limits.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It means making necessary meaning accessible while retaining important conditions and limits."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Identifies a reader and actionable purpose, includes needed conditions and response route, and justifies omissions without altering facts.",
+    "transfer": "Produce a 120-word fictional notice asking stallholders to select a loading slot, then a 60-word version for event visitors. Annotate the different action each audience needs and two justified content choices.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

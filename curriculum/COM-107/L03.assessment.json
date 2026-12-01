@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-107.L03",
+  "status": "draft",
+  "competency": "COM-107.L03",
+  "questions": [
+    {
+      "id": "COM-107.L03.Q1",
+      "competency": "COM-107.L03",
+      "prompt": "What is missing from “be better at communicating”?",
+      "answer": "A specific action, timing and context that another person can understand and respond to.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A specific action, timing and context that another person can understand and respond to."
+    },
+    {
+      "id": "COM-107.L03.Q2",
+      "competency": "COM-107.L03",
+      "prompt": "Does “please” make a demand optional?",
+      "answer": "No. Consequences, authority and whether refusal is genuinely possible determine that.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Consequences, authority and whether refusal is genuinely possible determine that."
+    },
+    {
+      "id": "COM-107.L03.Q3",
+      "competency": "COM-107.L03",
+      "prompt": "What should happen after a reasonable refusal?",
+      "answer": "Explore the constraint and alternatives, or use the appropriate authorised process if a required duty remains unmet.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Explore the constraint and alternatives, or use the appropriate authorised process if a required duty remains unmet."
+    },
+    {
+      "id": "COM-107.L03.Q4",
+      "competency": "COM-107.L03",
+      "prompt": "Why state the reason for a request?",
+      "answer": "It helps the other person understand the coordination need and propose an alternative that serves it.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It helps the other person understand the coordination need and propose an alternative that serves it."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Specifies an actionable request within the recipient’s control, acknowledges a genuine response and revises the plan when a constraint is identified.",
+    "transfer": "Create a fictional request about shared equipment, then script an honest refusal and a negotiated alternative. Explain which parts are optional and which, if any, arise from an authorised role or safety rule.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

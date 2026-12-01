@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-104.L02",
+  "status": "draft",
+  "competency": "COM-104.L02",
+  "questions": [
+    {
+      "id": "COM-104.L02.Q1",
+      "competency": "COM-104.L02",
+      "prompt": "How do sequence and chronology differ?",
+      "answer": "Sequence is presentation order; chronology is time order. They may coincide but need not.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Sequence is presentation order; chronology is time order. They may coincide but need not."
+    },
+    {
+      "id": "COM-104.L02.Q2",
+      "competency": "COM-104.L02",
+      "prompt": "What makes stakes meaningful?",
+      "answer": "A possible gain or loss matters to the character in the established situation, even if it is small externally.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: A possible gain or loss matters to the character in the established situation, even if it is small externally."
+    },
+    {
+      "id": "COM-104.L02.Q3",
+      "competency": "COM-104.L02",
+      "prompt": "Why is “after” insufficient to establish cause?",
+      "answer": "An earlier event may be unrelated; the story needs a plausible mechanism or a deliberately acknowledged coincidence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: An earlier event may be unrelated; the story needs a plausible mechanism or a deliberately acknowledged coincidence."
+    },
+    {
+      "id": "COM-104.L02.Q4",
+      "competency": "COM-104.L02",
+      "prompt": "When can a flashback help?",
+      "answer": "When it reveals information that changes the audience’s interpretation without making the present action needlessly unintelligible.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When it reveals information that changes the audience’s interpretation without making the present action needlessly unintelligible."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Provides a clear want and stakes, links choices to consequences and justifies an ordering choice without treating mere succession as cause.",
+    "transfer": "Outline a quiet fictional story about returning a library book. Use six beats, show two causal links explicitly, and write an alternative order that reveals a motive later. Explain the effect of each order.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

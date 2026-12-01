@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-104.L03",
+  "status": "draft",
+  "competency": "COM-104.L03",
+  "questions": [
+    {
+      "id": "COM-104.L03.Q1",
+      "competency": "COM-104.L03",
+      "prompt": "How does a concrete detail differ from an abstraction?",
+      "answer": "It identifies a particular perceptible feature or action rather than naming a general quality.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It identifies a particular perceptible feature or action rather than naming a general quality."
+    },
+    {
+      "id": "COM-104.L03.Q2",
+      "competency": "COM-104.L03",
+      "prompt": "Must every emotion be shown indirectly?",
+      "answer": "No. Direct statement and summary can be useful; choose according to purpose, pace and viewpoint.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Direct statement and summary can be useful; choose according to purpose, pace and viewpoint."
+    },
+    {
+      "id": "COM-104.L03.Q3",
+      "competency": "COM-104.L03",
+      "prompt": "What makes a detail unnecessary?",
+      "answer": "It uses attention without supporting setting, character, action, theme or another intended narrative function.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It uses attention without supporting setting, character, action, theme or another intended narrative function."
+    },
+    {
+      "id": "COM-104.L03.Q4",
+      "competency": "COM-104.L03",
+      "prompt": "Why can changing a real person’s name be insufficient?",
+      "answer": "Distinctive contextual details may still identify the person, so consent and privacy need broader consideration.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Distinctive contextual details may still identify the person, so consent and privacy need broader consideration."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Selects concrete details with distinct narrative functions, balances scene and summary and explains an editorial choice without inventing factual evidence.",
+    "transfer": "Write a fictional 150-word scene at a bus stop using three details that do different jobs. Then remove one and explain what the reader loses, and what improves, in the shorter version.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

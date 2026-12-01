@@ -1,0 +1,43 @@
+{
+  "id": "COM-101",
+  "title": "Speech and voice",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [],
+  "competencies": [
+    "COM-101.L01",
+    "COM-101.L02",
+    "COM-101.L03",
+    "COM-101.L04"
+  ],
+  "reading": [
+    "com-ref-6",
+    "com-101-voice",
+    "com-101-vocal",
+    "com-101-audience"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Voice mechanics",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Phrasing",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Pace and emphasis",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Audience adaptation",
+      "path": "L04.md"
+    }
+  ]
+}

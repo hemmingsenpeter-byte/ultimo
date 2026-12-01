@@ -1,0 +1,48 @@
+{
+  "id": "COM-108",
+  "title": "Debate",
+  "faculty": "COM",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-102"
+  ],
+  "competencies": [
+    "COM-108.L01",
+    "COM-108.L02",
+    "COM-108.L03",
+    "COM-108.L04"
+  ],
+  "reading": [
+    "com-ref-4",
+    "com-ref-6",
+    "com-108-argument",
+    "com-108-rebuttal",
+    "com-108-storylimits",
+    "com-108-conflict",
+    "com-108-revision"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Claims and rebuttals",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Evidence versus rhetoric",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Respectful cross-examination",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Revision",
+      "path": "L04.md"
+    }
+  ]
+}

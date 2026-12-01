@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-101.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Airflow, vocal-fold vibration and resonating spaces contribute to voice production.",
+      "source_ids": [
+        "com-101-voice"
+      ],
+      "locators": [
+        {
+          "source_id": "com-101-voice",
+          "locator": "What is voice?",
+          "limitations": "NIDCD public health explanation, not an individual clinical assessment."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Voice strain or persistent voice concerns warrant qualified assessment rather than forceful practice.",
+      "source_ids": [
+        "com-101-voice"
+      ],
+      "locators": [
+        {
+          "source_id": "com-101-voice",
+          "locator": "How do you know when your voice is not healthy?; Healthy habits to take care of your voice",
+          "limitations": "General US health information; local clinical assessment is needed for an individual."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

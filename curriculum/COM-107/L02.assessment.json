@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-107.L02",
+  "status": "draft",
+  "competency": "COM-107.L02",
+  "questions": [
+    {
+      "id": "COM-107.L02.Q1",
+      "competency": "COM-107.L02",
+      "prompt": "Is “they do not care” an observation?",
+      "answer": "No. It assigns an internal attitude; the observable action and its impact should be stated separately.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It assigns an internal attitude; the observable action and its impact should be stated separately."
+    },
+    {
+      "id": "COM-107.L02.Q2",
+      "competency": "COM-107.L02",
+      "prompt": "Does naming an alternative explanation excuse harm?",
+      "answer": "No. It marks uncertainty about cause while leaving the action and its consequences open to accountability.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. It marks uncertainty about cause while leaving the action and its consequences open to accountability."
+    },
+    {
+      "id": "COM-107.L02.Q3",
+      "competency": "COM-107.L02",
+      "prompt": "Can an observation be incomplete?",
+      "answer": "Yes. Records and perspectives have limits, so confidence and context still matter.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Records and perspectives have limits, so confidence and context still matter."
+    },
+    {
+      "id": "COM-107.L02.Q4",
+      "competency": "COM-107.L02",
+      "prompt": "What is the purpose of a clarifying question?",
+      "answer": "To obtain information that can distinguish accounts and improve the next decision, not to trap the other person.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: To obtain information that can distinguish accounts and improve the next decision, not to trap the other person."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Correctly separates records, interpretations and impact, uses tentative hypotheses and retains accountability for observable consequences.",
+    "transfer": "Write a fictional five-line exchange containing two unmarked interpretations. Annotate them, rewrite them into observations plus tentative meaning, and identify one question that could change your assessment.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

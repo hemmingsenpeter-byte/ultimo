@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-101.L02",
+  "status": "draft",
+  "competency": "COM-101.L02",
+  "questions": [
+    {
+      "id": "COM-101.L02.Q1",
+      "competency": "COM-101.L02",
+      "prompt": "What makes a useful phrase boundary?",
+      "answer": "It lets the listener consolidate a meaningful unit without separating words that need to be understood together.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It lets the listener consolidate a meaningful unit without separating words that need to be understood together."
+    },
+    {
+      "id": "COM-101.L02.Q2",
+      "competency": "COM-101.L02",
+      "prompt": "Must every comma become a spoken pause?",
+      "answer": "No. Punctuation is one clue; spoken grouping depends on meaning and the listener.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Punctuation is one clue; spoken grouping depends on meaning and the listener."
+    },
+    {
+      "id": "COM-101.L02.Q3",
+      "competency": "COM-101.L02",
+      "prompt": "Can pauses fix an omitted condition?",
+      "answer": "No. A required condition must be stated; delivery cannot make missing information reliably available.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. A required condition must be stated; delivery cannot make missing information reliably available."
+    },
+    {
+      "id": "COM-101.L02.Q4",
+      "competency": "COM-101.L02",
+      "prompt": "How can phrasing be checked without recording?",
+      "answer": "Annotate a transcript and ask for, or construct, a paraphrase showing the intended action, condition and timing.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Annotate a transcript and ask for, or construct, a paraphrase showing the intended action, condition and timing."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Marks meaningful units, keeps each condition attached to its action, and uses a paraphrase or annotated explanation to show why the preferred boundaries preserve meaning.",
+    "transfer": "Write a fictional museum instruction with an exception, a two-item list and a timing condition. Produce two phrasing versions and justify which preserves all three relationships for a first-time visitor.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

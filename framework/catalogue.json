@@ -498,7 +498,7 @@
     "id": "COM-101",
     "faculty": "COM",
     "title": "Speech and voice",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-101/syllabus.json",
     "year": 1
@@ -507,7 +507,7 @@
     "id": "COM-102",
     "faculty": "COM",
     "title": "Writing",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-102/syllabus.json",
     "year": 1
@@ -525,7 +525,7 @@
     "id": "COM-104",
     "faculty": "COM",
     "title": "Storytelling",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-104/syllabus.json",
     "year": 2
@@ -534,7 +534,7 @@
     "id": "COM-105",
     "faculty": "COM",
     "title": "Rhetoric and public speaking",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-105/syllabus.json",
     "year": 2
@@ -543,7 +543,7 @@
     "id": "COM-106",
     "faculty": "COM",
     "title": "Negotiation",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-106/syllabus.json",
     "year": 2
@@ -552,7 +552,7 @@
     "id": "COM-107",
     "faculty": "COM",
     "title": "Difficult conversations",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-107/syllabus.json",
     "year": 2
@@ -561,7 +561,7 @@
     "id": "COM-108",
     "faculty": "COM",
     "title": "Debate",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-108/syllabus.json",
     "year": 3
@@ -570,7 +570,7 @@
     "id": "COM-109",
     "faculty": "COM",
     "title": "Language acquisition",
-    "status": "planned",
+    "status": "draft",
     "framework_status": "defined",
     "syllabus": "curriculum/COM-109/syllabus.json",
     "year": 3

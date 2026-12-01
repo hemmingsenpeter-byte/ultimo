@@ -4,7 +4,7 @@
   "title": "Language acquisition",
   "faculty": "COM",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 3,
   "target_level": 2,
   "extension_target_level": 3,
@@ -13,7 +13,10 @@
     "INT-101"
   ],
   "reading": [
-    "com-ref-7"
+    "com-ref-7",
+    "com-109-cefr",
+    "com-109-cefrassessment",
+    "com-109-nation"
   ],
   "competencies": [
     "COM-109.L01",
@@ -37,14 +40,16 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "com-ref-7"
+        "com-ref-7",
+        "com-109-cefr",
+        "com-109-cefrassessment"
       ],
       "teaching_focus": "Functional goals",
       "worked_example_brief": "Use a realistic fictional case involving functional goals; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to language conversation.",
       "knowledge_check": "Explain functional goals from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of functional goals; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -57,14 +62,15 @@
         "L01"
       ],
       "reading": [
-        "com-ref-7"
+        "com-ref-7",
+        "com-109-nation"
       ],
       "teaching_focus": "Input and retrieval",
       "worked_example_brief": "Use a realistic fictional case involving input and retrieval; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to language conversation.",
       "knowledge_check": "Explain input and retrieval from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of input and retrieval; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -77,14 +83,16 @@
         "L02"
       ],
       "reading": [
-        "com-ref-7"
+        "com-ref-7",
+        "com-109-nation",
+        "com-109-cefrassessment"
       ],
       "teaching_focus": "Corrective feedback",
       "worked_example_brief": "Use a realistic fictional case involving corrective feedback; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to language conversation.",
       "knowledge_check": "Explain corrective feedback from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of corrective feedback; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -97,14 +105,16 @@
         "L03"
       ],
       "reading": [
-        "com-ref-7"
+        "com-ref-7",
+        "com-109-cefr",
+        "com-109-nation"
       ],
       "teaching_focus": "Contextual exchange",
       "worked_example_brief": "Use a realistic fictional case involving contextual exchange; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to language conversation.",
       "knowledge_check": "Explain contextual exchange from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of contextual exchange; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

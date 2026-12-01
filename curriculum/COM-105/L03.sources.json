@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-105.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "A vivid narrative can lead an audience to overgeneralise from a particular experience.",
+      "source_ids": [
+        "com-105-storylimits"
+      ],
+      "locators": [
+        {
+          "source_id": "com-105-storylimits",
+          "locator": "Representation",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "A rebuttal can examine the relevance, authority and quality of evidence rather than merely reject a speaker.",
+      "source_ids": [
+        "com-105-rebuttal"
+      ],
+      "locators": [
+        {
+          "source_id": "com-105-rebuttal",
+          "locator": "7.4 Rebuttal — Questioning the Evidence; Relevance",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

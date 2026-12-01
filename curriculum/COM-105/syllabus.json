@@ -4,7 +4,7 @@
   "title": "Rhetoric and public speaking",
   "faculty": "COM",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -15,7 +15,13 @@
   ],
   "reading": [
     "com-ref-4",
-    "com-ref-6"
+    "com-ref-6",
+    "com-105-argument",
+    "com-105-ethics",
+    "com-105-speechstructure",
+    "com-105-storylimits",
+    "com-105-rebuttal",
+    "com-105-vocal"
   ],
   "competencies": [
     "COM-105.L01",
@@ -40,14 +46,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-105-argument",
+        "com-105-ethics"
       ],
       "teaching_focus": "Rhetorical appeals",
       "worked_example_brief": "Use a realistic fictional case involving rhetorical appeals; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to evidence-based speech.",
       "knowledge_check": "Explain rhetorical appeals from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of rhetorical appeals; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -61,14 +69,16 @@
       ],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-105-speechstructure",
+        "com-105-argument"
       ],
       "teaching_focus": "Speech structure",
       "worked_example_brief": "Use a realistic fictional case involving speech structure; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to evidence-based speech.",
       "knowledge_check": "Explain speech structure from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of speech structure; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -82,14 +92,16 @@
       ],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-105-storylimits",
+        "com-105-rebuttal"
       ],
       "teaching_focus": "Misleading persuasion",
       "worked_example_brief": "Use a realistic fictional case involving misleading persuasion; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to evidence-based speech.",
       "knowledge_check": "Explain misleading persuasion from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of misleading persuasion; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -103,14 +115,16 @@
       ],
       "reading": [
         "com-ref-4",
-        "com-ref-6"
+        "com-ref-6",
+        "com-105-vocal",
+        "com-105-speechstructure"
       ],
       "teaching_focus": "Delivery",
       "worked_example_brief": "Use a realistic fictional case involving delivery; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to evidence-based speech.",
       "knowledge_check": "Explain delivery from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of delivery; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

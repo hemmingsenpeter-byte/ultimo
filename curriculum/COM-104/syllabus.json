@@ -4,7 +4,7 @@
   "title": "Storytelling",
   "faculty": "COM",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -14,7 +14,11 @@
   ],
   "reading": [
     "com-ref-5",
-    "com-ref-1"
+    "com-ref-1",
+    "com-104-story",
+    "com-104-storylimits",
+    "com-104-writingpurpose",
+    "com-104-revision"
   ],
   "competencies": [
     "COM-104.L01",
@@ -39,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "com-ref-5",
-        "com-ref-1"
+        "com-ref-1",
+        "com-104-story",
+        "com-104-storylimits"
       ],
       "teaching_focus": "Narrative purpose",
       "worked_example_brief": "Use a realistic fictional case involving narrative purpose; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to original story.",
       "knowledge_check": "Explain narrative purpose from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of narrative purpose; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -60,14 +66,16 @@
       ],
       "reading": [
         "com-ref-5",
-        "com-ref-1"
+        "com-ref-1",
+        "com-104-story",
+        "com-104-writingpurpose"
       ],
       "teaching_focus": "Sequence and stakes",
       "worked_example_brief": "Use a realistic fictional case involving sequence and stakes; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to original story.",
       "knowledge_check": "Explain sequence and stakes from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of sequence and stakes; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -81,14 +89,16 @@
       ],
       "reading": [
         "com-ref-5",
-        "com-ref-1"
+        "com-ref-1",
+        "com-104-writingpurpose",
+        "com-104-storylimits"
       ],
       "teaching_focus": "Concrete detail",
       "worked_example_brief": "Use a realistic fictional case involving concrete detail; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to original story.",
       "knowledge_check": "Explain concrete detail from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of concrete detail; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -102,14 +112,16 @@
       ],
       "reading": [
         "com-ref-5",
-        "com-ref-1"
+        "com-ref-1",
+        "com-104-revision",
+        "com-104-story"
       ],
       "teaching_focus": "Feedback",
       "worked_example_brief": "Use a realistic fictional case involving feedback; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to original story.",
       "knowledge_check": "Explain feedback from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of feedback; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

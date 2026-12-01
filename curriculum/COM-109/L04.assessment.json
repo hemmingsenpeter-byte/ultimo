@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-109.L04",
+  "status": "draft",
+  "competency": "COM-109.L04",
+  "questions": [
+    {
+      "id": "COM-109.L04.Q1",
+      "competency": "COM-109.L04",
+      "prompt": "What makes an exchange contextual?",
+      "answer": "Its meaning depends on participants, purposes, setting and information each person holds.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Its meaning depends on participants, purposes, setting and information each person holds."
+    },
+    {
+      "id": "COM-109.L04.Q2",
+      "competency": "COM-109.L04",
+      "prompt": "Why include an unexpected response?",
+      "answer": "It tests responsive interaction beyond memorising a fixed sequence.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It tests responsive interaction beyond memorising a fixed sequence."
+    },
+    {
+      "id": "COM-109.L04.Q3",
+      "competency": "COM-109.L04",
+      "prompt": "Can asking for repetition count as success?",
+      "answer": "Yes. It can prevent misunderstanding and achieve the communicative goal.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. It can prevent misunderstanding and achieve the communicative goal."
+    },
+    {
+      "id": "COM-109.L04.Q4",
+      "competency": "COM-109.L04",
+      "prompt": "Where is a low-stakes simulation insufficient?",
+      "answer": "High-stakes legal, medical or safety communication may need qualified language support rather than relying on this practice.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: High-stakes legal, medical or safety communication may need qualified language support rather than relying on this practice."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Creates an information gap, responds to a changed condition, uses clarification and confirms an outcome while accurately describing mode and permitted support.",
+    "transfer": "Design and complete a new simulated exchange about a museum opening time with an unexpected closure. Submit role cards, dialogue, one repair move and a self-review distinguishing supported success from skills still untested.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-107.L04",
+  "status": "draft",
+  "competency": "COM-107.L04",
+  "questions": [
+    {
+      "id": "COM-107.L04.Q1",
+      "competency": "COM-107.L04",
+      "prompt": "Why is an apology not sufficient by itself?",
+      "answer": "Consequences may remain, and changed behaviour or practical correction is needed to address the breach.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Consequences may remain, and changed behaviour or practical correction is needed to address the breach."
+    },
+    {
+      "id": "COM-107.L04.Q2",
+      "competency": "COM-107.L04",
+      "prompt": "How can context become an excuse?",
+      "answer": "When it is used to deny responsibility or shift the burden to the affected person rather than explain prevention.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: When it is used to deny responsibility or shift the burden to the affected person rather than explain prevention."
+    },
+    {
+      "id": "COM-107.L04.Q3",
+      "competency": "COM-107.L04",
+      "prompt": "Can repair require forgiveness?",
+      "answer": "No. The other person retains control over forgiveness, contact and reconciliation.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. The other person retains control over forgiveness, contact and reconciliation."
+    },
+    {
+      "id": "COM-107.L04.Q4",
+      "competency": "COM-107.L04",
+      "prompt": "What is a useful follow-up?",
+      "answer": "Check whether the promised practical correction occurred and whether the prevention process works, without demanding emotional reassurance.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Check whether the promised practical correction occurred and whether the prevention process works, without demanding emotional reassurance."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Acknowledges specific conduct and impact, offers feasible correction and prevention, and respects consent, distance and formal accountability where appropriate.",
+    "transfer": "Write a fictional repair message after accidentally circulating an outdated meeting location. Include the correction route, a prevention step, a boundary on what you can promise and a follow-up check that does not demand reconciliation.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

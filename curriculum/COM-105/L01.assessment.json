@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-105.L01",
+  "status": "draft",
+  "competency": "COM-105.L01",
+  "questions": [
+    {
+      "id": "COM-105.L01.Q1",
+      "competency": "COM-105.L01",
+      "prompt": "Does ethos establish factual truth?",
+      "answer": "No. Relevant credibility can help evaluate a source, but the particular claim still needs appropriate support.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. Relevant credibility can help evaluate a source, but the particular claim still needs appropriate support."
+    },
+    {
+      "id": "COM-105.L01.Q2",
+      "competency": "COM-105.L01",
+      "prompt": "Are emotional appeals always unethical?",
+      "answer": "No. They can clarify consequences if truthful and proportionate and if they preserve audience agency.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: No. They can clarify consequences if truthful and proportionate and if they preserve audience agency."
+    },
+    {
+      "id": "COM-105.L01.Q3",
+      "competency": "COM-105.L01",
+      "prompt": "Why label a fictional scenario?",
+      "answer": "So an illustration is not mistaken for observed testimony or evidence of frequency.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: So an illustration is not mistaken for observed testimony or evidence of frequency."
+    },
+    {
+      "id": "COM-105.L01.Q4",
+      "competency": "COM-105.L01",
+      "prompt": "Can one sentence use more than one appeal?",
+      "answer": "Yes. Reasoning, credibility and emotion frequently overlap; the categories are analytical aids.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. Reasoning, credibility and emotion frequently overlap; the categories are analytical aids."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Identifies distinct appeals, connects credibility to relevant scope and retains truthful, non-coercive reasoning with a visible limitation.",
+    "transfer": "Write a 90-second fictional speech asking a club to trial a new welcome session. Mark three appeals, identify the actual support for each and revise any cue that asks the audience to trust status instead of evidence.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}

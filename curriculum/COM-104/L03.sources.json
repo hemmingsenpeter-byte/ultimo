@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-104.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Descriptive writing uses sensory particulars to communicate an impression.",
+      "source_ids": [
+        "com-104-writingpurpose"
+      ],
+      "locators": [
+        {
+          "source_id": "com-104-writingpurpose",
+          "locator": "4.4 Description — The Purpose of Description in Writing",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    },
+    {
+      "claim": "Story selection and omitted or invented particulars can affect the accuracy of a factual account.",
+      "source_ids": [
+        "com-104-storylimits"
+      ],
+      "locators": [
+        {
+          "source_id": "com-104-storylimits",
+          "locator": "Truthfulness in Stories; Lies of Omission",
+          "limitations": "Open educational guidance supports the distinction; the fictional application and reasoning aid are original, and effectiveness is not established by this source."
+        }
+      ],
+      "verification": "Author fetched the actual page on 2026-12-01 and read the relevant named section or paragraphs in the cached text, rather than checking only HTTP status. This is a draft author mapping; independent entailment and subject review remain pending."
+    }
+  ],
+  "original_material": "The reasoning aid, fictional worked and contrasting cases, practice tasks, solutions, retrieval questions and rubric applications are original instructional material; not empirically validated interventions, observed learner outcomes or professional advice.",
+  "review_required": true
+}

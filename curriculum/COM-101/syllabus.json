@@ -4,14 +4,17 @@
   "title": "Speech and voice",
   "faculty": "COM",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 1,
   "target_level": 2,
   "extension_target_level": 3,
   "estimated_hours": 6,
   "prerequisites": [],
   "reading": [
-    "com-ref-6"
+    "com-ref-6",
+    "com-101-voice",
+    "com-101-vocal",
+    "com-101-audience"
   ],
   "competencies": [
     "COM-101.L01",
@@ -35,14 +38,15 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "com-ref-6"
+        "com-ref-6",
+        "com-101-voice"
       ],
       "teaching_focus": "Voice mechanics",
       "worked_example_brief": "Use a realistic fictional case involving voice mechanics; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to recorded explanation or transcript.",
       "knowledge_check": "Explain voice mechanics from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of voice mechanics; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -55,14 +59,16 @@
         "L01"
       ],
       "reading": [
-        "com-ref-6"
+        "com-ref-6",
+        "com-101-vocal",
+        "com-101-audience"
       ],
       "teaching_focus": "Phrasing",
       "worked_example_brief": "Use a realistic fictional case involving phrasing; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to recorded explanation or transcript.",
       "knowledge_check": "Explain phrasing from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of phrasing; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -75,14 +81,16 @@
         "L02"
       ],
       "reading": [
-        "com-ref-6"
+        "com-ref-6",
+        "com-101-vocal",
+        "com-101-audience"
       ],
       "teaching_focus": "Pace and emphasis",
       "worked_example_brief": "Use a realistic fictional case involving pace and emphasis; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to recorded explanation or transcript.",
       "knowledge_check": "Explain pace and emphasis from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of pace and emphasis; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -95,14 +103,16 @@
         "L03"
       ],
       "reading": [
-        "com-ref-6"
+        "com-ref-6",
+        "com-101-audience",
+        "com-101-vocal"
       ],
       "teaching_focus": "Audience adaptation",
       "worked_example_brief": "Use a realistic fictional case involving audience adaptation; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to recorded explanation or transcript.",
       "knowledge_check": "Explain audience adaptation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of audience adaptation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

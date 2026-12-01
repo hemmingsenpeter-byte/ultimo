@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "COM-108.L03",
+  "status": "draft",
+  "competency": "COM-108.L03",
+  "questions": [
+    {
+      "id": "COM-108.L03.Q1",
+      "competency": "COM-108.L03",
+      "prompt": "What is a loaded question?",
+      "answer": "It embeds an unestablished assumption or accusation that the respondent must appear to accept in order to answer directly.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It embeds an unestablished assumption or accusation that the respondent must appear to accept in order to answer directly."
+    },
+    {
+      "id": "COM-108.L03.Q2",
+      "competency": "COM-108.L03",
+      "prompt": "Why ask one question at a time?",
+      "answer": "It makes the target and response inspectable and reduces ambiguity about what was answered.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It makes the target and response inspectable and reduces ambiguity about what was answered."
+    },
+    {
+      "id": "COM-108.L03.Q3",
+      "competency": "COM-108.L03",
+      "prompt": "Can respectful questioning challenge strongly?",
+      "answer": "Yes. It can require evidence and expose gaps while addressing the argument rather than humiliating the person.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: Yes. It can require evidence and expose gaps while addressing the argument rather than humiliating the person."
+    },
+    {
+      "id": "COM-108.L03.Q4",
+      "competency": "COM-108.L03",
+      "prompt": "What makes a useful follow-up?",
+      "answer": "It responds to the actual answer and tests a remaining uncertainty, rather than ignoring the answer to deliver a prepared attack.",
+      "points": 1,
+      "feedback": "Compare your explanation with the model answer: It responds to the actual answer and tests a remaining uncertainty, rather than ignoring the answer to deliver a prepared attack."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per explained answer; formative self-check only. Reattempt after feedback and a delay.",
+    "practice": "Uses single, answerable questions targeting an argument, accurately follows the response and avoids loaded motives, humiliation or coercion.",
+    "transfer": "Write a six-turn fictional cross-examination about a shared-garden access rule. Include one clarification, one evidence challenge, one implication question and a revised question after an unexpected answer.",
+    "pass": "All four canonical course criteria require observable evidence at the intended level; no averaging away a missing criterion and no automatic competency awards from quizzes, reading or AI feedback."
+  }
+}
