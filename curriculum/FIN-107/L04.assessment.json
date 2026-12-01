@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-107.L04",
+  "status": "draft",
+  "competency": "FIN-107.L04",
+  "questions": [
+    {
+      "id": "FIN-107.L04.Q1",
+      "competency": "FIN-107.L04",
+      "prompt": "How does sensitivity differ from probability?",
+      "answer": "Sensitivity gives output changes conditional on inputs; probability describes how likely inputs or events are.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Sensitivity gives output changes conditional on inputs; probability describes how likely inputs or events are. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L04.Q2",
+      "competency": "FIN-107.L04",
+      "prompt": "What is a scenario?",
+      "answer": "A coherent combination of changed assumptions, often linked, rather than one isolated variable.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A coherent combination of changed assumptions, often linked, rather than one isolated variable. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L04.Q3",
+      "competency": "FIN-107.L04",
+      "prompt": "Why prioritise material uncertainties?",
+      "answer": "Resolving them can change the decision; researching immaterial details may add little value.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Resolving them can change the decision; researching immaterial details may add little value. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L04.Q4",
+      "competency": "FIN-107.L04",
+      "prompt": "Can a scenario range be exceeded?",
+      "answer": "Yes. Unmodelled inputs or more extreme conditions can produce outcomes outside it.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. Unmodelled inputs or more extreme conditions can produce outcomes outside it. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional multiple valuation uses earnings $30,000 or $40,000 and multiples three or four. Build four enterprise values and describe the range. Observable feedback: The cells are $90,000, $120,000, $120,000 and $160,000. They are conditional combinations, not a confidence interval. Equity still requires a consistent debt/cash reconciliation.",
+    "transfer": "Create a two-input sensitivity table for an invented enterprise, add a linked downside scenario and write a conditional recommendation naming the most valuable missing evidence.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

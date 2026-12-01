@@ -1,0 +1,47 @@
+{
+  "id": "FIN-106",
+  "title": "Property",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-102"
+  ],
+  "competencies": [
+    "FIN-106.L01",
+    "FIN-106.L02",
+    "FIN-106.L03",
+    "FIN-106.L04"
+  ],
+  "reading": [
+    "fin-ref-7",
+    "fin-ref-8",
+    "fin106-rent",
+    "fin106-costs",
+    "fin106-finance",
+    "fin106-diligence"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Property cash flow",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Leverage",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Vacancy and rate shocks",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Due diligence",
+      "path": "L04.md"
+    }
+  ]
+}

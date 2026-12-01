@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L01",
+  "status": "draft",
+  "competency": "FIN-108.L01",
+  "questions": [
+    {
+      "id": "FIN-108.L01.Q1",
+      "competency": "FIN-108.L01",
+      "prompt": "What is opportunity cost?",
+      "answer": "The value of the next best feasible alternative forgone.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The value of the next best feasible alternative forgone. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L01.Q2",
+      "competency": "FIN-108.L01",
+      "prompt": "Is an owned asset necessarily free to use?",
+      "answer": "No. Sale or alternative use may be sacrificed.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Sale or alternative use may be sacrificed. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L01.Q3",
+      "competency": "FIN-108.L01",
+      "prompt": "Why exclude an unrecoverable past payment?",
+      "answer": "It does not change between current alternatives, so treating it as avoidable distorts the comparison.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It does not change between current alternatives, so treating it as avoidable distorts the comparison. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L01.Q4",
+      "competency": "FIN-108.L01",
+      "prompt": "Why state a baseline?",
+      "answer": "Incremental effects require a comparison; otherwise existing costs and new effects can be mixed.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Incremental effects require a comparison; otherwise existing costs and new effects can be mixed. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional project needs $4,000 new spending and uses a machine that could be sold now for $1,000. Past training cost $800. Identify relevant present resource costs. Observable feedback: The new $4,000 and forgone $1,000 sale are relevant to this choice, subject to alternatives and transaction assumptions. The unrecoverable $800 is sunk. Future training costs would be different and must be included if avoidable.",
+    "transfer": "Compare three fictional uses of a small organisation's $5,000. Include a sunk cost and an asset with an alternative use; explain the next best feasible option and one non-financial priority.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

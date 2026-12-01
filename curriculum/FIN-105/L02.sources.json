@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-105.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "FMA describes different fund asset mixes and percentage, administration, performance and other possible charges.",
+      "source_ids": [
+        "fin105-funds"
+      ],
+      "locators": [
+        {
+          "source_id": "fin105-funds",
+          "locator": "Managed funds: Understanding returns; Understanding the risks; Understanding costs; What to do before you invest",
+          "limitations": "Product features differ; historical or illustrative return ranges on the page are not reproduced as forecasts."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "FMA advises investors to examine the impact of fees and warns that past performance does not indicate future performance.",
+      "source_ids": [
+        "fin105-flatrisk"
+      ],
+      "locators": [
+        {
+          "source_id": "fin105-flatrisk",
+          "locator": "Investing basics: Do your research; Plan ahead; Use a licensed provider",
+          "limitations": "General NZ investor education; licensing does not guarantee returns or suitability."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

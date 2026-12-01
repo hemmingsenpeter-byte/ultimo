@@ -1,0 +1,47 @@
+{
+  "id": "FIN-105",
+  "title": "Investing",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-102",
+    "INT-103"
+  ],
+  "competencies": [
+    "FIN-105.L01",
+    "FIN-105.L02",
+    "FIN-105.L03",
+    "FIN-105.L04"
+  ],
+  "reading": [
+    "fin-ref-2",
+    "fin-ref-3",
+    "fin105-flatrisk",
+    "fin105-funds",
+    "fin105-finance"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Asset classes",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Diversification and fees",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Compounding",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Investment policy",
+      "path": "L04.md"
+    }
+  ]
+}

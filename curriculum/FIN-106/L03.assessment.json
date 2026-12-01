@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-106.L03",
+  "status": "draft",
+  "competency": "FIN-106.L03",
+  "questions": [
+    {
+      "id": "FIN-106.L03.Q1",
+      "competency": "FIN-106.L03",
+      "prompt": "Does a stress scenario state a probability?",
+      "answer": "No. It calculates consequences conditional on chosen assumptions unless probabilities are separately supported.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It calculates consequences conditional on chosen assumptions unless probabilities are separately supported. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L03.Q2",
+      "competency": "FIN-106.L03",
+      "prompt": "Why can vacancy create a cash gap?",
+      "answer": "Receipts stop or fall while finance and many operating obligations continue.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Receipts stop or fall while finance and many operating obligations continue. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L03.Q3",
+      "competency": "FIN-106.L03",
+      "prompt": "Is debt times rate a full mortgage payment?",
+      "answer": "Only an interest-only simplification; principal-and-interest schedules require additional calculation and terms.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Only an interest-only simplification; principal-and-interest schedules require additional calculation and terms. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L03.Q4",
+      "competency": "FIN-106.L03",
+      "prompt": "Why test combined shocks?",
+      "answer": "Concurrent exposures may create a material shortfall hidden by separate favourable assumptions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Concurrent exposures may create a material shortfall hidden by separate favourable assumptions. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Use $400 weekly rent, 48 occupied weeks, $4,000 costs and $200,000 interest-only debt. Compare invented 4% and 6% rates. Observable feedback: Rent is $19,200. At 4%, interest is $8,000 and cash $7,200. At 6%, interest is $12,000 and cash $3,200. Four fewer occupied weeks would reduce each result by $1,600 if other costs stay fixed.",
+    "transfer": "Build a nine-cell fictional vacancy/rate matrix and identify the first cash-deficit cell. Add a repair shock and state which contract facts and professional checks a real model would require.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

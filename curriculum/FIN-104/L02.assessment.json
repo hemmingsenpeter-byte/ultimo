@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L02",
+  "status": "draft",
+  "competency": "FIN-104.L02",
+  "questions": [
+    {
+      "id": "FIN-104.L02.Q1",
+      "competency": "FIN-104.L02",
+      "prompt": "What is a descriptive norm?",
+      "answer": "A belief about what others do; it may be inaccurate or based on a selective sample.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A belief about what others do; it may be inaccurate or based on a selective sample. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L02.Q2",
+      "competency": "FIN-104.L02",
+      "prompt": "Does buying less demonstrate weaker friendship?",
+      "answer": "No. Spending and care are different observations; priorities and constraints vary.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Spending and care are different observations; priorities and constraints vary. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L02.Q3",
+      "competency": "FIN-104.L02",
+      "prompt": "What separates information from coercive pressure?",
+      "answer": "Whether refusal remains genuinely available and free from threats or control, alongside accurate information.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Whether refusal remains genuinely available and free from threats or control, alongside accurate information. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L02.Q4",
+      "competency": "FIN-104.L02",
+      "prompt": "Why avoid demanding budget details?",
+      "answer": "Participation alternatives can protect dignity and privacy without making someone disclose hardship.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Participation alternatives can protect dignity and privacy without making someone disclose hardship. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Rewrite “real teammates buy the $120 jacket” into an invitation that preserves belonging. Include a low-cost alternative and avoid asking anyone to prove hardship. Observable feedback: “A $120 jacket is available; buying it is optional. Existing colours or a borrowed top are welcome.” This removes the loyalty test and offers access without demanding personal financial evidence.",
+    "transfer": "Analyse a fictional gift, event or advertising message. Identify one descriptive claim and one approval cue, calculate the total participation cost, and write a response offering an accessible way to participate or decline.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

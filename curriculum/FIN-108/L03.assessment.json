@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L03",
+  "status": "draft",
+  "competency": "FIN-108.L03",
+  "questions": [
+    {
+      "id": "FIN-108.L03.Q1",
+      "competency": "FIN-108.L03",
+      "prompt": "Can positive net worth coexist with a cash gap?",
+      "answer": "Yes. Assets may be illiquid or cash may arrive after required payments.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. Assets may be illiquid or cash may arrive after required payments. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L03.Q2",
+      "competency": "FIN-108.L03",
+      "prompt": "Why carry balances forward?",
+      "answer": "Each period starts with the previous closing cash, so shortfalls cannot be erased by restarting the table.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Each period starts with the previous closing cash, so shortfalls cannot be erased by restarting the table. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L03.Q3",
+      "competency": "FIN-108.L03",
+      "prompt": "Is a restricted balance fully available?",
+      "answer": "No. Its access conditions and existing commitments must be respected.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Its access conditions and existing commitments must be respected. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-108.L03.Q4",
+      "competency": "FIN-108.L03",
+      "prompt": "Why separate uncertain receipts?",
+      "answer": "Treating them as guaranteed can conceal the need for a contingency.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Treating them as guaranteed can conceal the need for a contingency. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Opening cash is $2,000. Payments are $1,200 in week one and $1,100 in week two; a $1,000 receipt arrives in week three. Find the first gap. Observable feedback: Week one closes at $800; week two at −$300; week three would close at $700 before other flows. The first gap is week two. Counting the week-three receipt early hides it.",
+    "transfer": "Build a six-period fictional cash calendar with one restricted asset and an uncertain receipt. Identify the first shortfall and compare two possible timing changes without assuming new credit is available.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

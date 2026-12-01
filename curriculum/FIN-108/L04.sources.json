@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-108.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Scarce resources require choices among feasible alternatives and create opportunity costs.",
+      "source_ids": [
+        "fin108-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "NPV provides a conditional incremental cash-flow comparison rather than a complete account of every organisational objective.",
+      "source_ids": [
+        "fin108-valuation"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-valuation",
+          "locator": "16.2 Net Present Value (NPV) Method: Net Present Value (NPV) Calculation; Advantages; Disadvantages; NPV Profile",
+          "limitations": "Model-based valuation; cash-flow and discount-rate estimates remain uncertain."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Adequate cash flow must be considered alongside accounting profit.",
+      "source_ids": [
+        "fin108-cash"
+      ],
+      "locators": [
+        {
+          "source_id": "fin108-cash",
+          "locator": "5.5 The Statement of Cash Flows: Importance of the Statement of Cash Flows; Operating Activities; Investing Activities; Financing Activities",
+          "limitations": "General accrual/cash distinction; no audit of an actual entity."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

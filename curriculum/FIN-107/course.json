@@ -1,0 +1,50 @@
+{
+  "id": "FIN-107",
+  "title": "Business valuation",
+  "faculty": "FIN",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "FIN-105",
+    "BUS-102"
+  ],
+  "competencies": [
+    "FIN-107.L01",
+    "FIN-107.L02",
+    "FIN-107.L03",
+    "FIN-107.L04"
+  ],
+  "reading": [
+    "fin-ref-5",
+    "fin-ref-6",
+    "fin107-statements",
+    "fin107-balance",
+    "fin107-cash",
+    "fin107-valuation",
+    "fin107-relative-valuation",
+    "fin107-enterprise-equity"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Financial statements",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Profit cash and value",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Valuation methods",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Sensitivity",
+      "path": "L04.md"
+    }
+  ]
+}

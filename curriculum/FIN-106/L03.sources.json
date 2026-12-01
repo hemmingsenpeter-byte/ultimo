@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-106.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "FMA identifies vacancy, interest changes, unexpected costs and difficulty accessing invested cash as property risks.",
+      "source_ids": [
+        "fin106-rent"
+      ],
+      "locators": [
+        {
+          "source_id": "fin106-rent",
+          "locator": "Property investment: Understanding returns; Understanding the risks; Understanding costs",
+          "limitations": "Educational guidance; no current mortgage rates, tax advice or property recommendation."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Interest calculations require a principal, rate and matching time period; model results depend on these inputs.",
+      "source_ids": [
+        "fin106-finance"
+      ],
+      "locators": [
+        {
+          "source_id": "fin106-finance",
+          "locator": "7.2 Time Value of Money (TVM) Basics: Single-Period Scenario; The Impact of Compounding",
+          "limitations": "Textbook mathematical model; fixed rates and reinvestment assumptions do not forecast returns."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

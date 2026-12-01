@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L01",
+  "status": "draft",
+  "competency": "FIN-104.L01",
+  "questions": [
+    {
+      "id": "FIN-104.L01.Q1",
+      "competency": "FIN-104.L01",
+      "prompt": "What distinguishes present bias from always preferring money sooner?",
+      "answer": "Present bias can produce disproportionate weight on immediacy and time-inconsistent preferences; ordinary discounting can be consistent.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Present bias can produce disproportionate weight on immediacy and time-inconsistent preferences; ordinary discounting can be consistent. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L01.Q2",
+      "competency": "FIN-104.L01",
+      "prompt": "Does one impulsive-looking purchase diagnose bias?",
+      "answer": "No. Constraints, information and goals may explain it.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Constraints, information and goals may explain it. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L01.Q3",
+      "competency": "FIN-104.L01",
+      "prompt": "What should a reminder preserve?",
+      "answer": "The person’s ability to reconsider and opt out; it is a prompt, not coercion.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The person’s ability to reconsider and opt out; it is a prompt, not coercion. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L01.Q4",
+      "competency": "FIN-104.L01",
+      "prompt": "Why include urgency?",
+      "answer": "Waiting can itself create costs, making immediate spending reasonable.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Waiting can itself create costs, making immediate spending reasonable. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional learner plans to cancel an unused $12 subscription next month but renews when the button appears. List a bias hypothesis, a practical barrier and a fair check. Observable feedback: Immediate convenience is a hypothesis; confusing cancellation design is a separate barrier. Check whether use, costs or needs changed and whether the person can find the control. A reminder alone will not fix inaccessible design.",
+    "transfer": "Create a two-date fictional purchase record with a preference reversal and a contrasting case driven by genuine urgency. Explain the difference and propose an optional, reversible decision aid.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

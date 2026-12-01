@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-102.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Opportunity cost is the value of the next best forgone alternative, including uses of time and money.",
+      "source_ids": [
+        "fin102-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "fin102-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "A consumer credit contract can include asset security and must disclose repayment and default information.",
+      "source_ids": [
+        "fin102-credit"
+      ],
+      "locators": [
+        {
+          "source_id": "fin102-credit",
+          "locator": "What is a credit contract?; Check if your contract has all required information; Definitions",
+          "limitations": "NZ consumer credit guidance, not a legal determination for a specific contract."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

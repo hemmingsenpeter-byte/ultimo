@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-106.L02",
+  "status": "draft",
+  "competency": "FIN-106.L02",
+  "questions": [
+    {
+      "id": "FIN-106.L02.Q1",
+      "competency": "FIN-106.L02",
+      "prompt": "What is simplified equity?",
+      "answer": "Asset value minus debt; it is a residual claim, not automatically available cash.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Asset value minus debt; it is a residual claim, not automatically available cash. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L02.Q2",
+      "competency": "FIN-106.L02",
+      "prompt": "Why does leverage magnify equity changes?",
+      "answer": "A price change is borne by a smaller equity base while debt is initially unchanged in the model.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A price change is borne by a smaller equity base while debt is initially unchanged in the model. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L02.Q3",
+      "competency": "FIN-106.L02",
+      "prompt": "Is low loan-to-value proof of affordability?",
+      "answer": "No. Payment obligations and available income must be assessed separately.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Payment obligations and available income must be assessed separately. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-106.L02.Q4",
+      "competency": "FIN-106.L02",
+      "prompt": "What is negative equity?",
+      "answer": "Debt exceeds asset value; selling may leave a debt shortfall after costs.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Debt exceeds asset value; selling may leave a debt shortfall after costs. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "An invented $300,000 asset has $240,000 debt. Apply a 15% fall with debt held fixed, then deduct $10,000 selling costs. Observable feedback: Value becomes $255,000; equity before sale costs is $15,000 versus initial $60,000, a 75% loss. After $10,000 sale costs, $5,000 remains. This excludes tax and other liabilities and does not predict a sale price.",
+    "transfer": "Create a leverage table for two fictional financing structures under −10%, unchanged and +10% prices. Include sale costs, distinguish equity from cash flow, and explain where the model may fail.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

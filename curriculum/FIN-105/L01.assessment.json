@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-105.L01",
+  "status": "draft",
+  "competency": "FIN-105.L01",
+  "questions": [
+    {
+      "id": "FIN-105.L01.Q1",
+      "competency": "FIN-105.L01",
+      "prompt": "Is a managed fund necessarily a separate asset class?",
+      "answer": "No. It is a vehicle; its underlying asset mix determines much of its exposure.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It is a vehicle; its underlying asset mix determines much of its exposure. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L01.Q2",
+      "competency": "FIN-105.L01",
+      "prompt": "What distinguishes a share from a bond?",
+      "answer": "A share is ownership; a bond is a debt claim with contractual terms and issuer risk.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A share is ownership; a bond is a debt claim with contractual terms and issuer risk. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L01.Q3",
+      "competency": "FIN-105.L01",
+      "prompt": "Is volatility the whole of risk?",
+      "answer": "No. Liquidity, default, inflation, concentration and other risks also matter.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Liquidity, default, inflation, concentration and other risks also matter. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L01.Q4",
+      "competency": "FIN-105.L01",
+      "prompt": "Why inspect terms rather than names?",
+      "answer": "Names can obscure differences in holdings, access conditions and charges.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Names can obscure differences in holdings, access conditions and charges. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify a government bond, a single-company share and a fund of shares. Identify ownership/debt and one risk each. Observable feedback: The bond is debt, with terms and risks including rate changes or issuer risk. The share is ownership exposed to company results and price changes. The fund pools ownership exposures; diversification does not remove overall market risk.",
+    "transfer": "Create a fictional four-product comparison using claims, return sources, liquidity and loss mechanisms. Explain which additional facts are needed for two different goal horizons without recommending a product to a real person.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

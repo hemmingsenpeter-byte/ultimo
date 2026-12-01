@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-105.L03",
+  "status": "draft",
+  "competency": "FIN-105.L03",
+  "questions": [
+    {
+      "id": "FIN-105.L03.Q1",
+      "competency": "FIN-105.L03",
+      "prompt": "What causes interest on interest?",
+      "answer": "Earlier earnings remain invested and become part of the base for later earnings.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Earlier earnings remain invested and become part of the base for later earnings. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L03.Q2",
+      "competency": "FIN-105.L03",
+      "prompt": "Why match periods?",
+      "answer": "Using a monthly period count with an annual rate exaggerates the calculation unless rates are converted appropriately.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Using a monthly period count with an annual rate exaggerates the calculation unless rates are converted appropriately. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L03.Q3",
+      "competency": "FIN-105.L03",
+      "prompt": "Does a 50% gain reverse a 50% loss?",
+      "answer": "No. Half the balance times 1.5 is 75% of the original; recovery from a 50% loss requires a 100% gain.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Half the balance times 1.5 is 75% of the original; recovery from a 50% loss requires a 100% gain. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-105.L03.Q4",
+      "competency": "FIN-105.L03",
+      "prompt": "Why label assumed returns?",
+      "answer": "The formula calculates consequences of inputs; it does not establish that those returns will occur.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The formula calculates consequences of inputs; it does not establish that those returns will occur. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Calculate two years on $2,000 at an invented 4% annual return, reinvested. Then show a 25% loss followed by a 25% gain on $2,000. Observable feedback: Fixed growth gives $2,080 then $2,163.20. The variable path gives $1,500 then $1,875. The two opposite 25% changes do not cancel because they apply to different bases.",
+    "transfer": "Build a three-year fictional balance path with variable returns and a contribution at a clearly stated time. Show intermediate balances and compare against a smooth-rate scenario, identifying why neither is reliable as a prediction.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

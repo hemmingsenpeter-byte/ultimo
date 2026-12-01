@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-103.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Cover, exclusions, disclosure and proof of loss can affect whether an insurance claim is paid.",
+      "source_ids": [
+        "fin103-insurance"
+      ],
+      "locators": [
+        {
+          "source_id": "fin103-insurance",
+          "locator": "What is insurance; What you need to tell insurers — disclosure; Common problems",
+          "limitations": "General NZ guidance; actual policy wording, cover type and current law control; not all insurance is indemnity cover."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Insurance payments apply to specified events, so risk sharing does not imply payment for every adverse outcome.",
+      "source_ids": [
+        "fin103-pool"
+      ],
+      "locators": [
+        {
+          "source_id": "fin103-pool",
+          "locator": "16.2 Insurance and Imperfect Information: introductory pooling explanation; How Insurance Works",
+          "limitations": "Stylised US-oriented economic model; actual correlated losses, capital, administration and contract limits differ; not a premium quotation."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

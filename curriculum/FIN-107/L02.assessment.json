@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-107.L02",
+  "status": "draft",
+  "competency": "FIN-107.L02",
+  "questions": [
+    {
+      "id": "FIN-107.L02.Q1",
+      "competency": "FIN-107.L02",
+      "prompt": "Can profit exceed operating cash?",
+      "answer": "Yes. Uncollected credit sales and other working-capital changes can consume cash.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. Uncollected credit sales and other working-capital changes can consume cash. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L02.Q2",
+      "competency": "FIN-107.L02",
+      "prompt": "Why add depreciation in this simplified bridge?",
+      "answer": "It reduced accounting profit without being a current cash payment; equipment cash spending is considered separately.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It reduced accounting profit without being a current cash payment; equipment cash spending is considered separately. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L02.Q3",
+      "competency": "FIN-107.L02",
+      "prompt": "Does new borrowing raise operating performance?",
+      "answer": "No. It changes financing cash and obligations.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It changes financing cash and obligations. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-107.L02.Q4",
+      "competency": "FIN-107.L02",
+      "prompt": "Why does value need future assumptions?",
+      "answer": "Past results do not establish the amount, timing or uncertainty of future benefits.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Past results do not establish the amount, timing or uncertainty of future benefits. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Use profit $12,000, depreciation $2,000 and a $5,000 receivables increase with no other changes. Find operating cash; then deduct $6,000 capital spending. Observable feedback: Operating cash is $9,000; after equipment spending $3,000 remains before financing. Subtracting depreciation again would count a non-cash expense twice in this bridge.",
+    "transfer": "Write a fictional profit/cash/value comparison for a growing business with slow customer payment. Build a numerical bridge and state which additional evidence would distinguish a timing problem from deterioration.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

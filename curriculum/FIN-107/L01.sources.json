@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-107.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "An income statement reports revenues and expenses over a specific period.",
+      "source_ids": [
+        "fin107-statements"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-statements",
+          "locator": "5.1 The Income Statement: Functionality of the Income Statement; Sales and Gross Profit",
+          "limitations": "US-oriented finance education; not NZ accounting or tax compliance guidance."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "A balance sheet reports assets, liabilities and equity at a date and has measurement limitations.",
+      "source_ids": [
+        "fin107-balance"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-balance",
+          "locator": "5.2 The Balance Sheet: The Accounting Equation and the Classified Balance Sheet; Limitations of the Balance Sheet",
+          "limitations": "Textbook accounting concepts; book values may differ from market values."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "The cash-flow statement distinguishes operating, investing and financing cash movements.",
+      "source_ids": [
+        "fin107-cash"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-cash",
+          "locator": "5.5 The Statement of Cash Flows: Importance of the Statement of Cash Flows; Operating Activities; Investing Activities; Financing Activities",
+          "limitations": "General accrual/cash distinction; no audit of an actual entity."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

@@ -1,13 +1,13 @@
 # FIN-103 — Tax and insurance
 
-Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 2; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [FIN-101 — Budget and balance sheet](../FIN-101/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Tax concepts
+### L01 — [Tax concepts](L01.md)
 
 - **Outcome:** Explain tax concepts in the context of tax and insurance.
 - **Example brief:** Use a realistic fictional case involving tax concepts; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice,
 - **Evidence:** Accurate explanation of tax concepts; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-103.L01`
 
-### L02 — Insurance pooling
+### L02 — [Insurance pooling](L02.md)
 
 - **Outcome:** Compare and distinguish insurance pooling in the context of tax and insurance.
 - **Example brief:** Use a realistic fictional case involving insurance pooling; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice,
 - **Evidence:** Accurate explanation of insurance pooling; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-103.L02`
 
-### L03 — Exclusions
+### L03 — [Exclusions](L03.md)
 
 - **Outcome:** Apply exclusions in the context of tax and insurance.
 - **Example brief:** Use a realistic fictional case involving exclusions; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 2; Level 2 guided practice,
 - **Evidence:** Accurate explanation of exclusions; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `FIN-103.L03`
 
-### L04 — Local rules
+### L04 — [Local rules](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about local rules in the context of tax and insurance.
 - **Example brief:** Use a realistic fictional case involving local rules; show reasoning, a contrasting case and limitations.
@@ -57,3 +57,14 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** financial/legal reviewer. Draft educational framework only. Use fictional cases; no personal diagnosis, prescription, hazardous practice, financial/legal instruction or unqualified certification. Obtain qualified/local review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [fin103-irdrates — Tax rates for individuals](https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals)
+- [fin103-irdcodes — Tax codes and tax rates for individuals](https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals)
+- [fin103-pool — 16.2 Insurance and Imperfect Information - Principles of Economics 3e | OpenStax](https://openstax.org/books/principles-economics-3e/pages/16-2-insurance-and-imperfect-information)
+- [fin103-insurance — Insurance | Consumer Protection](https://www.consumerprotection.govt.nz/help-product-service/managing-money/insurance)
+
+Independent source, subject, safety/cultural and learner review remain pending.

@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L04",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Scarcity produces trade-offs and the opportunity cost of choosing is the next best alternative forgone.",
+      "source_ids": [
+        "fin104-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Money’s perceived value and choices can depend on context; observed spending alone does not establish irrationality.",
+      "source_ids": [
+        "fin104-behaviour"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-behaviour",
+          "locator": "6.3 Behavioral Economics: An Alternative Framework for Consumer Choice, discussion of context, self-control and mental accounting",
+          "limitations": "Introductory secondary synthesis; no universal effect sizes, diagnoses or validated checklist claimed."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

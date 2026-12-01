@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L03",
+  "status": "draft",
+  "competency": "FIN-104.L03",
+  "questions": [
+    {
+      "id": "FIN-104.L03.Q1",
+      "competency": "FIN-104.L03",
+      "prompt": "What is a checklist’s main function?",
+      "answer": "To make relevant checks visible and repeatable; it does not guarantee their answers or the outcome.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: To make relevant checks visible and repeatable; it does not guarantee their answers or the outcome. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L03.Q2",
+      "competency": "FIN-104.L03",
+      "prompt": "Why separate facts from preferences?",
+      "answer": "Facts can be verified, while preferences require the person’s goals and judgement.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Facts can be verified, while preferences require the person’s goals and judgement. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L03.Q3",
+      "competency": "FIN-104.L03",
+      "prompt": "What should an unanswered item say?",
+      "answer": "Name the missing information, its consequence and how it could be checked.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Name the missing information, its consequence and how it could be checked. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-104.L03.Q4",
+      "competency": "FIN-104.L03",
+      "prompt": "When can a checklist be excessive?",
+      "answer": "When its time or access costs exceed the value of additional information for a small reversible choice.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: When its time or access costs exceed the value of additional information for a small reversible choice. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Apply PURPOSE to a fictional $15 monthly service with a $45 exit fee and an advertised minimum six months. Find the minimum payment and one unresolved question. Observable feedback: Six months cost $90. If ending then triggers the stated exit fee, total is $135; whether that fee applies must be checked in the wording. Ask about renewal and cancellation timing before making the calculation a conclusion.",
+    "transfer": "Design a six-question checklist for a fictional recurring purchase. Test it on a second case with an uncertain deadline; show one item that changes the decision and one that should be removed as irrelevant.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

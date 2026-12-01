@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-107.L03",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NPV discounts cash inflows and outflows to a common date, and its result depends on estimated inputs.",
+      "source_ids": [
+        "fin107-valuation"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-valuation",
+          "locator": "16.2 Net Present Value (NPV) Method: Net Present Value (NPV) Calculation; Advantages; Disadvantages; NPV Profile",
+          "limitations": "Model-based valuation; cash-flow and discount-rate estimates remain uncertain."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Book assets and equity have measurement limitations and should not automatically be treated as market values.",
+      "source_ids": [
+        "fin107-balance"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-balance",
+          "locator": "5.2 The Balance Sheet: The Accounting Equation and the Classified Balance Sheet; Limitations of the Balance Sheet",
+          "limitations": "Textbook accounting concepts; book values may differ from market values."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Relative valuation uses prices of comparable assets standardised by an earnings, revenue or book-value measure; comparability and differences in cash flows, risk and growth affect the interpretation of multiples.",
+      "source_ids": [
+        "fin107-relative-valuation"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-relative-valuation",
+          "locator": "Relative Valuation — Basis for approach; Variations on Relative Valuation; Applicability of multiples and limitations",
+          "limitations": "Public finance teaching material, not an appraisal of the fictional enterprise or a current market multiple. Comparable assets require attention to cash flows, growth, risk and metric consistency; peer prices can all be mispriced."
+        }
+      ],
+      "verification": "Targeted source text actually fetched and read on 2026-12-01. Independent claim-level and qualified subject review remains pending."
+    },
+    {
+      "claim": "Damodaran defines enterprise value as market equity plus market debt minus cash plus minority interests. With the lesson’s explicitly absent additional claims and non-operating excess-cash assumptions, rearrangement yields equity = enterprise value − debt + excess cash.",
+      "source_ids": [
+        "fin107-enterprise-equity"
+      ],
+      "locators": [
+        {
+          "source_id": "fin107-enterprise-equity",
+          "locator": "Enterprise Value row and its accompanying explanation of cash, minority interests and market versus book debt values",
+          "limitations": "Teaching definition includes minority interests and distinguishes market from book debt. The lesson’s rearranged EV-to-equity bridge assumes all stated cash is non-operating excess and that no minority/preferred/other claims or non-operating adjustments exist; these are stipulated simplifications, not a full real-company valuation."
+        }
+      ],
+      "verification": "Targeted source text actually fetched and read on 2026-12-01. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

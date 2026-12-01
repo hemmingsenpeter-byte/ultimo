@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Behavioural economics examines context, emotions and self-control in financial choices rather than assuming mechanically consistent preferences.",
+      "source_ids": [
+        "fin104-behaviour"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-behaviour",
+          "locator": "6.3 Behavioral Economics: An Alternative Framework for Consumer Choice, discussion of context, self-control and mental accounting",
+          "limitations": "Introductory secondary synthesis; no universal effect sizes, diagnoses or validated checklist claimed."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Choosing an option involves foregoing the next best feasible alternative, including time and money.",
+      "source_ids": [
+        "fin104-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Present bias can be characterised by preferring a smaller immediate reward to a larger later reward while reversing that preference when both are equally delayed; this violates stationarity rather than merely showing a consistent preference for earlier receipt.",
+      "source_ids": [
+        "fin104-present-bias"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-present-bias",
+          "locator": "Abstract; Suggested Citation: Econometrica 89(4), 1921–1961, DOI 10.3982/ECTA16467",
+          "limitations": "Read the scholarly article abstract as reproduced by RePEc, not the full article/proofs. Supports the formal smaller-now/larger-later reversal definition; does not establish prevalence, diagnose a person, or validate this lesson’s reminder/checklist."
+        }
+      ],
+      "verification": "Targeted source text actually fetched and read on 2026-12-01. RePEc abstract only; publisher request was blocked; full article not appraised. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

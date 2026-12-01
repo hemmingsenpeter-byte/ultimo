@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-109.L03",
+  "status": "draft",
+  "competency": "FIN-109.L03",
+  "questions": [
+    {
+      "id": "FIN-109.L03.Q1",
+      "competency": "FIN-109.L03",
+      "prompt": "Does consultation create legal authority?",
+      "answer": "No. Authority must come from the relevant law and valid arrangements.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Authority must come from the relevant law and valid arrangements. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L03.Q2",
+      "competency": "FIN-109.L03",
+      "prompt": "Why distinguish advice from approval?",
+      "answer": "Evidence providers and authorised decision makers have different responsibilities.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Evidence providers and authorised decision makers have different responsibilities. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L03.Q3",
+      "competency": "FIN-109.L03",
+      "prompt": "Is disclosing a conflict always enough?",
+      "answer": "No. A further safeguard may be needed depending on duties and circumstances.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. A further safeguard may be needed depending on duties and circumstances. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L03.Q4",
+      "competency": "FIN-109.L03",
+      "prompt": "What should a matrix never imply?",
+      "answer": "That writing someone’s name grants ownership, consent or legal powers.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: That writing someone’s name grants ownership, consent or legal powers. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional EPA attorney proposes a transaction benefiting themselves. Write a neutral issue list and review question without deciding legality. Observable feedback: Identify the proposed benefit, authority/document scope, affected interests, alternatives and need for independent legal review. The Ministry's EPA information describes court involvement and review routes; the course cannot adjudicate the transaction.",
+    "transfer": "Prepare a fictional four-decision succession governance matrix. Include a conflict, a consent boundary and a dispute route needing qualified checking; explain how records support accountability without exposing private details.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

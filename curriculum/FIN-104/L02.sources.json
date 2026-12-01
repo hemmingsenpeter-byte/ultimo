@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-104.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "The context in which money is encountered can affect its perceived value and financial decisions.",
+      "source_ids": [
+        "fin104-behaviour"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-behaviour",
+          "locator": "6.3 Behavioral Economics: An Alternative Framework for Consumer Choice, discussion of context, self-control and mental accounting",
+          "limitations": "Introductory secondary synthesis; no universal effect sizes, diagnoses or validated checklist claimed."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Budget constraints limit feasible combinations, while opportunity cost identifies alternatives forgone.",
+      "source_ids": [
+        "fin104-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Injunctive norms concern perceived approval or disapproval, while descriptive norms concern what others do or are perceived to do; the two can conflict and perceived norms can differ from actual behaviour.",
+      "source_ids": [
+        "fin104-social-norms"
+      ],
+      "locators": [
+        {
+          "source_id": "fin104-social-norms",
+          "locator": "Injunctive and Descriptive Norms; Perceived versus Actual Norms",
+          "limitations": "University extension synthesis; the definitions are used for message analysis only. It does not establish an individual’s motives, a universal effect size or that perceived norms describe actual group behaviour."
+        }
+      ],
+      "verification": "Targeted source text actually fetched and read on 2026-12-01. Independent claim-level and qualified subject review remains pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "FIN-109.L02",
+  "status": "draft",
+  "competency": "FIN-109.L02",
+  "questions": [
+    {
+      "id": "FIN-109.L02.Q1",
+      "competency": "FIN-109.L02",
+      "prompt": "Why is a password not sufficient authority?",
+      "answer": "Technical access and legal/organisational permission are separate conditions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Technical access and legal/organisational permission are separate conditions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L02.Q2",
+      "competency": "FIN-109.L02",
+      "prompt": "What does continuity planning protect?",
+      "answer": "Essential functions through transitions, including lawful authority, knowledge and resource timing.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Essential functions through transitions, including lawful authority, knowledge and resource timing. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L02.Q3",
+      "competency": "FIN-109.L02",
+      "prompt": "Why prioritise deadlines?",
+      "answer": "Some interruptions cause harm quickly, so sequence matters as well as long-term importance.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Some interruptions cause harm quickly, so sequence matters as well as long-term importance. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "FIN-109.L02.Q4",
+      "competency": "FIN-109.L02",
+      "prompt": "Does a backup become an owner?",
+      "answer": "No. Delegated authority and ownership are distinct and bounded by applicable documents.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Delegated authority and ownership are distinct and bounded by applicable documents. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional organisation must pay rent in five days; its only signatory is unavailable. List three questions before any action, avoiding real account access. Observable feedback: Check what existing authority permits, whether an approved backup/process exists, and which institution or professional can clarify the lawful route. Do not invent approval or treat possession of credentials as permission.",
+    "transfer": "Create a fictional continuity register for five essential functions. Include one knowledge gap, one authority gap and one supplier dependency; prioritise them by deadline and consequence and propose a safe tabletop test.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}
