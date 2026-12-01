@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-104.L03",
+  "status": "draft",
+  "competency": "CIV-104.L03",
+  "questions": [
+    {
+      "id": "CIV-104.L03.Q1",
+      "competency": "CIV-104.L03",
+      "prompt": "What makes an explanation mechanistic?",
+      "answer": "It shows how conditions and actions lead to an outcome, with evidence for the links.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It shows how conditions and actions lead to an outcome, with evidence for the links. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L03.Q2",
+      "competency": "CIV-104.L03",
+      "prompt": "Does resource proximity prove motive?",
+      "answer": "No. It supplies context, while motive and causal effects need additional evidence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It supplies context, while motive and causal effects need additional evidence. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L03.Q3",
+      "competency": "CIV-104.L03",
+      "prompt": "Why state a rival explanation?",
+      "answer": "It prevents treating evidence compatible with several causes as uniquely supporting one.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It prevents treating evidence compatible with several causes as uniquely supporting one. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L03.Q4",
+      "competency": "CIV-104.L03",
+      "prompt": "Can multiple causes operate together?",
+      "answer": "Yes. Environmental, economic, institutional and political processes can interact.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Yes. Environmental, economic, institutional and political processes can interact. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional government diversifies grain suppliers after a drought. Propose an environmental and a political explanation, with one discriminating observation each. Observable feedback: Environmental reasoning predicts responses tracking crop/supply conditions; political reasoning might predict supplier changes not explained by those conditions. Price, contracts and statements are relevant, but overlapping causes remain possible. Neither hypothesis is established by timing alone.",
+    "transfer": "Analyse a fictional regional policy with two geopolitical mechanisms and a third institutional explanation. Supply expected observations, evidence gaps and a calibrated conclusion, including what would change your assessment.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

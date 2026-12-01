@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-109.L04",
+  "status": "draft",
+  "competency": "CIV-109.L04",
+  "questions": [
+    {
+      "id": "CIV-109.L04.Q1",
+      "competency": "CIV-109.L04",
+      "prompt": "Does robust mean optimal everywhere?",
+      "answer": "No. It means acceptably performing across specified conditions under stated criteria.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It means acceptably performing across specified conditions under stated criteria. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L04.Q2",
+      "competency": "CIV-109.L04",
+      "prompt": "What is regret in this model?",
+      "answer": "The gap between an option’s result and the best result in that particular scenario using the same metric.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The gap between an option’s result and the best result in that particular scenario using the same metric. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L04.Q3",
+      "competency": "CIV-109.L04",
+      "prompt": "Why preserve flexibility?",
+      "answer": "It can allow revision as evidence develops, though flexibility may have a cost.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It can allow revision as evidence develops, though flexibility may have a cost. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L04.Q4",
+      "competency": "CIV-109.L04",
+      "prompt": "Why monitor signposts?",
+      "answer": "They reveal when scenario assumptions or constraints may be changing and a review is warranted.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They reveal when scenario assumptions or constraints may be changing and a review is warranted. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Costs are C: 12/28 and D: 18/22. Calculate regrets against each scenario's best cost and identify the smaller maximum. Observable feedback: Best costs are 12 and 22. C regrets are 0/6; D 6/0, so both have maximum regret 6. The heuristic ties; constraints, values, flexibility and new evidence are needed, not a fabricated numerical winner.",
+    "transfer": "Write a fictional robust-strategy memo comparing three options across three scenarios. Include hard constraints, one transparent metric, a flexible stage, signposts and a review trigger; explain which omitted future could defeat the strategy.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

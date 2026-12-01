@@ -1,0 +1,47 @@
+{
+  "id": "CIV-105",
+  "title": "Governance",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "CIV-103"
+  ],
+  "competencies": [
+    "CIV-105.L01",
+    "CIV-105.L02",
+    "CIV-105.L03",
+    "CIV-105.L04"
+  ],
+  "reading": [
+    "civ-ref-5",
+    "civ-ref-3",
+    "civ105-parliament",
+    "civ105-courts",
+    "civ105-law",
+    "civ105-policy"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Institutional arrangements",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Public authority",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Policy implementation",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Civic participation",
+      "path": "L04.md"
+    }
+  ]
+}

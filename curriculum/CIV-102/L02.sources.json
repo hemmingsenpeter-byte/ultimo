@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-102.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "OpenStax contrasts traditional, command and market arrangements and describes mixed economic systems and rules.",
+      "source_ids": [
+        "civ102-coordination"
+      ],
+      "locators": [
+        {
+          "source_id": "civ102-coordination",
+          "locator": "1.4 How To Organize Economies: An Overview of Economic Systems; Regulations: The Rules of the Game",
+          "limitations": "Introductory institutional categories simplify mixed real economies; no particular policy outcome is guaranteed."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Resource allocation has opportunity costs, including time, which may not appear as a money price.",
+      "source_ids": [
+        "civ102-econ"
+      ],
+      "locators": [
+        {
+          "source_id": "civ102-econ",
+          "locator": "2.1 How Individuals Make Choices Based on Their Budget Constraint: The Concept of Opportunity Cost; Identifying Opportunity Cost; Sunk Costs",
+          "limitations": "Introductory model; values and constraints differ across people and institutions."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

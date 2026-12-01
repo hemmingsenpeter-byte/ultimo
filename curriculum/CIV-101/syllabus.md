@@ -1,13 +1,13 @@
 # CIV-101 — World history
 
-Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 3; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [INT-104 — Scientific reasoning](../INT-104/syllabus.md)
 
 ## Lesson blueprints
 
-### L01 — Historical chronology
+### L01 — [Historical chronology](L01.md)
 
 - **Outcome:** Explain historical chronology in the context of world history.
 - **Example brief:** Use a realistic fictional case involving historical chronology; show reasoning, a contrasting case and limitations.
@@ -16,7 +16,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of historical chronology; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-101.L01`
 
-### L02 — Primary and secondary sources
+### L02 — [Primary and secondary sources](L02.md)
 
 - **Outcome:** Compare and distinguish primary and secondary sources in the context of world history.
 - **Example brief:** Use a realistic fictional case involving primary and secondary sources; show reasoning, a contrasting case and limitations.
@@ -25,7 +25,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of primary and secondary sources; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-101.L02`
 
-### L03 — Trade and migration
+### L03 — [Trade and migration](L03.md)
 
 - **Outcome:** Apply trade and migration in the context of world history.
 - **Example brief:** Use a realistic fictional case involving trade and migration; show reasoning, a contrasting case and limitations.
@@ -34,7 +34,7 @@ Framework defined; lesson content: **planned**. Year 3; Level 2 guided practice,
 - **Evidence:** Accurate explanation of trade and migration; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-101.L03`
 
-### L04 — Competing interpretations
+### L04 — [Competing interpretations](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about competing interpretations in the context of world history.
 - **Example brief:** Use a realistic fictional case involving competing interpretations; show reasoning, a contrasting case and limitations.
@@ -57,3 +57,19 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Historian, economist, legal or policy specialist as appropriate.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [civ101-geography — 1.1 Developing a Global Perspective - World History Volume 1, to 1500 | OpenStax](https://openstax.org/books/world-history-volume-1/pages/1-1-developing-a-global-perspective)
+- [civ101-history — 1.2 Primary Sources - World History Volume 1, to 1500 | OpenStax](https://openstax.org/books/world-history-volume-1/pages/1-2-primary-sources)
+- [civ101-worldtrade — 12.1 The Indian Ocean World in the Early Middle Ages - World History Volume 1, to 1500 | OpenStax](https://openstax.org/books/world-history-volume-1/pages/12-1-the-indian-ocean-world-in-the-early-middle-ages)
+
+Independent source, subject, safety/cultural and learner review remain pending.
+
+## Additional checked method reference
+
+- [civ101-oral-history — A guide to recording oral history](https://nzhistory.govt.nz/hands/a-guide-to-recording-oral-history). Read: What is oral history?; Eyewitness accounts; Ethics. A NZ methodological guide, not a claim that every oral account is accurate or that all media provide equally useful evidence for every question.
+
+Source and subject review remain pending.

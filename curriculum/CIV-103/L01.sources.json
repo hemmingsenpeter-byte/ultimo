@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-103.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "NZBORA sections 3–6 define application, the relationship to other enactments, justified limits and rights-consistent interpretation.",
+      "source_ids": [
+        "civ103-law"
+      ],
+      "locators": [
+        {
+          "source_id": "civ103-law",
+          "locator": "New Zealand Bill of Rights Act 1990, sections 3–6, 13–17, 25 and 27",
+          "limitations": "Statute read as displayed in latest consolidated version, as at 30 August 2022; interpretation and application need NZ legal review."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Different NZ courts and specialist institutions have defined roles, and legal outcomes require the appropriate institutional process.",
+      "source_ids": [
+        "civ103-courts"
+      ],
+      "locators": [
+        {
+          "source_id": "civ103-courts",
+          "locator": "Structure of the court system: District Court; High Court; Court of Appeal and Supreme Court; Specialist courts",
+          "limitations": "Public system overview; routes, permissions, powers and case-specific procedure vary."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

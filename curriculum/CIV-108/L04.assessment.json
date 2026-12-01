@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-108.L04",
+  "status": "draft",
+  "competency": "CIV-108.L04",
+  "questions": [
+    {
+      "id": "CIV-108.L04.Q1",
+      "competency": "CIV-108.L04",
+      "prompt": "Does unverified mean false?",
+      "answer": "No. The evidence may be insufficient; uncertainty must remain visible.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. The evidence may be insufficient; uncertainty must remain visible. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L04.Q2",
+      "competency": "CIV-108.L04",
+      "prompt": "Why specify the exact claim?",
+      "answer": "Different wording changes what evidence and verdict are appropriate.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Different wording changes what evidence and verdict are appropriate. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L04.Q3",
+      "competency": "CIV-108.L04",
+      "prompt": "What makes a check reproducible?",
+      "answer": "Dates, original materials, source dependencies, calculations and reasoning are recorded.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Dates, original materials, source dependencies, calculations and reasoning are recorded. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L04.Q4",
+      "competency": "CIV-108.L04",
+      "prompt": "How should a correction work?",
+      "answer": "State the error and supported replacement clearly, preserving scope and remaining uncertainty.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: State the error and supported replacement clearly, preserving scope and remaining uncertainty. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional average falls from 80 to 60 units. A post claims a 50% fall for all users. Write a bounded verdict. Observable feedback: The stated average falls 25%, not 50%. No individual distribution is supplied, so “all users” is unsupported. The verdict should identify both errors and the limits of the dataset rather than assert every user did worse or better.",
+    "transfer": "Produce a fictional verification dossier for three claims: a calculation, a quotation and a causal assertion. Give each an evidence trail, scoped verdict, missing information and a clear correction or uncertainty note.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

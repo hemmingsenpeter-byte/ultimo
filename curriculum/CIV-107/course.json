@@ -1,0 +1,46 @@
+{
+  "id": "CIV-107",
+  "title": "Scientific revolutions",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-104"
+  ],
+  "competencies": [
+    "CIV-107.L01",
+    "CIV-107.L02",
+    "CIV-107.L03",
+    "CIV-107.L04"
+  ],
+  "reading": [
+    "civ-ref-7",
+    "civ-ref-6",
+    "civ107-science",
+    "civ107-kuhn",
+    "civ107-adoption"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Scientific breakthroughs",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Evidence and paradigms",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Technology adoption",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Social consequences",
+      "path": "L04.md"
+    }
+  ]
+}

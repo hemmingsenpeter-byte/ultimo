@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-107.L03",
+  "status": "draft",
+  "competency": "CIV-107.L03",
+  "questions": [
+    {
+      "id": "CIV-107.L03.Q1",
+      "competency": "CIV-107.L03",
+      "prompt": "Does invention guarantee adoption?",
+      "answer": "No. Complementary resources, skills, institutions and incentives can limit routine use.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Complementary resources, skills, institutions and incentives can limit routine use. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L03.Q2",
+      "competency": "CIV-107.L03",
+      "prompt": "What is a complement?",
+      "answer": "Another input or arrangement needed for the technique to provide its intended service.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Another input or arrangement needed for the technique to provide its intended service. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L03.Q3",
+      "competency": "CIV-107.L03",
+      "prompt": "Why include power and colonial relations in history?",
+      "answer": "Access to capital, resources and markets was shaped by institutions and unequal power, not only technical capability.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Access to capital, resources and markets was shaped by institutions and unequal power, not only technical capability. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L03.Q4",
+      "competency": "CIV-107.L03",
+      "prompt": "What makes an analogy limited?",
+      "answer": "Similar mechanisms can operate under different legal, material and social conditions; likeness does not establish identical outcomes.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Similar mechanisms can operate under different legal, material and social conditions; likeness does not establish identical outcomes. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "For a fictional low-cost irrigation sensor, identify three complements and one adoption barrier beyond purchase price. Observable feedback: Possible complements are reliable power, calibration/maintenance and a usable decision process for farmers. Connectivity, trust, finance or access rights may be barriers. The answer should connect the barrier to actual use rather than blame reluctance without evidence.",
+    "transfer": "Build an adoption map for a technology in the checked industrial-history section, then compare it with a fictional modern analogue. Cite historical claims and explicitly label analogy limits and distributional effects.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

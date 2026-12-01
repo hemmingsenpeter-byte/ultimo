@@ -4,7 +4,7 @@
   "title": "Media literacy",
   "faculty": "CIV",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 2,
   "target_level": 2,
   "extension_target_level": 3,
@@ -13,7 +13,10 @@
     "INT-104"
   ],
   "reading": [
-    "civ-ref-8"
+    "civ-ref-8",
+    "civ108-reuters",
+    "civ108-media",
+    "civ108-check"
   ],
   "competencies": [
     "CIV-108.L01",
@@ -37,14 +40,16 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "civ-ref-8"
+        "civ-ref-8",
+        "civ108-reuters",
+        "civ108-media"
       ],
       "teaching_focus": "Reporting versus commentary",
       "worked_example_brief": "Use a realistic fictional case involving reporting versus commentary; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to verification dossier.",
       "knowledge_check": "Explain reporting versus commentary from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of reporting versus commentary; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -57,14 +62,16 @@
         "L01"
       ],
       "reading": [
-        "civ-ref-8"
+        "civ-ref-8",
+        "civ108-check",
+        "civ108-reuters"
       ],
       "teaching_focus": "Source verification",
       "worked_example_brief": "Use a realistic fictional case involving source verification; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to verification dossier.",
       "knowledge_check": "Explain source verification from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of source verification; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -77,14 +84,16 @@
         "L02"
       ],
       "reading": [
-        "civ-ref-8"
+        "civ-ref-8",
+        "civ108-check",
+        "civ108-reuters"
       ],
       "teaching_focus": "Framing and manipulation",
       "worked_example_brief": "Use a realistic fictional case involving framing and manipulation; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to verification dossier.",
       "knowledge_check": "Explain framing and manipulation from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of framing and manipulation; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -97,14 +106,16 @@
         "L03"
       ],
       "reading": [
-        "civ-ref-8"
+        "civ-ref-8",
+        "civ108-reuters",
+        "civ108-check"
       ],
       "teaching_focus": "Fact-checking",
       "worked_example_brief": "Use a realistic fictional case involving fact-checking; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to verification dossier.",
       "knowledge_check": "Explain fact-checking from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of fact-checking; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

@@ -1,0 +1,47 @@
+{
+  "id": "CIV-109",
+  "title": "Civilisational futures",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "CIV-102",
+    "CIV-105",
+    "CIV-106"
+  ],
+  "competencies": [
+    "CIV-109.L01",
+    "CIV-109.L02",
+    "CIV-109.L03",
+    "CIV-109.L04"
+  ],
+  "reading": [
+    "civ-ref-9",
+    "civ-ref-6",
+    "civ109-futures",
+    "civ109-ipcc"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Demographic technological ecological drivers",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Alternative scenarios",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Distributional trade-offs",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Robust strategy",
+      "path": "L04.md"
+    }
+  ]
+}

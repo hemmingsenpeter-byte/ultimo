@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-105.L04",
+  "status": "draft",
+  "competency": "CIV-105.L04",
+  "questions": [
+    {
+      "id": "CIV-105.L04.Q1",
+      "competency": "CIV-105.L04",
+      "prompt": "Does a petition guarantee change?",
+      "answer": "No. It is a participation route with institutional processes, not an automatic instruction.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It is a participation route with institutional processes, not an automatic instruction. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L04.Q2",
+      "competency": "CIV-105.L04",
+      "prompt": "Why identify the decision maker?",
+      "answer": "A well-supported request can still fail if directed to a body without the relevant power.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A well-supported request can still fail if directed to a body without the relevant power. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L04.Q3",
+      "competency": "CIV-105.L04",
+      "prompt": "Can political agreement be the assessment criterion?",
+      "answer": "No. Assess evidence, reasoning, rights and process literacy rather than affiliation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Assess evidence, reasoning, rights and process literacy rather than affiliation. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L04.Q4",
+      "competency": "CIV-105.L04",
+      "prompt": "Why avoid unconsented stories?",
+      "answer": "Participation should respect privacy and autonomy; personal disclosure is not required for a sound argument.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Participation should respect privacy and autonomy; personal disclosure is not required for a sound argument. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Rewrite “everyone hates the proposal, cancel it” as a specific simulated submission request with one evidence need and one alternative. Observable feedback: “Please compare the proposed location with the accessible alternative and publish the access/cost assessment.” Ask for evidence of user needs and include remote participation. This makes a reviewable request without inventing unanimity.",
+    "transfer": "Draft a fictional 300-word submission or petition brief. Include a precise request, two traceable evidence claims, a fair counterargument, accessible participation and a current-process verification checklist. Do not send it.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

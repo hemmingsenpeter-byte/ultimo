@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-109.L02",
+  "status": "draft",
+  "competency": "CIV-109.L02",
+  "questions": [
+    {
+      "id": "CIV-109.L02.Q1",
+      "competency": "CIV-109.L02",
+      "prompt": "Does a scenario need a probability?",
+      "answer": "No. It can explore plausible conditions without claiming likelihood.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. It can explore plausible conditions without claiming likelihood. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L02.Q2",
+      "competency": "CIV-109.L02",
+      "prompt": "Why test the same option across scenarios?",
+      "answer": "It reveals which assumptions the option depends on and permits a consistent comparison.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It reveals which assumptions the option depends on and permits a consistent comparison. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L02.Q3",
+      "competency": "CIV-109.L02",
+      "prompt": "Does four quadrants mean equal likelihood?",
+      "answer": "No. Grid structure does not establish probabilities.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Grid structure does not establish probabilities. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L02.Q4",
+      "competency": "CIV-109.L02",
+      "prompt": "What is back-casting?",
+      "answer": "Starting from a described future state and working backwards to identify steps or conditions, rather than predicting it will occur.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Starting from a described future state and working backwards to identify steps or conditions, rather than predicting it will occur. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Create two fictional futures for a training centre under high/low enrolment and reliable/unreliable connectivity. Identify a consistency check. Observable feedback: High enrolment with unreliable connectivity may require physical or offline capacity; low enrolment with reliable connectivity may favour shared provision. Check staffing, funding and learner access in each. Do not assume online capability automatically creates demand.",
+    "transfer": "Write three distinct fictional country scenarios at one horizon, each with demographic, technological and ecological mechanisms. Test one policy across all three and identify a missing scenario that could still matter.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

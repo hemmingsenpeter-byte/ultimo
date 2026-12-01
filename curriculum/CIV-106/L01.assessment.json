@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-106.L01",
+  "status": "draft",
+  "competency": "CIV-106.L01",
+  "questions": [
+    {
+      "id": "CIV-106.L01.Q1",
+      "competency": "CIV-106.L01",
+      "prompt": "How does power differ from energy?",
+      "answer": "Power is a transfer rate; energy is the accumulated quantity over time.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Power is a transfer rate; energy is the accumulated quantity over time. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L01.Q2",
+      "competency": "CIV-106.L01",
+      "prompt": "What is a kWh?",
+      "answer": "Energy from one kilowatt sustained for one hour; it is not a power rating.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Energy from one kilowatt sustained for one hour; it is not a power rating. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L01.Q3",
+      "competency": "CIV-106.L01",
+      "prompt": "Is capacity the same as annual output?",
+      "answer": "No. Operating duration and availability determine delivered energy.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Operating duration and availability determine delivered energy. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-106.L01.Q4",
+      "competency": "CIV-106.L01",
+      "prompt": "Why state the efficiency boundary?",
+      "answer": "Input and useful output depend on which parts and service are included in the comparison.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Input and useful output depend on which parts and service are included in the comparison. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Calculate energy for a fictional 0.5 kW load operating four hours, and a 3 kW load operating half an hour. Explain their different rates and totals. Observable feedback: The first uses 2 kWh; the second 1.5 kWh. The higher-power load uses less total energy here because it operates for much less time. Actual cycling would require a time-varying model.",
+    "transfer": "Draw a paper-only source-to-service chain for a fictional water pump or lighting system. Include power/time arithmetic, a conversion boundary and a limitation. Do not inspect or operate equipment.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

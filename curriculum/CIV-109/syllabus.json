@@ -4,7 +4,7 @@
   "title": "Civilisational futures",
   "faculty": "CIV",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 5,
   "target_level": 2,
   "extension_target_level": 3,
@@ -16,7 +16,9 @@
   ],
   "reading": [
     "civ-ref-9",
-    "civ-ref-6"
+    "civ-ref-6",
+    "civ109-futures",
+    "civ109-ipcc"
   ],
   "competencies": [
     "CIV-109.L01",
@@ -41,14 +43,16 @@
       "prerequisite_lessons": [],
       "reading": [
         "civ-ref-9",
-        "civ-ref-6"
+        "civ-ref-6",
+        "civ109-futures",
+        "civ109-ipcc"
       ],
       "teaching_focus": "Demographic technological ecological drivers",
       "worked_example_brief": "Use a realistic fictional case involving demographic technological ecological drivers; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to country futures memo.",
       "knowledge_check": "Explain demographic technological ecological drivers from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of demographic technological ecological drivers; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -62,14 +66,16 @@
       ],
       "reading": [
         "civ-ref-9",
-        "civ-ref-6"
+        "civ-ref-6",
+        "civ109-futures",
+        "civ109-ipcc"
       ],
       "teaching_focus": "Alternative scenarios",
       "worked_example_brief": "Use a realistic fictional case involving alternative scenarios; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to country futures memo.",
       "knowledge_check": "Explain alternative scenarios from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of alternative scenarios; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -83,14 +89,16 @@
       ],
       "reading": [
         "civ-ref-9",
-        "civ-ref-6"
+        "civ-ref-6",
+        "civ109-ipcc",
+        "civ109-futures"
       ],
       "teaching_focus": "Distributional trade-offs",
       "worked_example_brief": "Use a realistic fictional case involving distributional trade-offs; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to country futures memo.",
       "knowledge_check": "Explain distributional trade-offs from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of distributional trade-offs; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -104,14 +112,16 @@
       ],
       "reading": [
         "civ-ref-9",
-        "civ-ref-6"
+        "civ-ref-6",
+        "civ109-futures",
+        "civ109-ipcc"
       ],
       "teaching_focus": "Robust strategy",
       "worked_example_brief": "Use a realistic fictional case involving robust strategy; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to country futures memo.",
       "knowledge_check": "Explain robust strategy from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of robust strategy; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

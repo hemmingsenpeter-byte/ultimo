@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-104.L04",
+  "status": "draft",
+  "competency": "CIV-104.L04",
+  "questions": [
+    {
+      "id": "CIV-104.L04.Q1",
+      "competency": "CIV-104.L04",
+      "prompt": "Does nonviolent mean harmless?",
+      "answer": "No. Economic or administrative measures can impose serious civilian costs.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Economic or administrative measures can impose serious civilian costs. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L04.Q2",
+      "competency": "CIV-104.L04",
+      "prompt": "What does Article 33 provide?",
+      "answer": "A list of peaceful means and an obligation context for seeking settlement, not a guarantee of success.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A list of peaceful means and an obligation context for seeking settlement, not a guarantee of success. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L04.Q3",
+      "competency": "CIV-104.L04",
+      "prompt": "Why separate fact-finding from allocation?",
+      "answer": "Shared evidence can clarify conditions while values and legal entitlements remain disputed.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Shared evidence can clarify conditions while values and legal entitlements remain disputed. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-104.L04.Q4",
+      "competency": "CIV-104.L04",
+      "prompt": "What makes monitoring useful?",
+      "answer": "A defined observable measure and review process can reveal compliance or unintended harm.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A defined observable measure and review process can reveal compliance or unintended harm. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Compare mediation and joint fact-finding in a fictional fishing dispute. State what each can accomplish and what it cannot decide alone. Observable feedback: Fact-finding can clarify stock or catch evidence but not choose fair allocation by itself. Mediation can explore an agreed arrangement but needs willing participation and credible implementation. Both need transparent data and affected-community input.",
+    "transfer": "Write a fictional nonviolent-options memo with three peaceful routes, civilian impact analysis, a monitoring indicator and a review/exit condition. Distinguish treaty principles from predictions of effectiveness.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

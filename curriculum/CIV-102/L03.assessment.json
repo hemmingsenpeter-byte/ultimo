@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-102.L03",
+  "status": "draft",
+  "competency": "CIV-102.L03",
+  "questions": [
+    {
+      "id": "CIV-102.L03.Q1",
+      "competency": "CIV-102.L03",
+      "prompt": "What avoids GDP double counting?",
+      "answer": "Counting final output or value added consistently rather than adding intermediate goods again.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Counting final output or value added consistently rather than adding intermediate goods again. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L03.Q2",
+      "competency": "CIV-102.L03",
+      "prompt": "What is inflation in an index calculation?",
+      "answer": "The percentage change in the specified general price index over the stated period.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The percentage change in the specified general price index over the stated period. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L03.Q3",
+      "competency": "CIV-102.L03",
+      "prompt": "What is the unemployment denominator?",
+      "answer": "The labour force under the specified definition, not the entire population.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The labour force under the specified definition, not the entire population. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-102.L03.Q4",
+      "competency": "CIV-102.L03",
+      "prompt": "Why read metadata?",
+      "answer": "Coverage, period, units and revisions determine what a number means and whether comparisons are valid.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Coverage, period, units and revisions determine what a number means and whether comparisons are valid. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional basket moves from index 120 to 126. There are 760 employed and 40 unemployed people, plus 200 outside the labour force. Calculate inflation and unemployment. Observable feedback: Inflation is 6 ÷ 120 = 5%. Unemployment is 40 ÷ 800 = 5%, not 4% of all 1,000 adults. The matching percentages describe different quantities and reveal no causal link.",
+    "transfer": "Build a fictional three-indicator dashboard with source/definition cards and one calculation each. Add a paragraph explaining why improved GDP, inflation or unemployment alone cannot establish that every resident is better off.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

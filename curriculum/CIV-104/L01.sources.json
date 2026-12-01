@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-104.L01",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "Maps reflect selection and perspective and can encode contested political claims.",
+      "source_ids": [
+        "civ104-geography"
+      ],
+      "locators": [
+        {
+          "source_id": "civ104-geography",
+          "locator": "1.1 Developing a Global Perspective: World History and Global Citizenship; introductory geography discussion",
+          "limitations": "Global-history framing; maps and spatial reasoning in lessons are original analytical exercises."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Environmental conditions such as monsoon winds shaped routes and contact in Indian Ocean exchange without explaining every outcome alone.",
+      "source_ids": [
+        "civ104-worldtrade"
+      ],
+      "locators": [
+        {
+          "source_id": "civ104-worldtrade",
+          "locator": "12.1 The Indian Ocean World in the Early Middle Ages: A Multicultural South Asia; Sui and Tang China",
+          "limitations": "Regional historical synthesis; broad examples do not support universal migration explanations."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

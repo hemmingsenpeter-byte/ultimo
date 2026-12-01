@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-108.L02",
+  "status": "draft_reference_mapping",
+  "access_date": "2026-12-01",
+  "claims": [
+    {
+      "claim": "SIFT recommends investigating sources, finding better coverage and tracing claims/media to original context.",
+      "source_ids": [
+        "civ108-check"
+      ],
+      "locators": [
+        {
+          "source_id": "civ108-check",
+          "locator": "SIFT (The Four Moves), 19 June 2019: Stop; Investigate the source; Find better coverage; Trace claims, quotes, and media back to the original context",
+          "limitations": "Author’s practical verification heuristic; not a guarantee of truth or a substitute for specialist review."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    },
+    {
+      "claim": "Reuters sourcing standards recommend cross-checking, honest attribution and explicit statements of what is unknown.",
+      "source_ids": [
+        "civ108-reuters"
+      ],
+      "locators": [
+        {
+          "source_id": "civ108-reuters",
+          "locator": "Reuters Journalistic Standards: The 10 Hallmarks of Reuters Journalism; Accuracy — Corrections, Sourcing; Freedom from bias",
+          "limitations": "Newsroom standards and judgement, not proof that every Reuters item is correct or a legally binding code for all publishers."
+        }
+      ],
+      "verification": "Actual relevant HTML page/section read on 2026-12-01. Checked scope is the assertion stated here; original case calculations are instructional examples. Independent claim-level and qualified subject review still pending."
+    }
+  ],
+  "original_material": "All frameworks, fictional people/places/documents/data, worked arithmetic, comparisons, exercises, capstone benchmarks and question wording are original teaching material. They are not validated interventions, historical source quotations, forecasts or personalised recommendations.",
+  "review_required": true
+}

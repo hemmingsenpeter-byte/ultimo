@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-108.L02",
+  "status": "draft",
+  "competency": "CIV-108.L02",
+  "questions": [
+    {
+      "id": "CIV-108.L02.Q1",
+      "competency": "CIV-108.L02",
+      "prompt": "What is lateral verification?",
+      "answer": "Checking beyond a page’s own claims about itself, using other sources and original evidence.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Checking beyond a page’s own claims about itself, using other sources and original evidence. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L02.Q2",
+      "competency": "CIV-108.L02",
+      "prompt": "Are repeated reports independent?",
+      "answer": "Only if their evidence is independent; copying one release does not multiply support.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Only if their evidence is independent; copying one release does not multiply support. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L02.Q3",
+      "competency": "CIV-108.L02",
+      "prompt": "Does expertise transfer automatically?",
+      "answer": "No. Relevance to the specific domain and claim must be checked.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Relevance to the specific domain and claim must be checked. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-108.L02.Q4",
+      "competency": "CIV-108.L02",
+      "prompt": "Why trace original context?",
+      "answer": "A date, scope, quote or image can change meaning when removed from its original setting.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A date, scope, quote or image can change meaning when removed from its original setting. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional expert in marine biology gives an opinion on mortgage rates. What should be checked without attacking the person? Observable feedback: Check the relevant financial evidence and domain expertise, not personal worth. A real credential in one field does not establish authority in another; the assertion can still be evaluated through appropriate sources.",
+    "transfer": "Prepare a public or fictional claim-verification chain with four items, identifying shared origins, original context and one genuinely independent check. Report the narrowest supported conclusion and remaining uncertainty.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

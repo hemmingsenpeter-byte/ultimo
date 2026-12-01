@@ -1,0 +1,48 @@
+{
+  "id": "CIV-106",
+  "title": "Energy and infrastructure",
+  "faculty": "CIV",
+  "target_level": 2,
+  "estimated_hours": 6,
+  "prerequisites": [
+    "INT-106"
+  ],
+  "competencies": [
+    "CIV-106.L01",
+    "CIV-106.L02",
+    "CIV-106.L03",
+    "CIV-106.L04"
+  ],
+  "reading": [
+    "civ-ref-6",
+    "civ-ref-9",
+    "civ106-energy",
+    "civ106-units",
+    "civ106-grid",
+    "civ106-undrr",
+    "civ106-ipcc"
+  ],
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Energy forms",
+      "path": "L01.md"
+    },
+    {
+      "id": "L02",
+      "title": "Infrastructure networks",
+      "path": "L02.md"
+    },
+    {
+      "id": "L03",
+      "title": "Cost reliability environment",
+      "path": "L03.md"
+    },
+    {
+      "id": "L04",
+      "title": "Resilience",
+      "path": "L04.md"
+    }
+  ]
+}

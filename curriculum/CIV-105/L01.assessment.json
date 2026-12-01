@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-105.L01",
+  "status": "draft",
+  "competency": "CIV-105.L01",
+  "questions": [
+    {
+      "id": "CIV-105.L01.Q1",
+      "competency": "CIV-105.L01",
+      "prompt": "How does an institution differ from an organisation?",
+      "answer": "An institution is a rule/arrangement; an organisation is a particular body operating through rules and people.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: An institution is a rule/arrangement; an organisation is a particular body operating through rules and people. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L01.Q2",
+      "competency": "CIV-105.L01",
+      "prompt": "Why separate advice, decision and review?",
+      "answer": "Their responsibilities and powers differ; merging labels conceals accountability.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Their responsibilities and powers differ; merging labels conceals accountability. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L01.Q3",
+      "competency": "CIV-105.L01",
+      "prompt": "Does a formal rule prove effective practice?",
+      "answer": "No. Resources, incentives and actual behaviour must be examined.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Resources, incentives and actual behaviour must be examined. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-105.L01.Q4",
+      "competency": "CIV-105.L01",
+      "prompt": "What should institutional reform specify?",
+      "answer": "The problem, mandate, process, resources, scrutiny and route for correcting errors.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The problem, mandate, process, resources, scrutiny and route for correcting errors. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional programme has clear decision authority but no published reasons or correction process. Identify the missing institutional links and evidence to request. Observable feedback: Scrutiny and correction are weakly specified. Ask what reasons are recorded, who can challenge a decision, what review power exists and whether access is practical. A new chart alone does not establish those functions.",
+    "transfer": "Draw a fictional institutional map for one public service. Compare two arrangements using authority, information, resources and correction, with a reasoned trade-off and local-review questions.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

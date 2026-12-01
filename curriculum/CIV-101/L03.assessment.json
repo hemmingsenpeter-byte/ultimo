@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-101.L03",
+  "status": "draft",
+  "competency": "CIV-101.L03",
+  "questions": [
+    {
+      "id": "CIV-101.L03.Q1",
+      "competency": "CIV-101.L03",
+      "prompt": "Does imported material prove migration?",
+      "answer": "No. Objects can move without permanent settlement.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Objects can move without permanent settlement. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L03.Q2",
+      "competency": "CIV-101.L03",
+      "prompt": "What is a mechanism in a historical explanation?",
+      "answer": "The process linking conditions and actions to an outcome, with evidence for the links.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: The process linking conditions and actions to an outcome, with evidence for the links. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L03.Q3",
+      "competency": "CIV-101.L03",
+      "prompt": "Why include local adaptation?",
+      "answer": "Receiving communities select, reinterpret and change practices; diffusion is not necessarily simple copying.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Receiving communities select, reinterpret and change practices; diffusion is not necessarily simple copying. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L03.Q4",
+      "competency": "CIV-101.L03",
+      "prompt": "Why distinguish forced from voluntary movement?",
+      "answer": "Consent, power and consequences differ; one neutral movement label can conceal coercion.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Consent, power and consequences differ; one neutral movement label can conceal coercion. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "For a fictional port, classify a cargo list, a family burial record and a translated religious text by what each can show about trade or migration. Observable feedback: The cargo list supports recorded goods movement; burial records may support community presence if provenance is sound; a text can support circulation or adaptation of ideas. Dates, representativeness and independent context remain necessary.",
+    "transfer": "Draw a text-based trade/migration mechanism map using an Indian Ocean example from the checked section. Include local agency, one power imbalance, two evidence types and a rival explanation for an observed cultural similarity.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

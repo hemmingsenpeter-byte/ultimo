@@ -1,6 +1,6 @@
 # CIV-109 — Civilisational futures
 
-Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
+Framework defined; lesson content: **draft**. Year 5; Level 2 guided practice, Level 3 independent extension; 6 estimated study hours. 
 
 ## Prerequisites
 - [CIV-102 — Economics](../CIV-102/syllabus.md)
@@ -9,7 +9,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 
 ## Lesson blueprints
 
-### L01 — Demographic technological ecological drivers
+### L01 — [Demographic technological ecological drivers](L01.md)
 
 - **Outcome:** Explain demographic technological ecological drivers in the context of civilisational futures.
 - **Example brief:** Use a realistic fictional case involving demographic technological ecological drivers; show reasoning, a contrasting case and limitations.
@@ -18,7 +18,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 - **Evidence:** Accurate explanation of demographic technological ecological drivers; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-109.L01`
 
-### L02 — Alternative scenarios
+### L02 — [Alternative scenarios](L02.md)
 
 - **Outcome:** Compare and distinguish alternative scenarios in the context of civilisational futures.
 - **Example brief:** Use a realistic fictional case involving alternative scenarios; show reasoning, a contrasting case and limitations.
@@ -27,7 +27,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 - **Evidence:** Accurate explanation of alternative scenarios; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-109.L02`
 
-### L03 — Distributional trade-offs
+### L03 — [Distributional trade-offs](L03.md)
 
 - **Outcome:** Apply distributional trade-offs in the context of civilisational futures.
 - **Example brief:** Use a realistic fictional case involving distributional trade-offs; show reasoning, a contrasting case and limitations.
@@ -36,7 +36,7 @@ Framework defined; lesson content: **planned**. Year 5; Level 2 guided practice,
 - **Evidence:** Accurate explanation of distributional trade-offs; correct application to a new case; clear rationale and limits.
 - **Competency ID:** `CIV-109.L03`
 
-### L04 — Robust strategy
+### L04 — [Robust strategy](L04.md)
 
 - **Outcome:** Evaluate and justify decisions about robust strategy in the context of civilisational futures.
 - **Example brief:** Use a realistic fictional case involving robust strategy; show reasoning, a contrasting case and limitations.
@@ -59,3 +59,12 @@ All mapped criteria at level 2; no averaging away missing criteria. Level 3 requ
 **Review:** Historian, economist, legal or policy specialist as appropriate.. Respect consent, privacy and applicable rules; source and subject review before publication.
 
 [Machine-readable syllabus](syllabus.json) · [Programme index](../../framework/faculty-index.md)
+
+## Authored draft references and files
+
+Four original lessons, formative companion records and the [integrative capstone](assessment.md) are authored drafts. Canonical briefs above remain unchanged. Existing book readings remain candidates; newly checked page scopes are recorded below.
+
+- [civ109-futures — Strategic Foresight | OECD](https://www.oecd.org/en/about/programmes/strategic-foresight.html)
+- [civ109-ipcc — Summary for Policymakers](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/)
+
+Independent source, subject, safety/cultural and learner review remain pending.

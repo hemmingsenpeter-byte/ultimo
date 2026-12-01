@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-109.L03",
+  "status": "draft",
+  "competency": "CIV-109.L03",
+  "questions": [
+    {
+      "id": "CIV-109.L03.Q1",
+      "competency": "CIV-109.L03",
+      "prompt": "Does positive total benefit imply everyone gains?",
+      "answer": "No. Benefits and burdens can be distributed unequally.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Benefits and burdens can be distributed unequally. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L03.Q2",
+      "competency": "CIV-109.L03",
+      "prompt": "Are value weights purely factual?",
+      "answer": "No. They express ethical priorities and need explanation.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. They express ethical priorities and need explanation. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L03.Q3",
+      "competency": "CIV-109.L03",
+      "prompt": "Why track timing?",
+      "answer": "Immediate transition losses and later benefits affect people differently and may not be bridgeable.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Immediate transition losses and later benefits affect people differently and may not be bridgeable. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-109.L03.Q4",
+      "competency": "CIV-109.L03",
+      "prompt": "Is promised compensation sufficient evidence?",
+      "answer": "No. Funding, eligibility, delivery and residual harm need checking.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Funding, eligibility, delivery and residual harm need checking. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional policy produces benefits of 100 units for group A and losses of 30 for B. A mitigation costs A 20 and restores 15 to B. Show before/after and the remaining ethical question. Observable feedback: Before mitigation, net is +70; after, A gains 80 and B loses 15, net +65. Total benefit falls but B's loss is reduced. Whether that is acceptable depends on needs, rights, values and the credibility of the figures.",
+    "transfer": "Write a fictional distributional annex for one future policy in two scenarios. Include three groups, future residents, a stated ethical principle and a funded mitigation with residual limitations.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

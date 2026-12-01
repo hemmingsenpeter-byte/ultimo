@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-103.L04",
+  "status": "draft",
+  "competency": "CIV-103.L04",
+  "questions": [
+    {
+      "id": "CIV-103.L04.Q1",
+      "competency": "CIV-103.L04",
+      "prompt": "Is an unwanted result proof of unfair procedure?",
+      "answer": "No. Merits and procedure are different questions.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Merits and procedure are different questions. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L04.Q2",
+      "competency": "CIV-103.L04",
+      "prompt": "What does section 27 concern?",
+      "answer": "Natural justice in specified public determinations and review in accordance with law, among other protections.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Natural justice in specified public determinations and review in accordance with law, among other protections. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L04.Q3",
+      "competency": "CIV-103.L04",
+      "prompt": "Why separate allegation from proof?",
+      "answer": "A fairness concern requires relevant facts and applicable standards before a conclusion.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: A fairness concern requires relevant facts and applicable standards before a conclusion. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-103.L04.Q4",
+      "competency": "CIV-103.L04",
+      "prompt": "Does every defect grant the desired outcome?",
+      "answer": "No. Consequences and remedies depend on law, context and qualified adjudication.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Consequences and remedies depend on law, context and qualified adjudication. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "A fictional student panel gives notice, hears both sides and explains its decision, but the chair has an undisclosed financial interest. Identify the procedural concern and evidence needed. Observable feedback: Potential impartiality/conflict is the concern. Establish the interest, decision role and relevant institutional rules. Fair-looking notice and hearing steps do not erase the issue, but an allegation alone is not a legal finding.",
+    "transfer": "Write a fictional public-decision process timeline identifying one missing opportunity, one disputed fact and one review question. Include statutory locators and avoid prescribing a remedy or deadline.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

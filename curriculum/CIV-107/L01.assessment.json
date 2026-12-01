@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-107.L01",
+  "status": "draft",
+  "competency": "CIV-107.L01",
+  "questions": [
+    {
+      "id": "CIV-107.L01.Q1",
+      "competency": "CIV-107.L01",
+      "prompt": "Is an invention identical to a theory?",
+      "answer": "No. A practical device/process and an explanatory account have different roles, though they can interact.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. A practical device/process and an explanatory account have different roles, though they can interact. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L01.Q2",
+      "competency": "CIV-107.L01",
+      "prompt": "Why examine predecessors?",
+      "answer": "They reveal accumulated tools, questions and contributions hidden by a single-hero story.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: They reveal accumulated tools, questions and contributions hidden by a single-hero story. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L01.Q3",
+      "competency": "CIV-107.L01",
+      "prompt": "Does revision make science arbitrary?",
+      "answer": "No. Revision should respond to evidence and criticism rather than treating all claims as equal.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Revision should respond to evidence and criticism rather than treating all claims as equal. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-107.L01.Q4",
+      "competency": "CIV-107.L01",
+      "prompt": "Why avoid hindsight alone?",
+      "answer": "It can misrepresent the evidence and reasonable problems available to earlier investigators.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It can misrepresent the evidence and reasonable problems available to earlier investigators. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Classify a new microscope, a new explanation of disease and a factory manufacturing process. Identify a possible link and a limit. Observable feedback: They are an instrument, a theory and a technology respectively. An instrument can enable observations supporting a theory, while manufacturing can spread applications; none alone guarantees the other steps or social benefit.",
+    "transfer": "Write a historical-change outline using the checked account of Copernican astronomy or industrial technology. Identify predecessors, evidence/tools and later interpretation; separate source-supported history from your original explanatory diagram.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}

@@ -4,14 +4,17 @@
   "title": "Law and rights",
   "faculty": "CIV",
   "framework_status": "defined",
-  "content_status": "planned",
+  "content_status": "draft",
   "year": 1,
   "target_level": 2,
   "extension_target_level": 3,
   "estimated_hours": 6,
   "prerequisites": [],
   "reading": [
-    "civ-ref-3"
+    "civ-ref-3",
+    "civ103-law",
+    "civ103-courts",
+    "civ103-parliament"
   ],
   "competencies": [
     "CIV-103.L01",
@@ -35,14 +38,16 @@
       "sequence": 1,
       "prerequisite_lessons": [],
       "reading": [
-        "civ-ref-3"
+        "civ-ref-3",
+        "civ103-law",
+        "civ103-courts"
       ],
       "teaching_focus": "Law ethics rights",
       "worked_example_brief": "Use a realistic fictional case involving law ethics rights; show reasoning, a contrasting case and limitations.",
       "practice": "Create an annotated explanation with a concrete example and a counterexample. Connect the result to legal literacy case.",
       "knowledge_check": "Explain law ethics rights from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of law ethics rights; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L02",
@@ -55,14 +60,16 @@
         "L01"
       ],
       "reading": [
-        "civ-ref-3"
+        "civ-ref-3",
+        "civ103-courts",
+        "civ103-parliament"
       ],
       "teaching_focus": "Jurisdictions and institutions",
       "worked_example_brief": "Use a realistic fictional case involving jurisdictions and institutions; show reasoning, a contrasting case and limitations.",
       "practice": "Compare two cases or approaches using explicit criteria; identify an important limitation. Connect the result to legal literacy case.",
       "knowledge_check": "Explain jurisdictions and institutions from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of jurisdictions and institutions; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L03",
@@ -75,14 +82,16 @@
         "L02"
       ],
       "reading": [
-        "civ-ref-3"
+        "civ-ref-3",
+        "civ103-courts",
+        "civ103-law"
       ],
       "teaching_focus": "Source hierarchy",
       "worked_example_brief": "Use a realistic fictional case involving source hierarchy; show reasoning, a contrasting case and limitations.",
       "practice": "Work through a new case or simulation; document assumptions and steps. Connect the result to legal literacy case.",
       "knowledge_check": "Explain source hierarchy from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of source hierarchy; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     },
     {
       "id": "L04",
@@ -95,14 +104,16 @@
         "L03"
       ],
       "reading": [
-        "civ-ref-3"
+        "civ-ref-3",
+        "civ103-law",
+        "civ103-courts"
       ],
       "teaching_focus": "Due process",
       "worked_example_brief": "Use a realistic fictional case involving due process; show reasoning, a contrasting case and limitations.",
       "practice": "Analyse an unfamiliar case; defend a choice, identify uncertainty and revise after feedback. Connect the result to legal literacy case.",
       "knowledge_check": "Explain due process from memory and apply it to a different example; state one limitation.",
       "evidence_criterion": "Accurate explanation of due process; correct application to a new case; clear rationale and limits.",
-      "content_status": "not_authored"
+      "content_status": "draft"
     }
   ],
   "assessment": {

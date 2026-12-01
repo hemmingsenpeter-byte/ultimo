@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.3.0",
+  "lesson": "CIV-101.L04",
+  "status": "draft",
+  "competency": "CIV-101.L04",
+  "questions": [
+    {
+      "id": "CIV-101.L04.Q1",
+      "competency": "CIV-101.L04",
+      "prompt": "Are all interpretations equally credible?",
+      "answer": "No. Evidence relevance, mechanism, consistency and response to counterevidence distinguish them.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Evidence relevance, mechanism, consistency and response to counterevidence distinguish them. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L04.Q2",
+      "competency": "CIV-101.L04",
+      "prompt": "Does contextual understanding imply approval?",
+      "answer": "No. Explanation and ethical evaluation are different tasks.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: No. Explanation and ethical evaluation are different tasks. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L04.Q3",
+      "competency": "CIV-101.L04",
+      "prompt": "Why state the question before comparing accounts?",
+      "answer": "Different accounts may address different outcomes, places or groups rather than genuinely contradict each other.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: Different accounts may address different outcomes, places or groups rather than genuinely contradict each other. Revise the specific mistaken step, then try a changed case without notes."
+    },
+    {
+      "id": "CIV-101.L04.Q4",
+      "competency": "CIV-101.L04",
+      "prompt": "What makes revision intellectually useful?",
+      "answer": "It follows new evidence or better reasoning and states which part of the earlier interpretation changed.",
+      "points": 1,
+      "feedback": "Compare your reasoning with this explanation: It follows new evidence or better reasoning and states which part of the earlier interpretation changed. Revise the specific mistaken step, then try a changed case without notes."
+    }
+  ],
+  "scoring": {
+    "knowledge": "One point per supported answer; four points possible. Formative retrieval only, not verified competency.",
+    "practice": "Two fictional explanations cite the same shipping ledger; one claims it proves prosperity for everyone. Identify the overreach and one useful additional source. Observable feedback: The ledger concerns recorded shipping, not the distribution of benefits across workers, households or communities. Wage, price, household or testimony evidence could test who benefited. The source can be authentic while the interpretation is too broad.",
+    "transfer": "Write a 400-word comparison of two interpretations of a historical example from the checked readings. Use at least two evidence types, a fair counterargument and a conclusion bounded by the available sources.",
+    "pass": "All four course criteria require separate evidence at Level 2 with appropriate review; no averaging away missing evidence and no automatic competency awards. Level 3 additionally needs independent novel application, delayed reassessment and documented human judgement."
+  }
+}
